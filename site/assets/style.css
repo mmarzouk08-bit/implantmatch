@@ -106,3 +106,5 @@ code.art{font-family:ui-monospace,Menlo,Consolas,monospace;font-weight:700;font-
 @media (max-width:760px){.kinds{grid-template-columns:1fr 1fr}.kind:nth-child(2){border-right:0}.kind:nth-child(-n+2){border-bottom:1px solid var(--line)}}
 @media (max-width:420px){.kinds{grid-template-columns:1fr}.kind{border-right:0;border-bottom:1px solid var(--line)}}
 @media print{.plat{border-color:#000}.reach{color:#000}}
+.conncard{border-top:1px solid var(--line);padding:14px 0}
+.connhead{display:flex;gap:14px;align-items:center}.connhead h2{margin:0}.connhead p{margin:2px 0 0}

@@ -66,7 +66,7 @@
 
   // ---------- chrome ----------
   function chrome(data) {
-    const pages = [['index.html', 'Find parts', 'home'], ['lookup.html', 'Walk-in lookup', 'lookup'], ['instruments.html', 'My instruments', 'instruments'], ['print/index.html', 'Print', 'print']];
+    const pages = [['index.html', 'Find parts', 'home'], ['connections.html', 'How connections work', 'connections'], ['lookup.html', 'Walk-in lookup', 'lookup'], ['instruments.html', 'My instruments', 'instruments'], ['print/index.html', 'Print', 'print']];
     const nav = pages.map(([href, label, id]) => `<li><a href="${ROOT}/${href}"${PAGE === id ? ' aria-current="page"' : ''}>${label}</a></li>`).join('');
     document.body.insertAdjacentHTML('afterbegin', `
       <a class="skip" href="#main">Skip to content</a>
@@ -133,7 +133,7 @@
       const cols = KINDS.map(([k, label]) => `<div class="kind"><h4>${label}</h4>${parts[k].length ? parts[k].map((x) => partHTML(data, s, x)).join('') : '<p class="muted empty">Not listed yet</p>'}</div>`).join('');
       return `<section class="plat"><h3>${esc(p.label)}${diam.length ? ` <span class="muted diam">implant Ø ${diam.map(esc).join(', ')} mm</span>` : ''}</h3><div class="kinds">${cols}</div></section>`;
     }).join('');
-    return `<article class="syscard" id="card-${esc(s.id)}"><header class="syshead"><span style="color:var(--fg)">${connSVG(conn?.type, 44)}</span><div><h2>${esc(s.manufacturer)} ${esc(s.line)}</h2><p class="muted">${esc(conn?.name || '')}${s.productStatus !== 'current' ? ' · older line, still restored' : ''}</p></div></header>${plats}</article>`;
+    return `<article class="syscard" id="card-${esc(s.id)}"><header class="syshead"><span style="color:var(--fg)">${connSVG(conn?.type, 44)}</span><div><h2>${esc(s.manufacturer)} ${esc(s.line)}</h2><p class="muted"><a href="${ROOT}/connections.html#${esc(conn?.id || '')}">${esc(conn?.name || '')}: how it works</a>${s.productStatus !== 'current' ? ' · older line, still restored' : ''}</p></div></header>${plats}</article>`;
   }
   const unconfirmedNote = (data) => {
     const all = data.instruments.flatMap((i) => i.fitsPlatforms || []);
@@ -237,6 +237,43 @@
     m.querySelectorAll('details.part').forEach((d) => { d.open = false; });
   }
 
+
+  // ---------- connections explainer ----------
+  // Plain-language descriptions of each generic connection type. General explanation, not a compatibility claim:
+  // the brand-specific facts underneath each one come from the cited source quote.
+  const CONN_EXPLAIN = {
+    'external-hex': ['A short hexagon sticks up from the top of the implant. The abutment or scan body slips over it, and the six flat sides stop it from turning.', 'The hex size, its height and the platform diameter all have to match. A part made for a 4.1 mm platform will not seat on a 3.4 mm one even though both are external hex.'],
+    'internal-hex': ['A hexagon-shaped recess sits inside the implant. The part has a matching hex that drops into it, which stops rotation.', 'Internal hexes differ in size, depth and in whether there is a second (12-point) hex, so a part only fits implants whose recess matches exactly.'],
+    'conical': ['The inside of the implant is a cone. The part has a matching taper that wedges in, which gives a tight seal.', 'The cone angle and the anti-rotation feature below it have to match.'],
+    'conical-hex': ['A cone at the top for the seal, with a hexagon below it that stops rotation.', 'Parts made for one cone and hex size fit every implant line that shares that exact connection, which is why one part can cover several lines.'],
+    'conical-torx': ['A cone for the seal, with a star-shaped (Torx-style) feature that stops rotation.', 'Parts must match the platform (for example RB vs WB) as well as the connection.'],
+    'trioval-conical': ['A cone with a rounded three-lobed (trioval) shape that stops rotation.', 'This is a different shape from a hex or star, so parts for other connections cannot fit.'],
+    'tri-channel': ['Three channels (slots) inside the implant. Three lobes on the part drop into them to stop rotation.', 'Channel spacing and platform size have to match.'],
+  };
+  function pageConnections(data) {
+    const m = $('#main');
+    const cards = data.connections.map((c) => {
+      const systems = data.systems.filter((s) => s.connectionId === c.id);
+      if (!systems.length) return '';
+      const [what, why] = CONN_EXPLAIN[c.type] || ['The source does not describe the shape in detail.', ''];
+      const shared = data.instruments.filter((i) => new Set((i.fitsPlatforms || []).map((f) => f.systemId).filter((id) => systems.some((s) => s.id === id))).size > 1);
+      const ev = c.claim ? [c.claim.evidence, ...(c.claim.additionalEvidence || [])].filter((e) => e?.quote) : [];
+      return `<section class="conncard" id="${esc(c.id)}"><div class="connhead"><span style="color:var(--fg)">${connSVG(c.type, 72)}</span><div><h2>${esc(c.name)}</h2><p class="muted">Used by: ${systems.map((s) => `<a href="${ROOT}/index.html#${esc(s.id)}">${esc(s.line)}</a>`).join(', ')}</p></div></div>
+        <p><strong>What it is.</strong> ${esc(what)}</p>${why ? `<p><strong>What has to match.</strong> ${esc(why)}</p>` : ''}
+        ${systems.length > 1 ? `<p><strong>Shared parts.</strong> ${shared.length ? `${shared.length} part(s) in this reference fit more than one of these lines, because they share this connection.` : 'No part in this reference is listed for more than one of these lines yet.'}</p>` : ''}
+        ${ev.length ? `<details><summary>What the manufacturer documents say</summary>${ev.map((e) => `<blockquote>“${esc(e.quote)}” <span class="muted">(${esc(e.location || '')})</span></blockquote>`).join('')}<div>Sources: ${sourceLinks(data, c.claim.sources)}</div></details>` : ''}</section>`;
+    }).join('');
+    m.innerHTML = `<h1>How implant connections work</h1>
+      <p class="lead">Why a part fits one implant and not another.</p>
+      <div class="panel"><h2 style="margin-top:0">A part fits only when three things match</h2><ol>
+        <li><strong>The connection</strong>: the shape where the part meets the implant (hex, cone, star, channels). It seats the part and stops it from turning.</li>
+        <li><strong>The platform size</strong>: the same connection usually comes in several sizes (for example NP, RP, WP). A part for one size will not seat on another.</li>
+        <li><strong>The screw</strong>: the screw thread inside the implant and the driver tip that turns it.</li></ol>
+        <p><strong>Engaging or non-engaging?</strong> Engaging parts lock into the anti-rotation shape, which a single crown needs. Non-engaging parts skip it, so several implants can be joined in a bridge.</p>
+        <p><strong>Looks the same is not the same.</strong> Two brands can use a similar-looking connection with small differences in size or angle. On this site a cross-brand match is only listed when a manufacturer document says so.</p></div>
+      ${cards}<p class="muted">The drawings are simplified schematics to show the idea, not to scale.</p>`;
+  }
+
   // ---------- claims list ----------
   function allClaims(data) {
     const out = [];
@@ -277,7 +314,7 @@
     }
     for (const k of ['connections', 'systems', 'instruments', 'links', 'sources']) data[k] = data[k] || [];
     chrome(data);
-    ({ home: pageHome, instruments: pageInstruments, lookup: pageLookup, print: pagePrint, admin: pageAdmin }[PAGE] || pageHome)(data);
+    ({ home: pageHome, instruments: pageInstruments, lookup: pageLookup, print: pagePrint, connections: pageConnections, admin: pageAdmin }[PAGE] || pageHome)(data);
   }
   boot();
   window.ImplantMatch = { connSVG, statusOf, isConfirmed };

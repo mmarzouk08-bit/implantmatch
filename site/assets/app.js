@@ -145,8 +145,7 @@
       const lines = systems.length > 1 ? `<span class="muted diam">${members.length === 1 ? `${esc(members[0].s.line)} only` : members.map(({ s }) => esc(s.line)).join(', ')}</span>` : '';
       return `<section class="plat"><h3>${esc(key)}${diam.length ? ` <span class="muted diam">implant Ø ${diam.map(esc).join(', ')} mm</span>` : ''}${lines ? `<br>${lines}` : ''}</h3><div class="kinds">${cols}</div></section>`;
     }).join('');
-    const [what] = CONN_EXPLAIN[conn.type] || [''];
-    return `<article class="syscard" id="card-${esc(conn.id)}"><header class="syshead"><span style="color:var(--fg)">${connSVG(conn.type, 56)}</span><div><h2>${esc(conn.name)}</h2><p class="muted">${esc(mf)} · ${what ? esc(what) + ' ' : ''}<a href="${ROOT}/connections.html#${esc(conn.id)}">More on this connection</a></p></div></header>
+    return `<article class="syscard" id="card-${esc(conn.id)}"><header class="syshead"><span style="color:var(--fg)">${connSVG(conn.type, 56)}</span><div><h2>${esc(mf)}: ${esc(conn.name)}</h2><p class="muted"><a href="${ROOT}/connections.html#${esc(conn.id)}">What the manufacturer says about this connection</a></p></div></header>
       <p class="lines"><strong>Implant lines with this connection:</strong> ${systems.map((s) => `${esc(s.line)}${s.productStatus !== 'current' ? ' <span class="muted">(older)</span>' : ''}`).join(', ')}</p>${plats}</article>`;
   }
   const unconfirmedNote = (data) => {
@@ -156,30 +155,54 @@
   };
 
   // ---------- pages ----------
+  const TYPE_NAMES = { 'external-hex': 'External hex', 'internal-hex': 'Internal hex', 'conical-hex': 'Conical with internal hex', 'conical-torx': 'Conical with star (Torx-style)', 'trioval-conical': 'Conical with trioval', 'tri-channel': 'Tri-channel', conical: 'Conical', octagon: 'Internal octagon' };
+  const typeName = (t) => TYPE_NAMES[t] || t;
+  function typeGroups(data) {
+    const order = Object.keys(TYPE_NAMES);
+    const types = [...new Set(data.connections.filter((c) => data.systems.some((s) => s.connectionId === c.id)).map((c) => c.type))];
+    types.sort((x, y) => (order.indexOf(x) + 1 || 99) - (order.indexOf(y) + 1 || 99));
+    return types.map((t) => ({ type: t, conns: data.connections.filter((c) => c.type === t && data.systems.some((s) => s.connectionId === c.id)) }));
+  }
+  function typeIntroHTML(data, g) {
+    const [what, why] = CONN_EXPLAIN[g.type] || ['', ''];
+    const brands = [...new Set(g.conns.flatMap((c) => data.systems.filter((s) => s.connectionId === c.id).map((s) => s.manufacturer)))];
+    const crossLinks = data.links.filter((l) => g.conns.some((c) => data.systems.find((s) => s.id === l.from)?.connectionId === c.id));
+    const cross = brands.length > 1
+      ? `<div class="notice slim"><strong>${brands.length} brands use this type of connection: ${brands.map(esc).join(', ')}.</strong> ${crossLinks.length ? `${crossLinks.length} cross-brand match(es) are documented below.` : 'No manufacturer document in this reference says their parts are interchangeable yet, so each brand\'s parts are listed separately. Same type does not mean same size.'}</div>`
+      : `<p class="muted">Only ${esc(brands[0])} in this reference so far. As more brands are added, they will appear here.</p>`;
+    return `<header class="typehead"><span style="color:var(--fg)">${connSVG(g.type, 64)}</span><div><h2>${esc(typeName(g.type))}</h2>${what ? `<p>${esc(what)}</p>` : ''}${why ? `<p class="muted">${esc(why)}</p>` : ''}</div></header>${cross}`;
+  }
   function pageHome(data) {
     const m = $('#main');
-    const conns = data.connections.filter((c) => data.systems.some((s) => s.connectionId === c.id));
-    m.innerHTML = `<h1>Find the parts for an implant</h1><p class="lead">Implants are grouped by connection. Lines that share a connection share parts. Pick one to see the scan body, ti-base, analog and driver for each platform, with article numbers.</p>
+    const groups = typeGroups(data);
+    m.innerHTML = `<h1>Find the parts for an implant</h1><p class="lead">Implants are grouped by the type of connection. Pick a type to see every implant that uses it, from any brand, with the scan body, ti-base, analog and driver for each platform.</p>
       <div class="picker no-print"><label for="q">Implant or article number</label><input id="q" type="search" placeholder="e.g. NobelActive, BLX, Certain, 036.3230" autocomplete="off"></div>
       <div id="pick"></div><div id="card" aria-live="polite"></div>`;
     const pick = $('#pick'), card = $('#card');
     const showList = (q) => {
       const hit = (s) => !q || `${s.manufacturer} ${s.line} ${s.platforms.map((p) => p.label).join(' ')}`.toLowerCase().includes(q)
         || data.instruments.some((i) => (i.fitsPlatforms || []).some((f) => f.systemId === s.id) && (i.articleNumbers || []).some((a) => a.toLowerCase().includes(q)));
-      const html = conns.map((c) => {
-        const all = data.systems.filter((s) => s.connectionId === c.id), list = all.filter(hit);
-        if (!list.length && !(q && c.name.toLowerCase().includes(q))) return '';
+      const html = groups.map((g) => {
+        const all = data.systems.filter((s) => g.conns.some((c) => c.id === s.connectionId)), list = all.filter(hit);
+        if (!list.length && !(q && typeName(g.type).toLowerCase().includes(q))) return '';
         const shown = list.length ? list : all;
-        const plats = [...new Set(all.flatMap((s) => s.platforms.map((p) => platKey(p.label))))];
-        return `<a class="conntile" href="#${esc(c.id)}"><span style="color:var(--fg)">${connSVG(c.type, 48)}</span><span><strong>${esc(c.name)}</strong> <span class="muted">· ${esc(all[0].manufacturer)}</span><br><span class="tl">${shown.map((s) => esc(s.line)).join(' · ')}</span><br><span class="muted small">Platforms: ${plats.map(esc).join(' · ')}</span></span></a>`;
+        const brands = [...new Set(shown.map((s) => s.manufacturer))];
+        return `<a class="conntile" href="#type-${esc(g.type)}"><span style="color:var(--fg)">${connSVG(g.type, 48)}</span><span><strong class="tt">${esc(typeName(g.type))}</strong><br>${brands.map((b) => `<span class="tl"><span class="muted">${esc(b)}:</span> ${shown.filter((s) => s.manufacturer === b).map((s) => esc(s.line)).join(' · ')}</span>`).join('<br>')}</span></a>`;
       }).join('');
       pick.innerHTML = html ? `<div class="conntiles">${html}</div>` : '<p>No implant matches. This site does not cover it yet; check with the manufacturer.</p>';
     };
     const route = () => {
       const id = decodeURIComponent(location.hash.slice(1));
-      const c = data.connections.find((x) => x.id === id) || data.connections.find((x) => x.id === data.systems.find((s) => s.id === id)?.connectionId);
-      if (c) { pick.hidden = true; $('.picker').hidden = true; card.innerHTML = `<p class="no-print"><a href="#">← All connections</a></p>${unconfirmedNote(data)}${connCardHTML(data, c)}`; window.scrollTo(0, 0); }
-      else { pick.hidden = false; $('.picker').hidden = false; card.innerHTML = ''; showList($('#q').value.trim().toLowerCase()); }
+      const sysConn = data.systems.find((s) => s.id === id)?.connectionId;
+      const conn = data.connections.find((x) => x.id === id || x.id === sysConn);
+      const type = id.startsWith('type-') ? id.slice(5) : conn?.type;
+      const g = groups.find((x) => x.type === type);
+      if (g) {
+        pick.hidden = true; $('.picker').hidden = true;
+        const conns = conn ? [conn, ...g.conns.filter((c) => c.id !== conn.id)] : g.conns;
+        card.innerHTML = `<p class="no-print"><a href="#">← All connection types</a></p>${typeIntroHTML(data, g)}${unconfirmedNote(data)}${conns.map((c) => connCardHTML(data, c)).join('')}`;
+        window.scrollTo(0, 0);
+      } else { pick.hidden = false; $('.picker').hidden = false; card.innerHTML = ''; showList($('#q').value.trim().toLowerCase()); }
     };
     $('#q').addEventListener('input', (e) => showList(e.target.value.trim().toLowerCase()));
     window.addEventListener('hashchange', route);
@@ -254,7 +277,7 @@
 
   function pagePrint(data) {
     const m = $('#main');
-    m.innerHTML = `<h1>ImplantMatch parts cards</h1><p class="muted">Printed ${new Date().toISOString().slice(0, 10)}. Data last updated ${esc(data.meta.lastUpdated)}.</p><p class="no-print"><button type="button" onclick="window.print()">Print / save as PDF</button></p>${unconfirmedNote(data)}${data.connections.filter((c) => data.systems.some((s) => s.connectionId === c.id)).map((c) => connCardHTML(data, c)).join('')}${sourcesSection(data)}`;
+    m.innerHTML = `<h1>ImplantMatch parts cards</h1><p class="muted">Printed ${new Date().toISOString().slice(0, 10)}. Data last updated ${esc(data.meta.lastUpdated)}.</p><p class="no-print"><button type="button" onclick="window.print()">Print / save as PDF</button></p>${unconfirmedNote(data)}${typeGroups(data).map((g) => `<section class="typesec">${typeIntroHTML(data, g)}${g.conns.map((c) => connCardHTML(data, c)).join('')}</section>`).join('')}${sourcesSection(data)}`;
     m.querySelectorAll('details.part').forEach((d) => { d.open = false; });
   }
 

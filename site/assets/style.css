@@ -114,3 +114,7 @@ code.art{font-family:ui-monospace,Menlo,Consolas,monospace;font-weight:700;font-
 .conntile .tl{font-size:.92rem}.small{font-size:.82rem}
 .lines{margin:10px 0}
 .only{display:block;font-size:.78rem;color:var(--warn);font-weight:600}
+.typehead{display:flex;gap:14px;align-items:flex-start;margin:8px 0}.typehead h2{margin:0 0 4px;font-size:1.5rem}.typehead p{margin:0 0 4px}
+.conntile .tt{font-size:1.1rem}
+.syscard .syshead h2{font-size:1.2rem}
+.typesec{margin-bottom:40px}

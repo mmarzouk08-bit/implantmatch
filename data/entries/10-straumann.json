@@ -3,13 +3,21 @@
   {
    "id": "conn-stmn-torcfit",
    "name": "Straumann TorcFit™",
-   "type": "unspecified",
+   "type": "conical",
    "claim": {
-    "src": "src-stmn-variobase-ifu-intl",
-    "page": "section",
-    "section": "9. Compatibility information",
-    "quote": "RB (Regular Base, TorcFit™) Parts labeled RB/WB",
-    "note": "Source names the connection TorcFit but does not describe its geometry; connection type left unspecified (see TODO-FOR-MAX)."
+    "src": "src-stmn-blx-brochure",
+    "page": 5,
+    "section": null,
+    "quote": "Hybrid internal conical connection",
+    "extraSrc": [
+     {
+      "src": "src-stmn-variobase-ifu-intl",
+      "page": "section",
+      "section": "9. Compatibility information",
+      "quote": "RB (Regular Base, TorcFit™) Parts labeled RB/WB"
+     }
+    ],
+    "note": "Brochure describes TorcFit as a hybrid internal conical connection; the chart draws it with the generic conical schematic."
    }
   }
  ],

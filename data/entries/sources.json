@@ -212,5 +212,23 @@
   "documentVersionOrDate": "NAMLIT.1658",
   "textFile": "sources/text/b55e7ccbab5a-NAMLIT.1658-Metal-Scanbody-Basic-Information.pdf.txt",
   "staleFlag": null
+ },
+ {
+  "id": "src-stmn-blx-brochure",
+  "title": "Straumann BLX brochure",
+  "publisher": "Institut Straumann AG",
+  "url": "https://straumann.com/content/dam/media-center/straumann/en-gb/documents/brochure/general-information/StraumannBLX_Brochure.pdf",
+  "documentVersionOrDate": "490.xxx (as published, en-GB)",
+  "textFile": "sources/text/63644e45284c-StraumannBLX_Brochure.pdf.txt",
+  "staleFlag": null
+ },
+ {
+  "id": "src-zv-restorative-manual",
+  "title": "T3 / Osseotite Implant Restorative Manual (ZVINST0102)",
+  "publisher": "ZimVie",
+  "url": "https://www.zimvie.com/content/dam/zimvie-corporate/en/dental/literature/zvinst0102/zvinst0102_t3_osseotite_implant_restorative_manual_final_secured.pdf",
+  "documentVersionOrDate": "ZVINST0102",
+  "textFile": "sources/text/d1c7797af549-zvinst0102_t3_osseotite_implant_restorative_manual_final_secured.pdf.txt",
+  "staleFlag": null
  }
 ]

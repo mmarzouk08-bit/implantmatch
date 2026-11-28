@@ -2,18 +2,18 @@
  "connections": [
   {
    "id": "conn-zv-certain",
-   "name": "ZimVie (Biomet 3i) Certain internal connection",
-   "type": "internal-unspecified",
+   "name": "ZimVie Certain (6/12 hex)",
+   "type": "internal-hex",
    "claim": {
-    "src": "src-zv-certain-catalog",
-    "page": 4,
-    "quote": "Tapered Certain Internal Connection Implants",
-    "note": "Source names the connection \"Certain Internal Connection\" but does not describe its geometry here; type left unspecified."
+    "src": "src-zv-restorative-manual",
+    "page": 8,
+    "section": "Certain Internal Connection",
+    "quote": "The 6/12 hex inside the internal connection incorporates both a 6-point single and a 12-point double hex."
    }
   },
   {
    "id": "conn-zv-exhex",
-   "name": "ZimVie (Biomet 3i) External Hex",
+   "name": "ZimVie External Hex",
    "type": "external-hex",
    "claim": {
     "src": "src-zv-exhex-ordering",
@@ -26,7 +26,7 @@
   {
    "id": "sys-zv-certain",
    "manufacturer": "ZimVie (Biomet 3i)",
-   "line": "Certain (T3 PRO, T3, Osseotite, PREVAIL)",
+   "line": "Certain (T3 PRO, T3, Osseotite)",
    "productStatus": "current",
    "level": "bone-level",
    "connectionId": "conn-zv-certain",

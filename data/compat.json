@@ -23,20 +23,27 @@
     {
       "id": "conn-stmn-torcfit",
       "name": "Straumann TorcFit™",
-      "type": "unspecified",
+      "type": "conical",
       "claim": {
         "relationship": "manufacturer-claimed",
         "confidence": "single-source-needs-review",
         "meetsVerifiedBar": true,
         "sources": [
+          "src-stmn-blx-brochure",
           "src-stmn-variobase-ifu-intl"
         ],
         "evidence": {
-          "quote": "RB (Regular Base, TorcFit™) Parts labeled RB/WB",
-          "location": "§ 9. Compatibility information"
+          "quote": "Hybrid internal conical connection",
+          "location": "p. 5"
         },
-        "additionalEvidence": [],
-        "note": "Source names the connection TorcFit but does not describe its geometry; connection type left unspecified (see TODO-FOR-MAX).",
+        "additionalEvidence": [
+          {
+            "source": "src-stmn-variobase-ifu-intl",
+            "quote": "RB (Regular Base, TorcFit™) Parts labeled RB/WB",
+            "location": "§ 9. Compatibility information"
+          }
+        ],
+        "note": "Brochure describes TorcFit as a hybrid internal conical connection; the chart draws it with the generic conical schematic.",
         "reviewedDate": "2026-11-28",
         "needsInput": false,
         "humanConfirmed": false,
@@ -46,7 +53,7 @@
     },
     {
       "id": "conn-nobel-trioval",
-      "name": "Nobel Biocare trioval conical connection",
+      "name": "Nobel trioval (N1)",
       "type": "trioval-conical",
       "claim": {
         "relationship": "manufacturer-claimed",
@@ -69,7 +76,7 @@
     },
     {
       "id": "conn-nobel-cc",
-      "name": "Nobel Biocare conical connection (CC)",
+      "name": "Nobel conical (CC)",
       "type": "conical",
       "claim": {
         "relationship": "manufacturer-claimed",
@@ -92,7 +99,7 @@
     },
     {
       "id": "conn-nobel-exhex",
-      "name": "Nobel Biocare external hex (Brånemark)",
+      "name": "Nobel external hex",
       "type": "external-hex",
       "claim": {
         "relationship": "manufacturer-claimed",
@@ -115,7 +122,7 @@
     },
     {
       "id": "conn-nobel-tri",
-      "name": "Nobel Biocare tri-channel",
+      "name": "Nobel tri-channel",
       "type": "tri-channel",
       "claim": {
         "relationship": "manufacturer-claimed",
@@ -138,21 +145,20 @@
     },
     {
       "id": "conn-zv-certain",
-      "name": "ZimVie (Biomet 3i) Certain internal connection",
-      "type": "internal-unspecified",
+      "name": "ZimVie Certain (6/12 hex)",
+      "type": "internal-hex",
       "claim": {
         "relationship": "manufacturer-claimed",
         "confidence": "single-source-needs-review",
         "meetsVerifiedBar": true,
         "sources": [
-          "src-zv-certain-catalog"
+          "src-zv-restorative-manual"
         ],
         "evidence": {
-          "quote": "Tapered Certain Internal Connection Implants",
-          "location": "p. 4"
+          "quote": "The 6/12 hex inside the internal connection incorporates both a 6-point single and a 12-point double hex.",
+          "location": "p. 8, § Certain Internal Connection"
         },
         "additionalEvidence": [],
-        "note": "Source names the connection \"Certain Internal Connection\" but does not describe its geometry here; type left unspecified.",
         "reviewedDate": "2026-11-28",
         "needsInput": false,
         "humanConfirmed": false,
@@ -162,7 +168,7 @@
     },
     {
       "id": "conn-zv-exhex",
-      "name": "ZimVie (Biomet 3i) External Hex",
+      "name": "ZimVie External Hex",
       "type": "external-hex",
       "claim": {
         "relationship": "manufacturer-claimed",
@@ -2010,7 +2016,7 @@
     {
       "id": "sys-zv-certain",
       "manufacturer": "ZimVie (Biomet 3i)",
-      "line": "Certain (T3 PRO, T3, Osseotite, PREVAIL)",
+      "line": "Certain (T3 PRO, T3, Osseotite)",
       "productStatus": "current",
       "level": "bone-level",
       "connectionId": "conn-zv-certain",
@@ -19303,6 +19309,17 @@
       "staleFlag": null
     },
     {
+      "id": "src-stmn-blx-brochure",
+      "title": "Straumann BLX brochure",
+      "publisher": "Institut Straumann AG",
+      "url": "https://straumann.com/content/dam/media-center/straumann/en-gb/documents/brochure/general-information/StraumannBLX_Brochure.pdf",
+      "documentVersionOrDate": "490.xxx (as published, en-GB)",
+      "contentHash": "sha256:63644e45284c611b9a5930b69174df87a7a9a1c4250819211d8a49dd449ed6ba",
+      "accessed": "2026-11-28",
+      "origin": "fetched",
+      "staleFlag": null
+    },
+    {
       "id": "src-stmn-iexcel-2026",
       "title": "Straumann iEXCEL Product Catalog, International edition (450.036)",
       "publisher": "Institut Straumann AG",
@@ -19406,6 +19423,17 @@
       "url": "https://www.zimvie.com/content/dam/zimvie-corporate/en/dental/literature/zvinst0191/zvinst0191_gentek_restorations_catalogue_final.pdf",
       "documentVersionOrDate": "2025 (PDF Dec 2025)",
       "contentHash": "sha256:ffe3015e6445e8b7b65b544117e97ed2aa74ef30764edc891e64d741e5e62bd3",
+      "accessed": "2026-11-28",
+      "origin": "fetched",
+      "staleFlag": null
+    },
+    {
+      "id": "src-zv-restorative-manual",
+      "title": "T3 / Osseotite Implant Restorative Manual (ZVINST0102)",
+      "publisher": "ZimVie",
+      "url": "https://www.zimvie.com/content/dam/zimvie-corporate/en/dental/literature/zvinst0102/zvinst0102_t3_osseotite_implant_restorative_manual_final_secured.pdf",
+      "documentVersionOrDate": "ZVINST0102",
+      "contentHash": "sha256:d1c7797af549c3e546e73f60dfe58f6d28c35d0797f6d87a2a1a1b29c1076094",
       "accessed": "2026-11-28",
       "origin": "fetched",
       "staleFlag": null

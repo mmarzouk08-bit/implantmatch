@@ -1220,6 +1220,34 @@
       "bytes": 453558,
       "contentHash": "sha256:a72f643736bc96cad59b24303f9e5c8c2ca98ab4a11b312e1130538d697e3ab3",
       "ok": true
+    },
+    {
+      "url": "https://straumann.com/content/dam/media-center/straumann/en-gb/documents/brochure/general-information/StraumannBLX_Brochure.pdf",
+      "timestamp": "2026-11-28T23:25:24.139Z",
+      "origin": "fetched",
+      "note": "TorcFit connection geometry",
+      "httpStatus": 200,
+      "finalUrl": "https://www.straumann.com/content/dam/media-center/straumann/en-gb/documents/brochure/general-information/StraumannBLX_Brochure.pdf",
+      "contentType": "application/pdf",
+      "lastModifiedHeader": "Fri, 06 Nov 2026 12:01:58 GMT",
+      "bytes": 1703483,
+      "contentHash": "sha256:63644e45284c611b9a5930b69174df87a7a9a1c4250819211d8a49dd449ed6ba",
+      "savedAs": "sources/fetched/63644e45284c-StraumannBLX_Brochure.pdf",
+      "ok": true
+    },
+    {
+      "url": "https://www.zimvie.com/content/dam/zimvie-corporate/en/dental/literature/zvinst0102/zvinst0102_t3_osseotite_implant_restorative_manual_final_secured.pdf",
+      "timestamp": "2026-11-28T23:25:26.155Z",
+      "origin": "fetched",
+      "note": "Certain connection geometry",
+      "httpStatus": 200,
+      "finalUrl": "https://www.zimvie.com/content/dam/zimvie-corporate/en/dental/literature/zvinst0102/zvinst0102_t3_osseotite_implant_restorative_manual_final_secured.pdf",
+      "contentType": "application/pdf",
+      "lastModifiedHeader": "Fri, 05 Dec 2025 08:44:36 GMT",
+      "bytes": 6463980,
+      "contentHash": "sha256:d1c7797af549c3e546e73f60dfe58f6d28c35d0797f6d87a2a1a1b29c1076094",
+      "savedAs": "sources/fetched/d1c7797af549-zvinst0102_t3_osseotite_implant_restorative_manual_final_secured.pdf",
+      "ok": true
     }
   ]
 }

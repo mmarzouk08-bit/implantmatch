@@ -2,7 +2,7 @@
  "connections": [
   {
    "id": "conn-nobel-trioval",
-   "name": "Nobel Biocare trioval conical connection",
+   "name": "Nobel trioval (N1)",
    "type": "trioval-conical",
    "claim": {
     "src": "src-nobel-catalog-2425",
@@ -12,7 +12,7 @@
   },
   {
    "id": "conn-nobel-cc",
-   "name": "Nobel Biocare conical connection (CC)",
+   "name": "Nobel conical (CC)",
    "type": "conical",
    "claim": {
     "src": "src-nobel-catalog-2425",
@@ -22,7 +22,7 @@
   },
   {
    "id": "conn-nobel-exhex",
-   "name": "Nobel Biocare external hex (Brånemark)",
+   "name": "Nobel external hex",
    "type": "external-hex",
    "claim": {
     "src": "src-nobel-catalog-2425",
@@ -32,7 +32,7 @@
   },
   {
    "id": "conn-nobel-tri",
-   "name": "Nobel Biocare tri-channel",
+   "name": "Nobel tri-channel",
    "type": "tri-channel",
    "claim": {
     "src": "src-nobel-catalog-2425",

@@ -24,7 +24,7 @@ Phase 0 is closed (all source documents found, provided or skipped; see `SOURCE-
 | 9 | Skipped | ~~Unigrip Plus article number~~ (Max: not needed). | — |
 | 10 | Low | Elos IO scan bodies for Nobel **tri-channel and external hex** may be discontinued (Elos says phased out 2025; Nobel 2026 still lists them) (C-04). | Can you still order IO 2A-x / IO 6A-x? |
 | 11 | Low | ZimVie External Hex 3.4 GenTek scan body: Max says ZFX-05Z-ZB-EX-34; the only document prints -31 (C-06). | A link or PDF that shows -34, if you have one. |
-| 12 | Low | Connection geometry for Straumann TorcFit and ZimVie Certain is left "unspecified" (sources name the connection but don't describe it). | Only if you want it shown; it doesn't affect matching. |
+| 12 | Done | ~~Connection geometry~~: TorcFit = "hybrid internal conical" (Straumann BLX brochure p.5); Certain = "6/12 hex" internal (ZimVie restorative manual p.8). | — |
 | 13 | Setup | **GitHub repo** for the public site (GitHub Pages). | Create an empty repo and tell me its name. |
 
 ## FILL_ME templates

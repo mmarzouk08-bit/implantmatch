@@ -118,3 +118,28 @@ code.art{font-family:ui-monospace,Menlo,Consolas,monospace;font-weight:700;font-
 .conntile .tt{font-size:1.1rem}
 .syscard .syshead h2{font-size:1.2rem}
 .typesec{margin-bottom:40px}
+/* colour coding: one colour per connection type, one per part kind (shape + text still carry the meaning) */
+:root{
+  --t-external-hex:#c0392b; --t-internal-hex:#0f8a7e; --t-conical-hex:#2563eb; --t-conical-torx:#7c3aed;
+  --t-trioval-conical:#d0367f; --t-tri-channel:#2e8b3a; --t-conical:#64748b; --t-octagon:#b7791f;
+  --k-scan-body:#0e7490; --k-ti-base:#6d28d9; --k-analog:#b45309; --k-driver:#475569;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --t-external-hex:#f07167; --t-internal-hex:#3cc8b4; --t-conical-hex:#6fa0ff; --t-conical-torx:#b18cff;
+  --t-trioval-conical:#ff7ab6; --t-tri-channel:#6ccf7a; --t-conical:#a3b1c2; --t-octagon:#f0b54a;
+  --k-scan-body:#5ccbe6; --k-ti-base:#b99bff; --k-analog:#f5a65b; --k-driver:#a3b1c2;
+}}
+.ticon{color:var(--tc,var(--fg));display:inline-flex}
+.conntile{border-left:8px solid var(--tc);background:color-mix(in srgb,var(--tc) 7%,var(--bg))}
+.conntile:hover{border-color:var(--tc);background:color-mix(in srgb,var(--tc) 14%,var(--bg))}
+.conntile .tt{color:var(--tc)}
+.typehead{border-left:8px solid var(--tc);background:color-mix(in srgb,var(--tc) 9%,var(--bg));padding:14px;border-radius:8px}
+.typehead h2{color:var(--tc)}
+.syscard .syshead{border-bottom-color:var(--tc)}
+.syscard .plat h3{background:color-mix(in srgb,var(--tc) 10%,var(--bg));border-left:5px solid var(--tc)}
+.conncard .connhead h2{color:var(--tc)}
+.kind h4{display:inline-block;padding:2px 8px;border-radius:999px;color:#fff}
+.k-scan-body h4{background:var(--k-scan-body)}.k-ti-base h4{background:var(--k-ti-base)}.k-analog h4{background:var(--k-analog)}.k-driver h4{background:var(--k-driver)}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .kind h4{color:#0f1216}}
+.k-scan-body{border-top:3px solid var(--k-scan-body)}.k-ti-base{border-top:3px solid var(--k-ti-base)}.k-analog{border-top:3px solid var(--k-analog)}.k-driver{border-top:3px solid var(--k-driver)}
+@media print{.kind h4{color:#000!important;background:none!important;border:1px solid #000}}

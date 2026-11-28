@@ -140,12 +140,12 @@
         const list = [...byInst.values()].map((x) => ({ ...x, only: members.length > 1 && x.lines.length < members.length ? x.lines.join(', ') : '' }));
         list.sort((a, b) => (own.has(b.i.id) - own.has(a.i.id)) || (!!a.only - !!b.only) || (systems[0].manufacturer === a.i.manufacturer ? 0 : 1) - (systems[0].manufacturer === b.i.manufacturer ? 0 : 1) || a.i.name.localeCompare(b.i.name));
         const pseudo = { id: null, manufacturer: systems[0].manufacturer, line: `${conn.name} ${key}` };
-        return `<div class="kind"><h4>${label}</h4>${list.length ? list.map((x) => partHTML(data, pseudo, x)).join('') : '<p class="muted empty">Not listed yet</p>'}</div>`;
+        return `<div class="kind k-${k}"><h4>${label}</h4>${list.length ? list.map((x) => partHTML(data, pseudo, x)).join('') : '<p class="muted empty">Not listed yet</p>'}</div>`;
       }).join('');
       const lines = systems.length > 1 ? `<span class="muted diam">${members.length === 1 ? `${esc(members[0].s.line)} only` : members.map(({ s }) => esc(s.line)).join(', ')}</span>` : '';
       return `<section class="plat"><h3>${esc(key)}${diam.length ? ` <span class="muted diam">implant Ø ${diam.map(esc).join(', ')} mm</span>` : ''}${lines ? `<br>${lines}` : ''}</h3><div class="kinds">${cols}</div></section>`;
     }).join('');
-    return `<article class="syscard" id="card-${esc(conn.id)}"><header class="syshead"><span style="color:var(--fg)">${connSVG(conn.type, 56)}</span><div><h2>${esc(mf)}: ${esc(conn.name)}</h2><p class="muted"><a href="${ROOT}/connections.html#${esc(conn.id)}">What the manufacturer says about this connection</a></p></div></header>
+    return `<article class="syscard" style="--tc:var(--t-${esc(conn.type)})" id="card-${esc(conn.id)}"><header class="syshead"><span class="ticon">${connSVG(conn.type, 56)}</span><div><h2>${esc(mf)}: ${esc(conn.name)}</h2><p class="muted"><a href="${ROOT}/connections.html#${esc(conn.id)}">What the manufacturer says about this connection</a></p></div></header>
       <p class="lines"><strong>Implant lines with this connection:</strong> ${systems.map((s) => `${esc(s.line)}${s.productStatus !== 'current' ? ' <span class="muted">(older)</span>' : ''}`).join(', ')}</p>${plats}</article>`;
   }
   const unconfirmedNote = (data) => {
@@ -170,7 +170,7 @@
     const cross = brands.length > 1
       ? `<div class="notice slim"><strong>${brands.length} brands use this type of connection: ${brands.map(esc).join(', ')}.</strong> ${crossLinks.length ? `${crossLinks.length} cross-brand match(es) are documented below.` : 'No manufacturer document in this reference says their parts are interchangeable yet, so each brand\'s parts are listed separately. Same type does not mean same size.'}</div>`
       : `<p class="muted">Only ${esc(brands[0])} in this reference so far. As more brands are added, they will appear here.</p>`;
-    return `<header class="typehead"><span style="color:var(--fg)">${connSVG(g.type, 64)}</span><div><h2>${esc(typeName(g.type))}</h2>${what ? `<p>${esc(what)}</p>` : ''}${why ? `<p class="muted">${esc(why)}</p>` : ''}</div></header>${cross}`;
+    return `<header class="typehead" style="--tc:var(--t-${esc(g.type)})"><span class="ticon">${connSVG(g.type, 64)}</span><div><h2>${esc(typeName(g.type))}</h2>${what ? `<p>${esc(what)}</p>` : ''}${why ? `<p class="muted">${esc(why)}</p>` : ''}</div></header>${cross}`;
   }
   function pageHome(data) {
     const m = $('#main');
@@ -187,7 +187,7 @@
         if (!list.length && !(q && typeName(g.type).toLowerCase().includes(q))) return '';
         const shown = list.length ? list : all;
         const brands = [...new Set(shown.map((s) => s.manufacturer))];
-        return `<a class="conntile" href="#type-${esc(g.type)}"><span style="color:var(--fg)">${connSVG(g.type, 48)}</span><span><strong class="tt">${esc(typeName(g.type))}</strong><br>${brands.map((b) => `<span class="tl"><span class="muted">${esc(b)}:</span> ${shown.filter((s) => s.manufacturer === b).map((s) => esc(s.line)).join(' · ')}</span>`).join('<br>')}</span></a>`;
+        return `<a class="conntile" style="--tc:var(--t-${esc(g.type)})" href="#type-${esc(g.type)}"><span class="ticon">${connSVG(g.type, 48)}</span><span><strong class="tt">${esc(typeName(g.type))}</strong><br>${brands.map((b) => `<span class="tl"><span class="muted">${esc(b)}:</span> ${shown.filter((s) => s.manufacturer === b).map((s) => esc(s.line)).join(' · ')}</span>`).join('<br>')}</span></a>`;
       }).join('');
       pick.innerHTML = html ? `<div class="conntiles">${html}</div>` : '<p>No implant matches. This site does not cover it yet; check with the manufacturer.</p>';
     };
@@ -302,7 +302,7 @@
       const [what, why] = CONN_EXPLAIN[c.type] || ['The source does not describe the shape in detail.', ''];
       const shared = data.instruments.filter((i) => new Set((i.fitsPlatforms || []).map((f) => f.systemId).filter((id) => systems.some((s) => s.id === id))).size > 1);
       const ev = c.claim ? [c.claim.evidence, ...(c.claim.additionalEvidence || [])].filter((e) => e?.quote) : [];
-      return `<section class="conncard" id="${esc(c.id)}"><div class="connhead"><span style="color:var(--fg)">${connSVG(c.type, 72)}</span><div><h2>${esc(c.name)}</h2><p class="muted">Used by: ${systems.map((s) => `${esc(s.line)}`).join(', ')}. <a href="${ROOT}/index.html#${esc(c.id)}">See the parts</a></p></div></div>
+      return `<section class="conncard" style="--tc:var(--t-${esc(c.type)})" id="${esc(c.id)}"><div class="connhead"><span class="ticon">${connSVG(c.type, 72)}</span><div><h2>${esc(c.name)}</h2><p class="muted">Used by: ${systems.map((s) => `${esc(s.line)}`).join(', ')}. <a href="${ROOT}/index.html#${esc(c.id)}">See the parts</a></p></div></div>
         <p><strong>What it is.</strong> ${esc(what)}</p>${why ? `<p><strong>What has to match.</strong> ${esc(why)}</p>` : ''}
         ${systems.length > 1 ? `<p><strong>Shared parts.</strong> ${shared.length ? `${shared.length} part(s) in this reference fit more than one of these lines, because they share this connection.` : 'No part in this reference is listed for more than one of these lines yet.'}</p>` : ''}
         ${ev.length ? `<details><summary>What the manufacturer documents say</summary>${ev.map((e) => `<blockquote>“${esc(e.quote)}” <span class="muted">(${esc(e.location || '')})</span></blockquote>`).join('')}<div>Sources: ${sourceLinks(data, c.claim.sources)}</div></details>` : ''}</section>`;

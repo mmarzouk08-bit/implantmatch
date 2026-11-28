@@ -3,7 +3,7 @@
   {
    "id": "conn-stmn-torcfit",
    "name": "Straumann TorcFit™",
-   "type": "conical",
+   "type": "conical-torx",
    "claim": {
     "src": "src-stmn-blx-brochure",
     "page": 5,
@@ -11,13 +11,18 @@
     "quote": "Hybrid internal conical connection",
     "extraSrc": [
      {
+      "src": "src-fda-k181703",
+      "page": 5,
+      "quote": "The connection is identified as conical fitting with Torx style engaging feature."
+     },
+     {
       "src": "src-stmn-variobase-ifu-intl",
       "page": "section",
       "section": "9. Compatibility information",
       "quote": "RB (Regular Base, TorcFit™) Parts labeled RB/WB"
      }
     ],
-    "note": "Brochure describes TorcFit as a hybrid internal conical connection; the chart draws it with the generic conical schematic."
+    "note": "Straumann calls TorcFit a hybrid internal conical connection; the FDA 510(k) summary for BLX describes a conical fitting with a Torx-style (star) engaging feature. Chart icon is an original schematic."
    }
   }
  ],

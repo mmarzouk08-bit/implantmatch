@@ -230,5 +230,14 @@
   "documentVersionOrDate": "ZVINST0102",
   "textFile": "sources/text/d1c7797af549-zvinst0102_t3_osseotite_implant_restorative_manual_final_secured.pdf.txt",
   "staleFlag": null
+ },
+ {
+  "id": "src-fda-k181703",
+  "title": "FDA 510(k) K181703, Straumann BLX implant system (summary)",
+  "publisher": "U.S. Food and Drug Administration",
+  "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf18/K181703.pdf",
+  "documentVersionOrDate": "K181703",
+  "textFile": "sources/text/d819d9898ca9-K181703.pdf.txt",
+  "staleFlag": null
  }
 ]

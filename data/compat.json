@@ -23,13 +23,14 @@
     {
       "id": "conn-stmn-torcfit",
       "name": "Straumann TorcFit™",
-      "type": "conical",
+      "type": "conical-torx",
       "claim": {
         "relationship": "manufacturer-claimed",
         "confidence": "single-source-needs-review",
         "meetsVerifiedBar": true,
         "sources": [
           "src-stmn-blx-brochure",
+          "src-fda-k181703",
           "src-stmn-variobase-ifu-intl"
         ],
         "evidence": {
@@ -38,12 +39,17 @@
         },
         "additionalEvidence": [
           {
+            "source": "src-fda-k181703",
+            "quote": "The connection is identified as conical fitting with Torx style engaging feature.",
+            "location": "p. 5"
+          },
+          {
             "source": "src-stmn-variobase-ifu-intl",
             "quote": "RB (Regular Base, TorcFit™) Parts labeled RB/WB",
             "location": "§ 9. Compatibility information"
           }
         ],
-        "note": "Brochure describes TorcFit as a hybrid internal conical connection; the chart draws it with the generic conical schematic.",
+        "note": "Straumann calls TorcFit a hybrid internal conical connection; the FDA 510(k) summary for BLX describes a conical fitting with a Torx-style (star) engaging feature. Chart icon is an original schematic.",
         "reviewedDate": "2026-11-28",
         "needsInput": false,
         "humanConfirmed": false,
@@ -2020,14 +2026,30 @@
       "productStatus": "current",
       "level": "bone-level",
       "connectionId": "conn-zv-certain",
-      "notes": "Platform = restorative platform (seating surface). Platform-switched implants (e.g. 4/3, 5/4, 6/5 mmP) restore on the smaller platform; the implant-diameter-to-platform table in the catalog is not reliably quotable as text, so implant diameters are left for Max (see TODO-FOR-MAX).",
+      "notes": "Platform = restorative platform (seating surface). Platform-switched implants (e.g. 4/3, 5/4, 6/5 mmP) restore on the smaller platform; the implant-diameter-to-platform table in the catalog is not reliably quotable as text, so implant diameters are taken from the catalog p.4 drawings and headers.",
       "platforms": [
         {
           "id": "certain-34",
           "label": "3.4 mm (Certain)",
           "diameterMm": "FILL_ME",
-          "implantDiametersMm": [],
-          "implantDiameterEvidence": [],
+          "implantDiametersMm": [
+            "3.25",
+            "4 (platform-switched 4/3)"
+          ],
+          "implantDiameterEvidence": [
+            {
+              "mm": "3.25",
+              "source": "src-zv-certain-catalog",
+              "quote": "Length 4/3 mmP 5/4 mmP 6/5 mmP 3.25 mmD 4 mmD 5 mmD 6 mmD",
+              "location": "p. 4"
+            },
+            {
+              "mm": "4 (platform-switched 4/3)",
+              "source": "src-zv-certain-catalog",
+              "quote": "Length 4/3 mmP 5/4 mmP 6/5 mmP 3.25 mmD 4 mmD 5 mmD 6 mmD",
+              "location": "p. 4"
+            }
+          ],
           "claim": {
             "relationship": "manufacturer-claimed",
             "confidence": "single-source-needs-review",
@@ -2040,6 +2062,7 @@
               "location": "p. 30, § Color-Coding"
             },
             "additionalEvidence": [],
+            "note": "Implant diameters from catalog p.4: non-platform-switched 3.25/4/5/6 mmD restore on 3.4/4.1/5/6; platform-switched 4/3, 5/4, 6/5 mmP restore on 3.4, 4.1, 5 (platform printed above each implant drawing).",
             "reviewedDate": "2026-11-28",
             "needsInput": false,
             "humanConfirmed": false,
@@ -2051,8 +2074,24 @@
           "id": "certain-41",
           "label": "4.1 mm (Certain)",
           "diameterMm": "FILL_ME",
-          "implantDiametersMm": [],
-          "implantDiameterEvidence": [],
+          "implantDiametersMm": [
+            "4",
+            "5 (platform-switched 5/4)"
+          ],
+          "implantDiameterEvidence": [
+            {
+              "mm": "4",
+              "source": "src-zv-certain-catalog",
+              "quote": "Length 4/3 mmP 5/4 mmP 6/5 mmP 3.25 mmD 4 mmD 5 mmD 6 mmD",
+              "location": "p. 4"
+            },
+            {
+              "mm": "5 (platform-switched 5/4)",
+              "source": "src-zv-certain-catalog",
+              "quote": "Length 4/3 mmP 5/4 mmP 6/5 mmP 3.25 mmD 4 mmD 5 mmD 6 mmD",
+              "location": "p. 4"
+            }
+          ],
           "claim": {
             "relationship": "manufacturer-claimed",
             "confidence": "single-source-needs-review",
@@ -2065,6 +2104,7 @@
               "location": "p. 30, § Color-Coding"
             },
             "additionalEvidence": [],
+            "note": "Implant diameters from catalog p.4: non-platform-switched 3.25/4/5/6 mmD restore on 3.4/4.1/5/6; platform-switched 4/3, 5/4, 6/5 mmP restore on 3.4, 4.1, 5 (platform printed above each implant drawing).",
             "reviewedDate": "2026-11-28",
             "needsInput": false,
             "humanConfirmed": false,
@@ -2076,8 +2116,24 @@
           "id": "certain-50",
           "label": "5.0 mm (Certain)",
           "diameterMm": "FILL_ME",
-          "implantDiametersMm": [],
-          "implantDiameterEvidence": [],
+          "implantDiametersMm": [
+            "5",
+            "6 (platform-switched 6/5)"
+          ],
+          "implantDiameterEvidence": [
+            {
+              "mm": "5",
+              "source": "src-zv-certain-catalog",
+              "quote": "Length 4/3 mmP 5/4 mmP 6/5 mmP 3.25 mmD 4 mmD 5 mmD 6 mmD",
+              "location": "p. 4"
+            },
+            {
+              "mm": "6 (platform-switched 6/5)",
+              "source": "src-zv-certain-catalog",
+              "quote": "Length 4/3 mmP 5/4 mmP 6/5 mmP 3.25 mmD 4 mmD 5 mmD 6 mmD",
+              "location": "p. 4"
+            }
+          ],
           "claim": {
             "relationship": "manufacturer-claimed",
             "confidence": "single-source-needs-review",
@@ -2090,6 +2146,7 @@
               "location": "p. 30, § Color-Coding"
             },
             "additionalEvidence": [],
+            "note": "Implant diameters from catalog p.4: non-platform-switched 3.25/4/5/6 mmD restore on 3.4/4.1/5/6; platform-switched 4/3, 5/4, 6/5 mmP restore on 3.4, 4.1, 5 (platform printed above each implant drawing).",
             "reviewedDate": "2026-11-28",
             "needsInput": false,
             "humanConfirmed": false,
@@ -2101,8 +2158,17 @@
           "id": "certain-60",
           "label": "6.0 mm (Certain)",
           "diameterMm": "FILL_ME",
-          "implantDiametersMm": [],
-          "implantDiameterEvidence": [],
+          "implantDiametersMm": [
+            "6"
+          ],
+          "implantDiameterEvidence": [
+            {
+              "mm": "6",
+              "source": "src-zv-certain-catalog",
+              "quote": "Length 4/3 mmP 5/4 mmP 6/5 mmP 3.25 mmD 4 mmD 5 mmD 6 mmD",
+              "location": "p. 4"
+            }
+          ],
           "claim": {
             "relationship": "manufacturer-claimed",
             "confidence": "single-source-needs-review",
@@ -2115,6 +2181,7 @@
               "location": "p. 30, § Color-Coding"
             },
             "additionalEvidence": [],
+            "note": "Implant diameters from catalog p.4: non-platform-switched 3.25/4/5/6 mmD restore on 3.4/4.1/5/6; platform-switched 4/3, 5/4, 6/5 mmP restore on 3.4, 4.1, 5 (platform printed above each implant drawing).",
             "reviewedDate": "2026-11-28",
             "needsInput": false,
             "humanConfirmed": false,
@@ -2152,14 +2219,23 @@
       "productStatus": "current",
       "level": "bone-level",
       "connectionId": "conn-zv-exhex",
-      "notes": "Ordering information: \"The hex size of the 4.1 mm, 5.0 mm, and 6.0 mm is the same.\" Implant diameters left for Max (see TODO-FOR-MAX).",
+      "notes": "Ordering information: \"The hex size of the 4.1 mm, 5.0 mm, and 6.0 mm is the same.\"",
       "platforms": [
         {
           "id": "exhex-34",
           "label": "3.4 mm (External Hex)",
           "diameterMm": "FILL_ME",
-          "implantDiametersMm": [],
-          "implantDiameterEvidence": [],
+          "implantDiametersMm": [
+            "3.25"
+          ],
+          "implantDiameterEvidence": [
+            {
+              "mm": "3.25",
+              "source": "src-zv-exhex-ordering",
+              "quote": "3.25 mmD x 3.4 mmP",
+              "location": "p. 2"
+            }
+          ],
           "claim": {
             "relationship": "manufacturer-claimed",
             "confidence": "single-source-needs-review",
@@ -2183,8 +2259,24 @@
           "id": "exhex-41",
           "label": "4.1 mm (External Hex)",
           "diameterMm": "FILL_ME",
-          "implantDiametersMm": [],
-          "implantDiameterEvidence": [],
+          "implantDiametersMm": [
+            "3.75",
+            "4.0"
+          ],
+          "implantDiameterEvidence": [
+            {
+              "mm": "3.75",
+              "source": "src-zv-exhex-ordering",
+              "quote": "3.75 mmD x 4.1 mmP",
+              "location": "p. 3"
+            },
+            {
+              "mm": "4.0",
+              "source": "src-zv-exhex-ordering",
+              "quote": "4.0 mmD x 4.1 mmP",
+              "location": "p. 2"
+            }
+          ],
           "claim": {
             "relationship": "manufacturer-claimed",
             "confidence": "single-source-needs-review",
@@ -2208,8 +2300,17 @@
           "id": "exhex-50",
           "label": "5.0 mm (External Hex)",
           "diameterMm": "FILL_ME",
-          "implantDiametersMm": [],
-          "implantDiameterEvidence": [],
+          "implantDiametersMm": [
+            "5.0"
+          ],
+          "implantDiameterEvidence": [
+            {
+              "mm": "5.0",
+              "source": "src-zv-exhex-ordering",
+              "quote": "5.0 mmD x 5.0 mmP",
+              "location": "p. 2"
+            }
+          ],
           "claim": {
             "relationship": "manufacturer-claimed",
             "confidence": "single-source-needs-review",
@@ -2233,8 +2334,17 @@
           "id": "exhex-60",
           "label": "6.0 mm (External Hex)",
           "diameterMm": "FILL_ME",
-          "implantDiametersMm": [],
-          "implantDiameterEvidence": [],
+          "implantDiametersMm": [
+            "6.0"
+          ],
+          "implantDiameterEvidence": [
+            {
+              "mm": "6.0",
+              "source": "src-zv-exhex-ordering",
+              "quote": "6.0 mmD x 6.0 mmP",
+              "location": "p. 2"
+            }
+          ],
           "claim": {
             "relationship": "manufacturer-claimed",
             "confidence": "single-source-needs-review",
@@ -19249,6 +19359,17 @@
       "url": "https://elosmedtech.com/wp-content/uploads/2026/07/ProductOverview_row_021.103_ver-29_-1.pdf",
       "documentVersionOrDate": "ver 29 (PDF May 2026)",
       "contentHash": "sha256:9cd17c5d8848b07b3ff44ab8115fd614c035495554b9bc69f54af7ee001cd4c1",
+      "accessed": "2026-11-28",
+      "origin": "fetched",
+      "staleFlag": null
+    },
+    {
+      "id": "src-fda-k181703",
+      "title": "FDA 510(k) K181703, Straumann BLX implant system (summary)",
+      "publisher": "U.S. Food and Drug Administration",
+      "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf18/K181703.pdf",
+      "documentVersionOrDate": "K181703",
+      "contentHash": "sha256:d819d9898ca97884b744ce0a57160d5c883f1e0a8cf9f33dc888eead02d6193e",
       "accessed": "2026-11-28",
       "origin": "fetched",
       "staleFlag": null

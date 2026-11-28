@@ -39,7 +39,7 @@
      "note": "Listed in the current US Certain product catalog."
     }
    ],
-   "notes": "Platform = restorative platform (seating surface). Platform-switched implants (e.g. 4/3, 5/4, 6/5 mmP) restore on the smaller platform; the implant-diameter-to-platform table in the catalog is not reliably quotable as text, so implant diameters are left for Max (see TODO-FOR-MAX).",
+   "notes": "Platform = restorative platform (seating surface). Platform-switched implants (e.g. 4/3, 5/4, 6/5 mmP) restore on the smaller platform; the implant-diameter-to-platform table in the catalog is not reliably quotable as text, so implant diameters are taken from the catalog p.4 drawings and headers.",
    "platforms": [
     {
      "id": "certain-34",
@@ -48,9 +48,23 @@
       "src": "src-zv-certain-catalog",
       "page": 30,
       "section": "Color-Coding",
-      "quote": "3.4 mm 4.1 mm 5 mm 6 mm"
+      "quote": "3.4 mm 4.1 mm 5 mm 6 mm",
+      "note": "Implant diameters from catalog p.4: non-platform-switched 3.25/4/5/6 mmD restore on 3.4/4.1/5/6; platform-switched 4/3, 5/4, 6/5 mmP restore on 3.4, 4.1, 5 (platform printed above each implant drawing)."
      },
-     "implantDiameters": []
+     "implantDiameters": [
+      {
+       "mm": "3.25",
+       "src": "src-zv-certain-catalog",
+       "page": 4,
+       "quote": "Length 4/3 mmP 5/4 mmP 6/5 mmP 3.25 mmD 4 mmD 5 mmD 6 mmD"
+      },
+      {
+       "mm": "4 (platform-switched 4/3)",
+       "src": "src-zv-certain-catalog",
+       "page": 4,
+       "quote": "Length 4/3 mmP 5/4 mmP 6/5 mmP 3.25 mmD 4 mmD 5 mmD 6 mmD"
+      }
+     ]
     },
     {
      "id": "certain-41",
@@ -59,9 +73,23 @@
       "src": "src-zv-certain-catalog",
       "page": 30,
       "section": "Color-Coding",
-      "quote": "3.4 mm 4.1 mm 5 mm 6 mm"
+      "quote": "3.4 mm 4.1 mm 5 mm 6 mm",
+      "note": "Implant diameters from catalog p.4: non-platform-switched 3.25/4/5/6 mmD restore on 3.4/4.1/5/6; platform-switched 4/3, 5/4, 6/5 mmP restore on 3.4, 4.1, 5 (platform printed above each implant drawing)."
      },
-     "implantDiameters": []
+     "implantDiameters": [
+      {
+       "mm": "4",
+       "src": "src-zv-certain-catalog",
+       "page": 4,
+       "quote": "Length 4/3 mmP 5/4 mmP 6/5 mmP 3.25 mmD 4 mmD 5 mmD 6 mmD"
+      },
+      {
+       "mm": "5 (platform-switched 5/4)",
+       "src": "src-zv-certain-catalog",
+       "page": 4,
+       "quote": "Length 4/3 mmP 5/4 mmP 6/5 mmP 3.25 mmD 4 mmD 5 mmD 6 mmD"
+      }
+     ]
     },
     {
      "id": "certain-50",
@@ -70,9 +98,23 @@
       "src": "src-zv-certain-catalog",
       "page": 30,
       "section": "Color-Coding",
-      "quote": "3.4 mm 4.1 mm 5 mm 6 mm"
+      "quote": "3.4 mm 4.1 mm 5 mm 6 mm",
+      "note": "Implant diameters from catalog p.4: non-platform-switched 3.25/4/5/6 mmD restore on 3.4/4.1/5/6; platform-switched 4/3, 5/4, 6/5 mmP restore on 3.4, 4.1, 5 (platform printed above each implant drawing)."
      },
-     "implantDiameters": []
+     "implantDiameters": [
+      {
+       "mm": "5",
+       "src": "src-zv-certain-catalog",
+       "page": 4,
+       "quote": "Length 4/3 mmP 5/4 mmP 6/5 mmP 3.25 mmD 4 mmD 5 mmD 6 mmD"
+      },
+      {
+       "mm": "6 (platform-switched 6/5)",
+       "src": "src-zv-certain-catalog",
+       "page": 4,
+       "quote": "Length 4/3 mmP 5/4 mmP 6/5 mmP 3.25 mmD 4 mmD 5 mmD 6 mmD"
+      }
+     ]
     },
     {
      "id": "certain-60",
@@ -81,9 +123,17 @@
       "src": "src-zv-certain-catalog",
       "page": 30,
       "section": "Color-Coding",
-      "quote": "3.4 mm 4.1 mm 5 mm 6 mm"
+      "quote": "3.4 mm 4.1 mm 5 mm 6 mm",
+      "note": "Implant diameters from catalog p.4: non-platform-switched 3.25/4/5/6 mmD restore on 3.4/4.1/5/6; platform-switched 4/3, 5/4, 6/5 mmP restore on 3.4, 4.1, 5 (platform printed above each implant drawing)."
      },
-     "implantDiameters": []
+     "implantDiameters": [
+      {
+       "mm": "6",
+       "src": "src-zv-certain-catalog",
+       "page": 4,
+       "quote": "Length 4/3 mmP 5/4 mmP 6/5 mmP 3.25 mmD 4 mmD 5 mmD 6 mmD"
+      }
+     ]
     }
    ]
   },
@@ -103,7 +153,7 @@
      "note": "Listed in the current External Hex product catalog."
     }
    ],
-   "notes": "Ordering information: \"The hex size of the 4.1 mm, 5.0 mm, and 6.0 mm is the same.\" Implant diameters left for Max (see TODO-FOR-MAX).",
+   "notes": "Ordering information: \"The hex size of the 4.1 mm, 5.0 mm, and 6.0 mm is the same.\"",
    "platforms": [
     {
      "id": "exhex-34",
@@ -113,7 +163,14 @@
       "page": 4,
       "quote": "four different seating surfaces: 3.4 mm, 4.1 mm, 5.0 mm, and 6.0 mm"
      },
-     "implantDiameters": []
+     "implantDiameters": [
+      {
+       "mm": "3.25",
+       "src": "src-zv-exhex-ordering",
+       "page": 2,
+       "quote": "3.25 mmD x 3.4 mmP"
+      }
+     ]
     },
     {
      "id": "exhex-41",
@@ -123,7 +180,20 @@
       "page": 4,
       "quote": "four different seating surfaces: 3.4 mm, 4.1 mm, 5.0 mm, and 6.0 mm"
      },
-     "implantDiameters": []
+     "implantDiameters": [
+      {
+       "mm": "3.75",
+       "src": "src-zv-exhex-ordering",
+       "page": 3,
+       "quote": "3.75 mmD x 4.1 mmP"
+      },
+      {
+       "mm": "4.0",
+       "src": "src-zv-exhex-ordering",
+       "page": 2,
+       "quote": "4.0 mmD x 4.1 mmP"
+      }
+     ]
     },
     {
      "id": "exhex-50",
@@ -133,7 +203,14 @@
       "page": 4,
       "quote": "four different seating surfaces: 3.4 mm, 4.1 mm, 5.0 mm, and 6.0 mm"
      },
-     "implantDiameters": []
+     "implantDiameters": [
+      {
+       "mm": "5.0",
+       "src": "src-zv-exhex-ordering",
+       "page": 2,
+       "quote": "5.0 mmD x 5.0 mmP"
+      }
+     ]
     },
     {
      "id": "exhex-60",
@@ -143,7 +220,14 @@
       "page": 4,
       "quote": "four different seating surfaces: 3.4 mm, 4.1 mm, 5.0 mm, and 6.0 mm"
      },
-     "implantDiameters": []
+     "implantDiameters": [
+      {
+       "mm": "6.0",
+       "src": "src-zv-exhex-ordering",
+       "page": 2,
+       "quote": "6.0 mmD x 6.0 mmP"
+      }
+     ]
     }
    ]
   }

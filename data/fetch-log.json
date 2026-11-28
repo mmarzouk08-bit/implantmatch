@@ -1248,6 +1248,34 @@
       "contentHash": "sha256:d1c7797af549c3e546e73f60dfe58f6d28c35d0797f6d87a2a1a1b29c1076094",
       "savedAs": "sources/fetched/d1c7797af549-zvinst0102_t3_osseotite_implant_restorative_manual_final_secured.pdf",
       "ok": true
+    },
+    {
+      "url": "https://straumann.com/en/dental-professionals/prosthetics/connections/straumann-torcfit.html",
+      "timestamp": "2026-11-28T23:28:17.223Z",
+      "origin": "fetched",
+      "note": "TorcFit geometry (Max: star shape)",
+      "httpStatus": 403,
+      "finalUrl": "https://www.straumann.com/en/dental-professionals/prosthetics/connections/straumann-torcfit.html",
+      "contentType": "text/html;",
+      "lastModifiedHeader": null,
+      "bytes": 343081,
+      "contentHash": "sha256:35878e7bca1f5895401b4fd6e8cb0e583e6841619a207e680369c99b99949b03",
+      "ok": false,
+      "error": "HTTP 403"
+    },
+    {
+      "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf18/K181703.pdf",
+      "timestamp": "2026-11-28T23:28:23.182Z",
+      "origin": "fetched",
+      "note": "BLX 510(k): TorcFit geometry",
+      "httpStatus": 200,
+      "finalUrl": "https://www.accessdata.fda.gov/cdrh_docs/pdf18/K181703.pdf",
+      "contentType": "application/pdf",
+      "lastModifiedHeader": "Tue, 08 Jan 2019 17:11:53 GMT",
+      "bytes": 221605,
+      "contentHash": "sha256:d819d9898ca97884b744ce0a57160d5c883f1e0a8cf9f33dc888eead02d6193e",
+      "savedAs": "sources/fetched/d819d9898ca9-K181703.pdf",
+      "ok": true
     }
   ]
 }

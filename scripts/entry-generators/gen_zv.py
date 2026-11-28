@@ -4,16 +4,19 @@ conns=[dict(id='conn-zv-certain',name='ZimVie Certain (6/12 hex)',type='internal
             claim=dict(src='src-zv-restorative-manual',page=8,section='Certain Internal Connection',quote='The 6/12 hex inside the internal connection incorporates both a 6-point single and a 12-point double hex.')),
        dict(id='conn-zv-exhex',name='ZimVie External Hex',type='external-hex',
             claim=dict(src=EO,page=4,quote='External Hex Implants have a color-coded restorative platform with four different seating surfaces'))]
-CP=['34','41','50','60']; CL={'34':'3.4 mm','41':'4.1 mm','50':'5.0 mm','60':'6.0 mm'}
+CP=['34','41','50','60']; CDIAM={'34':['3.25','4 (platform-switched 4/3)'],'41':['4','5 (platform-switched 5/4)'],'50':['5','6 (platform-switched 6/5)'],'60':['6']};
+EDIAM={'34':[('3.25',2,'3.25 mmD x 3.4 mmP')],'41':[('3.75',3,'3.75 mmD x 4.1 mmP'),('4.0',2,'4.0 mmD x 4.1 mmP')],'50':[('5.0',2,'5.0 mmD x 5.0 mmP')],'60':[('6.0',2,'6.0 mmD x 6.0 mmP')]}; CL={'34':'3.4 mm','41':'4.1 mm','50':'5.0 mm','60':'6.0 mm'}
 systems=[
  dict(id='sys-zv-certain',manufacturer='ZimVie (Biomet 3i)',line='Certain (T3 PRO, T3, Osseotite)',productStatus='current',level='bone-level',connectionId='conn-zv-certain',
    claims=[dict(src=CC,page=4,section=None,quote='Tapered Certain Internal Connection Implants',note='Listed in the current US Certain product catalog.')],
-   notes='Platform = restorative platform (seating surface). Platform-switched implants (e.g. 4/3, 5/4, 6/5 mmP) restore on the smaller platform; the implant-diameter-to-platform table in the catalog is not reliably quotable as text, so implant diameters are left for Max (see TODO-FOR-MAX).',
-   platforms=[dict(id=f'certain-{p}',label=f'{CL[p]} (Certain)',claim=dict(src=CC,page=30,section='Color-Coding',quote='3.4 mm 4.1 mm 5 mm 6 mm'),implantDiameters=[]) for p in CP]),
+   notes='Platform = restorative platform (seating surface). Platform-switched implants (e.g. 4/3, 5/4, 6/5 mmP) restore on the smaller platform; the implant-diameter-to-platform table in the catalog is not reliably quotable as text, so implant diameters are taken from the catalog p.4 drawings and headers.',
+   platforms=[dict(id=f'certain-{p}',label=f'{CL[p]} (Certain)',claim=dict(src=CC,page=30,section='Color-Coding',quote='3.4 mm 4.1 mm 5 mm 6 mm',
+       note='Implant diameters from catalog p.4: non-platform-switched 3.25/4/5/6 mmD restore on 3.4/4.1/5/6; platform-switched 4/3, 5/4, 6/5 mmP restore on 3.4, 4.1, 5 (platform printed above each implant drawing).'),
+       implantDiameters=[dict(mm=m,src=CC,page=4,quote='Length 4/3 mmP 5/4 mmP 6/5 mmP 3.25 mmD 4 mmD 5 mmD 6 mmD') for m in CDIAM[p]]) for p in CP]),
  dict(id='sys-zv-exhex',manufacturer='ZimVie (Biomet 3i)',line='External Hex (T3, Osseotite)',productStatus='current',level='bone-level',connectionId='conn-zv-exhex',
    claims=[dict(src=EC,page=4,section=None,quote='Tapered and Parallel Walled External Hex Implants',note='Listed in the current External Hex product catalog.')],
-   notes='Ordering information: "The hex size of the 4.1 mm, 5.0 mm, and 6.0 mm is the same." Implant diameters left for Max (see TODO-FOR-MAX).',
-   platforms=[dict(id=f'exhex-{p}',label=f'{CL[p]} (External Hex)',claim=dict(src=EO,page=4,quote='four different seating surfaces: 3.4 mm, 4.1 mm, 5.0 mm, and 6.0 mm'),implantDiameters=[]) for p in CP]),
+   notes='Ordering information: "The hex size of the 4.1 mm, 5.0 mm, and 6.0 mm is the same."',
+   platforms=[dict(id=f'exhex-{p}',label=f'{CL[p]} (External Hex)',claim=dict(src=EO,page=4,quote='four different seating surfaces: 3.4 mm, 4.1 mm, 5.0 mm, and 6.0 mm'),implantDiameters=[dict(mm=m,src=EO,page=pg,quote=q) for m,pg,q in EDIAM[p]]) for p in CP]),
 ]
 instruments=[]
 def F(sys,plat,src,page,section,quote,**kw):

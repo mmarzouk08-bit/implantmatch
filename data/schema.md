@@ -18,7 +18,7 @@ Every **claim object** (a link, an instrument fit, a platform number) carries:
 ```jsonc
 {
   "meta": { "version": "0.0.0", "lastUpdated": "YYYY-MM-DD", "stage": 1 },
-  "connections": [{ "id": "conn-...", "name": "...", "type": "internal-hex|conical|tri-channel|octagon|external-hex|other", "illustration": "svg/conn-....svg" }],
+  "connections": [{ "id": "conn-...", "name": "...", "type": "internal-hex|conical|conical-torx|trioval-conical|tri-channel|octagon|external-hex|other", "illustration": "svg/conn-....svg" }],
   "systems": [{
     "id": "sys-...", "manufacturer": "...", "line": "...",
     "productStatus": "current|discontinued-still-restored", "level": "bone-level|tissue-level",

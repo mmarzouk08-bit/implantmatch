@@ -110,7 +110,7 @@
     for (const k in out) out[k].sort((a, b) => (own.has(b.i.id) - own.has(a.i.id)) || (a.i.manufacturer === sys.manufacturer ? 0 : 1) - (b.i.manufacturer === sys.manufacturer ? 0 : 1) || a.i.name.localeCompare(b.i.name));
     return out;
   }
-  function partHTML(data, sys, { i, f }) {
+  function partHTML(data, sys, { i, f, only }) {
     const c = f.claim, st = statusOf(c);
     const arts = i.articleNumbers?.length ? i.articleNumbers : (i.articleNumber ? [i.articleNumber] : []);
     const shown = arts.slice(0, 3).map((a) => `<code class="art">${esc(a)}</code>`).join(' ');
@@ -119,21 +119,35 @@
     const flag = isConfirmed(c) ? '<span class="dot ok" title="Confirmed">✔</span>' : '';
     const owned = new Set(inv.load()).has(i.id) ? '<span class="tag own">You own this</span> ' : '';
     const fits = i.fitsPlatforms || [];
-    const otherSys = [...new Set(fits.map((x) => x.systemId).filter((id) => id !== sys.id))].map((id) => data.systems.find((x) => x.id === id)?.line).filter(Boolean);
-    const reach = fits.length > 1 ? `<span class="reach">Fits ${fits.length} platforms${otherSys.length ? ` incl. ${otherSys.length} other implant line${otherSys.length > 1 ? 's' : ''}` : ''}</span>` : '';
+    const nSys = new Set(fits.map((x) => x.systemId)).size;
+    const reach = fits.length > 1 ? `<span class="reach">Fits ${fits.length} platforms${nSys > 1 ? ` on ${nSys} implant lines` : ''}</span>` : '';
     const reachList = fits.length > 1 ? `<p><strong>One part, ${fits.length} platforms:</strong> ${[...new Set(fits.map((x) => { const ss = data.systems.find((y) => y.id === x.systemId); return `${ss?.line} ${ss?.platforms.find((pp) => pp.id === x.platformId)?.label.replace(/ \(.*\)$/, '')}`; }))].map(esc).join(', ')}</p>` : '';
-    return `<details class="part ${st.cls}"><summary>${flag}${shown}${more}<span class="pname">${owned}${third}${esc(i.name)}</span>${reach}</summary>
+    return `<details class="part ${st.cls}"><summary>${flag}${shown}${more}<span class="pname">${owned}${third}${esc(i.name)}</span>${only ? `<span class="only">Listed only for ${esc(only)}</span>` : ''}${reach}</summary>
       ${reachList}${arts.length > 3 ? `<p class="arts">${arts.map((a) => `<code class="art">${esc(a)}</code>`).join(' ')}</p>` : ''}${i.note ? `<p class="muted">${esc(i.note)}</p>` : ''}${evidenceBlock(data, c)}${reportLink(`${i.name} on ${sys.manufacturer} ${sys.line}`)}</details>`;
   }
-  function systemCardHTML(data, s) {
-    const conn = data.connections.find((c) => c.id === s.connectionId);
-    const plats = s.platforms.map((p) => {
-      const parts = partsFor(data, s.id, p.id);
-      const diam = (p.implantDiametersMm || []).filter((x) => x !== 'FILL_ME');
-      const cols = KINDS.map(([k, label]) => `<div class="kind"><h4>${label}</h4>${parts[k].length ? parts[k].map((x) => partHTML(data, s, x)).join('') : '<p class="muted empty">Not listed yet</p>'}</div>`).join('');
-      return `<section class="plat"><h3>${esc(p.label)}${diam.length ? ` <span class="muted diam">implant Ø ${diam.map(esc).join(', ')} mm</span>` : ''}</h3><div class="kinds">${cols}</div></section>`;
+  const platKey = (label) => label.replace(/ \(.*\)$/, '').trim();
+  function connCardHTML(data, conn) {
+    const systems = data.systems.filter((s) => s.connectionId === conn.id);
+    const mf = [...new Set(systems.map((s) => s.manufacturer))].join(' / ');
+    const keys = [...new Set(systems.flatMap((s) => s.platforms.map((p) => platKey(p.label))))];
+    const own = new Set(inv.load());
+    const plats = keys.map((key) => {
+      const members = systems.flatMap((s) => s.platforms.filter((p) => platKey(p.label) === key).map((p) => ({ s, p })));
+      const diam = [...new Set(members.flatMap(({ p }) => (p.implantDiametersMm || []).filter((x) => x !== 'FILL_ME')))];
+      const cols = KINDS.map(([k, label]) => {
+        const byInst = new Map();
+        for (const { s, p } of members) for (const x of partsFor(data, s.id, p.id)[k]) { if (!byInst.has(x.i.id)) byInst.set(x.i.id, { ...x, lines: [] }); byInst.get(x.i.id).lines.push(s.line); }
+        const list = [...byInst.values()].map((x) => ({ ...x, only: members.length > 1 && x.lines.length < members.length ? x.lines.join(', ') : '' }));
+        list.sort((a, b) => (own.has(b.i.id) - own.has(a.i.id)) || (!!a.only - !!b.only) || (systems[0].manufacturer === a.i.manufacturer ? 0 : 1) - (systems[0].manufacturer === b.i.manufacturer ? 0 : 1) || a.i.name.localeCompare(b.i.name));
+        const pseudo = { id: null, manufacturer: systems[0].manufacturer, line: `${conn.name} ${key}` };
+        return `<div class="kind"><h4>${label}</h4>${list.length ? list.map((x) => partHTML(data, pseudo, x)).join('') : '<p class="muted empty">Not listed yet</p>'}</div>`;
+      }).join('');
+      const lines = systems.length > 1 ? `<span class="muted diam">${members.length === 1 ? `${esc(members[0].s.line)} only` : members.map(({ s }) => esc(s.line)).join(', ')}</span>` : '';
+      return `<section class="plat"><h3>${esc(key)}${diam.length ? ` <span class="muted diam">implant Ø ${diam.map(esc).join(', ')} mm</span>` : ''}${lines ? `<br>${lines}` : ''}</h3><div class="kinds">${cols}</div></section>`;
     }).join('');
-    return `<article class="syscard" id="card-${esc(s.id)}"><header class="syshead"><span style="color:var(--fg)">${connSVG(conn?.type, 44)}</span><div><h2>${esc(s.manufacturer)} ${esc(s.line)}</h2><p class="muted"><a href="${ROOT}/connections.html#${esc(conn?.id || '')}">${esc(conn?.name || '')}: how it works</a>${s.productStatus !== 'current' ? ' · older line, still restored' : ''}</p></div></header>${plats}</article>`;
+    const [what] = CONN_EXPLAIN[conn.type] || [''];
+    return `<article class="syscard" id="card-${esc(conn.id)}"><header class="syshead"><span style="color:var(--fg)">${connSVG(conn.type, 56)}</span><div><h2>${esc(conn.name)}</h2><p class="muted">${esc(mf)} · ${what ? esc(what) + ' ' : ''}<a href="${ROOT}/connections.html#${esc(conn.id)}">More on this connection</a></p></div></header>
+      <p class="lines"><strong>Implant lines with this connection:</strong> ${systems.map((s) => `${esc(s.line)}${s.productStatus !== 'current' ? ' <span class="muted">(older)</span>' : ''}`).join(', ')}</p>${plats}</article>`;
   }
   const unconfirmedNote = (data) => {
     const all = data.instruments.flatMap((i) => i.fitsPlatforms || []);
@@ -144,20 +158,27 @@
   // ---------- pages ----------
   function pageHome(data) {
     const m = $('#main');
-    const manus = [...new Set(data.systems.map((s) => s.manufacturer))];
-    m.innerHTML = `<h1>Find the parts for an implant</h1><p class="lead">Pick the patient's implant to see its scan body, ti-base, analog and driver for each platform, with article numbers.</p>
+    const conns = data.connections.filter((c) => data.systems.some((s) => s.connectionId === c.id));
+    m.innerHTML = `<h1>Find the parts for an implant</h1><p class="lead">Implants are grouped by connection. Lines that share a connection share parts. Pick one to see the scan body, ti-base, analog and driver for each platform, with article numbers.</p>
       <div class="picker no-print"><label for="q">Implant or article number</label><input id="q" type="search" placeholder="e.g. NobelActive, BLX, Certain, 036.3230" autocomplete="off"></div>
       <div id="pick"></div><div id="card" aria-live="polite"></div>`;
     const pick = $('#pick'), card = $('#card');
     const showList = (q) => {
       const hit = (s) => !q || `${s.manufacturer} ${s.line} ${s.platforms.map((p) => p.label).join(' ')}`.toLowerCase().includes(q)
         || data.instruments.some((i) => (i.fitsPlatforms || []).some((f) => f.systemId === s.id) && (i.articleNumbers || []).some((a) => a.toLowerCase().includes(q)));
-      const html = manus.map((mf) => { const list = data.systems.filter((s) => s.manufacturer === mf && hit(s)); return list.length ? `<h2 class="mf">${esc(mf)}</h2><div class="systiles">${list.map((s) => { const conn = data.connections.find((c) => c.id === s.connectionId); return `<a class="systile" href="#${esc(s.id)}"><span style="color:var(--fg)">${connSVG(conn?.type, 36)}</span><span><strong>${esc(s.line)}</strong><br><span class="muted">${s.platforms.map((p) => esc(p.label.replace(/ \(.*\)$/, ''))).join(' · ')}</span></span></a>`; }).join('')}</div>` : ''; }).join('');
-      pick.innerHTML = html || '<p>No implant matches. This site does not cover it yet; check with the manufacturer.</p>';
+      const html = conns.map((c) => {
+        const all = data.systems.filter((s) => s.connectionId === c.id), list = all.filter(hit);
+        if (!list.length && !(q && c.name.toLowerCase().includes(q))) return '';
+        const shown = list.length ? list : all;
+        const plats = [...new Set(all.flatMap((s) => s.platforms.map((p) => platKey(p.label))))];
+        return `<a class="conntile" href="#${esc(c.id)}"><span style="color:var(--fg)">${connSVG(c.type, 48)}</span><span><strong>${esc(c.name)}</strong> <span class="muted">· ${esc(all[0].manufacturer)}</span><br><span class="tl">${shown.map((s) => esc(s.line)).join(' · ')}</span><br><span class="muted small">Platforms: ${plats.map(esc).join(' · ')}</span></span></a>`;
+      }).join('');
+      pick.innerHTML = html ? `<div class="conntiles">${html}</div>` : '<p>No implant matches. This site does not cover it yet; check with the manufacturer.</p>';
     };
     const route = () => {
-      const id = decodeURIComponent(location.hash.slice(1)), s = data.systems.find((x) => x.id === id);
-      if (s) { pick.hidden = true; $('.picker').hidden = true; card.innerHTML = `<p class="no-print"><a href="#">← All implants</a></p>${unconfirmedNote(data)}${systemCardHTML(data, s)}`; window.scrollTo(0, 0); }
+      const id = decodeURIComponent(location.hash.slice(1));
+      const c = data.connections.find((x) => x.id === id) || data.connections.find((x) => x.id === data.systems.find((s) => s.id === id)?.connectionId);
+      if (c) { pick.hidden = true; $('.picker').hidden = true; card.innerHTML = `<p class="no-print"><a href="#">← All connections</a></p>${unconfirmedNote(data)}${connCardHTML(data, c)}`; window.scrollTo(0, 0); }
       else { pick.hidden = false; $('.picker').hidden = false; card.innerHTML = ''; showList($('#q').value.trim().toLowerCase()); }
     };
     $('#q').addEventListener('input', (e) => showList(e.target.value.trim().toLowerCase()));
@@ -233,7 +254,7 @@
 
   function pagePrint(data) {
     const m = $('#main');
-    m.innerHTML = `<h1>ImplantMatch parts cards</h1><p class="muted">Printed ${new Date().toISOString().slice(0, 10)}. Data last updated ${esc(data.meta.lastUpdated)}.</p><p class="no-print"><button type="button" onclick="window.print()">Print / save as PDF</button></p>${unconfirmedNote(data)}${data.systems.map((s) => systemCardHTML(data, s)).join('')}${sourcesSection(data)}`;
+    m.innerHTML = `<h1>ImplantMatch parts cards</h1><p class="muted">Printed ${new Date().toISOString().slice(0, 10)}. Data last updated ${esc(data.meta.lastUpdated)}.</p><p class="no-print"><button type="button" onclick="window.print()">Print / save as PDF</button></p>${unconfirmedNote(data)}${data.connections.filter((c) => data.systems.some((s) => s.connectionId === c.id)).map((c) => connCardHTML(data, c)).join('')}${sourcesSection(data)}`;
     m.querySelectorAll('details.part').forEach((d) => { d.open = false; });
   }
 
@@ -258,7 +279,7 @@
       const [what, why] = CONN_EXPLAIN[c.type] || ['The source does not describe the shape in detail.', ''];
       const shared = data.instruments.filter((i) => new Set((i.fitsPlatforms || []).map((f) => f.systemId).filter((id) => systems.some((s) => s.id === id))).size > 1);
       const ev = c.claim ? [c.claim.evidence, ...(c.claim.additionalEvidence || [])].filter((e) => e?.quote) : [];
-      return `<section class="conncard" id="${esc(c.id)}"><div class="connhead"><span style="color:var(--fg)">${connSVG(c.type, 72)}</span><div><h2>${esc(c.name)}</h2><p class="muted">Used by: ${systems.map((s) => `<a href="${ROOT}/index.html#${esc(s.id)}">${esc(s.line)}</a>`).join(', ')}</p></div></div>
+      return `<section class="conncard" id="${esc(c.id)}"><div class="connhead"><span style="color:var(--fg)">${connSVG(c.type, 72)}</span><div><h2>${esc(c.name)}</h2><p class="muted">Used by: ${systems.map((s) => `${esc(s.line)}`).join(', ')}. <a href="${ROOT}/index.html#${esc(c.id)}">See the parts</a></p></div></div>
         <p><strong>What it is.</strong> ${esc(what)}</p>${why ? `<p><strong>What has to match.</strong> ${esc(why)}</p>` : ''}
         ${systems.length > 1 ? `<p><strong>Shared parts.</strong> ${shared.length ? `${shared.length} part(s) in this reference fit more than one of these lines, because they share this connection.` : 'No part in this reference is listed for more than one of these lines yet.'}</p>` : ''}
         ${ev.length ? `<details><summary>What the manufacturer documents say</summary>${ev.map((e) => `<blockquote>“${esc(e.quote)}” <span class="muted">(${esc(e.location || '')})</span></blockquote>`).join('')}<div>Sources: ${sourceLinks(data, c.claim.sources)}</div></details>` : ''}</section>`;

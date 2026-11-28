@@ -108,3 +108,9 @@ code.art{font-family:ui-monospace,Menlo,Consolas,monospace;font-weight:700;font-
 @media print{.plat{border-color:#000}.reach{color:#000}}
 .conncard{border-top:1px solid var(--line);padding:14px 0}
 .connhead{display:flex;gap:14px;align-items:center}.connhead h2{margin:0}.connhead p{margin:2px 0 0}
+.conntiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:10px;margin-top:14px}
+.conntile{display:flex;gap:12px;align-items:center;padding:12px 14px;border:1px solid var(--line);border-radius:8px;text-decoration:none;color:var(--fg)}
+.conntile:hover{border-color:var(--accent)}
+.conntile .tl{font-size:.92rem}.small{font-size:.82rem}
+.lines{margin:10px 0}
+.only{display:block;font-size:.78rem;color:var(--warn);font-weight:600}

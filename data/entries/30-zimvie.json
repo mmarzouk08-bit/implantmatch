@@ -1,0 +1,1640 @@
+{
+ "connections": [
+  {
+   "id": "conn-zv-certain",
+   "name": "ZimVie (Biomet 3i) Certain internal connection",
+   "type": "internal-unspecified",
+   "claim": {
+    "src": "src-zv-certain-catalog",
+    "page": 4,
+    "quote": "Tapered Certain Internal Connection Implants",
+    "note": "Source names the connection \"Certain Internal Connection\" but does not describe its geometry here; type left unspecified."
+   }
+  },
+  {
+   "id": "conn-zv-exhex",
+   "name": "ZimVie (Biomet 3i) External Hex",
+   "type": "external-hex",
+   "claim": {
+    "src": "src-zv-exhex-ordering",
+    "page": 4,
+    "quote": "External Hex Implants have a color-coded restorative platform with four different seating surfaces"
+   }
+  }
+ ],
+ "systems": [
+  {
+   "id": "sys-zv-certain",
+   "manufacturer": "ZimVie (Biomet 3i)",
+   "line": "Certain (T3 PRO, T3, Osseotite, PREVAIL)",
+   "productStatus": "current",
+   "level": "bone-level",
+   "connectionId": "conn-zv-certain",
+   "claims": [
+    {
+     "src": "src-zv-certain-catalog",
+     "page": 4,
+     "section": null,
+     "quote": "Tapered Certain Internal Connection Implants",
+     "note": "Listed in the current US Certain product catalog."
+    }
+   ],
+   "notes": "Platform = restorative platform (seating surface). Platform-switched implants (e.g. 4/3, 5/4, 6/5 mmP) restore on the smaller platform; the implant-diameter-to-platform table in the catalog is not reliably quotable as text, so implant diameters are left for Max (see TODO-FOR-MAX).",
+   "platforms": [
+    {
+     "id": "certain-34",
+     "label": "3.4 mm (Certain)",
+     "claim": {
+      "src": "src-zv-certain-catalog",
+      "page": 30,
+      "section": "Color-Coding",
+      "quote": "3.4 mm 4.1 mm 5 mm 6 mm"
+     },
+     "implantDiameters": []
+    },
+    {
+     "id": "certain-41",
+     "label": "4.1 mm (Certain)",
+     "claim": {
+      "src": "src-zv-certain-catalog",
+      "page": 30,
+      "section": "Color-Coding",
+      "quote": "3.4 mm 4.1 mm 5 mm 6 mm"
+     },
+     "implantDiameters": []
+    },
+    {
+     "id": "certain-50",
+     "label": "5.0 mm (Certain)",
+     "claim": {
+      "src": "src-zv-certain-catalog",
+      "page": 30,
+      "section": "Color-Coding",
+      "quote": "3.4 mm 4.1 mm 5 mm 6 mm"
+     },
+     "implantDiameters": []
+    },
+    {
+     "id": "certain-60",
+     "label": "6.0 mm (Certain)",
+     "claim": {
+      "src": "src-zv-certain-catalog",
+      "page": 30,
+      "section": "Color-Coding",
+      "quote": "3.4 mm 4.1 mm 5 mm 6 mm"
+     },
+     "implantDiameters": []
+    }
+   ]
+  },
+  {
+   "id": "sys-zv-exhex",
+   "manufacturer": "ZimVie (Biomet 3i)",
+   "line": "External Hex (T3, Osseotite)",
+   "productStatus": "current",
+   "level": "bone-level",
+   "connectionId": "conn-zv-exhex",
+   "claims": [
+    {
+     "src": "src-zv-exhex-catalog",
+     "page": 4,
+     "section": null,
+     "quote": "Tapered and Parallel Walled External Hex Implants",
+     "note": "Listed in the current External Hex product catalog."
+    }
+   ],
+   "notes": "Ordering information: \"The hex size of the 4.1 mm, 5.0 mm, and 6.0 mm is the same.\" Implant diameters left for Max (see TODO-FOR-MAX).",
+   "platforms": [
+    {
+     "id": "exhex-34",
+     "label": "3.4 mm (External Hex)",
+     "claim": {
+      "src": "src-zv-exhex-ordering",
+      "page": 4,
+      "quote": "four different seating surfaces: 3.4 mm, 4.1 mm, 5.0 mm, and 6.0 mm"
+     },
+     "implantDiameters": []
+    },
+    {
+     "id": "exhex-41",
+     "label": "4.1 mm (External Hex)",
+     "claim": {
+      "src": "src-zv-exhex-ordering",
+      "page": 4,
+      "quote": "four different seating surfaces: 3.4 mm, 4.1 mm, 5.0 mm, and 6.0 mm"
+     },
+     "implantDiameters": []
+    },
+    {
+     "id": "exhex-50",
+     "label": "5.0 mm (External Hex)",
+     "claim": {
+      "src": "src-zv-exhex-ordering",
+      "page": 4,
+      "quote": "four different seating surfaces: 3.4 mm, 4.1 mm, 5.0 mm, and 6.0 mm"
+     },
+     "implantDiameters": []
+    },
+    {
+     "id": "exhex-60",
+     "label": "6.0 mm (External Hex)",
+     "claim": {
+      "src": "src-zv-exhex-ordering",
+      "page": 4,
+      "quote": "four different seating surfaces: 3.4 mm, 4.1 mm, 5.0 mm, and 6.0 mm"
+     },
+     "implantDiameters": []
+    }
+   ]
+  }
+ ],
+ "instruments": [
+  {
+   "id": "inst-zv-certain-34-digital-analog",
+   "kind": "analog",
+   "name": "Certain 3.4 mm Digital Analog (stone or 3D printed model)",
+   "manufacturer": "ZimVie (Biomet 3i)",
+   "articleNumbers": [
+    "IMMILA"
+   ],
+   "fitsConnectionIds": [
+    "conn-zv-certain"
+   ],
+   "fits": [
+    {
+     "sys": "sys-zv-certain",
+     "plat": "certain-34",
+     "src": "src-zv-digital-analogs",
+     "page": 2,
+     "section": "Certain Internal Connection Digital Analogs",
+     "quote": "3.4 MM(D) IMMILA",
+     "extraSrc": [
+      {
+       "src": "src-zv-digital-analogs",
+       "page": 1,
+       "quote": "can now be used in both a stone model or a 3D printed model workflow"
+      }
+     ]
+    }
+   ],
+   "note": "Data sheet ZV1903: same part numbers as the earlier analogs, redesigned for 3D printed models. Digital Analog Fixation Screw ZFX15Z-FS is listed separately."
+  },
+  {
+   "id": "inst-zv-exhex-34-digital-analog",
+   "kind": "analog",
+   "name": "External Hex 3.4 mm Digital Analog (stone or 3D printed model)",
+   "manufacturer": "ZimVie (Biomet 3i)",
+   "articleNumbers": [
+    "MMILA"
+   ],
+   "fitsConnectionIds": [
+    "conn-zv-exhex"
+   ],
+   "fits": [
+    {
+     "sys": "sys-zv-exhex",
+     "plat": "exhex-34",
+     "src": "src-zv-digital-analogs",
+     "page": 2,
+     "section": "External Hex Connection Digital Analogs",
+     "quote": "3.4 MM(D) MMILA",
+     "extraSrc": [
+      {
+       "src": "src-zv-digital-analogs",
+       "page": 1,
+       "quote": "can now be used in both a stone model or a 3D printed model workflow"
+      },
+      {
+       "src": "src-zv-exhex-ordering",
+       "page": 10,
+       "quote": "Lab Analog MMILA"
+      }
+     ]
+    }
+   ],
+   "note": "Data sheet ZV1903: same part numbers as the earlier analogs, redesigned for 3D printed models."
+  },
+  {
+   "id": "inst-zv-certain-41-digital-analog",
+   "kind": "analog",
+   "name": "Certain 4.1 mm Digital Analog (stone or 3D printed model)",
+   "manufacturer": "ZimVie (Biomet 3i)",
+   "articleNumbers": [
+    "IILA20"
+   ],
+   "fitsConnectionIds": [
+    "conn-zv-certain"
+   ],
+   "fits": [
+    {
+     "sys": "sys-zv-certain",
+     "plat": "certain-41",
+     "src": "src-zv-digital-analogs",
+     "page": 2,
+     "section": "Certain Internal Connection Digital Analogs",
+     "quote": "4.1 MM(D) IILA20",
+     "extraSrc": [
+      {
+       "src": "src-zv-digital-analogs",
+       "page": 1,
+       "quote": "can now be used in both a stone model or a 3D printed model workflow"
+      }
+     ]
+    }
+   ],
+   "note": "Data sheet ZV1903: same part numbers as the earlier analogs, redesigned for 3D printed models. Digital Analog Fixation Screw ZFX15Z-FS is listed separately."
+  },
+  {
+   "id": "inst-zv-exhex-41-digital-analog",
+   "kind": "analog",
+   "name": "External Hex 4.1 mm Digital Analog (stone or 3D printed model)",
+   "manufacturer": "ZimVie (Biomet 3i)",
+   "articleNumbers": [
+    "ILA20"
+   ],
+   "fitsConnectionIds": [
+    "conn-zv-exhex"
+   ],
+   "fits": [
+    {
+     "sys": "sys-zv-exhex",
+     "plat": "exhex-41",
+     "src": "src-zv-digital-analogs",
+     "page": 2,
+     "section": "External Hex Connection Digital Analogs",
+     "quote": "4.1 MM (D) ILA20",
+     "extraSrc": [
+      {
+       "src": "src-zv-digital-analogs",
+       "page": 1,
+       "quote": "can now be used in both a stone model or a 3D printed model workflow"
+      },
+      {
+       "src": "src-zv-exhex-ordering",
+       "page": 10,
+       "quote": "Lab Analog ILA20"
+      }
+     ]
+    }
+   ],
+   "note": "Data sheet ZV1903: same part numbers as the earlier analogs, redesigned for 3D printed models."
+  },
+  {
+   "id": "inst-zv-certain-50-digital-analog",
+   "kind": "analog",
+   "name": "Certain 5.0 mm Digital Analog (stone or 3D printed model)",
+   "manufacturer": "ZimVie (Biomet 3i)",
+   "articleNumbers": [
+    "IILAW5"
+   ],
+   "fitsConnectionIds": [
+    "conn-zv-certain"
+   ],
+   "fits": [
+    {
+     "sys": "sys-zv-certain",
+     "plat": "certain-50",
+     "src": "src-zv-digital-analogs",
+     "page": 2,
+     "section": "Certain Internal Connection Digital Analogs",
+     "quote": "5.0 MM(D) IILAW5",
+     "extraSrc": [
+      {
+       "src": "src-zv-digital-analogs",
+       "page": 1,
+       "quote": "can now be used in both a stone model or a 3D printed model workflow"
+      }
+     ]
+    }
+   ],
+   "note": "Data sheet ZV1903: same part numbers as the earlier analogs, redesigned for 3D printed models. Digital Analog Fixation Screw ZFX15Z-FS is listed separately."
+  },
+  {
+   "id": "inst-zv-exhex-50-digital-analog",
+   "kind": "analog",
+   "name": "External Hex 5.0 mm Digital Analog (stone or 3D printed model)",
+   "manufacturer": "ZimVie (Biomet 3i)",
+   "articleNumbers": [
+    "ILAW5"
+   ],
+   "fitsConnectionIds": [
+    "conn-zv-exhex"
+   ],
+   "fits": [
+    {
+     "sys": "sys-zv-exhex",
+     "plat": "exhex-50",
+     "src": "src-zv-digital-analogs",
+     "page": 2,
+     "section": "External Hex Connection Digital Analogs",
+     "quote": "5.0 MM(D) ILAW5",
+     "extraSrc": [
+      {
+       "src": "src-zv-digital-analogs",
+       "page": 1,
+       "quote": "can now be used in both a stone model or a 3D printed model workflow"
+      },
+      {
+       "src": "src-zv-exhex-ordering",
+       "page": 10,
+       "quote": "Lab Analog ILAW5"
+      }
+     ]
+    }
+   ],
+   "note": "Data sheet ZV1903: same part numbers as the earlier analogs, redesigned for 3D printed models."
+  },
+  {
+   "id": "inst-zv-certain-60-digital-analog",
+   "kind": "analog",
+   "name": "Certain 6.0 mm Digital Analog (stone or 3D printed model)",
+   "manufacturer": "ZimVie (Biomet 3i)",
+   "articleNumbers": [
+    "IILAW6"
+   ],
+   "fitsConnectionIds": [
+    "conn-zv-certain"
+   ],
+   "fits": [
+    {
+     "sys": "sys-zv-certain",
+     "plat": "certain-60",
+     "src": "src-zv-digital-analogs",
+     "page": 2,
+     "section": "Certain Internal Connection Digital Analogs",
+     "quote": "6.0 MM(D) IILAW6",
+     "extraSrc": [
+      {
+       "src": "src-zv-digital-analogs",
+       "page": 1,
+       "quote": "can now be used in both a stone model or a 3D printed model workflow"
+      }
+     ]
+    }
+   ],
+   "note": "Data sheet ZV1903: same part numbers as the earlier analogs, redesigned for 3D printed models. Digital Analog Fixation Screw ZFX15Z-FS is listed separately."
+  },
+  {
+   "id": "inst-zv-exhex-60-digital-analog",
+   "kind": "analog",
+   "name": "External Hex 6.0 mm Digital Analog (stone or 3D printed model)",
+   "manufacturer": "ZimVie (Biomet 3i)",
+   "articleNumbers": [
+    "ILAW6"
+   ],
+   "fitsConnectionIds": [
+    "conn-zv-exhex"
+   ],
+   "fits": [
+    {
+     "sys": "sys-zv-exhex",
+     "plat": "exhex-60",
+     "src": "src-zv-digital-analogs",
+     "page": 2,
+     "section": "External Hex Connection Digital Analogs",
+     "quote": "6.0 MM(D) ILAW6",
+     "extraSrc": [
+      {
+       "src": "src-zv-digital-analogs",
+       "page": 1,
+       "quote": "can now be used in both a stone model or a 3D printed model workflow"
+      },
+      {
+       "src": "src-zv-exhex-ordering",
+       "page": 10,
+       "quote": "Lab Analog ILAW6"
+      }
+     ]
+    }
+   ],
+   "note": "Data sheet ZV1903: same part numbers as the earlier analogs, redesigned for 3D printed models."
+  },
+  {
+   "id": "inst-zv-certain-34-encode",
+   "kind": "scan-body",
+   "name": "BellaTek Encode / Encode Emergence healing abutment, Certain 3.4 mm (scanned as the scan body)",
+   "manufacturer": "ZimVie (Biomet 3i)",
+   "articleNumbers": [
+    "IEHA343",
+    "IEHA344",
+    "IEHA346",
+    "IEHA348",
+    "IEHA353",
+    "IEHA354",
+    "IEHA356",
+    "IEHA358",
+    "IEEHA343",
+    "IEEHA345",
+    "IEEHA347",
+    "IEEHA353",
+    "IEEHA355",
+    "IEEHA357"
+   ],
+   "fitsConnectionIds": [
+    "conn-zv-certain"
+   ],
+   "fits": [
+    {
+     "sys": "sys-zv-certain",
+     "plat": "certain-34",
+     "src": "src-zv-certain-catalog",
+     "page": 30,
+     "section": "Encode Emergence",
+     "quote": "3.4 mmD 5 mmP IEHA353",
+     "extraSrc": [
+      {
+       "src": "src-zv-certain-catalog",
+       "page": 30,
+       "quote": "3.4 mmD 5.0 mmP IEEHA353"
+      },
+      {
+       "src": "src-zv-certain-catalog",
+       "page": 29,
+       "quote": "Eliminate the healing abutment and impression coping or scan body swapping process"
+      }
+     ]
+    }
+   ],
+   "note": "A healing abutment with occlusal codes that is scanned in place of a scan body. IEHA = Encode, IEEHA = Encode Emergence. Several emergence profiles and heights per platform."
+  },
+  {
+   "id": "inst-zv-certain-41-encode",
+   "kind": "scan-body",
+   "name": "BellaTek Encode / Encode Emergence healing abutment, Certain 4.1 mm (scanned as the scan body)",
+   "manufacturer": "ZimVie (Biomet 3i)",
+   "articleNumbers": [
+    "IEHA443",
+    "IEHA444",
+    "IEHA446",
+    "IEHA448",
+    "IEHA453",
+    "IEHA454",
+    "IEHA456",
+    "IEHA458",
+    "IEHA463",
+    "IEHA464",
+    "IEHA466",
+    "IEHA468",
+    "IEEHA443",
+    "IEEHA445",
+    "IEEHA447",
+    "IEEHA453",
+    "IEEHA455",
+    "IEEHA457",
+    "IEEHA463",
+    "IEEHA465",
+    "IEEHA467",
+    "IEEHA473",
+    "IEEHA475",
+    "IEEHA477"
+   ],
+   "fitsConnectionIds": [
+    "conn-zv-certain"
+   ],
+   "fits": [
+    {
+     "sys": "sys-zv-certain",
+     "plat": "certain-41",
+     "src": "src-zv-certain-catalog",
+     "page": 30,
+     "section": "Encode Emergence",
+     "quote": "4.1 mmD 5 mmP IEHA453",
+     "extraSrc": [
+      {
+       "src": "src-zv-certain-catalog",
+       "page": 30,
+       "quote": "4.1 mmD 6.0 mmP IEEHA463"
+      },
+      {
+       "src": "src-zv-certain-catalog",
+       "page": 29,
+       "quote": "Eliminate the healing abutment and impression coping or scan body swapping process"
+      }
+     ]
+    }
+   ],
+   "note": "A healing abutment with occlusal codes that is scanned in place of a scan body. IEHA = Encode, IEEHA = Encode Emergence. Several emergence profiles and heights per platform."
+  },
+  {
+   "id": "inst-zv-certain-50-encode",
+   "kind": "scan-body",
+   "name": "BellaTek Encode / Encode Emergence healing abutment, Certain 5.0 mm (scanned as the scan body)",
+   "manufacturer": "ZimVie (Biomet 3i)",
+   "articleNumbers": [
+    "IEHA553",
+    "IEHA554",
+    "IEHA556",
+    "IEHA558",
+    "IEHA563",
+    "IEHA564",
+    "IEHA566",
+    "IEHA568",
+    "IEEHA553",
+    "IEEHA555",
+    "IEEHA557",
+    "IEEHA563",
+    "IEEHA565",
+    "IEEHA567",
+    "IEEHA573",
+    "IEEHA575",
+    "IEEHA577"
+   ],
+   "fitsConnectionIds": [
+    "conn-zv-certain"
+   ],
+   "fits": [
+    {
+     "sys": "sys-zv-certain",
+     "plat": "certain-50",
+     "src": "src-zv-certain-catalog",
+     "page": 30,
+     "section": "Encode Emergence",
+     "quote": "6 mmP IEHA563 IEHA564 IEHA566 IEHA568",
+     "extraSrc": [
+      {
+       "src": "src-zv-certain-catalog",
+       "page": 30,
+       "quote": "5.0 mmD 6.0 mmP IEEHA563"
+      },
+      {
+       "src": "src-zv-certain-catalog",
+       "page": 29,
+       "quote": "Eliminate the healing abutment and impression coping or scan body swapping process"
+      }
+     ]
+    }
+   ],
+   "note": "A healing abutment with occlusal codes that is scanned in place of a scan body. IEHA = Encode, IEEHA = Encode Emergence. Several emergence profiles and heights per platform."
+  },
+  {
+   "id": "inst-zv-certain-60-encode",
+   "kind": "scan-body",
+   "name": "BellaTek Encode / Encode Emergence healing abutment, Certain 6.0 mm (scanned as the scan body)",
+   "manufacturer": "ZimVie (Biomet 3i)",
+   "articleNumbers": [
+    "IEHA663",
+    "IEHA664",
+    "IEHA666",
+    "IEHA668",
+    "IEEHA663",
+    "IEEHA665",
+    "IEEHA6683",
+    "IEEHA6685",
+    "IEEHA673",
+    "IEEHA675"
+   ],
+   "fitsConnectionIds": [
+    "conn-zv-certain"
+   ],
+   "fits": [
+    {
+     "sys": "sys-zv-certain",
+     "plat": "certain-60",
+     "src": "src-zv-certain-catalog",
+     "page": 30,
+     "section": "Encode Emergence",
+     "quote": "6 mmD 6.8 mmP IEHA663",
+     "extraSrc": [
+      {
+       "src": "src-zv-certain-catalog",
+       "page": 30,
+       "quote": "6.0 mmD 6.8 mmP IEEHA6683"
+      },
+      {
+       "src": "src-zv-certain-catalog",
+       "page": 29,
+       "quote": "Eliminate the healing abutment and impression coping or scan body swapping process"
+      }
+     ]
+    }
+   ],
+   "note": "A healing abutment with occlusal codes that is scanned in place of a scan body. IEHA = Encode, IEEHA = Encode Emergence. Several emergence profiles and heights per platform."
+  },
+  {
+   "id": "inst-zv-exhex-34-encode",
+   "kind": "scan-body",
+   "name": "BellaTek Encode healing abutment, External Hex 3.4 mm (scanned as the scan body)",
+   "manufacturer": "ZimVie (Biomet 3i)",
+   "articleNumbers": [
+    "EHA343",
+    "EHA344",
+    "EHA346",
+    "EHA348",
+    "EHA353",
+    "EHA354",
+    "EHA356",
+    "EHA358"
+   ],
+   "fitsConnectionIds": [
+    "conn-zv-exhex"
+   ],
+   "fits": [
+    {
+     "sys": "sys-zv-exhex",
+     "plat": "exhex-34",
+     "src": "src-zv-exhex-ordering",
+     "page": 4,
+     "section": "Encode® Healing Abutments",
+     "quote": "3.8 mmEP x 3.0 mmH EHA343",
+     "note": "Quote is the first row of the table printed under the \"3.4 mmP Restorative Platform\" heading; the quote itself does not name the platform. Auditor to confirm row grouping on the PDF.",
+     "extraSrc": [
+      {
+       "src": "src-zv-exhex-catalog",
+       "page": 18,
+       "quote": "BellaTek Encode Impression System (Available for Certain and External Hex Connections)"
+      }
+     ]
+    }
+   ],
+   "note": "A healing abutment with occlusal codes that is scanned in place of a scan body. \"Encode Healing Abutments are two pieces.\""
+  },
+  {
+   "id": "inst-zv-exhex-41-encode",
+   "kind": "scan-body",
+   "name": "BellaTek Encode healing abutment, External Hex 4.1 mm (scanned as the scan body)",
+   "manufacturer": "ZimVie (Biomet 3i)",
+   "articleNumbers": [
+    "EHA443",
+    "EHA444",
+    "EHA446",
+    "EHA448",
+    "EHA453",
+    "EHA454",
+    "EHA456",
+    "EHA458",
+    "EHA463",
+    "EHA464",
+    "EHA466",
+    "EHA468"
+   ],
+   "fitsConnectionIds": [
+    "conn-zv-exhex"
+   ],
+   "fits": [
+    {
+     "sys": "sys-zv-exhex",
+     "plat": "exhex-41",
+     "src": "src-zv-exhex-ordering",
+     "page": 4,
+     "section": "Encode® Healing Abutments",
+     "quote": "4.1 mmEP x 3.0 mmH EHA443",
+     "note": "Quote is the first row of the table printed under the \"4.1 mmP Restorative Platform\" heading; the quote itself does not name the platform. Auditor to confirm row grouping on the PDF.",
+     "extraSrc": [
+      {
+       "src": "src-zv-exhex-catalog",
+       "page": 18,
+       "quote": "BellaTek Encode Impression System (Available for Certain and External Hex Connections)"
+      }
+     ]
+    }
+   ],
+   "note": "A healing abutment with occlusal codes that is scanned in place of a scan body. \"Encode Healing Abutments are two pieces.\""
+  },
+  {
+   "id": "inst-zv-exhex-50-encode",
+   "kind": "scan-body",
+   "name": "BellaTek Encode healing abutment, External Hex 5.0 mm (scanned as the scan body)",
+   "manufacturer": "ZimVie (Biomet 3i)",
+   "articleNumbers": [
+    "EHA553",
+    "EHA554",
+    "EHA556",
+    "EHA558",
+    "EHA563",
+    "EHA564",
+    "EHA566",
+    "EHA568"
+   ],
+   "fitsConnectionIds": [
+    "conn-zv-exhex"
+   ],
+   "fits": [
+    {
+     "sys": "sys-zv-exhex",
+     "plat": "exhex-50",
+     "src": "src-zv-exhex-ordering",
+     "page": 4,
+     "section": "Encode® Healing Abutments",
+     "quote": "5.6 mmEP x 3.0 mmH EHA553",
+     "note": "Quote is the first row of the table printed under the \"5.0 mmP Restorative Platform\" heading; the quote itself does not name the platform. Auditor to confirm row grouping on the PDF.",
+     "extraSrc": [
+      {
+       "src": "src-zv-exhex-catalog",
+       "page": 18,
+       "quote": "BellaTek Encode Impression System (Available for Certain and External Hex Connections)"
+      }
+     ]
+    }
+   ],
+   "note": "A healing abutment with occlusal codes that is scanned in place of a scan body. \"Encode Healing Abutments are two pieces.\""
+  },
+  {
+   "id": "inst-zv-exhex-60-encode",
+   "kind": "scan-body",
+   "name": "BellaTek Encode healing abutment, External Hex 6.0 mm (scanned as the scan body)",
+   "manufacturer": "ZimVie (Biomet 3i)",
+   "articleNumbers": [
+    "EHA663",
+    "EHA664",
+    "EHA666",
+    "EHA668"
+   ],
+   "fitsConnectionIds": [
+    "conn-zv-exhex"
+   ],
+   "fits": [
+    {
+     "sys": "sys-zv-exhex",
+     "plat": "exhex-60",
+     "src": "src-zv-exhex-ordering",
+     "page": 4,
+     "section": "Encode® Healing Abutments",
+     "quote": "6.8 mmEP x 3.0 mmH EHA663",
+     "note": "Quote is the first row of the table printed under the \"6.0 mmP Restorative Platform\" heading; the quote itself does not name the platform. Auditor to confirm row grouping on the PDF.",
+     "extraSrc": [
+      {
+       "src": "src-zv-exhex-catalog",
+       "page": 18,
+       "quote": "BellaTek Encode Impression System (Available for Certain and External Hex Connections)"
+      }
+     ]
+    }
+   ],
+   "note": "A healing abutment with occlusal codes that is scanned in place of a scan body. \"Encode Healing Abutments are two pieces.\""
+  },
+  {
+   "id": "inst-zv-certain-34-gentek-scanbody",
+   "kind": "scan-body",
+   "name": "GenTek Scan Body, Certain 3.4 mm",
+   "manufacturer": "ZimVie (Biomet 3i)",
+   "articleNumbers": [
+    "ZFX05Z-ZB-CE-34"
+   ],
+   "fitsConnectionIds": [
+    "conn-zv-certain"
+   ],
+   "fits": [
+    {
+     "sys": "sys-zv-certain",
+     "plat": "certain-34",
+     "src": "src-zv-gentek-2025",
+     "page": 18,
+     "section": "Certain Restorative Platform Connection",
+     "quote": "3.4 ZFX05Z-ZB-CE-34"
+    }
+   ],
+   "note": "Includes screw. Hand-tighten."
+  },
+  {
+   "id": "inst-zv-certain-41-gentek-scanbody",
+   "kind": "scan-body",
+   "name": "GenTek Scan Body, Certain 4.1 mm",
+   "manufacturer": "ZimVie (Biomet 3i)",
+   "articleNumbers": [
+    "ZFX05Z-ZB-CE-41"
+   ],
+   "fitsConnectionIds": [
+    "conn-zv-certain"
+   ],
+   "fits": [
+    {
+     "sys": "sys-zv-certain",
+     "plat": "certain-41",
+     "src": "src-zv-gentek-2025",
+     "page": 18,
+     "section": "Certain Restorative Platform Connection",
+     "quote": "4.1 ZFX05Z-ZB-CE-41"
+    }
+   ],
+   "note": "Includes screw. Hand-tighten."
+  },
+  {
+   "id": "inst-zv-certain-50-gentek-scanbody",
+   "kind": "scan-body",
+   "name": "GenTek Scan Body, Certain 5.0 mm",
+   "manufacturer": "ZimVie (Biomet 3i)",
+   "articleNumbers": [
+    "ZFX05Z-ZB-CE-50"
+   ],
+   "fitsConnectionIds": [
+    "conn-zv-certain"
+   ],
+   "fits": [
+    {
+     "sys": "sys-zv-certain",
+     "plat": "certain-50",
+     "src": "src-zv-gentek-2025",
+     "page": 18,
+     "section": "Certain Restorative Platform Connection",
+     "quote": "5.0 ZFX05Z-ZB-CE-50"
+    }
+   ],
+   "note": "Includes screw. Hand-tighten."
+  },
+  {
+   "id": "inst-zv-certain-60-gentek-scanbody",
+   "kind": "scan-body",
+   "name": "GenTek Scan Body, Certain 6.0 mm",
+   "manufacturer": "ZimVie (Biomet 3i)",
+   "articleNumbers": [
+    "ZFX05Z-ZB-CE-60"
+   ],
+   "fitsConnectionIds": [
+    "conn-zv-certain"
+   ],
+   "fits": [
+    {
+     "sys": "sys-zv-certain",
+     "plat": "certain-60",
+     "src": "src-zv-gentek-2025",
+     "page": 18,
+     "section": "Certain Restorative Platform Connection",
+     "quote": "6.0 ZFX05Z-ZB-CE-60"
+    }
+   ],
+   "note": "Includes screw. Hand-tighten."
+  },
+  {
+   "id": "inst-zv-exhex-34-gentek-scanbody",
+   "kind": "scan-body",
+   "name": "GenTek IOS Scan Body, External Hex 3.4 mm",
+   "manufacturer": "ZimVie (Biomet 3i)",
+   "articleNumbers": [
+    "ZFX-05Z-ZB-EX-31"
+   ],
+   "fitsConnectionIds": [
+    "conn-zv-exhex"
+   ],
+   "fits": [
+    {
+     "sys": "sys-zv-exhex",
+     "plat": "exhex-34",
+     "src": "src-zv-exhex-ordering",
+     "page": 6,
+     "section": "GenTek Scan Bodies",
+     "quote": "3.4 mm IOS Scan Body ZFX-05Z-ZB-EX-31"
+    }
+   ],
+   "note": "Item number as printed in the External Hex ordering information (the 3.4 mm item ends in -31). Max (2026-11-28) says the correct number is ZFX-05Z-ZB-EX-34; no document found yet that prints -34. The GenTek 2025 catalogue does not list External Hex parts; see CONFLICTS.md. \"Not available in all markets.\""
+  },
+  {
+   "id": "inst-zv-exhex-41-gentek-scanbody",
+   "kind": "scan-body",
+   "name": "GenTek IOS Scan Body, External Hex 4.1 mm",
+   "manufacturer": "ZimVie (Biomet 3i)",
+   "articleNumbers": [
+    "ZFX-05Z-ZB-EX-41"
+   ],
+   "fitsConnectionIds": [
+    "conn-zv-exhex"
+   ],
+   "fits": [
+    {
+     "sys": "sys-zv-exhex",
+     "plat": "exhex-41",
+     "src": "src-zv-exhex-ordering",
+     "page": 6,
+     "section": "GenTek Scan Bodies",
+     "quote": "4.1 mm IOS Scan Body ZFX-05Z-ZB-EX-41"
+    }
+   ],
+   "note": "The GenTek 2025 catalogue does not list External Hex parts; see CONFLICTS.md. \"Not available in all markets.\""
+  },
+  {
+   "id": "inst-zv-exhex-50-gentek-scanbody",
+   "kind": "scan-body",
+   "name": "GenTek IOS Scan Body, External Hex 5.0 mm",
+   "manufacturer": "ZimVie (Biomet 3i)",
+   "articleNumbers": [
+    "ZFX-05Z-ZB-EX-50"
+   ],
+   "fitsConnectionIds": [
+    "conn-zv-exhex"
+   ],
+   "fits": [
+    {
+     "sys": "sys-zv-exhex",
+     "plat": "exhex-50",
+     "src": "src-zv-exhex-ordering",
+     "page": 6,
+     "section": "GenTek Scan Bodies",
+     "quote": "5.0 mm IOS Scan Body ZFX-05Z-ZB-EX-50"
+    }
+   ],
+   "note": "The GenTek 2025 catalogue does not list External Hex parts; see CONFLICTS.md. \"Not available in all markets.\""
+  },
+  {
+   "id": "inst-zv-exhex-60-gentek-scanbody",
+   "kind": "scan-body",
+   "name": "GenTek IOS Scan Body, External Hex 6.0 mm",
+   "manufacturer": "ZimVie (Biomet 3i)",
+   "articleNumbers": [
+    "ZFX-05Z-ZB-EX-60"
+   ],
+   "fitsConnectionIds": [
+    "conn-zv-exhex"
+   ],
+   "fits": [
+    {
+     "sys": "sys-zv-exhex",
+     "plat": "exhex-60",
+     "src": "src-zv-exhex-ordering",
+     "page": 6,
+     "section": "GenTek Scan Bodies",
+     "quote": "6.0 mm IOS Scan Body ZFX-05Z-ZB-EX-60"
+    }
+   ],
+   "note": "The GenTek 2025 catalogue does not list External Hex parts; see CONFLICTS.md. \"Not available in all markets.\""
+  },
+  {
+   "id": "inst-zv-certain-34-gentek-tibase",
+   "kind": "ti-base",
+   "name": "GenTek Ti-Base with standard post, engaging, Certain 3.4 mm",
+   "manufacturer": "ZimVie (Biomet 3i)",
+   "articleNumbers": [
+    "ZFX11-ZB-CE-3447-ES"
+   ],
+   "fitsConnectionIds": [
+    "conn-zv-certain"
+   ],
+   "fits": [
+    {
+     "sys": "sys-zv-certain",
+     "plat": "certain-34",
+     "src": "src-zv-gentek-2025",
+     "page": 12,
+     "section": "Certain Restorative Platform Connection",
+     "quote": "3.4 ZFX11-ZB-CE-3447-ES"
+    }
+   ],
+   "note": "Height 4.7 mm. Sirona inCoris Meso block / CEREC compatible; S or L scan-body/block size per catalog footnote."
+  },
+  {
+   "id": "inst-zv-certain-34-gentek-tibase-ne",
+   "kind": "ti-base",
+   "name": "GenTek Ti-Base with standard post, non-engaging, Certain 3.4 mm",
+   "manufacturer": "ZimVie (Biomet 3i)",
+   "articleNumbers": [
+    "ZFX11-ZB-CE-3447-NES"
+   ],
+   "fitsConnectionIds": [
+    "conn-zv-certain"
+   ],
+   "fits": [
+    {
+     "sys": "sys-zv-certain",
+     "plat": "certain-34",
+     "src": "src-zv-gentek-2025",
+     "page": 12,
+     "section": "Certain Restorative Platform Connection",
+     "quote": "3.4 ZFX11-ZB-CE-3447-NES"
+    }
+   ],
+   "note": "Multi-unit. Height 4.7 mm."
+  },
+  {
+   "id": "inst-zv-certain-41-gentek-tibase",
+   "kind": "ti-base",
+   "name": "GenTek Ti-Base with standard post, engaging, Certain 4.1 mm",
+   "manufacturer": "ZimVie (Biomet 3i)",
+   "articleNumbers": [
+    "ZFX11-ZB-CE-4147-EL"
+   ],
+   "fitsConnectionIds": [
+    "conn-zv-certain"
+   ],
+   "fits": [
+    {
+     "sys": "sys-zv-certain",
+     "plat": "certain-41",
+     "src": "src-zv-gentek-2025",
+     "page": 12,
+     "section": "Certain Restorative Platform Connection",
+     "quote": "4.1 ZFX11-ZB-CE-4147-EL"
+    }
+   ],
+   "note": "Height 4.7 mm. Sirona inCoris Meso block / CEREC compatible; S or L scan-body/block size per catalog footnote."
+  },
+  {
+   "id": "inst-zv-certain-41-gentek-tibase-ne",
+   "kind": "ti-base",
+   "name": "GenTek Ti-Base with standard post, non-engaging, Certain 4.1 mm",
+   "manufacturer": "ZimVie (Biomet 3i)",
+   "articleNumbers": [
+    "ZFX11-ZB-CE-4147-NEL"
+   ],
+   "fitsConnectionIds": [
+    "conn-zv-certain"
+   ],
+   "fits": [
+    {
+     "sys": "sys-zv-certain",
+     "plat": "certain-41",
+     "src": "src-zv-gentek-2025",
+     "page": 12,
+     "section": "Certain Restorative Platform Connection",
+     "quote": "4.1 ZFX11-ZB-CE-4147-NEL"
+    }
+   ],
+   "note": "Multi-unit. Height 4.7 mm."
+  },
+  {
+   "id": "inst-zv-certain-50-gentek-tibase",
+   "kind": "ti-base",
+   "name": "GenTek Ti-Base with standard post, engaging, Certain 5.0 mm",
+   "manufacturer": "ZimVie (Biomet 3i)",
+   "articleNumbers": [
+    "ZFX11-ZB-CE-5047-EL"
+   ],
+   "fitsConnectionIds": [
+    "conn-zv-certain"
+   ],
+   "fits": [
+    {
+     "sys": "sys-zv-certain",
+     "plat": "certain-50",
+     "src": "src-zv-gentek-2025",
+     "page": 12,
+     "section": "Certain Restorative Platform Connection",
+     "quote": "5.0 ZFX11-ZB-CE-5047-EL"
+    }
+   ],
+   "note": "Height 4.7 mm. Sirona inCoris Meso block / CEREC compatible; S or L scan-body/block size per catalog footnote."
+  },
+  {
+   "id": "inst-zv-certain-50-gentek-tibase-ne",
+   "kind": "ti-base",
+   "name": "GenTek Ti-Base with standard post, non-engaging, Certain 5.0 mm",
+   "manufacturer": "ZimVie (Biomet 3i)",
+   "articleNumbers": [
+    "ZFX11-ZB-CE-5047-NEL"
+   ],
+   "fitsConnectionIds": [
+    "conn-zv-certain"
+   ],
+   "fits": [
+    {
+     "sys": "sys-zv-certain",
+     "plat": "certain-50",
+     "src": "src-zv-gentek-2025",
+     "page": 12,
+     "section": "Certain Restorative Platform Connection",
+     "quote": "5.0 ZFX11-ZB-CE-5047-NEL"
+    }
+   ],
+   "note": "Multi-unit. Height 4.7 mm."
+  },
+  {
+   "id": "inst-zv-certain-34-asc-tibase",
+   "kind": "ti-base",
+   "name": "GenTek ASC (angulated screw channel) Ti-Base engaging, Certain 3.4 mm",
+   "manufacturer": "ZimVie (Biomet 3i)",
+   "articleNumbers": [
+    "ZFX11ZB-CE34ASZ03E",
+    "ZFX11ZB-CE34AS13E",
+    "ZFX11ZB-CE34AS26E"
+   ],
+   "fitsConnectionIds": [
+    "conn-zv-certain"
+   ],
+   "fits": [
+    {
+     "sys": "sys-zv-certain",
+     "plat": "certain-34",
+     "src": "src-zv-gentek-2025",
+     "page": 4,
+     "section": "Certain Restorative Platform Connection",
+     "quote": "3.4 1.3 ZFX11ZB-CE34AS13E",
+     "extraSrc": [
+      {
+       "src": "src-zv-certain-catalog",
+       "page": 33,
+       "quote": "3.4 mmD 1.3 ZFX11ZB-CE34AS13E"
+      }
+     ]
+    }
+   ],
+   "note": "Collar heights 0.3, 1.3, 2.6 mm; post height 7 mm. Uses Gold-Tite hexalobular screw."
+  },
+  {
+   "id": "inst-zv-certain-34-asc-tibase-ne",
+   "kind": "ti-base",
+   "name": "GenTek ASC Ti-Base non-engaging, Certain 3.4 mm",
+   "manufacturer": "ZimVie (Biomet 3i)",
+   "articleNumbers": [
+    "ZFX11ZB-CE34ASZ03N",
+    "ZFX11ZB-CE34AS13N"
+   ],
+   "fitsConnectionIds": [
+    "conn-zv-certain"
+   ],
+   "fits": [
+    {
+     "sys": "sys-zv-certain",
+     "plat": "certain-34",
+     "src": "src-zv-gentek-2025",
+     "page": 4,
+     "section": "ASC Ti-Base Non-Engaging",
+     "quote": "0.3 ZFX11ZB-CE34ASZ03N"
+    }
+   ],
+   "note": "Collar heights 0.3 and 1.3 mm."
+  },
+  {
+   "id": "inst-zv-certain-41-asc-tibase",
+   "kind": "ti-base",
+   "name": "GenTek ASC (angulated screw channel) Ti-Base engaging, Certain 4.1 mm",
+   "manufacturer": "ZimVie (Biomet 3i)",
+   "articleNumbers": [
+    "ZFX11ZB-CE41ASZ03E",
+    "ZFX11ZB-CE41AS13E",
+    "ZFX11ZB-CE41AS26E"
+   ],
+   "fitsConnectionIds": [
+    "conn-zv-certain"
+   ],
+   "fits": [
+    {
+     "sys": "sys-zv-certain",
+     "plat": "certain-41",
+     "src": "src-zv-gentek-2025",
+     "page": 4,
+     "section": "Certain Restorative Platform Connection",
+     "quote": "4.1 1.3 ZFX11ZB-CE41AS13E",
+     "extraSrc": [
+      {
+       "src": "src-zv-certain-catalog",
+       "page": 33,
+       "quote": "7 1.3 ZFX11ZB-CE41AS13E"
+      }
+     ]
+    }
+   ],
+   "note": "Collar heights 0.3, 1.3, 2.6 mm; post height 7 mm. Uses Gold-Tite hexalobular screw."
+  },
+  {
+   "id": "inst-zv-certain-41-asc-tibase-ne",
+   "kind": "ti-base",
+   "name": "GenTek ASC Ti-Base non-engaging, Certain 4.1 mm",
+   "manufacturer": "ZimVie (Biomet 3i)",
+   "articleNumbers": [
+    "ZFX11ZB-CE41ASZ03N",
+    "ZFX11ZB-CE41AS13N"
+   ],
+   "fitsConnectionIds": [
+    "conn-zv-certain"
+   ],
+   "fits": [
+    {
+     "sys": "sys-zv-certain",
+     "plat": "certain-41",
+     "src": "src-zv-gentek-2025",
+     "page": 4,
+     "section": "ASC Ti-Base Non-Engaging",
+     "quote": "0.3 ZFX11ZB-CE41ASZ03N"
+    }
+   ],
+   "note": "Collar heights 0.3 and 1.3 mm. The Certain catalog p.33 prints ZFX11ZB-CE41AS13E in the 4.1 non-engaging list; see CONFLICTS.md."
+  },
+  {
+   "id": "inst-zv-certain-50-asc-tibase",
+   "kind": "ti-base",
+   "name": "GenTek ASC (angulated screw channel) Ti-Base engaging, Certain 5.0 mm",
+   "manufacturer": "ZimVie (Biomet 3i)",
+   "articleNumbers": [
+    "ZFX11ZB-CE50ASZ03E",
+    "ZFX11ZB-CE50AS13E",
+    "ZFX11ZB-CE50AS26E"
+   ],
+   "fitsConnectionIds": [
+    "conn-zv-certain"
+   ],
+   "fits": [
+    {
+     "sys": "sys-zv-certain",
+     "plat": "certain-50",
+     "src": "src-zv-gentek-2025",
+     "page": 4,
+     "section": "Certain Restorative Platform Connection",
+     "quote": "5.0 1.3 ZFX11ZB-CE50AS13E",
+     "extraSrc": [
+      {
+       "src": "src-zv-certain-catalog",
+       "page": 33,
+       "quote": "5 mmD 1.3 ZFX11ZB-CE50AS13E"
+      }
+     ]
+    }
+   ],
+   "note": "Collar heights 0.3, 1.3, 2.6 mm; post height 7 mm. Uses Gold-Tite hexalobular screw."
+  },
+  {
+   "id": "inst-zv-certain-50-asc-tibase-ne",
+   "kind": "ti-base",
+   "name": "GenTek ASC Ti-Base non-engaging, Certain 5.0 mm",
+   "manufacturer": "ZimVie (Biomet 3i)",
+   "articleNumbers": [
+    "ZFX11ZB-CE50ASZ03N",
+    "ZFX11ZB-CE50AS13N"
+   ],
+   "fitsConnectionIds": [
+    "conn-zv-certain"
+   ],
+   "fits": [
+    {
+     "sys": "sys-zv-certain",
+     "plat": "certain-50",
+     "src": "src-zv-gentek-2025",
+     "page": 4,
+     "section": "ASC Ti-Base Non-Engaging",
+     "quote": "0.3 ZFX11ZB-CE50ASZ03N"
+    }
+   ],
+   "note": "Collar heights 0.3 and 1.3 mm."
+  },
+  {
+   "id": "inst-zv-exhex-34-gentek-tibase",
+   "kind": "ti-base",
+   "name": "GenTek Ti-Base with standard post, External Hex 3.4 mm (engaging / non-engaging)",
+   "manufacturer": "ZimVie (Biomet 3i)",
+   "articleNumbers": [
+    "ZFX11-ZB-EX-3447-EL",
+    "ZFX11-ZB-EX-3447-NEL"
+   ],
+   "fitsConnectionIds": [
+    "conn-zv-exhex"
+   ],
+   "fits": [
+    {
+     "sys": "sys-zv-exhex",
+     "plat": "exhex-34",
+     "src": "src-zv-exhex-ordering",
+     "page": 6,
+     "section": "GenTek Ti-Bases",
+     "quote": "3.4 mm ZFX11-ZB-EX-3447-EL ZFX11-ZB-EX-3447-NEL"
+    }
+   ],
+   "note": "Height 4.7 mm. \"Not available in all markets.\" Not in the GenTek 2025 catalogue; see CONFLICTS.md."
+  },
+  {
+   "id": "inst-zv-exhex-41-gentek-tibase",
+   "kind": "ti-base",
+   "name": "GenTek Ti-Base with standard post, External Hex 4.1 mm (engaging / non-engaging)",
+   "manufacturer": "ZimVie (Biomet 3i)",
+   "articleNumbers": [
+    "ZFX11-ZB-EX-4147-EL",
+    "ZFX11-ZB-EX-4147-NEL"
+   ],
+   "fitsConnectionIds": [
+    "conn-zv-exhex"
+   ],
+   "fits": [
+    {
+     "sys": "sys-zv-exhex",
+     "plat": "exhex-41",
+     "src": "src-zv-exhex-ordering",
+     "page": 6,
+     "section": "GenTek Ti-Bases",
+     "quote": "4.1 mm ZFX11-ZB-EX-4147-EL ZFX11-ZB-EX-4147-NEL"
+    }
+   ],
+   "note": "Height 4.7 mm. \"Not available in all markets.\" Not in the GenTek 2025 catalogue; see CONFLICTS.md."
+  },
+  {
+   "id": "inst-zv-exhex-50-gentek-tibase",
+   "kind": "ti-base",
+   "name": "GenTek Ti-Base with standard post, External Hex 5.0 mm (engaging / non-engaging)",
+   "manufacturer": "ZimVie (Biomet 3i)",
+   "articleNumbers": [
+    "ZFX11-ZB-EX-5047-EL",
+    "ZFX11-ZB-EX-5047-NEL"
+   ],
+   "fitsConnectionIds": [
+    "conn-zv-exhex"
+   ],
+   "fits": [
+    {
+     "sys": "sys-zv-exhex",
+     "plat": "exhex-50",
+     "src": "src-zv-exhex-ordering",
+     "page": 6,
+     "section": "GenTek Ti-Bases",
+     "quote": "5.0 mm ZFX11-ZB-EX-5047-EL ZFX11-ZB-EX-5047-NEL"
+    }
+   ],
+   "note": "Height 4.7 mm. \"Not available in all markets.\" Not in the GenTek 2025 catalogue; see CONFLICTS.md."
+  },
+  {
+   "id": "inst-zv-large-hex-driver",
+   "kind": "driver",
+   "name": "Large hex driver .048 in / 1.20 mm (finger drivers and latch/ratchet tips)",
+   "manufacturer": "ZimVie (Biomet 3i)",
+   "articleNumbers": [
+    "PHD02N",
+    "PHD03N",
+    "IHX1.2D",
+    "IXL1.2D",
+    "RASH3N",
+    "RASH8N"
+   ],
+   "fitsConnectionIds": [],
+   "fits": [
+    {
+     "sys": "sys-zv-certain",
+     "plat": "certain-34",
+     "src": "src-zv-tooling-chart",
+     "page": 1,
+     "section": "Certain® Connection",
+     "quote": "Torque 20 Ncm | .048/1.20 mm Hex",
+     "ready": false,
+     "checkArticles": false,
+     "note": "Tooling chart lists this driver for the whole connection, not per platform. Needs Max to confirm per platform. Use: healing abutments (incl. Encode), abutments, prosthetic and cover screws."
+    },
+    {
+     "sys": "sys-zv-certain",
+     "plat": "certain-41",
+     "src": "src-zv-tooling-chart",
+     "page": 1,
+     "section": "Certain® Connection",
+     "quote": "Torque 20 Ncm | .048/1.20 mm Hex",
+     "ready": false,
+     "checkArticles": false,
+     "note": "Tooling chart lists this driver for the whole connection, not per platform. Needs Max to confirm per platform. Use: healing abutments (incl. Encode), abutments, prosthetic and cover screws."
+    },
+    {
+     "sys": "sys-zv-certain",
+     "plat": "certain-50",
+     "src": "src-zv-tooling-chart",
+     "page": 1,
+     "section": "Certain® Connection",
+     "quote": "Torque 20 Ncm | .048/1.20 mm Hex",
+     "ready": false,
+     "checkArticles": false,
+     "note": "Tooling chart lists this driver for the whole connection, not per platform. Needs Max to confirm per platform. Use: healing abutments (incl. Encode), abutments, prosthetic and cover screws."
+    },
+    {
+     "sys": "sys-zv-certain",
+     "plat": "certain-60",
+     "src": "src-zv-tooling-chart",
+     "page": 1,
+     "section": "Certain® Connection",
+     "quote": "Torque 20 Ncm | .048/1.20 mm Hex",
+     "ready": false,
+     "checkArticles": false,
+     "note": "Tooling chart lists this driver for the whole connection, not per platform. Needs Max to confirm per platform. Use: healing abutments (incl. Encode), abutments, prosthetic and cover screws."
+    },
+    {
+     "sys": "sys-zv-exhex",
+     "plat": "exhex-34",
+     "src": "src-zv-tooling-chart",
+     "page": 2,
+     "section": "External Hex Connection",
+     "quote": "Square: torque 35 Ncm, Hexed: torque 20 Ncm.",
+     "ready": false,
+     "checkArticles": false,
+     "note": "Tooling chart lists this driver for the whole connection, not per platform. Needs Max to confirm per platform. Use: externally hexed Encode healing abutments and abutment screws. The External Hex chart prints the long latch tip as \"IHXL1.2D\"; the Certain chart and ordering info print IXL1.2D."
+    },
+    {
+     "sys": "sys-zv-exhex",
+     "plat": "exhex-41",
+     "src": "src-zv-tooling-chart",
+     "page": 2,
+     "section": "External Hex Connection",
+     "quote": "Square: torque 35 Ncm, Hexed: torque 20 Ncm.",
+     "ready": false,
+     "checkArticles": false,
+     "note": "Tooling chart lists this driver for the whole connection, not per platform. Needs Max to confirm per platform. Use: externally hexed Encode healing abutments and abutment screws. The External Hex chart prints the long latch tip as \"IHXL1.2D\"; the Certain chart and ordering info print IXL1.2D."
+    },
+    {
+     "sys": "sys-zv-exhex",
+     "plat": "exhex-50",
+     "src": "src-zv-tooling-chart",
+     "page": 2,
+     "section": "External Hex Connection",
+     "quote": "Square: torque 35 Ncm, Hexed: torque 20 Ncm.",
+     "ready": false,
+     "checkArticles": false,
+     "note": "Tooling chart lists this driver for the whole connection, not per platform. Needs Max to confirm per platform. Use: externally hexed Encode healing abutments and abutment screws. The External Hex chart prints the long latch tip as \"IHXL1.2D\"; the Certain chart and ordering info print IXL1.2D."
+    },
+    {
+     "sys": "sys-zv-exhex",
+     "plat": "exhex-60",
+     "src": "src-zv-tooling-chart",
+     "page": 2,
+     "section": "External Hex Connection",
+     "quote": "Square: torque 35 Ncm, Hexed: torque 20 Ncm.",
+     "ready": false,
+     "checkArticles": false,
+     "note": "Tooling chart lists this driver for the whole connection, not per platform. Needs Max to confirm per platform. Use: externally hexed Encode healing abutments and abutment screws. The External Hex chart prints the long latch tip as \"IHXL1.2D\"; the Certain chart and ordering info print IXL1.2D."
+    }
+   ],
+   "note": "Drives healing abutments (incl. Encode) and abutment screws, not the implant."
+  },
+  {
+   "id": "inst-zv-asc-driver",
+   "kind": "driver",
+   "name": "GenTek ASC hexalobular driver and driver tip",
+   "manufacturer": "ZimVie (Biomet 3i)",
+   "articleNumbers": [
+    "ASCDT24",
+    "ASCDT30",
+    "TASCT24",
+    "TASCT30"
+   ],
+   "fitsConnectionIds": [],
+   "fits": [
+    {
+     "sys": "sys-zv-certain",
+     "plat": "certain-34",
+     "src": "src-zv-tooling-chart",
+     "page": 1,
+     "section": "Certain® Connection",
+     "quote": "ASCDT24 TASCT24",
+     "ready": false,
+     "note": "Tooling chart lists this driver for the whole connection, not per platform. Needs Max to confirm per platform. For GenTek angulated screw channel ti-bases."
+    },
+    {
+     "sys": "sys-zv-certain",
+     "plat": "certain-41",
+     "src": "src-zv-tooling-chart",
+     "page": 1,
+     "section": "Certain® Connection",
+     "quote": "ASCDT24 TASCT24",
+     "ready": false,
+     "note": "Tooling chart lists this driver for the whole connection, not per platform. Needs Max to confirm per platform. For GenTek angulated screw channel ti-bases."
+    },
+    {
+     "sys": "sys-zv-certain",
+     "plat": "certain-50",
+     "src": "src-zv-tooling-chart",
+     "page": 1,
+     "section": "Certain® Connection",
+     "quote": "ASCDT24 TASCT24",
+     "ready": false,
+     "note": "Tooling chart lists this driver for the whole connection, not per platform. Needs Max to confirm per platform. For GenTek angulated screw channel ti-bases."
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "inst-zv-gentek-sb-driver",
+   "kind": "driver",
+   "name": "GenTek scan-body hex driver .050 in / 1.25 mm (GemLock)",
+   "manufacturer": "ZimVie (Biomet 3i)",
+   "articleNumbers": [
+    "HXGR1.25",
+    "HXLGR1.25",
+    "HX1.25D",
+    "HXL1.25D"
+   ],
+   "fitsConnectionIds": [],
+   "fits": [
+    {
+     "sys": "sys-zv-certain",
+     "plat": "certain-34",
+     "src": "src-zv-gentek-2025",
+     "page": 18,
+     "section": "Certain Restorative Platform Connection",
+     "quote": "Hex Driver, Short, with GemLock Retention 1.25 mmD, 22 mmL HXGR1.25",
+     "ready": false,
+     "checkArticles": false,
+     "note": "GenTek catalogue lists these hex drivers for the Certain scan bodies as a group, not per platform."
+    },
+    {
+     "sys": "sys-zv-certain",
+     "plat": "certain-41",
+     "src": "src-zv-gentek-2025",
+     "page": 18,
+     "section": "Certain Restorative Platform Connection",
+     "quote": "Hex Driver, Short, with GemLock Retention 1.25 mmD, 22 mmL HXGR1.25",
+     "ready": false,
+     "checkArticles": false,
+     "note": "GenTek catalogue lists these hex drivers for the Certain scan bodies as a group, not per platform."
+    },
+    {
+     "sys": "sys-zv-certain",
+     "plat": "certain-50",
+     "src": "src-zv-gentek-2025",
+     "page": 18,
+     "section": "Certain Restorative Platform Connection",
+     "quote": "Hex Driver, Short, with GemLock Retention 1.25 mmD, 22 mmL HXGR1.25",
+     "ready": false,
+     "checkArticles": false,
+     "note": "GenTek catalogue lists these hex drivers for the Certain scan bodies as a group, not per platform."
+    },
+    {
+     "sys": "sys-zv-certain",
+     "plat": "certain-60",
+     "src": "src-zv-gentek-2025",
+     "page": 18,
+     "section": "Certain Restorative Platform Connection",
+     "quote": "Hex Driver, Short, with GemLock Retention 1.25 mmD, 22 mmL HXGR1.25",
+     "ready": false,
+     "checkArticles": false,
+     "note": "GenTek catalogue lists these hex drivers for the Certain scan bodies as a group, not per platform."
+    },
+    {
+     "sys": "sys-zv-exhex",
+     "plat": "exhex-34",
+     "src": "src-zv-exhex-ordering",
+     "page": 7,
+     "section": "GemLock Screwdriver",
+     "quote": "Hex Driver, Long, with GemLock Retention",
+     "ready": false,
+     "checkArticles": false,
+     "note": "Ordering information lists this GemLock hex driver next to the GenTek External Hex parts, not per platform; only the long driver HXLGR1.25 is listed there."
+    },
+    {
+     "sys": "sys-zv-exhex",
+     "plat": "exhex-41",
+     "src": "src-zv-exhex-ordering",
+     "page": 7,
+     "section": "GemLock Screwdriver",
+     "quote": "Hex Driver, Long, with GemLock Retention",
+     "ready": false,
+     "checkArticles": false,
+     "note": "Ordering information lists this GemLock hex driver next to the GenTek External Hex parts, not per platform; only the long driver HXLGR1.25 is listed there."
+    },
+    {
+     "sys": "sys-zv-exhex",
+     "plat": "exhex-50",
+     "src": "src-zv-exhex-ordering",
+     "page": 7,
+     "section": "GemLock Screwdriver",
+     "quote": "Hex Driver, Long, with GemLock Retention",
+     "ready": false,
+     "checkArticles": false,
+     "note": "Ordering information lists this GemLock hex driver next to the GenTek External Hex parts, not per platform; only the long driver HXLGR1.25 is listed there."
+    },
+    {
+     "sys": "sys-zv-exhex",
+     "plat": "exhex-60",
+     "src": "src-zv-exhex-ordering",
+     "page": 7,
+     "section": "GemLock Screwdriver",
+     "quote": "Hex Driver, Long, with GemLock Retention",
+     "ready": false,
+     "checkArticles": false,
+     "note": "Ordering information lists this GemLock hex driver next to the GenTek External Hex parts, not per platform; only the long driver HXLGR1.25 is listed there."
+    }
+   ],
+   "note": "For GenTek scan body screws."
+  },
+  {
+   "id": "inst-zv-square-driver",
+   "kind": "driver",
+   "name": "Square driver and driver tip (External Hex Gold-Tite square screws)",
+   "manufacturer": "ZimVie (Biomet 3i)",
+   "articleNumbers": [
+    "PSQD0N",
+    "PSQD1N",
+    "RASQ3N",
+    "RASQ8N"
+   ],
+   "fitsConnectionIds": [],
+   "fits": [
+    {
+     "sys": "sys-zv-exhex",
+     "plat": "exhex-34",
+     "src": "src-zv-tooling-chart",
+     "page": 2,
+     "section": "External Hex Connection",
+     "quote": "Square: torque 35 Ncm, Hexed: torque 20 Ncm.",
+     "ready": false,
+     "note": "Tooling chart lists this driver for the whole connection, not per platform. Needs Max to confirm per platform. For square Gold-Tite abutment screws and square try-in screws."
+    },
+    {
+     "sys": "sys-zv-exhex",
+     "plat": "exhex-41",
+     "src": "src-zv-tooling-chart",
+     "page": 2,
+     "section": "External Hex Connection",
+     "quote": "Square: torque 35 Ncm, Hexed: torque 20 Ncm.",
+     "ready": false,
+     "note": "Tooling chart lists this driver for the whole connection, not per platform. Needs Max to confirm per platform. For square Gold-Tite abutment screws and square try-in screws."
+    },
+    {
+     "sys": "sys-zv-exhex",
+     "plat": "exhex-50",
+     "src": "src-zv-tooling-chart",
+     "page": 2,
+     "section": "External Hex Connection",
+     "quote": "Square: torque 35 Ncm, Hexed: torque 20 Ncm.",
+     "ready": false,
+     "note": "Tooling chart lists this driver for the whole connection, not per platform. Needs Max to confirm per platform. For square Gold-Tite abutment screws and square try-in screws."
+    },
+    {
+     "sys": "sys-zv-exhex",
+     "plat": "exhex-60",
+     "src": "src-zv-tooling-chart",
+     "page": 2,
+     "section": "External Hex Connection",
+     "quote": "Square: torque 35 Ncm, Hexed: torque 20 Ncm.",
+     "ready": false,
+     "note": "Tooling chart lists this driver for the whole connection, not per platform. Needs Max to confirm per platform. For square Gold-Tite abutment screws and square try-in screws."
+    }
+   ],
+   "note": null
+  }
+ ]
+}

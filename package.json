@@ -1,0 +1,17 @@
+{
+  "name": "implantmatch",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Community reference for dental implant digital-workflow instrument compatibility.",
+  "scripts": {
+    "fetch": "node scripts/fetch.mjs",
+    "register-sources": "node scripts/fetch.mjs --register-provided",
+    "extract": "node scripts/extract.mjs",
+    "validate": "node scripts/validate.mjs",
+    "audit:prepare": "node scripts/audit-prepare.mjs",
+    "dev": "node scripts/serve.mjs",
+    "build": "node scripts/build.mjs",
+    "build-data": "node scripts/build-data.mjs"
+  }
+}

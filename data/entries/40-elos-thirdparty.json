@@ -1,0 +1,340 @@
+{
+ "instruments": [
+  {
+   "id": "inst-elos-stmn-rb-analog",
+   "kind": "analog",
+   "name": "Elos Accurate® Print Model Analog PMA-SBX45-1 (Straumann BLX RB)",
+   "manufacturer": "Elos Medtech",
+   "articleNumbers": [
+    "PMA-SBX45-1"
+   ],
+   "fitsConnectionIds": [],
+   "fits": [
+    {
+     "sys": "sys-stmn-blx",
+     "plat": "rb",
+     "src": "src-elos-overview",
+     "page": 1,
+     "section": null,
+     "quote": "4.5 RB PMA-SBX45-1",
+     "rel": "third-party",
+     "ready": false,
+     "note": "Only source is the Elos (RoW) product overview; a second, independent source is needed for a cross-manufacturer claim. US availability not stated. Elos row is labeled \"4.5 RB\"."
+    }
+   ],
+   "note": "Column heading in the Elos overview: \"Print Model Analog\" (PMA)."
+  },
+  {
+   "id": "inst-elos-stmn-wb-analog",
+   "kind": "analog",
+   "name": "Elos Accurate® Print Model Analog PMA-SBX65-1 (Straumann BLX WB)",
+   "manufacturer": "Elos Medtech",
+   "articleNumbers": [
+    "PMA-SBX65-1"
+   ],
+   "fitsConnectionIds": [],
+   "fits": [
+    {
+     "sys": "sys-stmn-blx",
+     "plat": "wb",
+     "src": "src-elos-overview",
+     "page": 1,
+     "section": null,
+     "quote": "6.5 WB PMA-SBX65-1",
+     "rel": "third-party",
+     "ready": false,
+     "note": "Only source is the Elos (RoW) product overview; a second, independent source is needed for a cross-manufacturer claim. US availability not stated. Elos row is labeled \"6.5 WB\"."
+    }
+   ],
+   "note": "Column heading in the Elos overview: \"Print Model Analog\" (PMA)."
+  },
+  {
+   "id": "inst-elos-stmn-nt-analog",
+   "kind": "analog",
+   "name": "Elos Accurate® Print Model Analog PMA-STX35-1 (Straumann TLX NT)",
+   "manufacturer": "Elos Medtech",
+   "articleNumbers": [
+    "PMA-STX35-1"
+   ],
+   "fitsConnectionIds": [],
+   "fits": [
+    {
+     "sys": "sys-stmn-tlx",
+     "plat": "nt",
+     "src": "src-elos-overview",
+     "page": 1,
+     "section": null,
+     "quote": "NT - PMA-STX35-1",
+     "rel": "third-party",
+     "ready": false,
+     "note": "Only source is the Elos (RoW) product overview; a second, independent source is needed for a cross-manufacturer claim. US availability not stated."
+    }
+   ],
+   "note": "Column heading in the Elos overview: \"Print Model Analog\" (PMA)."
+  },
+  {
+   "id": "inst-elos-stmn-rt-analog",
+   "kind": "analog",
+   "name": "Elos Accurate® Print Model Analog PMA-STX48-1 (Straumann TLX RT)",
+   "manufacturer": "Elos Medtech",
+   "articleNumbers": [
+    "PMA-STX48-1"
+   ],
+   "fitsConnectionIds": [],
+   "fits": [
+    {
+     "sys": "sys-stmn-tlx",
+     "plat": "rt",
+     "src": "src-elos-overview",
+     "page": 1,
+     "section": null,
+     "quote": "RT - SB-STX35-1 PMA-STX48-1",
+     "rel": "third-party",
+     "ready": false,
+     "note": "Only source is the Elos (RoW) product overview; a second, independent source is needed for a cross-manufacturer claim. US availability not stated."
+    }
+   ],
+   "note": "Column heading in the Elos overview: \"Print Model Analog\" (PMA)."
+  },
+  {
+   "id": "inst-elos-stmn-wt-analog",
+   "kind": "analog",
+   "name": "Elos Accurate® Print Model Analog PMA-STX65-1 (Straumann TLX WT)",
+   "manufacturer": "Elos Medtech",
+   "articleNumbers": [
+    "PMA-STX65-1"
+   ],
+   "fitsConnectionIds": [],
+   "fits": [
+    {
+     "sys": "sys-stmn-tlx",
+     "plat": "wt",
+     "src": "src-elos-overview",
+     "page": 1,
+     "section": null,
+     "quote": "WT - PMA-STX65-1",
+     "rel": "third-party",
+     "ready": false,
+     "note": "Only source is the Elos (RoW) product overview; a second, independent source is needed for a cross-manufacturer claim. US availability not stated."
+    }
+   ],
+   "note": "Column heading in the Elos overview: \"Print Model Analog\" (PMA)."
+  },
+  {
+   "id": "inst-elos-certain-34-analog",
+   "kind": "analog",
+   "name": "Elos Accurate® Print Model Analog PMA-BCE34-1 (Certain 3.4 mm)",
+   "manufacturer": "Elos Medtech",
+   "articleNumbers": [
+    "PMA-BCE34-1"
+   ],
+   "fitsConnectionIds": [],
+   "fits": [
+    {
+     "sys": "sys-zv-certain",
+     "plat": "certain-34",
+     "src": "src-elos-overview",
+     "page": 1,
+     "section": null,
+     "quote": "3.4 - SB-BCE34-1 PMA-BCE34-1",
+     "rel": "third-party",
+     "ready": false,
+     "note": "Only source is the Elos (RoW) product overview; a second, independent source is needed for a cross-manufacturer claim. US availability not stated."
+    }
+   ],
+   "note": "Column heading in the Elos overview: \"Print Model Analog\" (PMA)."
+  },
+  {
+   "id": "inst-elos-certain-41-analog",
+   "kind": "analog",
+   "name": "Elos Accurate® Print Model Analog PMA-BCE41-1 (Certain 4.1 mm)",
+   "manufacturer": "Elos Medtech",
+   "articleNumbers": [
+    "PMA-BCE41-1"
+   ],
+   "fitsConnectionIds": [],
+   "fits": [
+    {
+     "sys": "sys-zv-certain",
+     "plat": "certain-41",
+     "src": "src-elos-overview",
+     "page": 1,
+     "section": null,
+     "quote": "4.1 PMA-BCE41-1",
+     "rel": "third-party",
+     "ready": false,
+     "note": "Only source is the Elos (RoW) product overview; a second, independent source is needed for a cross-manufacturer claim. US availability not stated."
+    }
+   ],
+   "note": "Column heading in the Elos overview: \"Print Model Analog\" (PMA)."
+  },
+  {
+   "id": "inst-elos-certain-50-analog",
+   "kind": "analog",
+   "name": "Elos Accurate® Print Model Analog PMA-BCE50-1 (Certain 5.0 mm)",
+   "manufacturer": "Elos Medtech",
+   "articleNumbers": [
+    "PMA-BCE50-1"
+   ],
+   "fitsConnectionIds": [],
+   "fits": [
+    {
+     "sys": "sys-zv-certain",
+     "plat": "certain-50",
+     "src": "src-elos-overview",
+     "page": 1,
+     "section": null,
+     "quote": "5.0 - SB-BCE41-1 PMA-BCE50-1",
+     "rel": "third-party",
+     "ready": false,
+     "note": "Only source is the Elos (RoW) product overview; a second, independent source is needed for a cross-manufacturer claim. US availability not stated."
+    }
+   ],
+   "note": "Column heading in the Elos overview: \"Print Model Analog\" (PMA)."
+  },
+  {
+   "id": "inst-elos-certain-60-analog",
+   "kind": "analog",
+   "name": "Elos Accurate® Print Model Analog PMA-BCE60-1 (Certain 6.0 mm)",
+   "manufacturer": "Elos Medtech",
+   "articleNumbers": [
+    "PMA-BCE60-1"
+   ],
+   "fitsConnectionIds": [],
+   "fits": [
+    {
+     "sys": "sys-zv-certain",
+     "plat": "certain-60",
+     "src": "src-elos-overview",
+     "page": 1,
+     "section": null,
+     "quote": "6.0 PMA-BCE60-1",
+     "rel": "third-party",
+     "ready": false,
+     "note": "Only source is the Elos (RoW) product overview; a second, independent source is needed for a cross-manufacturer claim. US availability not stated."
+    }
+   ],
+   "note": "Column heading in the Elos overview: \"Print Model Analog\" (PMA)."
+  },
+  {
+   "id": "inst-elos-exhex-34-analog",
+   "kind": "analog",
+   "name": "Elos Accurate® Print Model Analog PMA-BEH34-1 (ZimVie External Hex 3.4 mm)",
+   "manufacturer": "Elos Medtech",
+   "articleNumbers": [
+    "PMA-BEH34-1"
+   ],
+   "fitsConnectionIds": [],
+   "fits": [
+    {
+     "sys": "sys-zv-exhex",
+     "plat": "exhex-34",
+     "src": "src-elos-overview",
+     "page": 1,
+     "section": null,
+     "quote": "3.4 IO 7A-A PMA-BEH34-1",
+     "rel": "third-party",
+     "ready": false,
+     "note": "Only source is the Elos (RoW) product overview; a second, independent source is needed for a cross-manufacturer claim. US availability not stated."
+    }
+   ],
+   "note": "Column heading in the Elos overview: \"Print Model Analog\" (PMA)."
+  },
+  {
+   "id": "inst-elos-exhex-41-analog",
+   "kind": "analog",
+   "name": "Elos Accurate® Print Model Analog PMA-BEH41-1 (ZimVie External Hex 4.1 mm)",
+   "manufacturer": "Elos Medtech",
+   "articleNumbers": [
+    "PMA-BEH41-1"
+   ],
+   "fitsConnectionIds": [],
+   "fits": [
+    {
+     "sys": "sys-zv-exhex",
+     "plat": "exhex-41",
+     "src": "src-elos-overview",
+     "page": 1,
+     "section": null,
+     "quote": "4.1 PMA-BEH41-1",
+     "rel": "third-party",
+     "ready": false,
+     "note": "Only source is the Elos (RoW) product overview; a second, independent source is needed for a cross-manufacturer claim. US availability not stated."
+    }
+   ],
+   "note": "Column heading in the Elos overview: \"Print Model Analog\" (PMA)."
+  },
+  {
+   "id": "inst-elos-exhex-50-analog",
+   "kind": "analog",
+   "name": "Elos Accurate® Print Model Analog PMA-BEH50-1 (ZimVie External Hex 5.0 mm)",
+   "manufacturer": "Elos Medtech",
+   "articleNumbers": [
+    "PMA-BEH50-1"
+   ],
+   "fitsConnectionIds": [],
+   "fits": [
+    {
+     "sys": "sys-zv-exhex",
+     "plat": "exhex-50",
+     "src": "src-elos-overview",
+     "page": 1,
+     "section": null,
+     "quote": "5.0 IO 7A-B PMA-BEH50-1",
+     "rel": "third-party",
+     "ready": false,
+     "note": "Only source is the Elos (RoW) product overview; a second, independent source is needed for a cross-manufacturer claim. US availability not stated."
+    }
+   ],
+   "note": "Column heading in the Elos overview: \"Print Model Analog\" (PMA)."
+  },
+  {
+   "id": "inst-elos-exhex-60-analog",
+   "kind": "analog",
+   "name": "Elos Accurate® Print Model Analog PMA-BEH60-1 (ZimVie External Hex 6.0 mm)",
+   "manufacturer": "Elos Medtech",
+   "articleNumbers": [
+    "PMA-BEH60-1"
+   ],
+   "fitsConnectionIds": [],
+   "fits": [
+    {
+     "sys": "sys-zv-exhex",
+     "plat": "exhex-60",
+     "src": "src-elos-overview",
+     "page": 1,
+     "section": null,
+     "quote": "6.0 PMA-BEH60-1",
+     "rel": "third-party",
+     "ready": false,
+     "note": "Only source is the Elos (RoW) product overview; a second, independent source is needed for a cross-manufacturer claim. US availability not stated."
+    }
+   ],
+   "note": "Column heading in the Elos overview: \"Print Model Analog\" (PMA)."
+  },
+  {
+   "id": "inst-elos-certain-34-scanbody22",
+   "kind": "scan-body",
+   "name": "Elos ScanBody22™ SB-BCE34-1 (Certain 3.4 mm)",
+   "manufacturer": "Elos Medtech",
+   "articleNumbers": [
+    "SB-BCE34-1"
+   ],
+   "fitsConnectionIds": [],
+   "fits": [
+    {
+     "sys": "sys-zv-certain",
+     "plat": "certain-34",
+     "src": "src-elos-overview",
+     "page": 1,
+     "section": null,
+     "quote": "3.4 - SB-BCE34-1 PMA-BCE34-1",
+     "rel": "third-party",
+     "ready": false,
+     "note": "Only source is the Elos (RoW) product overview; a second, independent source is needed for a cross-manufacturer claim. US availability not stated."
+    }
+   ],
+   "note": "Column heading in the Elos overview: \"Scan Body22\". For the other Certain platforms, the overview prints SB-BCE41-1 in a merged cell, so which platforms it covers is unclear (see TODO-FOR-MAX)."
+  }
+ ]
+}

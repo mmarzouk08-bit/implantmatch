@@ -1,0 +1,8 @@
+node_modules/
+dist/
+# Manufacturer PDFs/HTML are kept locally (and in the project folder) but NOT redistributed in the public repo.
+# Their URLs + SHA-256 hashes are committed in data/fetch-log.json so anyone can re-fetch and verify.
+sources/fetched/
+sources/text/
+sources/*.pdf
+sources/*.txt

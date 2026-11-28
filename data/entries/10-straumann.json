@@ -1,0 +1,2100 @@
+{
+ "connections": [
+  {
+   "id": "conn-stmn-torcfit",
+   "name": "Straumann TorcFit™",
+   "type": "unspecified",
+   "claim": {
+    "src": "src-stmn-variobase-ifu-intl",
+    "page": "section",
+    "section": "9. Compatibility information",
+    "quote": "RB (Regular Base, TorcFit™) Parts labeled RB/WB",
+    "note": "Source names the connection TorcFit but does not describe its geometry; connection type left unspecified (see TODO-FOR-MAX)."
+   }
+  }
+ ],
+ "systems": [
+  {
+   "id": "sys-stmn-blx",
+   "manufacturer": "Straumann",
+   "line": "BLX",
+   "productStatus": "current",
+   "level": "bone-level",
+   "connectionId": "conn-stmn-torcfit",
+   "claims": [
+    {
+     "src": "src-stmn-iexcel-2026",
+     "page": 6,
+     "section": "1.1.2 BLX Implants SLActive®",
+     "quote": "1.1.2 BLX Implants SLActive®",
+     "note": "Listed in the 2026 international catalog (basis for productStatus = current)."
+    }
+   ],
+   "platforms": [
+    {
+     "id": "rb",
+     "label": "RB (Regular Base)",
+     "claim": {
+      "src": "src-stmn-variobase-ifu-intl",
+      "page": "section",
+      "section": "9. Compatibility information",
+      "quote": "RB (Regular Base, TorcFit™) Parts labeled RB/WB"
+     },
+     "implantDiameters": [
+      {
+       "mm": "3.5",
+       "src": "src-stmn-iexcel-2026",
+       "page": 6,
+       "quote": "∅ 3.5 mm RB"
+      },
+      {
+       "mm": "3.75",
+       "src": "src-stmn-iexcel-2026",
+       "page": 6,
+       "quote": "∅ 3.75 mm RB"
+      },
+      {
+       "mm": "4.0",
+       "src": "src-stmn-iexcel-2026",
+       "page": 6,
+       "quote": "∅ 4.0 mm RB"
+      },
+      {
+       "mm": "4.5",
+       "src": "src-stmn-iexcel-2026",
+       "page": 6,
+       "quote": "∅ 4.5 mm RB"
+      }
+     ]
+    },
+    {
+     "id": "wb",
+     "label": "WB (Wide Base)",
+     "claim": {
+      "src": "src-stmn-variobase-ifu-intl",
+      "page": "section",
+      "section": "9. Compatibility information",
+      "quote": "WB (Wide Base, TorcFit™) Parts labeled WB or RB/WB"
+     },
+     "implantDiameters": [
+      {
+       "mm": "5.0",
+       "src": "src-stmn-iexcel-2026",
+       "page": 6,
+       "quote": "∅ 5.0 mm WB"
+      },
+      {
+       "mm": "5.5",
+       "src": "src-stmn-iexcel-2026",
+       "page": 6,
+       "quote": "∅ 5.5 mm WB"
+      },
+      {
+       "mm": "6.5",
+       "src": "src-stmn-iexcel-2026",
+       "page": 6,
+       "quote": "∅ 6.5 mm WB"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sys-stmn-tlx",
+   "manufacturer": "Straumann",
+   "line": "TLX",
+   "productStatus": "current",
+   "level": "tissue-level",
+   "connectionId": "conn-stmn-torcfit",
+   "claims": [
+    {
+     "src": "src-stmn-iexcel-2026",
+     "page": 11,
+     "section": "1.2.3 TLX Implants SLActive®",
+     "quote": "1.2.3 TLX Implants SLActive®",
+     "note": "Listed in the 2026 international catalog (basis for productStatus = current)."
+    }
+   ],
+   "platforms": [
+    {
+     "id": "nt",
+     "label": "NT (Narrow TorcFit)",
+     "claim": {
+      "src": "src-stmn-variobase-ifu-intl",
+      "page": "section",
+      "section": "9. Compatibility information",
+      "quote": "NT (Narrow TorcFit™) Parts labeled NT"
+     },
+     "implantDiameters": [
+      {
+       "mm": "3.75",
+       "src": "src-stmn-iexcel-2026",
+       "page": 11,
+       "quote": "∅ 3.75 mm NT"
+      },
+      {
+       "mm": "4.5",
+       "src": "src-stmn-iexcel-2026",
+       "page": 11,
+       "quote": "∅ 4.5 mm NT"
+      }
+     ]
+    },
+    {
+     "id": "rt",
+     "label": "RT (Regular TorcFit)",
+     "claim": {
+      "src": "src-stmn-variobase-ifu-intl",
+      "page": "section",
+      "section": "9. Compatibility information",
+      "quote": "RT (Regular TorcFit™) Parts labeled RT"
+     },
+     "implantDiameters": [
+      {
+       "mm": "3.75",
+       "src": "src-stmn-iexcel-2026",
+       "page": 11,
+       "quote": "∅ 3.75 mm RT"
+      },
+      {
+       "mm": "4.0",
+       "src": "src-stmn-iexcel-2026",
+       "page": 11,
+       "quote": "∅ 4.0 mm RT"
+      },
+      {
+       "mm": "4.5",
+       "src": "src-stmn-iexcel-2026",
+       "page": 11,
+       "quote": "∅ 4.5 mm RT"
+      },
+      {
+       "mm": "5.0",
+       "src": "src-stmn-iexcel-2026",
+       "page": 11,
+       "quote": "∅ 5.0 mm RT"
+      }
+     ]
+    },
+    {
+     "id": "wt",
+     "label": "WT (Wide TorcFit)",
+     "claim": {
+      "src": "src-stmn-variobase-ifu-intl",
+      "page": "section",
+      "section": "9. Compatibility information",
+      "quote": "WT (Wide TorcFit™) Parts labeled WT"
+     },
+     "implantDiameters": [
+      {
+       "mm": "5.5",
+       "src": "src-stmn-iexcel-2026",
+       "page": 11,
+       "quote": "∅ 5.5 mm WT"
+      },
+      {
+       "mm": "6.5",
+       "src": "src-stmn-iexcel-2026",
+       "page": 11,
+       "quote": "∅ 6.5 mm WT"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "instruments": [
+  {
+   "id": "inst-stmn-rb-analog",
+   "kind": "analog",
+   "name": "RB Implant Analog (plaster model)",
+   "manufacturer": "Straumann",
+   "articleNumbers": [
+    "065.0021"
+   ],
+   "fitsConnectionIds": [
+    "conn-stmn-torcfit"
+   ],
+   "fits": [
+    {
+     "sys": "sys-stmn-blx",
+     "plat": "rb",
+     "src": "src-stmn-iexcel-2026",
+     "page": 29,
+     "section": "3.6 BLC AND BLX ANALOGS",
+     "quote": "065.0021 RB Implant Analog Length 12 mm"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "inst-stmn-wb-analog",
+   "kind": "analog",
+   "name": "WB Implant Analog (plaster model)",
+   "manufacturer": "Straumann",
+   "articleNumbers": [
+    "065.0022"
+   ],
+   "fitsConnectionIds": [
+    "conn-stmn-torcfit"
+   ],
+   "fits": [
+    {
+     "sys": "sys-stmn-blx",
+     "plat": "wb",
+     "src": "src-stmn-iexcel-2026",
+     "page": 29,
+     "section": "3.6 BLC AND BLX ANALOGS",
+     "quote": "065.0022 WB Implant Analog"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "inst-stmn-rb-repo-analog",
+   "kind": "analog",
+   "name": "RB Repositionable Implant Analog (printed model)",
+   "manufacturer": "Straumann",
+   "articleNumbers": [
+    "065.0023"
+   ],
+   "fitsConnectionIds": [
+    "conn-stmn-torcfit"
+   ],
+   "fits": [
+    {
+     "sys": "sys-stmn-blx",
+     "plat": "rb",
+     "src": "src-stmn-iexcel-2026",
+     "page": 29,
+     "section": "3.7 BLC AND BLX DIGITAL IMPRESSION",
+     "quote": "065.0023 RB Repositionable Implant Analog For fully digital workflow, length 17 mm"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "inst-stmn-wb-repo-analog",
+   "kind": "analog",
+   "name": "WB Repositionable Implant Analog (printed model)",
+   "manufacturer": "Straumann",
+   "articleNumbers": [
+    "065.0024"
+   ],
+   "fitsConnectionIds": [
+    "conn-stmn-torcfit"
+   ],
+   "fits": [
+    {
+     "sys": "sys-stmn-blx",
+     "plat": "wb",
+     "src": "src-stmn-iexcel-2026",
+     "page": 29,
+     "section": "3.7 BLC AND BLX DIGITAL IMPRESSION",
+     "quote": "065.0024 WB Repositionable Implant Analog For fully digital workflow, length 17 mm"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "inst-stmn-scanbody-rbwb",
+   "kind": "scan-body",
+   "name": "Scanbody RB/WB",
+   "manufacturer": "Straumann",
+   "articleNumbers": [
+    "065.0103"
+   ],
+   "fitsConnectionIds": [
+    "conn-stmn-torcfit"
+   ],
+   "fits": [
+    {
+     "sys": "sys-stmn-blx",
+     "plat": "rb",
+     "src": "src-stmn-iexcel-2026",
+     "page": 29,
+     "section": "3.7 BLC AND BLX DIGITAL IMPRESSION",
+     "quote": "065.0103 Scanbody RB/WB ∅ 4.0 mm, height 13 mm",
+     "extraSrc": [
+      {
+       "src": "src-stmn-variobase-ifu-intl",
+       "page": "section",
+       "section": "9. Compatibility information",
+       "quote": "RB (Regular Base, TorcFit™) Parts labeled RB/WB"
+      }
+     ]
+    },
+    {
+     "sys": "sys-stmn-blx",
+     "plat": "wb",
+     "src": "src-stmn-iexcel-2026",
+     "page": 29,
+     "section": "3.7 BLC AND BLX DIGITAL IMPRESSION",
+     "quote": "065.0103 Scanbody RB/WB ∅ 4.0 mm, height 13 mm",
+     "extraSrc": [
+      {
+       "src": "src-stmn-variobase-ifu-intl",
+       "page": "section",
+       "section": "9. Compatibility information",
+       "quote": "WB (Wide Base, TorcFit™) Parts labeled WB or RB/WB"
+      }
+     ]
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "inst-stmn-scanpost-s-rbwb-l",
+   "kind": "scan-body",
+   "name": "ScanPost S RB/WB L (for Dentsply Sirona/CEREC)",
+   "manufacturer": "Straumann",
+   "articleNumbers": [
+    "065.0038"
+   ],
+   "fitsConnectionIds": [
+    "conn-stmn-torcfit"
+   ],
+   "fits": [
+    {
+     "sys": "sys-stmn-blx",
+     "plat": "rb",
+     "src": "src-stmn-iexcel-2026",
+     "page": 29,
+     "section": "3.7 BLC AND BLX DIGITAL IMPRESSION",
+     "quote": "065.0038 ScanPost S RB/WB L For Dentsply® Sirona®, size L",
+     "extraSrc": [
+      {
+       "src": "src-stmn-variobase-ifu-intl",
+       "page": "section",
+       "section": "9. Compatibility information",
+       "quote": "RB (Regular Base, TorcFit™) Parts labeled RB/WB"
+      }
+     ]
+    },
+    {
+     "sys": "sys-stmn-blx",
+     "plat": "wb",
+     "src": "src-stmn-iexcel-2026",
+     "page": 29,
+     "section": "3.7 BLC AND BLX DIGITAL IMPRESSION",
+     "quote": "065.0038 ScanPost S RB/WB L For Dentsply® Sirona®, size L",
+     "extraSrc": [
+      {
+       "src": "src-stmn-variobase-ifu-intl",
+       "page": "section",
+       "section": "9. Compatibility information",
+       "quote": "WB (Wide Base, TorcFit™) Parts labeled WB or RB/WB"
+      }
+     ]
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "inst-stmn-vb-crown-rbwb",
+   "kind": "ti-base",
+   "name": "RB/WB Variobase® for Crown",
+   "manufacturer": "Straumann",
+   "articleNumbers": [],
+   "fitsConnectionIds": [
+    "conn-stmn-torcfit"
+   ],
+   "fits": [
+    {
+     "sys": "sys-stmn-blx",
+     "plat": "rb",
+     "src": "src-stmn-iexcel-2026",
+     "page": 31,
+     "section": "3.12 BLC AND BLX VARIOBASE® FOR CROWN",
+     "quote": "RB/WB Variobase® for Crown",
+     "extraSrc": [
+      {
+       "src": "src-stmn-variobase-ifu-intl",
+       "page": "section",
+       "section": "9. Compatibility information",
+       "quote": "RB (Regular Base, TorcFit™) Parts labeled RB/WB"
+      }
+     ]
+    },
+    {
+     "sys": "sys-stmn-blx",
+     "plat": "wb",
+     "src": "src-stmn-iexcel-2026",
+     "page": 31,
+     "section": "3.12 BLC AND BLX VARIOBASE® FOR CROWN",
+     "quote": "RB/WB Variobase® for Crown",
+     "extraSrc": [
+      {
+       "src": "src-stmn-variobase-ifu-intl",
+       "page": "section",
+       "section": "9. Compatibility information",
+       "quote": "WB (Wide Base, TorcFit™) Parts labeled WB or RB/WB"
+      }
+     ]
+    }
+   ],
+   "note": "Several article numbers (diameters/gingiva heights) in this family; see the cited catalog page for the exact number."
+  },
+  {
+   "id": "inst-stmn-vb-crown-wb",
+   "kind": "ti-base",
+   "name": "WB Variobase® for Crown",
+   "manufacturer": "Straumann",
+   "articleNumbers": [],
+   "fitsConnectionIds": [
+    "conn-stmn-torcfit"
+   ],
+   "fits": [
+    {
+     "sys": "sys-stmn-blx",
+     "plat": "wb",
+     "src": "src-stmn-iexcel-2026",
+     "page": 31,
+     "section": "3.12 BLC AND BLX VARIOBASE® FOR CROWN",
+     "quote": "WB Variobase® for Crown TAN",
+     "extraSrc": [
+      {
+       "src": "src-stmn-variobase-ifu-intl",
+       "page": "section",
+       "section": "9. Compatibility information",
+       "quote": "WB (Wide Base, TorcFit™) Parts labeled WB or RB/WB"
+      }
+     ]
+    }
+   ],
+   "note": "Several article numbers (diameters/gingiva heights) in this family; see the cited catalog page for the exact number."
+  },
+  {
+   "id": "inst-stmn-vb-crownas-rbwb",
+   "kind": "ti-base",
+   "name": "RB/WB Variobase® for Crown AS",
+   "manufacturer": "Straumann",
+   "articleNumbers": [
+    "062.4972"
+   ],
+   "fitsConnectionIds": [
+    "conn-stmn-torcfit"
+   ],
+   "fits": [
+    {
+     "sys": "sys-stmn-blx",
+     "plat": "rb",
+     "src": "src-stmn-iexcel-2026",
+     "page": 31,
+     "section": "3.13 BLC AND BLX VARIOBASE® FOR CROWN AS",
+     "quote": "062.4972 RB/WB Variobase® for Crown AS",
+     "extraSrc": [
+      {
+       "src": "src-stmn-variobase-ifu-intl",
+       "page": "section",
+       "section": "9. Compatibility information",
+       "quote": "RB (Regular Base, TorcFit™) Parts labeled RB/WB"
+      }
+     ]
+    },
+    {
+     "sys": "sys-stmn-blx",
+     "plat": "wb",
+     "src": "src-stmn-iexcel-2026",
+     "page": 31,
+     "section": "3.13 BLC AND BLX VARIOBASE® FOR CROWN AS",
+     "quote": "062.4972 RB/WB Variobase® for Crown AS",
+     "extraSrc": [
+      {
+       "src": "src-stmn-variobase-ifu-intl",
+       "page": "section",
+       "section": "9. Compatibility information",
+       "quote": "WB (Wide Base, TorcFit™) Parts labeled WB or RB/WB"
+      }
+     ]
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "inst-stmn-vb-crownas-wb",
+   "kind": "ti-base",
+   "name": "WB Variobase® for Crown AS",
+   "manufacturer": "Straumann",
+   "articleNumbers": [
+    "062.4971"
+   ],
+   "fitsConnectionIds": [
+    "conn-stmn-torcfit"
+   ],
+   "fits": [
+    {
+     "sys": "sys-stmn-blx",
+     "plat": "wb",
+     "src": "src-stmn-iexcel-2026",
+     "page": 31,
+     "section": "3.13 BLC AND BLX VARIOBASE® FOR CROWN AS",
+     "quote": "062.4971 WB Variobase® for Crown AS",
+     "extraSrc": [
+      {
+       "src": "src-stmn-variobase-ifu-intl",
+       "page": "section",
+       "section": "9. Compatibility information",
+       "quote": "WB (Wide Base, TorcFit™) Parts labeled WB or RB/WB"
+      }
+     ]
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "inst-stmn-vb-bridge-rbwb",
+   "kind": "ti-base",
+   "name": "RB/WB Variobase® for Bridge/Bar Cylindrical",
+   "manufacturer": "Straumann",
+   "articleNumbers": [],
+   "fitsConnectionIds": [
+    "conn-stmn-torcfit"
+   ],
+   "fits": [
+    {
+     "sys": "sys-stmn-blx",
+     "plat": "rb",
+     "src": "src-stmn-iexcel-2026",
+     "page": 31,
+     "section": "3.14 BLC AND BLX VARIOBASE® FOR BRIDGE/BAR CYLINDRICAL",
+     "quote": "RB/WB Variobase® for Bridge/Bar",
+     "extraSrc": [
+      {
+       "src": "src-stmn-variobase-ifu-intl",
+       "page": "section",
+       "section": "9. Compatibility information",
+       "quote": "RB (Regular Base, TorcFit™) Parts labeled RB/WB"
+      }
+     ]
+    },
+    {
+     "sys": "sys-stmn-blx",
+     "plat": "wb",
+     "src": "src-stmn-iexcel-2026",
+     "page": 31,
+     "section": "3.14 BLC AND BLX VARIOBASE® FOR BRIDGE/BAR CYLINDRICAL",
+     "quote": "RB/WB Variobase® for Bridge/Bar",
+     "extraSrc": [
+      {
+       "src": "src-stmn-variobase-ifu-intl",
+       "page": "section",
+       "section": "9. Compatibility information",
+       "quote": "WB (Wide Base, TorcFit™) Parts labeled WB or RB/WB"
+      }
+     ]
+    }
+   ],
+   "note": "Several article numbers (diameters/gingiva heights) in this family; see the cited catalog page for the exact number."
+  },
+  {
+   "id": "inst-stmn-vbxc-crown-rbwb",
+   "kind": "ti-base",
+   "name": "RB/WB Variobase® XC for Crown",
+   "manufacturer": "Straumann",
+   "articleNumbers": [],
+   "fitsConnectionIds": [
+    "conn-stmn-torcfit"
+   ],
+   "fits": [
+    {
+     "sys": "sys-stmn-blx",
+     "plat": "rb",
+     "src": "src-stmn-iexcel-2026",
+     "page": 32,
+     "section": "3.15 BLC AND BLX VARIOBASE® XC FOR CROWN",
+     "quote": "RB/WB Variobase® XC for Crown",
+     "extraSrc": [
+      {
+       "src": "src-stmn-variobase-ifu-intl",
+       "page": "section",
+       "section": "9. Compatibility information",
+       "quote": "RB (Regular Base, TorcFit™) Parts labeled RB/WB"
+      }
+     ]
+    },
+    {
+     "sys": "sys-stmn-blx",
+     "plat": "wb",
+     "src": "src-stmn-iexcel-2026",
+     "page": 32,
+     "section": "3.15 BLC AND BLX VARIOBASE® XC FOR CROWN",
+     "quote": "RB/WB Variobase® XC for Crown",
+     "extraSrc": [
+      {
+       "src": "src-stmn-variobase-ifu-intl",
+       "page": "section",
+       "section": "9. Compatibility information",
+       "quote": "WB (Wide Base, TorcFit™) Parts labeled WB or RB/WB"
+      }
+     ]
+    }
+   ],
+   "note": "Several article numbers (diameters/gingiva heights) in this family; see the cited catalog page for the exact number."
+  },
+  {
+   "id": "inst-stmn-vbxc-crown-wb",
+   "kind": "ti-base",
+   "name": "WB Variobase® XC for Crown",
+   "manufacturer": "Straumann",
+   "articleNumbers": [],
+   "fitsConnectionIds": [
+    "conn-stmn-torcfit"
+   ],
+   "fits": [
+    {
+     "sys": "sys-stmn-blx",
+     "plat": "wb",
+     "src": "src-stmn-iexcel-2026",
+     "page": 32,
+     "section": "3.15 BLC AND BLX VARIOBASE® XC FOR CROWN",
+     "quote": "062.5059 WB Variobase® XC for Crown",
+     "extraSrc": [
+      {
+       "src": "src-stmn-variobase-ifu-intl",
+       "page": "section",
+       "section": "9. Compatibility information",
+       "quote": "WB (Wide Base, TorcFit™) Parts labeled WB or RB/WB"
+      }
+     ]
+    }
+   ],
+   "note": "Several article numbers (diameters/gingiva heights) in this family; see the cited catalog page for the exact number."
+  },
+  {
+   "id": "inst-stmn-vbxc-crownas-rbwb",
+   "kind": "ti-base",
+   "name": "RB/WB Variobase® XC for Crown AS",
+   "manufacturer": "Straumann",
+   "articleNumbers": [],
+   "fitsConnectionIds": [
+    "conn-stmn-torcfit"
+   ],
+   "fits": [
+    {
+     "sys": "sys-stmn-blx",
+     "plat": "rb",
+     "src": "src-stmn-iexcel-2026",
+     "page": 32,
+     "section": "3.16 BLC AND BLX VARIOBASE® XC FOR CROWN AS",
+     "quote": "RB/WB Variobase® XC for Crown AS",
+     "extraSrc": [
+      {
+       "src": "src-stmn-variobase-ifu-intl",
+       "page": "section",
+       "section": "9. Compatibility information",
+       "quote": "RB (Regular Base, TorcFit™) Parts labeled RB/WB"
+      }
+     ]
+    },
+    {
+     "sys": "sys-stmn-blx",
+     "plat": "wb",
+     "src": "src-stmn-iexcel-2026",
+     "page": 32,
+     "section": "3.16 BLC AND BLX VARIOBASE® XC FOR CROWN AS",
+     "quote": "RB/WB Variobase® XC for Crown AS",
+     "extraSrc": [
+      {
+       "src": "src-stmn-variobase-ifu-intl",
+       "page": "section",
+       "section": "9. Compatibility information",
+       "quote": "WB (Wide Base, TorcFit™) Parts labeled WB or RB/WB"
+      }
+     ]
+    }
+   ],
+   "note": "Several article numbers (diameters/gingiva heights) in this family; see the cited catalog page for the exact number."
+  },
+  {
+   "id": "inst-stmn-vbxc-crownas-wb",
+   "kind": "ti-base",
+   "name": "WB Variobase® XC for Crown AS",
+   "manufacturer": "Straumann",
+   "articleNumbers": [],
+   "fitsConnectionIds": [
+    "conn-stmn-torcfit"
+   ],
+   "fits": [
+    {
+     "sys": "sys-stmn-blx",
+     "plat": "wb",
+     "src": "src-stmn-iexcel-2026",
+     "page": 32,
+     "section": "3.16 BLC AND BLX VARIOBASE® XC FOR CROWN AS",
+     "quote": "062.5060 WB Variobase® XC for Crown AS",
+     "extraSrc": [
+      {
+       "src": "src-stmn-variobase-ifu-intl",
+       "page": "section",
+       "section": "9. Compatibility information",
+       "quote": "WB (Wide Base, TorcFit™) Parts labeled WB or RB/WB"
+      }
+     ]
+    }
+   ],
+   "note": "Several article numbers (diameters/gingiva heights) in this family; see the cited catalog page for the exact number."
+  },
+  {
+   "id": "inst-stmn-vbxc-bridge-rbwb",
+   "kind": "ti-base",
+   "name": "RB/WB Variobase® XC for Bridge/Bar",
+   "manufacturer": "Straumann",
+   "articleNumbers": [],
+   "fitsConnectionIds": [
+    "conn-stmn-torcfit"
+   ],
+   "fits": [
+    {
+     "sys": "sys-stmn-blx",
+     "plat": "rb",
+     "src": "src-stmn-iexcel-2026",
+     "page": 33,
+     "section": "3.17 BLC AND BLX VARIOBASE® XC FOR BRIDGE/BAR",
+     "quote": "RB/WB Variobase® XC for Bridge/Bar",
+     "extraSrc": [
+      {
+       "src": "src-stmn-variobase-ifu-intl",
+       "page": "section",
+       "section": "9. Compatibility information",
+       "quote": "RB (Regular Base, TorcFit™) Parts labeled RB/WB"
+      }
+     ]
+    },
+    {
+     "sys": "sys-stmn-blx",
+     "plat": "wb",
+     "src": "src-stmn-iexcel-2026",
+     "page": 33,
+     "section": "3.17 BLC AND BLX VARIOBASE® XC FOR BRIDGE/BAR",
+     "quote": "RB/WB Variobase® XC for Bridge/Bar",
+     "extraSrc": [
+      {
+       "src": "src-stmn-variobase-ifu-intl",
+       "page": "section",
+       "section": "9. Compatibility information",
+       "quote": "WB (Wide Base, TorcFit™) Parts labeled WB or RB/WB"
+      }
+     ]
+    }
+   ],
+   "note": "Several article numbers (diameters/gingiva heights) in this family; see the cited catalog page for the exact number."
+  },
+  {
+   "id": "inst-stmn-vbxc-bridge-wb",
+   "kind": "ti-base",
+   "name": "WB Variobase® XC for Bridge/Bar",
+   "manufacturer": "Straumann",
+   "articleNumbers": [],
+   "fitsConnectionIds": [
+    "conn-stmn-torcfit"
+   ],
+   "fits": [
+    {
+     "sys": "sys-stmn-blx",
+     "plat": "wb",
+     "src": "src-stmn-iexcel-2026",
+     "page": 33,
+     "section": "3.17 BLC AND BLX VARIOBASE® XC FOR BRIDGE/BAR",
+     "quote": "WB Variobase® XC for Bridge/Bar",
+     "extraSrc": [
+      {
+       "src": "src-stmn-variobase-ifu-intl",
+       "page": "section",
+       "section": "9. Compatibility information",
+       "quote": "WB (Wide Base, TorcFit™) Parts labeled WB or RB/WB"
+      }
+     ]
+    }
+   ],
+   "note": "Several article numbers (diameters/gingiva heights) in this family; see the cited catalog page for the exact number."
+  },
+  {
+   "id": "inst-stmn-vbxc-bridgeas-rbwb",
+   "kind": "ti-base",
+   "name": "RB/WB Variobase® XC for Bridge/Bar AS",
+   "manufacturer": "Straumann",
+   "articleNumbers": [],
+   "fitsConnectionIds": [
+    "conn-stmn-torcfit"
+   ],
+   "fits": [
+    {
+     "sys": "sys-stmn-blx",
+     "plat": "rb",
+     "src": "src-stmn-iexcel-2026",
+     "page": 33,
+     "section": "3.18 BLC AND BLX VARIOBASE® XC FOR BRIDGE/BAR AS",
+     "quote": "RB/WB Variobase® XC for Bridge/",
+     "extraSrc": [
+      {
+       "src": "src-stmn-variobase-ifu-intl",
+       "page": "section",
+       "section": "9. Compatibility information",
+       "quote": "RB (Regular Base, TorcFit™) Parts labeled RB/WB"
+      }
+     ]
+    },
+    {
+     "sys": "sys-stmn-blx",
+     "plat": "wb",
+     "src": "src-stmn-iexcel-2026",
+     "page": 33,
+     "section": "3.18 BLC AND BLX VARIOBASE® XC FOR BRIDGE/BAR AS",
+     "quote": "RB/WB Variobase® XC for Bridge/",
+     "extraSrc": [
+      {
+       "src": "src-stmn-variobase-ifu-intl",
+       "page": "section",
+       "section": "9. Compatibility information",
+       "quote": "WB (Wide Base, TorcFit™) Parts labeled WB or RB/WB"
+      }
+     ]
+    }
+   ],
+   "note": "Several article numbers (diameters/gingiva heights) in this family; see the cited catalog page for the exact number."
+  },
+  {
+   "id": "inst-stmn-vbxc-bridgeas-wb",
+   "kind": "ti-base",
+   "name": "WB Variobase® XC for Bridge/Bar AS",
+   "manufacturer": "Straumann",
+   "articleNumbers": [
+    "062.5076"
+   ],
+   "fitsConnectionIds": [
+    "conn-stmn-torcfit"
+   ],
+   "fits": [
+    {
+     "sys": "sys-stmn-blx",
+     "plat": "wb",
+     "src": "src-stmn-iexcel-2026",
+     "page": 33,
+     "section": "3.18 BLC AND BLX VARIOBASE® XC FOR BRIDGE/BAR AS",
+     "quote": "062.5076 WB Variobase® XC for Bridge/Bar AS",
+     "extraSrc": [
+      {
+       "src": "src-stmn-variobase-ifu-intl",
+       "page": "section",
+       "section": "9. Compatibility information",
+       "quote": "WB (Wide Base, TorcFit™) Parts labeled WB or RB/WB"
+      }
+     ]
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "inst-stmn-vbc-rbwb",
+   "kind": "ti-base",
+   "name": "RB/WB Variobase® C (for Dentsply Sirona/CEREC)",
+   "manufacturer": "Straumann",
+   "articleNumbers": [],
+   "fitsConnectionIds": [
+    "conn-stmn-torcfit"
+   ],
+   "fits": [
+    {
+     "sys": "sys-stmn-blx",
+     "plat": "rb",
+     "src": "src-stmn-iexcel-2026",
+     "page": 34,
+     "section": "3.19 BLC AND BLX VARIOBASE® C",
+     "quote": "RB/WB Variobase® C",
+     "extraSrc": [
+      {
+       "src": "src-stmn-variobase-ifu-intl",
+       "page": "section",
+       "section": "9. Compatibility information",
+       "quote": "RB (Regular Base, TorcFit™) Parts labeled RB/WB"
+      }
+     ]
+    },
+    {
+     "sys": "sys-stmn-blx",
+     "plat": "wb",
+     "src": "src-stmn-iexcel-2026",
+     "page": 34,
+     "section": "3.19 BLC AND BLX VARIOBASE® C",
+     "quote": "RB/WB Variobase® C",
+     "extraSrc": [
+      {
+       "src": "src-stmn-variobase-ifu-intl",
+       "page": "section",
+       "section": "9. Compatibility information",
+       "quote": "WB (Wide Base, TorcFit™) Parts labeled WB or RB/WB"
+      }
+     ]
+    }
+   ],
+   "note": "Several article numbers (diameters/gingiva heights) in this family; see the cited catalog page for the exact number."
+  },
+  {
+   "id": "inst-stmn-vbc-wb",
+   "kind": "ti-base",
+   "name": "WB Variobase® C (for Dentsply Sirona/CEREC)",
+   "manufacturer": "Straumann",
+   "articleNumbers": [],
+   "fitsConnectionIds": [
+    "conn-stmn-torcfit"
+   ],
+   "fits": [
+    {
+     "sys": "sys-stmn-blx",
+     "plat": "wb",
+     "src": "src-stmn-iexcel-2026",
+     "page": 34,
+     "section": "3.19 BLC AND BLX VARIOBASE® C",
+     "quote": "WB Variobase® C",
+     "extraSrc": [
+      {
+       "src": "src-stmn-variobase-ifu-intl",
+       "page": "section",
+       "section": "9. Compatibility information",
+       "quote": "WB (Wide Base, TorcFit™) Parts labeled WB or RB/WB"
+      }
+     ]
+    }
+   ],
+   "note": "Several article numbers (diameters/gingiva heights) in this family; see the cited catalog page for the exact number."
+  },
+  {
+   "id": "inst-stmn-nt-analog",
+   "kind": "analog",
+   "name": "NT Implant Analog (plaster model)",
+   "manufacturer": "Straumann",
+   "articleNumbers": [
+    "036.0100"
+   ],
+   "fitsConnectionIds": [
+    "conn-stmn-torcfit"
+   ],
+   "fits": [
+    {
+     "sys": "sys-stmn-tlx",
+     "plat": "nt",
+     "src": "src-stmn-iexcel-2026",
+     "page": 40,
+     "section": "4.4 TLC AND TLX IMPLANT ANALOGS",
+     "quote": "036.0100 NT Implant Analog"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "inst-stmn-rt-analog",
+   "kind": "analog",
+   "name": "RT Implant Analog (plaster model)",
+   "manufacturer": "Straumann",
+   "articleNumbers": [
+    "036.0102"
+   ],
+   "fitsConnectionIds": [
+    "conn-stmn-torcfit"
+   ],
+   "fits": [
+    {
+     "sys": "sys-stmn-tlx",
+     "plat": "rt",
+     "src": "src-stmn-iexcel-2026",
+     "page": 40,
+     "section": "4.4 TLC AND TLX IMPLANT ANALOGS",
+     "quote": "036.0102 RT Implant Analog"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "inst-stmn-wt-analog",
+   "kind": "analog",
+   "name": "WT Implant Analog (plaster model)",
+   "manufacturer": "Straumann",
+   "articleNumbers": [
+    "036.1100"
+   ],
+   "fitsConnectionIds": [
+    "conn-stmn-torcfit"
+   ],
+   "fits": [
+    {
+     "sys": "sys-stmn-tlx",
+     "plat": "wt",
+     "src": "src-stmn-iexcel-2026",
+     "page": 40,
+     "section": "4.4 TLC AND TLX IMPLANT ANALOGS",
+     "quote": "036.1100 WT Implant Analog"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "inst-stmn-nt-repo-analog",
+   "kind": "analog",
+   "name": "NT Repositionable Implant Analog (printed model)",
+   "manufacturer": "Straumann",
+   "articleNumbers": [
+    "036.1102"
+   ],
+   "fitsConnectionIds": [
+    "conn-stmn-torcfit"
+   ],
+   "fits": [
+    {
+     "sys": "sys-stmn-tlx",
+     "plat": "nt",
+     "src": "src-stmn-iexcel-2026",
+     "page": 40,
+     "section": "4.5 TLC AND TLX DIGITAL IMPRESSION",
+     "quote": "036.1102 NT Repositionable Implant Analog"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "inst-stmn-rt-repo-analog",
+   "kind": "analog",
+   "name": "RT Repositionable Implant Analog (printed model)",
+   "manufacturer": "Straumann",
+   "articleNumbers": [
+    "036.2100"
+   ],
+   "fitsConnectionIds": [
+    "conn-stmn-torcfit"
+   ],
+   "fits": [
+    {
+     "sys": "sys-stmn-tlx",
+     "plat": "rt",
+     "src": "src-stmn-iexcel-2026",
+     "page": 40,
+     "section": "4.5 TLC AND TLX DIGITAL IMPRESSION",
+     "quote": "036.2100 RT Repositionable Implant Analog"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "inst-stmn-wt-repo-analog",
+   "kind": "analog",
+   "name": "WT Repositionable Implant Analog (printed model)",
+   "manufacturer": "Straumann",
+   "articleNumbers": [
+    "036.2102"
+   ],
+   "fitsConnectionIds": [
+    "conn-stmn-torcfit"
+   ],
+   "fits": [
+    {
+     "sys": "sys-stmn-tlx",
+     "plat": "wt",
+     "src": "src-stmn-iexcel-2026",
+     "page": 40,
+     "section": "4.5 TLC AND TLX DIGITAL IMPRESSION",
+     "quote": "036.2102 WT Repositionable Implant Analog"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "inst-stmn-scanbody-tl",
+   "kind": "scan-body",
+   "name": "Metal Scanbody NT/RT/WT (TLX)",
+   "manufacturer": "Straumann",
+   "articleNumbers": [
+    "036.3230"
+   ],
+   "fitsConnectionIds": [
+    "conn-stmn-torcfit"
+   ],
+   "fits": [
+    {
+     "sys": "sys-stmn-tlx",
+     "plat": "rt",
+     "src": "src-stmn-iexcel-2026",
+     "page": 40,
+     "section": "4.5 TLC AND TLX DIGITAL IMPRESSION",
+     "quote": "036.3230 Scanbody NR/RT/WT ∅ 4.0 mm, H 10 mm",
+     "extraSrc": [
+      {
+       "src": "src-stmn-metal-scanbody-us",
+       "page": 4,
+       "section": "2. PRODUCT OVERVIEW",
+       "quote": "with TLC and TLX Implant NT/RT/WT 036.3230"
+      },
+      {
+       "src": "src-stmn-variobase-ifu-intl",
+       "page": "section",
+       "section": "9. Compatibility information",
+       "quote": "RT (Regular TorcFit™) Parts labeled RT"
+      }
+     ]
+    },
+    {
+     "sys": "sys-stmn-tlx",
+     "plat": "wt",
+     "src": "src-stmn-iexcel-2026",
+     "page": 40,
+     "section": "4.5 TLC AND TLX DIGITAL IMPRESSION",
+     "quote": "036.3230 Scanbody NR/RT/WT ∅ 4.0 mm, H 10 mm",
+     "extraSrc": [
+      {
+       "src": "src-stmn-metal-scanbody-us",
+       "page": 4,
+       "section": "2. PRODUCT OVERVIEW",
+       "quote": "with TLC and TLX Implant NT/RT/WT 036.3230"
+      },
+      {
+       "src": "src-stmn-variobase-ifu-intl",
+       "page": "section",
+       "section": "9. Compatibility information",
+       "quote": "WT (Wide TorcFit™) Parts labeled WT"
+      }
+     ]
+    },
+    {
+     "sys": "sys-stmn-tlx",
+     "plat": "nt",
+     "src": "src-stmn-metal-scanbody-us",
+     "page": 4,
+     "section": "2. PRODUCT OVERVIEW",
+     "quote": "with TLC and TLX Implant NT/RT/WT 036.3230",
+     "extraSrc": [
+      {
+       "src": "src-stmn-metal-scanbody-int",
+       "page": 4,
+       "quote": "with TLC and TLX Implant NT/RT/WT 036.3230"
+      },
+      {
+       "src": "src-stmn-variobase-ifu-intl",
+       "page": "section",
+       "section": "9. Compatibility information",
+       "quote": "NT (Narrow TorcFit™) Parts labeled NT"
+      }
+     ],
+     "note": "The Straumann Metal Scanbody documents (US NAMLIT.1658 and international 450.037) list 036.3230 for NT/RT/WT. The iEXCEL 2026 catalog prints \"NR/RT/WT\"; see CONFLICTS.md C-01."
+    }
+   ],
+   "note": "The iEXCEL 2026 catalog label reads \"NR/RT/WT\"; the Metal Scanbody documents read \"NT/RT/WT\"."
+  },
+  {
+   "id": "inst-stmn-vb-crown-nt",
+   "kind": "ti-base",
+   "name": "NT Variobase® for Crown",
+   "manufacturer": "Straumann",
+   "articleNumbers": [],
+   "fitsConnectionIds": [
+    "conn-stmn-torcfit"
+   ],
+   "fits": [
+    {
+     "sys": "sys-stmn-tlx",
+     "plat": "nt",
+     "src": "src-stmn-iexcel-2026",
+     "page": 41,
+     "section": "4.8 TLC AND TLX VARIOBASE® FOR CROWN",
+     "quote": "NT Variobase® for Crown",
+     "extraSrc": [
+      {
+       "src": "src-stmn-variobase-ifu-intl",
+       "page": "section",
+       "section": "9. Compatibility information",
+       "quote": "NT (Narrow TorcFit™) Parts labeled NT"
+      }
+     ]
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "inst-stmn-vb-crown-rt",
+   "kind": "ti-base",
+   "name": "RT Variobase® for Crown",
+   "manufacturer": "Straumann",
+   "articleNumbers": [],
+   "fitsConnectionIds": [
+    "conn-stmn-torcfit"
+   ],
+   "fits": [
+    {
+     "sys": "sys-stmn-tlx",
+     "plat": "rt",
+     "src": "src-stmn-iexcel-2026",
+     "page": 41,
+     "section": "4.8 TLC AND TLX VARIOBASE® FOR CROWN",
+     "quote": "RT Variobase® for Crown",
+     "extraSrc": [
+      {
+       "src": "src-stmn-variobase-ifu-intl",
+       "page": "section",
+       "section": "9. Compatibility information",
+       "quote": "RT (Regular TorcFit™) Parts labeled RT"
+      }
+     ]
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "inst-stmn-vb-crown-wt",
+   "kind": "ti-base",
+   "name": "WT Variobase® for Crown",
+   "manufacturer": "Straumann",
+   "articleNumbers": [],
+   "fitsConnectionIds": [
+    "conn-stmn-torcfit"
+   ],
+   "fits": [
+    {
+     "sys": "sys-stmn-tlx",
+     "plat": "wt",
+     "src": "src-stmn-iexcel-2026",
+     "page": 41,
+     "section": "4.8 TLC AND TLX VARIOBASE® FOR CROWN",
+     "quote": "WT Variobase® for Crown",
+     "extraSrc": [
+      {
+       "src": "src-stmn-variobase-ifu-intl",
+       "page": "section",
+       "section": "9. Compatibility information",
+       "quote": "WT (Wide TorcFit™) Parts labeled WT"
+      }
+     ]
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "inst-stmn-vb-crownas-nt",
+   "kind": "ti-base",
+   "name": "NT Variobase® for Crown AS",
+   "manufacturer": "Straumann",
+   "articleNumbers": [
+    "037.0203"
+   ],
+   "fitsConnectionIds": [
+    "conn-stmn-torcfit"
+   ],
+   "fits": [
+    {
+     "sys": "sys-stmn-tlx",
+     "plat": "nt",
+     "src": "src-stmn-iexcel-2026",
+     "page": 41,
+     "section": "4.9 TLC AND TLX VARIOBASE® FOR CROWN AS",
+     "quote": "037.0203 NT Variobase® for Crown AS including Screw",
+     "extraSrc": [
+      {
+       "src": "src-stmn-variobase-ifu-intl",
+       "page": "section",
+       "section": "9. Compatibility information",
+       "quote": "NT (Narrow TorcFit™) Parts labeled NT"
+      }
+     ]
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "inst-stmn-vb-crownas-rt",
+   "kind": "ti-base",
+   "name": "RT Variobase® for Crown AS",
+   "manufacturer": "Straumann",
+   "articleNumbers": [
+    "037.1203"
+   ],
+   "fitsConnectionIds": [
+    "conn-stmn-torcfit"
+   ],
+   "fits": [
+    {
+     "sys": "sys-stmn-tlx",
+     "plat": "rt",
+     "src": "src-stmn-iexcel-2026",
+     "page": 41,
+     "section": "4.9 TLC AND TLX VARIOBASE® FOR CROWN AS",
+     "quote": "037.1203 RT Variobase® for Crown AS including Screw",
+     "extraSrc": [
+      {
+       "src": "src-stmn-variobase-ifu-intl",
+       "page": "section",
+       "section": "9. Compatibility information",
+       "quote": "RT (Regular TorcFit™) Parts labeled RT"
+      }
+     ]
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "inst-stmn-vb-crownas-wt",
+   "kind": "ti-base",
+   "name": "WT Variobase® for Crown AS",
+   "manufacturer": "Straumann",
+   "articleNumbers": [
+    "037.2203"
+   ],
+   "fitsConnectionIds": [
+    "conn-stmn-torcfit"
+   ],
+   "fits": [
+    {
+     "sys": "sys-stmn-tlx",
+     "plat": "wt",
+     "src": "src-stmn-iexcel-2026",
+     "page": 41,
+     "section": "4.9 TLC AND TLX VARIOBASE® FOR CROWN AS",
+     "quote": "037.2203 WT Variobase® for Crown AS including Screw",
+     "extraSrc": [
+      {
+       "src": "src-stmn-variobase-ifu-intl",
+       "page": "section",
+       "section": "9. Compatibility information",
+       "quote": "WT (Wide TorcFit™) Parts labeled WT"
+      }
+     ]
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "inst-stmn-vb-bridge-nt",
+   "kind": "ti-base",
+   "name": "NT Variobase® for Bridge/Bar Cylindrical",
+   "manufacturer": "Straumann",
+   "articleNumbers": [
+    "037.0204"
+   ],
+   "fitsConnectionIds": [
+    "conn-stmn-torcfit"
+   ],
+   "fits": [
+    {
+     "sys": "sys-stmn-tlx",
+     "plat": "nt",
+     "src": "src-stmn-iexcel-2026",
+     "page": 42,
+     "section": "4.10 TLC AND TLX VARIOBASE® FOR BRIDGE/BAR CYLINDRICAL",
+     "quote": "037.0204 NT Variobase® for Bridge/Bar Cylindrical including Screw",
+     "extraSrc": [
+      {
+       "src": "src-stmn-variobase-ifu-intl",
+       "page": "section",
+       "section": "9. Compatibility information",
+       "quote": "NT (Narrow TorcFit™) Parts labeled NT"
+      }
+     ]
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "inst-stmn-vb-bridge-rt",
+   "kind": "ti-base",
+   "name": "RT Variobase® for Bridge/Bar Cylindrical",
+   "manufacturer": "Straumann",
+   "articleNumbers": [
+    "037.1204"
+   ],
+   "fitsConnectionIds": [
+    "conn-stmn-torcfit"
+   ],
+   "fits": [
+    {
+     "sys": "sys-stmn-tlx",
+     "plat": "rt",
+     "src": "src-stmn-iexcel-2026",
+     "page": 42,
+     "section": "4.10 TLC AND TLX VARIOBASE® FOR BRIDGE/BAR CYLINDRICAL",
+     "quote": "037.1204 RT Variobase® for Bridge/Bar Cylindrical including Screw",
+     "extraSrc": [
+      {
+       "src": "src-stmn-variobase-ifu-intl",
+       "page": "section",
+       "section": "9. Compatibility information",
+       "quote": "RT (Regular TorcFit™) Parts labeled RT"
+      }
+     ]
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "inst-stmn-vb-bridge-wt",
+   "kind": "ti-base",
+   "name": "WT Variobase® for Bridge/Bar Cylindrical",
+   "manufacturer": "Straumann",
+   "articleNumbers": [
+    "037.2204"
+   ],
+   "fitsConnectionIds": [
+    "conn-stmn-torcfit"
+   ],
+   "fits": [
+    {
+     "sys": "sys-stmn-tlx",
+     "plat": "wt",
+     "src": "src-stmn-iexcel-2026",
+     "page": 42,
+     "section": "4.10 TLC AND TLX VARIOBASE® FOR BRIDGE/BAR CYLINDRICAL",
+     "quote": "037.2204 WT Variobase® for Bridge/Bar Cylindrical including Screw",
+     "extraSrc": [
+      {
+       "src": "src-stmn-variobase-ifu-intl",
+       "page": "section",
+       "section": "9. Compatibility information",
+       "quote": "WT (Wide TorcFit™) Parts labeled WT"
+      }
+     ]
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "inst-stmn-vbxc-crown-nt",
+   "kind": "ti-base",
+   "name": "NT Variobase® XC for Crown",
+   "manufacturer": "Straumann",
+   "articleNumbers": [
+    "062.5025"
+   ],
+   "fitsConnectionIds": [
+    "conn-stmn-torcfit"
+   ],
+   "fits": [
+    {
+     "sys": "sys-stmn-tlx",
+     "plat": "nt",
+     "src": "src-stmn-iexcel-2026",
+     "page": 42,
+     "section": "4.11 TLC AND TLX VARIOBASE® XC FOR CROWN",
+     "quote": "062.5025 NT Variobase® XC for Crown",
+     "extraSrc": [
+      {
+       "src": "src-stmn-variobase-ifu-intl",
+       "page": "section",
+       "section": "9. Compatibility information",
+       "quote": "NT (Narrow TorcFit™) Parts labeled NT"
+      }
+     ]
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "inst-stmn-vbxc-crown-rt",
+   "kind": "ti-base",
+   "name": "RT Variobase® XC for Crown",
+   "manufacturer": "Straumann",
+   "articleNumbers": [
+    "062.5026"
+   ],
+   "fitsConnectionIds": [
+    "conn-stmn-torcfit"
+   ],
+   "fits": [
+    {
+     "sys": "sys-stmn-tlx",
+     "plat": "rt",
+     "src": "src-stmn-iexcel-2026",
+     "page": 42,
+     "section": "4.11 TLC AND TLX VARIOBASE® XC FOR CROWN",
+     "quote": "062.5026 RT Variobase® XC for Crown",
+     "extraSrc": [
+      {
+       "src": "src-stmn-variobase-ifu-intl",
+       "page": "section",
+       "section": "9. Compatibility information",
+       "quote": "RT (Regular TorcFit™) Parts labeled RT"
+      }
+     ]
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "inst-stmn-vbxc-crown-wt",
+   "kind": "ti-base",
+   "name": "WT Variobase® XC for Crown",
+   "manufacturer": "Straumann",
+   "articleNumbers": [
+    "062.5027"
+   ],
+   "fitsConnectionIds": [
+    "conn-stmn-torcfit"
+   ],
+   "fits": [
+    {
+     "sys": "sys-stmn-tlx",
+     "plat": "wt",
+     "src": "src-stmn-iexcel-2026",
+     "page": 42,
+     "section": "4.11 TLC AND TLX VARIOBASE® XC FOR CROWN",
+     "quote": "062.5027 WT Variobase® XC for Crown",
+     "extraSrc": [
+      {
+       "src": "src-stmn-variobase-ifu-intl",
+       "page": "section",
+       "section": "9. Compatibility information",
+       "quote": "WT (Wide TorcFit™) Parts labeled WT"
+      }
+     ]
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "inst-stmn-vbxc-crownas-nt",
+   "kind": "ti-base",
+   "name": "NT Variobase® XC for Crown AS",
+   "manufacturer": "Straumann",
+   "articleNumbers": [
+    "062.5014"
+   ],
+   "fitsConnectionIds": [
+    "conn-stmn-torcfit"
+   ],
+   "fits": [
+    {
+     "sys": "sys-stmn-tlx",
+     "plat": "nt",
+     "src": "src-stmn-iexcel-2026",
+     "page": 42,
+     "section": "4.12 TLC AND TLX VARIOBASE® XC FOR CROWN AS",
+     "quote": "062.5014 NT Variobase® XC for Crown AS",
+     "extraSrc": [
+      {
+       "src": "src-stmn-variobase-ifu-intl",
+       "page": "section",
+       "section": "9. Compatibility information",
+       "quote": "NT (Narrow TorcFit™) Parts labeled NT"
+      }
+     ]
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "inst-stmn-vbxc-crownas-rt",
+   "kind": "ti-base",
+   "name": "RT Variobase® XC for Crown AS",
+   "manufacturer": "Straumann",
+   "articleNumbers": [
+    "062.5015"
+   ],
+   "fitsConnectionIds": [
+    "conn-stmn-torcfit"
+   ],
+   "fits": [
+    {
+     "sys": "sys-stmn-tlx",
+     "plat": "rt",
+     "src": "src-stmn-iexcel-2026",
+     "page": 42,
+     "section": "4.12 TLC AND TLX VARIOBASE® XC FOR CROWN AS",
+     "quote": "062.5015 RT Variobase® XC for Crown AS",
+     "extraSrc": [
+      {
+       "src": "src-stmn-variobase-ifu-intl",
+       "page": "section",
+       "section": "9. Compatibility information",
+       "quote": "RT (Regular TorcFit™) Parts labeled RT"
+      }
+     ]
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "inst-stmn-vbxc-crownas-wt",
+   "kind": "ti-base",
+   "name": "WT Variobase® XC for Crown AS",
+   "manufacturer": "Straumann",
+   "articleNumbers": [
+    "062.5016"
+   ],
+   "fitsConnectionIds": [
+    "conn-stmn-torcfit"
+   ],
+   "fits": [
+    {
+     "sys": "sys-stmn-tlx",
+     "plat": "wt",
+     "src": "src-stmn-iexcel-2026",
+     "page": 42,
+     "section": "4.12 TLC AND TLX VARIOBASE® XC FOR CROWN AS",
+     "quote": "062.5016 WT Variobase® XC for Crown AS",
+     "extraSrc": [
+      {
+       "src": "src-stmn-variobase-ifu-intl",
+       "page": "section",
+       "section": "9. Compatibility information",
+       "quote": "WT (Wide TorcFit™) Parts labeled WT"
+      }
+     ]
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "inst-stmn-vbxc-bridge-nt",
+   "kind": "ti-base",
+   "name": "NT Variobase® XC for Bridge/Bar",
+   "manufacturer": "Straumann",
+   "articleNumbers": [
+    "062.5003"
+   ],
+   "fitsConnectionIds": [
+    "conn-stmn-torcfit"
+   ],
+   "fits": [
+    {
+     "sys": "sys-stmn-tlx",
+     "plat": "nt",
+     "src": "src-stmn-iexcel-2026",
+     "page": 43,
+     "section": "4.13 TLC AND TLX VARIOBASE® XC FOR BRIDGE/BAR",
+     "quote": "062.5003 NT Variobase® XC for Bridge/Bar",
+     "extraSrc": [
+      {
+       "src": "src-stmn-variobase-ifu-intl",
+       "page": "section",
+       "section": "9. Compatibility information",
+       "quote": "NT (Narrow TorcFit™) Parts labeled NT"
+      }
+     ]
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "inst-stmn-vbxc-bridge-rt",
+   "kind": "ti-base",
+   "name": "RT Variobase® XC for Bridge/Bar",
+   "manufacturer": "Straumann",
+   "articleNumbers": [
+    "062.5004"
+   ],
+   "fitsConnectionIds": [
+    "conn-stmn-torcfit"
+   ],
+   "fits": [
+    {
+     "sys": "sys-stmn-tlx",
+     "plat": "rt",
+     "src": "src-stmn-iexcel-2026",
+     "page": 43,
+     "section": "4.13 TLC AND TLX VARIOBASE® XC FOR BRIDGE/BAR",
+     "quote": "062.5004 RT Variobase® XC for Bridge/Bar",
+     "extraSrc": [
+      {
+       "src": "src-stmn-variobase-ifu-intl",
+       "page": "section",
+       "section": "9. Compatibility information",
+       "quote": "RT (Regular TorcFit™) Parts labeled RT"
+      }
+     ]
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "inst-stmn-vbxc-bridge-wt",
+   "kind": "ti-base",
+   "name": "WT Variobase® XC for Bridge/Bar",
+   "manufacturer": "Straumann",
+   "articleNumbers": [
+    "062.5005"
+   ],
+   "fitsConnectionIds": [
+    "conn-stmn-torcfit"
+   ],
+   "fits": [
+    {
+     "sys": "sys-stmn-tlx",
+     "plat": "wt",
+     "src": "src-stmn-iexcel-2026",
+     "page": 43,
+     "section": "4.13 TLC AND TLX VARIOBASE® XC FOR BRIDGE/BAR",
+     "quote": "062.5005 WT Variobase® XC for Bridge/Bar",
+     "extraSrc": [
+      {
+       "src": "src-stmn-variobase-ifu-intl",
+       "page": "section",
+       "section": "9. Compatibility information",
+       "quote": "WT (Wide TorcFit™) Parts labeled WT"
+      }
+     ]
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "inst-stmn-vbxc-bridgeas-nt",
+   "kind": "ti-base",
+   "name": "NT Variobase® XC for Bridge/Bar AS",
+   "manufacturer": "Straumann",
+   "articleNumbers": [
+    "062.4992"
+   ],
+   "fitsConnectionIds": [
+    "conn-stmn-torcfit"
+   ],
+   "fits": [
+    {
+     "sys": "sys-stmn-tlx",
+     "plat": "nt",
+     "src": "src-stmn-iexcel-2026",
+     "page": 43,
+     "section": "4.14 TLC AND TLX VARIOBASE® XC FOR BRIDGE/BAR AS",
+     "quote": "062.4992 NT Variobase® XC for Bridge/Bar AS",
+     "extraSrc": [
+      {
+       "src": "src-stmn-variobase-ifu-intl",
+       "page": "section",
+       "section": "9. Compatibility information",
+       "quote": "NT (Narrow TorcFit™) Parts labeled NT"
+      }
+     ]
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "inst-stmn-vbxc-bridgeas-rt",
+   "kind": "ti-base",
+   "name": "RT Variobase® XC for Bridge/Bar AS",
+   "manufacturer": "Straumann",
+   "articleNumbers": [
+    "062.4993"
+   ],
+   "fitsConnectionIds": [
+    "conn-stmn-torcfit"
+   ],
+   "fits": [
+    {
+     "sys": "sys-stmn-tlx",
+     "plat": "rt",
+     "src": "src-stmn-iexcel-2026",
+     "page": 43,
+     "section": "4.14 TLC AND TLX VARIOBASE® XC FOR BRIDGE/BAR AS",
+     "quote": "062.4993 RT Variobase® XC for Bridge/Bar AS",
+     "extraSrc": [
+      {
+       "src": "src-stmn-variobase-ifu-intl",
+       "page": "section",
+       "section": "9. Compatibility information",
+       "quote": "RT (Regular TorcFit™) Parts labeled RT"
+      }
+     ]
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "inst-stmn-vbxc-bridgeas-wt",
+   "kind": "ti-base",
+   "name": "WT Variobase® XC for Bridge/Bar AS",
+   "manufacturer": "Straumann",
+   "articleNumbers": [
+    "062.4994"
+   ],
+   "fitsConnectionIds": [
+    "conn-stmn-torcfit"
+   ],
+   "fits": [
+    {
+     "sys": "sys-stmn-tlx",
+     "plat": "wt",
+     "src": "src-stmn-iexcel-2026",
+     "page": 43,
+     "section": "4.14 TLC AND TLX VARIOBASE® XC FOR BRIDGE/BAR AS",
+     "quote": "062.4994 WT Variobase® XC for Bridge/Bar AS",
+     "extraSrc": [
+      {
+       "src": "src-stmn-variobase-ifu-intl",
+       "page": "section",
+       "section": "9. Compatibility information",
+       "quote": "WT (Wide TorcFit™) Parts labeled WT"
+      }
+     ]
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "inst-stmn-vbc-nt",
+   "kind": "ti-base",
+   "name": "NT Variobase® C (for Dentsply Sirona/CEREC)",
+   "manufacturer": "Straumann",
+   "articleNumbers": [
+    "037.0205"
+   ],
+   "fitsConnectionIds": [
+    "conn-stmn-torcfit"
+   ],
+   "fits": [
+    {
+     "sys": "sys-stmn-tlx",
+     "plat": "nt",
+     "src": "src-stmn-iexcel-2026",
+     "page": 43,
+     "section": "4.15 TLC AND TLX VARIOBASE® C",
+     "quote": "037.0205 NT Variobase® C",
+     "extraSrc": [
+      {
+       "src": "src-stmn-variobase-ifu-intl",
+       "page": "section",
+       "section": "9. Compatibility information",
+       "quote": "NT (Narrow TorcFit™) Parts labeled NT"
+      }
+     ]
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "inst-stmn-vbc-rt",
+   "kind": "ti-base",
+   "name": "RT Variobase® C (for Dentsply Sirona/CEREC)",
+   "manufacturer": "Straumann",
+   "articleNumbers": [
+    "037.1205"
+   ],
+   "fitsConnectionIds": [
+    "conn-stmn-torcfit"
+   ],
+   "fits": [
+    {
+     "sys": "sys-stmn-tlx",
+     "plat": "rt",
+     "src": "src-stmn-iexcel-2026",
+     "page": 43,
+     "section": "4.15 TLC AND TLX VARIOBASE® C",
+     "quote": "037.1205 RT Variobase® C",
+     "extraSrc": [
+      {
+       "src": "src-stmn-variobase-ifu-intl",
+       "page": "section",
+       "section": "9. Compatibility information",
+       "quote": "RT (Regular TorcFit™) Parts labeled RT"
+      }
+     ]
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "inst-stmn-vbc-wt",
+   "kind": "ti-base",
+   "name": "WT Variobase® C (for Dentsply Sirona/CEREC)",
+   "manufacturer": "Straumann",
+   "articleNumbers": [
+    "037.2205"
+   ],
+   "fitsConnectionIds": [
+    "conn-stmn-torcfit"
+   ],
+   "fits": [
+    {
+     "sys": "sys-stmn-tlx",
+     "plat": "wt",
+     "src": "src-stmn-iexcel-2026",
+     "page": 43,
+     "section": "4.15 TLC AND TLX VARIOBASE® C",
+     "quote": "037.2205 WT Variobase® C",
+     "extraSrc": [
+      {
+       "src": "src-stmn-variobase-ifu-intl",
+       "page": "section",
+       "section": "9. Compatibility information",
+       "quote": "WT (Wide TorcFit™) Parts labeled WT"
+      }
+     ]
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "inst-stmn-scs-driver",
+   "kind": "driver",
+   "name": "SCS Screwdriver (ratchet or handpiece; extra-short/short/long)",
+   "manufacturer": "Straumann",
+   "articleNumbers": [
+    "046.400",
+    "046.401",
+    "046.402",
+    "046.410",
+    "046.411",
+    "046.412"
+   ],
+   "fitsConnectionIds": [],
+   "note": "Drives the Variobase basal screw (not the implant itself).",
+   "fits": [
+    {
+     "sys": "sys-stmn-blx",
+     "plat": "rb",
+     "src": "src-stmn-variobase-ifu-us",
+     "page": 6,
+     "section": null,
+     "quote": "Variobase® for Crown and Variobase® for Bridge/Bar abutments are inserted using a Straumann® SCS screwdriver",
+     "ready": false,
+     "checkArticles": false,
+     "note": "IFU states this for Variobase for Crown and Bridge/Bar generally, not per platform. Needs Max to confirm it applies to this platform.",
+     "extraSrc": [
+      {
+       "src": "src-stmn-iexcel-2026",
+       "page": 16,
+       "section": "2.1 A MODULE",
+       "quote": "046.401 SCS Screwdriver for Ratchet, short"
+      }
+     ]
+    },
+    {
+     "sys": "sys-stmn-blx",
+     "plat": "wb",
+     "src": "src-stmn-variobase-ifu-us",
+     "page": 6,
+     "section": null,
+     "quote": "Variobase® for Crown and Variobase® for Bridge/Bar abutments are inserted using a Straumann® SCS screwdriver",
+     "ready": false,
+     "checkArticles": false,
+     "note": "IFU states this for Variobase for Crown and Bridge/Bar generally, not per platform. Needs Max to confirm it applies to this platform.",
+     "extraSrc": [
+      {
+       "src": "src-stmn-iexcel-2026",
+       "page": 16,
+       "section": "2.1 A MODULE",
+       "quote": "046.401 SCS Screwdriver for Ratchet, short"
+      }
+     ]
+    },
+    {
+     "sys": "sys-stmn-tlx",
+     "plat": "nt",
+     "src": "src-stmn-variobase-ifu-us",
+     "page": 6,
+     "section": null,
+     "quote": "Variobase® for Crown and Variobase® for Bridge/Bar abutments are inserted using a Straumann® SCS screwdriver",
+     "ready": false,
+     "checkArticles": false,
+     "note": "IFU states this for Variobase for Crown and Bridge/Bar generally, not per platform. Needs Max to confirm it applies to this platform.",
+     "extraSrc": [
+      {
+       "src": "src-stmn-iexcel-2026",
+       "page": 16,
+       "section": "2.1 A MODULE",
+       "quote": "046.401 SCS Screwdriver for Ratchet, short"
+      }
+     ]
+    },
+    {
+     "sys": "sys-stmn-tlx",
+     "plat": "rt",
+     "src": "src-stmn-variobase-ifu-us",
+     "page": 6,
+     "section": null,
+     "quote": "Variobase® for Crown and Variobase® for Bridge/Bar abutments are inserted using a Straumann® SCS screwdriver",
+     "ready": false,
+     "checkArticles": false,
+     "note": "IFU states this for Variobase for Crown and Bridge/Bar generally, not per platform. Needs Max to confirm it applies to this platform.",
+     "extraSrc": [
+      {
+       "src": "src-stmn-iexcel-2026",
+       "page": 16,
+       "section": "2.1 A MODULE",
+       "quote": "046.401 SCS Screwdriver for Ratchet, short"
+      }
+     ]
+    },
+    {
+     "sys": "sys-stmn-tlx",
+     "plat": "wt",
+     "src": "src-stmn-variobase-ifu-us",
+     "page": 6,
+     "section": null,
+     "quote": "Variobase® for Crown and Variobase® for Bridge/Bar abutments are inserted using a Straumann® SCS screwdriver",
+     "ready": false,
+     "checkArticles": false,
+     "note": "IFU states this for Variobase for Crown and Bridge/Bar generally, not per platform. Needs Max to confirm it applies to this platform.",
+     "extraSrc": [
+      {
+       "src": "src-stmn-iexcel-2026",
+       "page": 16,
+       "section": "2.1 A MODULE",
+       "quote": "046.401 SCS Screwdriver for Ratchet, short"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "inst-stmn-as-driver",
+   "kind": "driver",
+   "name": "AS Screwdriver (for Variobase AS / angled screw channel)",
+   "manufacturer": "Straumann",
+   "articleNumbers": [
+    "046.786",
+    "046.787",
+    "046.788",
+    "046.789",
+    "046.790",
+    "046.791"
+   ],
+   "fitsConnectionIds": [],
+   "note": "For Variobase components with an angulated screw channel (green color coding).",
+   "fits": [
+    {
+     "sys": "sys-stmn-tlx",
+     "plat": "nt",
+     "src": "src-stmn-iexcel-2026",
+     "page": 41,
+     "section": "4.9 TLC AND TLX VARIOBASE® FOR CROWN AS",
+     "quote": "046.787 AS Screwdriver for Ratchet, short L 25 mm",
+     "note": "Listed under TLC/TLX Variobase for Crown AS, Instruments and Accessories."
+    },
+    {
+     "sys": "sys-stmn-tlx",
+     "plat": "rt",
+     "src": "src-stmn-iexcel-2026",
+     "page": 41,
+     "section": "4.9 TLC AND TLX VARIOBASE® FOR CROWN AS",
+     "quote": "046.787 AS Screwdriver for Ratchet, short L 25 mm",
+     "note": "Listed under TLC/TLX Variobase for Crown AS, Instruments and Accessories."
+    },
+    {
+     "sys": "sys-stmn-tlx",
+     "plat": "wt",
+     "src": "src-stmn-iexcel-2026",
+     "page": 41,
+     "section": "4.9 TLC AND TLX VARIOBASE® FOR CROWN AS",
+     "quote": "046.787 AS Screwdriver for Ratchet, short L 25 mm",
+     "note": "Listed under TLC/TLX Variobase for Crown AS, Instruments and Accessories."
+    },
+    {
+     "sys": "sys-stmn-blx",
+     "plat": "rb",
+     "src": "src-stmn-variobase-ifu-us",
+     "page": 6,
+     "section": null,
+     "quote": "The Variobase® components with Angulated Screw Channel (ASC) use the AS screwdriver",
+     "ready": false,
+     "checkArticles": false,
+     "note": "IFU statement is general to Variobase ASC components, not BLX-platform specific."
+    },
+    {
+     "sys": "sys-stmn-blx",
+     "plat": "wb",
+     "src": "src-stmn-variobase-ifu-us",
+     "page": 6,
+     "section": null,
+     "quote": "The Variobase® components with Angulated Screw Channel (ASC) use the AS screwdriver",
+     "ready": false,
+     "checkArticles": false,
+     "note": "IFU statement is general to Variobase ASC components, not BLX-platform specific."
+    }
+   ]
+  }
+ ]
+}

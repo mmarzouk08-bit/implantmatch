@@ -1,0 +1,216 @@
+[
+ {
+  "id": "src-stmn-iexcel-2026",
+  "title": "Straumann iEXCEL Product Catalog, International edition (450.036)",
+  "publisher": "Institut Straumann AG",
+  "url": "https://www.straumann.com/content/dam/media-center/straumann/en/documents/brochure/technical-information/450.036-en_low.pdf",
+  "documentVersionOrDate": "2026 edition (file dated 03/06/2026)",
+  "textFile": "sources/text/31af1d0b08b2-450.036-en_low.pdf.txt",
+  "staleFlag": null
+ },
+ {
+  "id": "src-nobel-catalog-2425",
+  "title": "Nobel Biocare Product Catalog 2024/2025, digital update (GMT 102417)",
+  "publisher": "Nobel Biocare",
+  "url": "https://www.nobelbiocare.com/en-uk/system/files/gmt_import/Product%20Catalog%202024_2025%20digital%20update_GMT%20102417.pdf",
+  "documentVersionOrDate": "2024/2025, digital update (PDF May 2026)",
+  "textFile": "sources/text/1f511a5e37d2-Product_Catalog_2024_2025_digital_update_GMT_102417.pdf.txt",
+  "staleFlag": null
+ },
+ {
+  "id": "src-nobel-cc-overview-251",
+  "title": "Conical connection implants & prosthetics, Product overview 25.1 GB (95092)",
+  "publisher": "Nobel Biocare",
+  "url": "https://www.nobelbiocare.com/sites/g/files/wdvifx201/files/95092%20CC%20Implants%20and%20prosthetics%20product%20overview%2025.1%20GB.pdf",
+  "documentVersionOrDate": "25.1 (2025)",
+  "textFile": "sources/text/153f2f7a554a-95092_CC_Implants_and_prosthetics_product_overview_25.1_GB.pdf.txt",
+  "staleFlag": null
+ },
+ {
+  "id": "src-nobel-ub-overview-2025",
+  "title": "Universal Base, Product overview 2025 GB 25.1 (GMT 98798)",
+  "publisher": "Nobel Biocare",
+  "url": "https://www.nobelbiocare.com/sites/g/files/wdvifx201/files/GMT%2098798%20Universal%20Base%20product%20overview%202025%20GB%2025.1.pdf",
+  "documentVersionOrDate": "2025, 25.1",
+  "textFile": "sources/text/0cb9d94c4233-GMT_98798_Universal_Base_product_overview_2025_GB_25.1.pdf.txt",
+  "staleFlag": null
+ },
+ {
+  "id": "src-nobel-n1-summary",
+  "title": "Nobel Biocare N1 system, Product summary NA (88925 C r05)",
+  "publisher": "Nobel Biocare",
+  "url": "https://www.nobelbiocare.com/en-ca/system/files/gmt_import/N1%20Product%20Summary%20Brochure%2088925%20C%20r05%20NA_88925%20C.pdf",
+  "documentVersionOrDate": "88925 C r05 (PDF Nov 2023)",
+  "textFile": "sources/text/dcb91b4e2f99-N1_Product_Summary_Brochure_88925_C_r05_NA_88925_C.pdf.txt",
+  "staleFlag": "Older than the 2024/2025 catalog (digital update May 2026)"
+ },
+ {
+  "id": "src-nobel-scanbody-2pager",
+  "title": "Nobel Biocare / Elos Accurate scan bodies chart (GMT103986)",
+  "publisher": "Nobel Biocare",
+  "url": "https://www.nobelbiocare.com/it-ch/system/files/gmt_import/Procera_B1_Procera_Scanbody_2_Pagers_GMT103986.pdf",
+  "documentVersionOrDate": "PDF Jul 2026",
+  "textFile": "sources/text/cd2d6e4f8d2e-Procera_B1_Procera_Scanbody_2_Pagers_GMT103986.pdf.txt",
+  "staleFlag": null
+ },
+ {
+  "id": "src-nobel-ifu6002",
+  "title": "IFU6002 Compatibility Information (US)",
+  "publisher": "Nobel Biocare",
+  "url": "https://store.nobelbiocare.com/us/en/media/eifu/IFU6002_EN_US_05.pdf",
+  "documentVersionOrDate": "IFU6002 EN US rev 05 (PDF Aug 2026)",
+  "textFile": "sources/text/f550e23224fc-IFU6002_EN_US_05.pdf.txt",
+  "staleFlag": null
+ },
+ {
+  "id": "src-nobel-ifu1091",
+  "title": "IFU1091 Scan Body / Position Locator (US)",
+  "publisher": "Nobel Biocare",
+  "url": "https://store.nobelbiocare.com/us/en/media/eifu/IFU1091_EN_US_03.pdf",
+  "documentVersionOrDate": "IFU1091 EN US rev 03 (Mar 2026)",
+  "textFile": "sources/text/973ca5f891cb-IFU1091_EN_US_03.pdf.txt",
+  "staleFlag": null
+ },
+ {
+  "id": "src-nobel-ifu1085",
+  "title": "IFU1085 Screwdrivers (US)",
+  "publisher": "Nobel Biocare",
+  "url": "https://store.nobelbiocare.com/us/en/media/eifu/IFU1085_EN_US_02.pdf",
+  "documentVersionOrDate": "IFU1085 EN US rev 02 (Jan 2026)",
+  "textFile": "sources/text/4148093050ba-IFU1085_EN_US_02.pdf.txt",
+  "staleFlag": null
+ },
+ {
+  "id": "src-nobel-ifu1023",
+  "title": "IFU1023 Universal Bases and Universal Abutments (US)",
+  "publisher": "Nobel Biocare",
+  "url": "https://store.nobelbiocare.com/us/en/media/eifu/IFU1023_EN_US_09.pdf",
+  "documentVersionOrDate": "IFU1023 EN US rev 09 (Sep 2026)",
+  "textFile": "sources/text/6862894a925e-IFU1023_EN_US_09.pdf.txt",
+  "staleFlag": null
+ },
+ {
+  "id": "src-zv-certain-catalog",
+  "title": "Certain Implant System Product Catalog, US (ZVINST0020)",
+  "publisher": "ZimVie",
+  "url": "https://www.zimvie.com/content/dam/zimvie-corporate/en/dental/literature/zvinst0020/zvinst0020_us_t3pro_certain_implant_system_product_catalog_final_secured.pdf",
+  "documentVersionOrDate": "PDF Oct 2026",
+  "textFile": "sources/text/ce5be8f08e45-zvinst0020_us_t3pro_certain_implant_system_product_catalog_final_secured.pdf.txt",
+  "staleFlag": null
+ },
+ {
+  "id": "src-zv-exhex-catalog",
+  "title": "External Hex Implant System Product Catalog (ZVINST0110)",
+  "publisher": "ZimVie",
+  "url": "https://www.zimvie.com/content/dam/zimvie-corporate/en/dental/literature/zvinst0110/zvinst0110_t3_exhex_product_catalog_final_secured.pdf",
+  "documentVersionOrDate": "PDF Jan 2026",
+  "textFile": "sources/text/fbecea1273b6-zvinst0110_t3_exhex_product_catalog_final_secured.pdf.txt",
+  "staleFlag": null
+ },
+ {
+  "id": "src-zv-exhex-ordering",
+  "title": "External Hex Dental Implant System, Ordering Information (ZVINST0123)",
+  "publisher": "ZimVie",
+  "url": "https://www.zimvie.com/content/dam/zimvie-corporate/en/dental/literature/zvinst0123/zvinst0123_external_hex_ordering_info_brochure_final_secured.pdf",
+  "documentVersionOrDate": "PDF May 2026",
+  "textFile": "sources/text/2b7a37546120-zvinst0123_external_hex_ordering_info_brochure_final_secured.pdf.txt",
+  "staleFlag": null
+ },
+ {
+  "id": "src-zv-tooling-chart",
+  "title": "Restorative Tooling Chart, Certain and External Hex (ZV3222)",
+  "publisher": "ZimVie",
+  "url": "https://www.zimvie.com/content/dam/zimvie-corporate/en/dental/literature/zv3222/zv3222_certain_ex_hex_rest_tool_guide_final_secured.pdf",
+  "documentVersionOrDate": "PDF Mar 2026",
+  "textFile": "sources/text/dafc09366338-zv3222_certain_ex_hex_rest_tool_guide_final_secured.pdf.txt",
+  "staleFlag": null
+ },
+ {
+  "id": "src-zv-digital-analogs",
+  "title": "Digital Analogs for Certain and External Hex Connections, data sheet (ZV1903)",
+  "publisher": "ZimVie",
+  "url": "https://www.zimvie.com/content/dam/zimvie-corporate/en/dental/literature/zv1903/zv1903_digital_analogs_for_certain_ex_hex_connections_data_sheet_final_secured.pdf",
+  "documentVersionOrDate": "PDF Feb 2024",
+  "textFile": "sources/text/786a76a185ee-zv1903_digital_analogs_for_certain_ex_hex_connections_data_sheet_final_secured.pdf.txt",
+  "staleFlag": null
+ },
+ {
+  "id": "src-zv-digital-analogs-manual",
+  "title": "Certain/External Hex Digital Analogs lab manual (ZVINST0208)",
+  "publisher": "ZimVie",
+  "url": "https://www.zimvie.com/content/dam/zimvie-corporate/en/dental/literature/zvinst0208/zvinst0208_certain_exhex_digital_analogs_lab_manual_final_secured.pdf",
+  "documentVersionOrDate": "PDF Nov 2025",
+  "textFile": "sources/text/223fd06dc4ca-zvinst0208_certain_exhex_digital_analogs_lab_manual_final_secured.pdf.txt",
+  "staleFlag": null
+ },
+ {
+  "id": "src-zv-gentek-2025",
+  "title": "GenTek Genuine Restorative Components, Product Catalog 2025 (ZVINST0191)",
+  "publisher": "ZimVie",
+  "url": "https://www.zimvie.com/content/dam/zimvie-corporate/en/dental/literature/zvinst0191/zvinst0191_gentek_restorations_catalogue_final.pdf",
+  "documentVersionOrDate": "2025 (PDF Dec 2025)",
+  "textFile": "sources/text/ffe3015e6445-zvinst0191_gentek_restorations_catalogue_final.pdf.txt",
+  "staleFlag": null
+ },
+ {
+  "id": "src-zv-certain-brochure",
+  "title": "Certain Restorative brochure (ZV3244)",
+  "publisher": "ZimVie",
+  "url": "https://www.zimvie.com/content/dam/zimvie-corporate/en/dental/literature/zv3244/ZV3244_certain_restorative_brochure_final_secured.pdf",
+  "documentVersionOrDate": "PDF Jun 2026",
+  "textFile": "sources/text/73549357f0de-ZV3244_certain_restorative_brochure_final_secured.pdf.txt",
+  "staleFlag": null
+ },
+ {
+  "id": "src-elos-overview",
+  "title": "Elos Accurate Product Overview (021.103 ver 29)",
+  "publisher": "Elos Medtech",
+  "url": "https://elosmedtech.com/wp-content/uploads/2026/07/ProductOverview_row_021.103_ver-29_-1.pdf",
+  "documentVersionOrDate": "ver 29 (PDF May 2026)",
+  "textFile": "sources/text/9cd17c5d8848-ProductOverview_row_021.103_ver-29_-1.pdf.txt",
+  "staleFlag": null
+ },
+ {
+  "id": "src-stmn-variobase-ifu-us",
+  "title": "Instructions for Use: Straumann Variobase Abutments (Valid only in the United States), 707547",
+  "publisher": "Institut Straumann AG",
+  "filename": "Straumann_Variobase_IFU_707547_E04_US.pdf",
+  "documentVersionOrDate": "707547/E/04, 06/26",
+  "textFile": "sources/text/Straumann_Variobase_IFU_707547_E04_US.pdf.txt"
+ },
+ {
+  "id": "src-stmn-variobase-ifu-intl",
+  "title": "Instructions for Use: Straumann Variobase Abutments, 701593 (text export provided by Max)",
+  "publisher": "Institut Straumann AG",
+  "filename": "Straumann_Variobase_IFU_701593_M12_text-export.txt",
+  "documentVersionOrDate": "701593/M/12, 04/26",
+  "textFile": "sources/Straumann_Variobase_IFU_701593_M12_text-export.txt"
+ },
+ {
+  "id": "src-zv-ifu-restorative",
+  "title": "ZimVie Restorative Products IFU P-IIS086GR (EN-GB)",
+  "publisher": "ZimVie",
+  "filename": "ZimVie_Restorative_IFU_P-IIS086GR_RevJ_EN-GB.pdf",
+  "documentVersionOrDate": "Rev J (PDF Aug 2025)",
+  "textFile": "sources/text/ZimVie_Restorative_IFU_P-IIS086GR_RevJ_EN-GB.pdf.txt",
+  "staleFlag": "EN-GB edition; US edition may differ"
+ },
+ {
+  "id": "src-stmn-metal-scanbody-int",
+  "title": "Straumann Metal Scanbody, basic information (450.037)",
+  "publisher": "Institut Straumann AG",
+  "url": "https://www.straumann.com/content/dam/media-center/straumann/en/documents/brochure/technical-information/450.037-en_low.pdf",
+  "documentVersionOrDate": "450.037",
+  "textFile": "sources/text/8ddf42a99ed5-450.037-en_low.pdf.txt",
+  "staleFlag": null
+ },
+ {
+  "id": "src-stmn-metal-scanbody-us",
+  "title": "Straumann Metal Scanbody, basic information (NAMLIT.1658, US)",
+  "publisher": "Straumann USA",
+  "url": "https://www.straumann.com/content/dam/media-center/straumann/en-us/documents/brochure/product-information/NAMLIT.1658-Metal-Scanbody-Basic-Information.pdf",
+  "documentVersionOrDate": "NAMLIT.1658",
+  "textFile": "sources/text/b55e7ccbab5a-NAMLIT.1658-Metal-Scanbody-Basic-Information.pdf.txt",
+  "staleFlag": null
+ }
+]

@@ -1276,6 +1276,48 @@
       "contentHash": "sha256:d819d9898ca97884b744ce0a57160d5c883f1e0a8cf9f33dc888eead02d6193e",
       "savedAs": "sources/fetched/d819d9898ca9-K181703.pdf",
       "ok": true
+    },
+    {
+      "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf25/K252197.pdf",
+      "timestamp": "2026-11-28T23:33:45.865Z",
+      "origin": "fetched",
+      "note": "Nobel CC connection geometry",
+      "httpStatus": 200,
+      "finalUrl": "https://www.accessdata.fda.gov/cdrh_docs/pdf25/K252197.pdf",
+      "contentType": "application/pdf",
+      "lastModifiedHeader": "Tue, 10 Mar 2026 15:45:40 GMT",
+      "bytes": 878230,
+      "contentHash": "sha256:235828e5b628857ca7b8762821edf4e5ad752d643a76a53e1c01385bb607e05d",
+      "savedAs": "sources/fetched/235828e5b628-K252197.pdf",
+      "ok": true
+    },
+    {
+      "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf17/K173418.pdf",
+      "timestamp": "2026-11-28T23:33:47.861Z",
+      "origin": "fetched",
+      "note": "Nobel CC connection geometry",
+      "httpStatus": 200,
+      "finalUrl": "https://www.accessdata.fda.gov/cdrh_docs/pdf17/K173418.pdf",
+      "contentType": "application/pdf",
+      "lastModifiedHeader": "Tue, 05 Mar 2019 15:13:24 GMT",
+      "bytes": 455878,
+      "contentHash": "sha256:6f382fa1fd9fb3a56b78834b96e776bf6a4cfd8e06a4899b661f417e2b998877",
+      "savedAs": "sources/fetched/6f382fa1fd9f-K173418.pdf",
+      "ok": true
+    },
+    {
+      "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf7/K071370.pdf",
+      "timestamp": "2026-11-28T23:33:49.030Z",
+      "origin": "fetched",
+      "note": "Nobel CC connection geometry",
+      "httpStatus": 200,
+      "finalUrl": "https://www.accessdata.fda.gov/cdrh_docs/pdf7/K071370.pdf",
+      "contentType": "application/pdf",
+      "lastModifiedHeader": "Thu, 06 Sep 2007 12:44:11 GMT",
+      "bytes": 113349,
+      "contentHash": "sha256:9f9c24393109061ea78b16c18a5bb37f51fd58653b9eaf7a2261f8df10014723",
+      "savedAs": "sources/fetched/9f9c24393109-K071370.pdf",
+      "ok": true
     }
   ]
 }

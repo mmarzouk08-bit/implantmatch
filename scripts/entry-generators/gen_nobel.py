@@ -2,7 +2,7 @@ import json
 CAT='src-nobel-catalog-2425'; CCO='src-nobel-cc-overview-251'; ELOS='src-elos-overview'
 conns=[
  dict(id='conn-nobel-trioval',name='Nobel trioval (N1)',type='trioval-conical',claim=dict(src=CAT,page=6,section=None,quote='Trioval conical connection')),
- dict(id='conn-nobel-cc',name='Nobel conical (CC)',type='conical',claim=dict(src=CAT,page=6,section=None,quote='Conical connection')),
+ dict(id='conn-nobel-cc',name='Nobel conical (CC)',type='conical-hex',claim=dict(src=CAT,page=6,section=None,quote='Conical connection',extraSrc=[dict(src='src-fda-k173418',page=14,quote='has the same internal conical connection (previously named Internal Hex) as the NobelActive Implants')],note='FDA 510(k) K173418: the CC connection was previously named Internal Hex; chart draws a cone with an internal hex (original schematic).')),
  dict(id='conn-nobel-exhex',name='Nobel external hex',type='external-hex',claim=dict(src=CAT,page=6,section=None,quote='External hex')),
  dict(id='conn-nobel-tri',name='Nobel tri-channel',type='tri-channel',claim=dict(src=CAT,page=7,section=None,quote='Tri-channel')),
 ]
@@ -63,9 +63,12 @@ for sid,line,wq,nq,rq in [('sys-nobel-replace-select-straight','Replace Select S
                           ('sys-nobel-replace-tapered','NobelReplace Tapered (incl. Groovy, PS)','NobelReplace® Tapered',qTap,qTap)]:
     plats=[LP('np','NP',nq,wq),LP('rp','RP',rq,wq),LP('wp','WP',nq,wq)]
     for pl in plats:
-        if pl['id']=='wp': pl['claim']['note']='WP row of the IFU1097 table (checked on the rendered page); the quote alone does not name the platform.'
+        if pl['id']=='wp':
+            pl['claim']['note']='WP row of the IFU1097 table (checked on the rendered page); the extracted text interleaves columns, so the quote alone does not name the platform.'
+            if sid!='sys-nobel-replace-select-straight': pl['claim']['ready']=False
     if sid=='sys-nobel-replace-tapered':
         plats[0]['claim']['note']='NP row lists "NobelReplace Tapered Groovy" and "NobelReplace Tapered PS" (rendered page checked).'
+        plats[1]['claim']['ready']=False
         plats[1]['claim']['note']='RP row lists "NobelReplace Tapered Groovy" and "NobelReplace Tapered PS" (rendered page checked); the extracted text interleaves columns, so the quote is from the NP/RP boundary.'
     systems.append(dict(id=sid,manufacturer='Nobel Biocare',line=line,productStatus='discontinued-still-restored',level='bone-level',connectionId='conn-nobel-tri',
       claims=[dict(src=IFU,page=20,section=SEC,quote=nq,note='Not in the 2024/2025 product catalog; listed as Internal Tri-Channel in the 2026 compatibility IFU (basis for "discontinued, still restored").')],

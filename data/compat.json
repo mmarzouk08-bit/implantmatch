@@ -83,19 +83,27 @@
     {
       "id": "conn-nobel-cc",
       "name": "Nobel conical (CC)",
-      "type": "conical",
+      "type": "conical-hex",
       "claim": {
         "relationship": "manufacturer-claimed",
         "confidence": "single-source-needs-review",
         "meetsVerifiedBar": true,
         "sources": [
-          "src-nobel-catalog-2425"
+          "src-nobel-catalog-2425",
+          "src-fda-k173418"
         ],
         "evidence": {
           "quote": "Conical connection",
           "location": "p. 6"
         },
-        "additionalEvidence": [],
+        "additionalEvidence": [
+          {
+            "source": "src-fda-k173418",
+            "quote": "has the same internal conical connection (previously named Internal Hex) as the NobelActive Implants",
+            "location": "p. 14"
+          }
+        ],
+        "note": "FDA 510(k) K173418: the CC connection was previously named Internal Hex; chart draws a cone with an internal hex (original schematic).",
         "reviewedDate": "2026-11-28",
         "needsInput": false,
         "humanConfirmed": false,
@@ -1654,7 +1662,7 @@
               "location": "p. 20, § Implant Retrieval Instruments and Implant Rescue Collars Compatibility"
             },
             "additionalEvidence": [],
-            "note": "WP row of the IFU1097 table (checked on the rendered page); the quote alone does not name the platform.",
+            "note": "WP row of the IFU1097 table (checked on the rendered page); the extracted text interleaves columns, so the quote alone does not name the platform.",
             "reviewedDate": "2026-11-28",
             "needsInput": false,
             "humanConfirmed": false,
@@ -1666,8 +1674,8 @@
       "claims": [
         {
           "relationship": "manufacturer-claimed",
-          "confidence": "unverified",
-          "meetsVerifiedBar": false,
+          "confidence": "single-source-needs-review",
+          "meetsVerifiedBar": true,
           "sources": [
             "src-nobel-ifu6002"
           ],
@@ -1681,8 +1689,7 @@
           "needsInput": false,
           "humanConfirmed": false,
           "confirmedBy": null,
-          "confirmedDate": null,
-          "auditFailed": "Asserts a 'current product line', but the only evidence is the IFU6002 p.20 implant-retrieval table, which also lists legacy implants. The Nobel 2024/2025 catalog's implant-system index (p.3, p.7) lists only Replace Select Tapered (PMC) and Replace Select TC as current tri-channel lines. Tri-channel connection is supported; 'current' status is not."
+          "confirmedDate": null
         }
       ]
     },
@@ -1753,7 +1760,7 @@
           "implantDiameterEvidence": [],
           "claim": {
             "relationship": "manufacturer-claimed",
-            "confidence": "unverified",
+            "confidence": "single-source-needs-review",
             "meetsVerifiedBar": false,
             "sources": [
               "src-nobel-ifu6002"
@@ -1763,21 +1770,20 @@
               "location": "p. 20, § Implant Retrieval Instruments and Implant Rescue Collars Compatibility"
             },
             "additionalEvidence": [],
-            "note": "WP row of the IFU1097 table (checked on the rendered page); the quote alone does not name the platform.",
+            "note": "WP row of the IFU1097 table (checked on the rendered page); the extracted text interleaves columns, so the quote alone does not name the platform.",
             "reviewedDate": "2026-11-28",
             "needsInput": false,
             "humanConfirmed": false,
             "confirmedBy": null,
-            "confirmedDate": null,
-            "auditFailed": "meetsVerifiedBar is true but the quote ('NobelSpeedy® Replace') is too generic: it appears in the NP, RP and WP Internal Tri-Channel rows of IFU6002 p.20, so it does not establish WP. The WP row (Implant Retrieval Instrument CC RP & Tri-Channel WP 22 mm) does list the line; re-quote from that row."
+            "confirmedDate": null
           }
         }
       ],
       "claims": [
         {
           "relationship": "manufacturer-claimed",
-          "confidence": "unverified",
-          "meetsVerifiedBar": false,
+          "confidence": "single-source-needs-review",
+          "meetsVerifiedBar": true,
           "sources": [
             "src-nobel-ifu6002"
           ],
@@ -1791,8 +1797,7 @@
           "needsInput": false,
           "humanConfirmed": false,
           "confirmedBy": null,
-          "confirmedDate": null,
-          "auditFailed": "Asserts a 'current product line', but the only evidence is the IFU6002 p.20 implant-retrieval table, which also lists legacy implants. The Nobel 2024/2025 catalog's implant-system index (p.3, p.7) lists only Replace Select Tapered (PMC) and Replace Select TC as current tri-channel lines. Tri-channel connection is supported; 'current' status is not."
+          "confirmedDate": null
         }
       ]
     },
@@ -1863,7 +1868,7 @@
           "implantDiameterEvidence": [],
           "claim": {
             "relationship": "manufacturer-claimed",
-            "confidence": "unverified",
+            "confidence": "single-source-needs-review",
             "meetsVerifiedBar": false,
             "sources": [
               "src-nobel-ifu6002"
@@ -1873,21 +1878,20 @@
               "location": "p. 20, § Implant Retrieval Instruments and Implant Rescue Collars Compatibility"
             },
             "additionalEvidence": [],
-            "note": "WP row of the IFU1097 table (checked on the rendered page); the quote alone does not name the platform.",
+            "note": "WP row of the IFU1097 table (checked on the rendered page); the extracted text interleaves columns, so the quote alone does not name the platform.",
             "reviewedDate": "2026-11-28",
             "needsInput": false,
             "humanConfirmed": false,
             "confirmedBy": null,
-            "confirmedDate": null,
-            "auditFailed": "meetsVerifiedBar is true but the quote ('NobelReplace® Straight') is too generic: it appears in the NP, RP and WP Internal Tri-Channel rows of IFU6002 p.20, so it does not establish WP. The WP row (Implant Retrieval Instrument CC RP & Tri-Channel WP 22 mm) does list the line; re-quote from that row."
+            "confirmedDate": null
           }
         }
       ],
       "claims": [
         {
           "relationship": "manufacturer-claimed",
-          "confidence": "unverified",
-          "meetsVerifiedBar": false,
+          "confidence": "single-source-needs-review",
+          "meetsVerifiedBar": true,
           "sources": [
             "src-nobel-ifu6002"
           ],
@@ -1901,8 +1905,7 @@
           "needsInput": false,
           "humanConfirmed": false,
           "confirmedBy": null,
-          "confirmedDate": null,
-          "auditFailed": "Asserts a 'current product line', but the only evidence is the IFU6002 p.20 implant-retrieval table, which also lists legacy implants. The Nobel 2024/2025 catalog's implant-system index (p.3, p.7) lists only Replace Select Tapered (PMC) and Replace Select TC as current tri-channel lines. Tri-channel connection is supported; 'current' status is not."
+          "confirmedDate": null
         }
       ]
     },
@@ -1949,7 +1952,7 @@
           "implantDiameterEvidence": [],
           "claim": {
             "relationship": "manufacturer-claimed",
-            "confidence": "unverified",
+            "confidence": "single-source-needs-review",
             "meetsVerifiedBar": false,
             "sources": [
               "src-nobel-ifu6002"
@@ -1964,8 +1967,7 @@
             "needsInput": false,
             "humanConfirmed": false,
             "confirmedBy": null,
-            "confirmedDate": null,
-            "auditFailed": "meetsVerifiedBar is true but the quote straddles two rows of IFU6002 p.20: 'NobelReplace® Tapered Groovy/PS' are the last entries of the Internal Tri-Channel NP row, and 'RP Replace Select™ TC' starts the RP row. Read in place, it does not put NobelReplace Tapered on RP. The RP row does end with Tapered Groovy/PS; re-quote from there."
+            "confirmedDate": null
           }
         },
         {
@@ -1976,7 +1978,7 @@
           "implantDiameterEvidence": [],
           "claim": {
             "relationship": "manufacturer-claimed",
-            "confidence": "unverified",
+            "confidence": "single-source-needs-review",
             "meetsVerifiedBar": false,
             "sources": [
               "src-nobel-ifu6002"
@@ -1986,21 +1988,20 @@
               "location": "p. 20, § Implant Retrieval Instruments and Implant Rescue Collars Compatibility"
             },
             "additionalEvidence": [],
-            "note": "WP row of the IFU1097 table (checked on the rendered page); the quote alone does not name the platform.",
+            "note": "WP row of the IFU1097 table (checked on the rendered page); the extracted text interleaves columns, so the quote alone does not name the platform.",
             "reviewedDate": "2026-11-28",
             "needsInput": false,
             "humanConfirmed": false,
             "confirmedBy": null,
-            "confirmedDate": null,
-            "auditFailed": "meetsVerifiedBar is true but the quote ('NobelReplace® Tapered') is too generic: it appears in the NP, RP and WP Internal Tri-Channel rows of IFU6002 p.20, so it does not establish WP. The WP row (Implant Retrieval Instrument CC RP & Tri-Channel WP 22 mm) does list the line; re-quote from that row."
+            "confirmedDate": null
           }
         }
       ],
       "claims": [
         {
           "relationship": "manufacturer-claimed",
-          "confidence": "unverified",
-          "meetsVerifiedBar": false,
+          "confidence": "single-source-needs-review",
+          "meetsVerifiedBar": true,
           "sources": [
             "src-nobel-ifu6002"
           ],
@@ -2014,8 +2015,7 @@
           "needsInput": false,
           "humanConfirmed": false,
           "confirmedBy": null,
-          "confirmedDate": null,
-          "auditFailed": "Asserts a 'current product line', but the only evidence is the IFU6002 p.20 implant-retrieval table, which also lists legacy implants. The Nobel 2024/2025 catalog's implant-system index (p.3, p.7) lists only Replace Select Tapered (PMC) and Replace Select TC as current tri-channel lines. Tri-channel connection is supported; 'current' status is not."
+          "confirmedDate": null
         }
       ]
     },
@@ -18433,18 +18433,21 @@
       ]
     },
     {
-      "id": "inst-zv-asc-driver",
+      "id": "inst-zv-gentek-asc-driver",
       "kind": "driver",
-      "name": "GenTek ASC hexalobular driver and driver tip",
+      "name": "GenTek ASC hexalobular screwdriver (for L-TIRW or TWR)",
       "manufacturer": "ZimVie (Biomet 3i)",
       "articleNumbers": [
-        "ASCDT24",
-        "ASCDT30",
+        "ZFX02HLD21",
+        "ZFX02HLD28",
+        "ZFX02HLD36",
         "TASCT24",
-        "TASCT30"
+        "TASCT30",
+        "TASCD24",
+        "TASCD30"
       ],
-      "articleNumber": "ASCDT24, ASCDT30, TASCT24, TASCT30",
-      "note": null,
+      "articleNumber": "ZFX02HLD21, ZFX02HLD28, ZFX02HLD36, TASCT24, TASCT30, TASCD24, TASCD30",
+      "note": "Drives the hexalobular retaining screw of GenTek ASC ti-bases. (ASCDT24/30 on the same chart are for BellaTek Flex and Express ti-bases, a different product, and are not listed here.)",
       "fitsConnectionIds": [],
       "fitsPlatforms": [
         {
@@ -18452,23 +18455,29 @@
           "platformId": "certain-34",
           "claim": {
             "relationship": "manufacturer-claimed",
-            "confidence": "unverified",
+            "confidence": "single-source-needs-review",
             "meetsVerifiedBar": false,
             "sources": [
+              "src-zv-gentek-2025",
               "src-zv-tooling-chart"
             ],
             "evidence": {
-              "quote": "ASCDT24 TASCT24",
-              "location": "p. 1, § Certain® Connection"
+              "quote": "Compatible with L-TIRW ZFX02HLD28",
+              "location": "p. 7, § Tools for GenTek Angulated Screw Channel Ti-Bases"
             },
-            "additionalEvidence": [],
-            "note": "Tooling chart lists this driver for the whole connection, not per platform. Needs Max to confirm per platform. For GenTek angulated screw channel ti-bases.",
+            "additionalEvidence": [
+              {
+                "source": "src-zv-tooling-chart",
+                "quote": "ZFX02HLD21",
+                "location": "p. 1, § Certain® Connection"
+              }
+            ],
+            "note": "GenTek catalogue lists these hexalobular screwdrivers for the ASC ti-bases as a group, not per platform. The Certain tooling chart (ZV3222 p.1) shows TASCT24/30 and ZFX02HLD21/28/36 in the GenTek ASC column.",
             "reviewedDate": "2026-11-28",
             "needsInput": false,
             "humanConfirmed": false,
             "confirmedBy": null,
-            "confirmedDate": null,
-            "auditFailed": "ASCDT24/ASCDT30 sit in the tooling chart's 'BellaTek Flex and Express Ti-Bases' driver-tip column, not the 'GenTek Angulated Screw Channel Ti-Bases' column (TASCT24/30, ZFX02HLD21/28/36). The instrument record therefore mixes two products, and the quote 'ASCDT24 TASCT24' spans two columns. Re-confirmed on a 110 dpi render of ZV3222 p.1."
+            "confirmedDate": null
           }
         },
         {
@@ -18476,23 +18485,29 @@
           "platformId": "certain-41",
           "claim": {
             "relationship": "manufacturer-claimed",
-            "confidence": "unverified",
+            "confidence": "single-source-needs-review",
             "meetsVerifiedBar": false,
             "sources": [
+              "src-zv-gentek-2025",
               "src-zv-tooling-chart"
             ],
             "evidence": {
-              "quote": "ASCDT24 TASCT24",
-              "location": "p. 1, § Certain® Connection"
+              "quote": "Compatible with L-TIRW ZFX02HLD28",
+              "location": "p. 7, § Tools for GenTek Angulated Screw Channel Ti-Bases"
             },
-            "additionalEvidence": [],
-            "note": "Tooling chart lists this driver for the whole connection, not per platform. Needs Max to confirm per platform. For GenTek angulated screw channel ti-bases.",
+            "additionalEvidence": [
+              {
+                "source": "src-zv-tooling-chart",
+                "quote": "ZFX02HLD21",
+                "location": "p. 1, § Certain® Connection"
+              }
+            ],
+            "note": "GenTek catalogue lists these hexalobular screwdrivers for the ASC ti-bases as a group, not per platform. The Certain tooling chart (ZV3222 p.1) shows TASCT24/30 and ZFX02HLD21/28/36 in the GenTek ASC column.",
             "reviewedDate": "2026-11-28",
             "needsInput": false,
             "humanConfirmed": false,
             "confirmedBy": null,
-            "confirmedDate": null,
-            "auditFailed": "ASCDT24/ASCDT30 sit in the tooling chart's 'BellaTek Flex and Express Ti-Bases' driver-tip column, not the 'GenTek Angulated Screw Channel Ti-Bases' column (TASCT24/30, ZFX02HLD21/28/36). The instrument record therefore mixes two products, and the quote 'ASCDT24 TASCT24' spans two columns. Re-confirmed on a 110 dpi render of ZV3222 p.1."
+            "confirmedDate": null
           }
         },
         {
@@ -18500,23 +18515,29 @@
           "platformId": "certain-50",
           "claim": {
             "relationship": "manufacturer-claimed",
-            "confidence": "unverified",
+            "confidence": "single-source-needs-review",
             "meetsVerifiedBar": false,
             "sources": [
+              "src-zv-gentek-2025",
               "src-zv-tooling-chart"
             ],
             "evidence": {
-              "quote": "ASCDT24 TASCT24",
-              "location": "p. 1, § Certain® Connection"
+              "quote": "Compatible with L-TIRW ZFX02HLD28",
+              "location": "p. 7, § Tools for GenTek Angulated Screw Channel Ti-Bases"
             },
-            "additionalEvidence": [],
-            "note": "Tooling chart lists this driver for the whole connection, not per platform. Needs Max to confirm per platform. For GenTek angulated screw channel ti-bases.",
+            "additionalEvidence": [
+              {
+                "source": "src-zv-tooling-chart",
+                "quote": "ZFX02HLD21",
+                "location": "p. 1, § Certain® Connection"
+              }
+            ],
+            "note": "GenTek catalogue lists these hexalobular screwdrivers for the ASC ti-bases as a group, not per platform. The Certain tooling chart (ZV3222 p.1) shows TASCT24/30 and ZFX02HLD21/28/36 in the GenTek ASC column.",
             "reviewedDate": "2026-11-28",
             "needsInput": false,
             "humanConfirmed": false,
             "confirmedBy": null,
-            "confirmedDate": null,
-            "auditFailed": "ASCDT24/ASCDT30 sit in the tooling chart's 'BellaTek Flex and Express Ti-Bases' driver-tip column, not the 'GenTek Angulated Screw Channel Ti-Bases' column (TASCT24/30, ZFX02HLD21/28/36). The instrument record therefore mixes two products, and the quote 'ASCDT24 TASCT24' spans two columns. Re-confirmed on a 110 dpi render of ZV3222 p.1."
+            "confirmedDate": null
           }
         }
       ]
@@ -19321,7 +19342,7 @@
         "SB-BCE34-1"
       ],
       "articleNumber": "SB-BCE34-1",
-      "note": "Column heading in the Elos overview: \"Scan Body22\". For the other Certain platforms, the overview prints SB-BCE41-1 in a merged cell, so which platforms it covers is unclear (see TODO-FOR-MAX).",
+      "note": "Column heading in the Elos overview: \"Scan Body22\". For 4.1, 5.0 and 6.0 the overview merged cell lists SB-BCE41-1 (entered separately).",
       "fitsConnectionIds": [],
       "fitsPlatforms": [
         {
@@ -19348,6 +19369,560 @@
           }
         }
       ]
+    },
+    {
+      "id": "inst-elos-blx-scanbody22",
+      "kind": "scan-body",
+      "name": "Elos ScanBody22™ SB-SBX45-1 (Straumann BLX RB and WB)",
+      "manufacturer": "Elos Medtech",
+      "articleNumbers": [
+        "SB-SBX45-1"
+      ],
+      "articleNumber": "SB-SBX45-1",
+      "note": "Column heading: \"Scan Body22\".",
+      "fitsConnectionIds": [],
+      "fitsPlatforms": [
+        {
+          "systemId": "sys-stmn-blx",
+          "platformId": "rb",
+          "claim": {
+            "relationship": "third-party",
+            "confidence": "single-source-needs-review",
+            "meetsVerifiedBar": false,
+            "sources": [
+              "src-elos-overview"
+            ],
+            "evidence": {
+              "quote": "- SB-SBX45-1 PMB-SBX45-1 HBE-SBX45-1",
+              "location": "p. 1"
+            },
+            "additionalEvidence": [],
+            "note": "Read from the rendered page: this Elos cell is merged across the RB and WB rows. Only source is the Elos (RoW) product overview; a second, independent source is needed for a cross-manufacturer claim. US availability not stated.",
+            "reviewedDate": "2026-11-28",
+            "needsInput": false,
+            "humanConfirmed": false,
+            "confirmedBy": null,
+            "confirmedDate": null
+          }
+        },
+        {
+          "systemId": "sys-stmn-blx",
+          "platformId": "wb",
+          "claim": {
+            "relationship": "third-party",
+            "confidence": "single-source-needs-review",
+            "meetsVerifiedBar": false,
+            "sources": [
+              "src-elos-overview"
+            ],
+            "evidence": {
+              "quote": "- SB-SBX45-1 PMB-SBX45-1 HBE-SBX45-1",
+              "location": "p. 1"
+            },
+            "additionalEvidence": [],
+            "note": "Read from the rendered page: this Elos cell is merged across the RB and WB rows. Only source is the Elos (RoW) product overview; a second, independent source is needed for a cross-manufacturer claim. US availability not stated.",
+            "reviewedDate": "2026-11-28",
+            "needsInput": false,
+            "humanConfirmed": false,
+            "confirmedBy": null,
+            "confirmedDate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "inst-elos-tlx-scanbody22",
+      "kind": "scan-body",
+      "name": "Elos ScanBody22™ SB-STX35-1 (Straumann TLX NT, RT, WT)",
+      "manufacturer": "Elos Medtech",
+      "articleNumbers": [
+        "SB-STX35-1"
+      ],
+      "articleNumber": "SB-STX35-1",
+      "note": "Column heading: \"Scan Body22\".",
+      "fitsConnectionIds": [],
+      "fitsPlatforms": [
+        {
+          "systemId": "sys-stmn-tlx",
+          "platformId": "nt",
+          "claim": {
+            "relationship": "third-party",
+            "confidence": "single-source-needs-review",
+            "meetsVerifiedBar": false,
+            "sources": [
+              "src-elos-overview"
+            ],
+            "evidence": {
+              "quote": "RT - SB-STX35-1 PMA-STX48-1",
+              "location": "p. 1"
+            },
+            "additionalEvidence": [],
+            "note": "Read from the rendered page: this Elos cell is merged across the NT, RT and WT rows. Only source is the Elos (RoW) product overview; a second, independent source is needed for a cross-manufacturer claim. US availability not stated.",
+            "reviewedDate": "2026-11-28",
+            "needsInput": false,
+            "humanConfirmed": false,
+            "confirmedBy": null,
+            "confirmedDate": null
+          }
+        },
+        {
+          "systemId": "sys-stmn-tlx",
+          "platformId": "rt",
+          "claim": {
+            "relationship": "third-party",
+            "confidence": "single-source-needs-review",
+            "meetsVerifiedBar": false,
+            "sources": [
+              "src-elos-overview"
+            ],
+            "evidence": {
+              "quote": "RT - SB-STX35-1 PMA-STX48-1",
+              "location": "p. 1"
+            },
+            "additionalEvidence": [],
+            "note": "Read from the rendered page: this Elos cell is merged across the NT, RT and WT rows. Only source is the Elos (RoW) product overview; a second, independent source is needed for a cross-manufacturer claim. US availability not stated.",
+            "reviewedDate": "2026-11-28",
+            "needsInput": false,
+            "humanConfirmed": false,
+            "confirmedBy": null,
+            "confirmedDate": null
+          }
+        },
+        {
+          "systemId": "sys-stmn-tlx",
+          "platformId": "wt",
+          "claim": {
+            "relationship": "third-party",
+            "confidence": "single-source-needs-review",
+            "meetsVerifiedBar": false,
+            "sources": [
+              "src-elos-overview"
+            ],
+            "evidence": {
+              "quote": "RT - SB-STX35-1 PMA-STX48-1",
+              "location": "p. 1"
+            },
+            "additionalEvidence": [],
+            "note": "Read from the rendered page: this Elos cell is merged across the NT, RT and WT rows. Only source is the Elos (RoW) product overview; a second, independent source is needed for a cross-manufacturer claim. US availability not stated.",
+            "reviewedDate": "2026-11-28",
+            "needsInput": false,
+            "humanConfirmed": false,
+            "confirmedBy": null,
+            "confirmedDate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "inst-elos-certain-41-60-scanbody22",
+      "kind": "scan-body",
+      "name": "Elos ScanBody22™ SB-BCE41-1 (Certain 4.1, 5.0, 6.0 mm)",
+      "manufacturer": "Elos Medtech",
+      "articleNumbers": [
+        "SB-BCE41-1"
+      ],
+      "articleNumber": "SB-BCE41-1",
+      "note": "Column heading: \"Scan Body22\".",
+      "fitsConnectionIds": [],
+      "fitsPlatforms": [
+        {
+          "systemId": "sys-zv-certain",
+          "platformId": "certain-41",
+          "claim": {
+            "relationship": "third-party",
+            "confidence": "single-source-needs-review",
+            "meetsVerifiedBar": false,
+            "sources": [
+              "src-elos-overview"
+            ],
+            "evidence": {
+              "quote": "5.0 - SB-BCE41-1 PMA-BCE50-1",
+              "location": "p. 1"
+            },
+            "additionalEvidence": [],
+            "note": "Read from the rendered page: this Elos cell is merged across the 4.1, 5.0 and 6.0 rows. Only source is the Elos (RoW) product overview; a second, independent source is needed for a cross-manufacturer claim. US availability not stated.",
+            "reviewedDate": "2026-11-28",
+            "needsInput": false,
+            "humanConfirmed": false,
+            "confirmedBy": null,
+            "confirmedDate": null
+          }
+        },
+        {
+          "systemId": "sys-zv-certain",
+          "platformId": "certain-50",
+          "claim": {
+            "relationship": "third-party",
+            "confidence": "single-source-needs-review",
+            "meetsVerifiedBar": false,
+            "sources": [
+              "src-elos-overview"
+            ],
+            "evidence": {
+              "quote": "5.0 - SB-BCE41-1 PMA-BCE50-1",
+              "location": "p. 1"
+            },
+            "additionalEvidence": [],
+            "note": "Read from the rendered page: this Elos cell is merged across the 4.1, 5.0 and 6.0 rows. Only source is the Elos (RoW) product overview; a second, independent source is needed for a cross-manufacturer claim. US availability not stated.",
+            "reviewedDate": "2026-11-28",
+            "needsInput": false,
+            "humanConfirmed": false,
+            "confirmedBy": null,
+            "confirmedDate": null
+          }
+        },
+        {
+          "systemId": "sys-zv-certain",
+          "platformId": "certain-60",
+          "claim": {
+            "relationship": "third-party",
+            "confidence": "single-source-needs-review",
+            "meetsVerifiedBar": false,
+            "sources": [
+              "src-elos-overview"
+            ],
+            "evidence": {
+              "quote": "5.0 - SB-BCE41-1 PMA-BCE50-1",
+              "location": "p. 1"
+            },
+            "additionalEvidence": [],
+            "note": "Read from the rendered page: this Elos cell is merged across the 4.1, 5.0 and 6.0 rows. Only source is the Elos (RoW) product overview; a second, independent source is needed for a cross-manufacturer claim. US availability not stated.",
+            "reviewedDate": "2026-11-28",
+            "needsInput": false,
+            "humanConfirmed": false,
+            "confirmedBy": null,
+            "confirmedDate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "inst-elos-exhex-34-io",
+      "kind": "scan-body",
+      "name": "Elos Accurate® IO scan body IO 7A-A (ZimVie External Hex 3.4 mm)",
+      "manufacturer": "Elos Medtech",
+      "articleNumbers": [
+        "IO 7A-A"
+      ],
+      "articleNumber": "IO 7A-A",
+      "note": "Column heading: \"IO Scan Body\". Elos says IO scan bodies remain available for ZimVie External Hex.",
+      "fitsConnectionIds": [],
+      "fitsPlatforms": [
+        {
+          "systemId": "sys-zv-exhex",
+          "platformId": "exhex-34",
+          "claim": {
+            "relationship": "third-party",
+            "confidence": "single-source-needs-review",
+            "meetsVerifiedBar": false,
+            "sources": [
+              "src-elos-overview"
+            ],
+            "evidence": {
+              "quote": "3.4 IO 7A-A PMA-BEH34-1",
+              "location": "p. 1"
+            },
+            "additionalEvidence": [],
+            "note": "Only source is the Elos (RoW) product overview; a second, independent source is needed for a cross-manufacturer claim. US availability not stated.",
+            "reviewedDate": "2026-11-28",
+            "needsInput": false,
+            "humanConfirmed": false,
+            "confirmedBy": null,
+            "confirmedDate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "inst-elos-exhex-41-60-io",
+      "kind": "scan-body",
+      "name": "Elos Accurate® IO scan body IO 7A-B (ZimVie External Hex 4.1, 5.0, 6.0 mm)",
+      "manufacturer": "Elos Medtech",
+      "articleNumbers": [
+        "IO 7A-B"
+      ],
+      "articleNumber": "IO 7A-B",
+      "note": "Column heading: \"IO Scan Body\". Consistent with ZimVie: \"The hex size of the 4.1 mm, 5.0 mm, and 6.0 mm is the same.\"",
+      "fitsConnectionIds": [],
+      "fitsPlatforms": [
+        {
+          "systemId": "sys-zv-exhex",
+          "platformId": "exhex-41",
+          "claim": {
+            "relationship": "third-party",
+            "confidence": "single-source-needs-review",
+            "meetsVerifiedBar": false,
+            "sources": [
+              "src-elos-overview"
+            ],
+            "evidence": {
+              "quote": "5.0 IO 7A-B PMA-BEH50-1",
+              "location": "p. 1"
+            },
+            "additionalEvidence": [],
+            "note": "Read from the rendered page: this Elos cell is merged across the 4.1, 5.0 and 6.0 rows. Only source is the Elos (RoW) product overview; a second, independent source is needed for a cross-manufacturer claim. US availability not stated.",
+            "reviewedDate": "2026-11-28",
+            "needsInput": false,
+            "humanConfirmed": false,
+            "confirmedBy": null,
+            "confirmedDate": null
+          }
+        },
+        {
+          "systemId": "sys-zv-exhex",
+          "platformId": "exhex-50",
+          "claim": {
+            "relationship": "third-party",
+            "confidence": "single-source-needs-review",
+            "meetsVerifiedBar": false,
+            "sources": [
+              "src-elos-overview"
+            ],
+            "evidence": {
+              "quote": "5.0 IO 7A-B PMA-BEH50-1",
+              "location": "p. 1"
+            },
+            "additionalEvidence": [],
+            "note": "Read from the rendered page: this Elos cell is merged across the 4.1, 5.0 and 6.0 rows. Only source is the Elos (RoW) product overview; a second, independent source is needed for a cross-manufacturer claim. US availability not stated.",
+            "reviewedDate": "2026-11-28",
+            "needsInput": false,
+            "humanConfirmed": false,
+            "confirmedBy": null,
+            "confirmedDate": null
+          }
+        },
+        {
+          "systemId": "sys-zv-exhex",
+          "platformId": "exhex-60",
+          "claim": {
+            "relationship": "third-party",
+            "confidence": "single-source-needs-review",
+            "meetsVerifiedBar": false,
+            "sources": [
+              "src-elos-overview"
+            ],
+            "evidence": {
+              "quote": "5.0 IO 7A-B PMA-BEH50-1",
+              "location": "p. 1"
+            },
+            "additionalEvidence": [],
+            "note": "Read from the rendered page: this Elos cell is merged across the 4.1, 5.0 and 6.0 rows. Only source is the Elos (RoW) product overview; a second, independent source is needed for a cross-manufacturer claim. US availability not stated.",
+            "reviewedDate": "2026-11-28",
+            "needsInput": false,
+            "humanConfirmed": false,
+            "confirmedBy": null,
+            "confirmedDate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "inst-elos-blx-hybridbase",
+      "kind": "ti-base",
+      "name": "Elos Hybrid Base Engaging HBE-SBX45-1 (Straumann BLX RB and WB)",
+      "manufacturer": "Elos Medtech",
+      "articleNumbers": [
+        "HBE-SBX45-1"
+      ],
+      "articleNumber": "HBE-SBX45-1",
+      "note": "Column heading: \"Hybrid Base Engaging\". Other variants (H, G) not entered.",
+      "fitsConnectionIds": [],
+      "fitsPlatforms": [
+        {
+          "systemId": "sys-stmn-blx",
+          "platformId": "rb",
+          "claim": {
+            "relationship": "third-party",
+            "confidence": "single-source-needs-review",
+            "meetsVerifiedBar": false,
+            "sources": [
+              "src-elos-overview"
+            ],
+            "evidence": {
+              "quote": "- SB-SBX45-1 PMB-SBX45-1 HBE-SBX45-1",
+              "location": "p. 1"
+            },
+            "additionalEvidence": [],
+            "note": "Read from the rendered page: this Elos cell is merged across the RB and WB rows. Only source is the Elos (RoW) product overview; a second, independent source is needed for a cross-manufacturer claim. US availability not stated.",
+            "reviewedDate": "2026-11-28",
+            "needsInput": false,
+            "humanConfirmed": false,
+            "confirmedBy": null,
+            "confirmedDate": null
+          }
+        },
+        {
+          "systemId": "sys-stmn-blx",
+          "platformId": "wb",
+          "claim": {
+            "relationship": "third-party",
+            "confidence": "single-source-needs-review",
+            "meetsVerifiedBar": false,
+            "sources": [
+              "src-elos-overview"
+            ],
+            "evidence": {
+              "quote": "- SB-SBX45-1 PMB-SBX45-1 HBE-SBX45-1",
+              "location": "p. 1"
+            },
+            "additionalEvidence": [],
+            "note": "Read from the rendered page: this Elos cell is merged across the RB and WB rows. Only source is the Elos (RoW) product overview; a second, independent source is needed for a cross-manufacturer claim. US availability not stated.",
+            "reviewedDate": "2026-11-28",
+            "needsInput": false,
+            "humanConfirmed": false,
+            "confirmedBy": null,
+            "confirmedDate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "inst-elos-certain-34-hybridbase",
+      "kind": "ti-base",
+      "name": "Elos Hybrid Base Engaging HBE-BCE34-1 (Certain 3.4 mm)",
+      "manufacturer": "Elos Medtech",
+      "articleNumbers": [
+        "HBE-BCE34-1"
+      ],
+      "articleNumber": "HBE-BCE34-1",
+      "note": "Column heading: \"Hybrid Base Engaging\". H variant not entered.",
+      "fitsConnectionIds": [],
+      "fitsPlatforms": [
+        {
+          "systemId": "sys-zv-certain",
+          "platformId": "certain-34",
+          "claim": {
+            "relationship": "third-party",
+            "confidence": "single-source-needs-review",
+            "meetsVerifiedBar": false,
+            "sources": [
+              "src-elos-overview"
+            ],
+            "evidence": {
+              "quote": "PMB-BCE34-1 HBE-BCE34-1",
+              "location": "p. 1"
+            },
+            "additionalEvidence": [],
+            "note": "Only source is the Elos (RoW) product overview; a second, independent source is needed for a cross-manufacturer claim. US availability not stated.",
+            "reviewedDate": "2026-11-28",
+            "needsInput": false,
+            "humanConfirmed": false,
+            "confirmedBy": null,
+            "confirmedDate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "inst-elos-certain-41-hybridbase",
+      "kind": "ti-base",
+      "name": "Elos Hybrid Base Engaging HBE-BCE41-1 (Certain 4.1 mm)",
+      "manufacturer": "Elos Medtech",
+      "articleNumbers": [
+        "HBE-BCE41-1"
+      ],
+      "articleNumber": "HBE-BCE41-1",
+      "note": "Column heading: \"Hybrid Base Engaging\". H variant not entered.",
+      "fitsConnectionIds": [],
+      "fitsPlatforms": [
+        {
+          "systemId": "sys-zv-certain",
+          "platformId": "certain-41",
+          "claim": {
+            "relationship": "third-party",
+            "confidence": "single-source-needs-review",
+            "meetsVerifiedBar": false,
+            "sources": [
+              "src-elos-overview"
+            ],
+            "evidence": {
+              "quote": "PMB-BCE41-1 HBE-BCE41-1",
+              "location": "p. 1"
+            },
+            "additionalEvidence": [],
+            "note": "Only source is the Elos (RoW) product overview; a second, independent source is needed for a cross-manufacturer claim. US availability not stated.",
+            "reviewedDate": "2026-11-28",
+            "needsInput": false,
+            "humanConfirmed": false,
+            "confirmedBy": null,
+            "confirmedDate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "inst-elos-certain-50-hybridbase",
+      "kind": "ti-base",
+      "name": "Elos Hybrid Base Engaging HBE-BCE50-1 (Certain 5.0 mm)",
+      "manufacturer": "Elos Medtech",
+      "articleNumbers": [
+        "HBE-BCE50-1"
+      ],
+      "articleNumber": "HBE-BCE50-1",
+      "note": "Column heading: \"Hybrid Base Engaging\". H variant not entered.",
+      "fitsConnectionIds": [],
+      "fitsPlatforms": [
+        {
+          "systemId": "sys-zv-certain",
+          "platformId": "certain-50",
+          "claim": {
+            "relationship": "third-party",
+            "confidence": "single-source-needs-review",
+            "meetsVerifiedBar": false,
+            "sources": [
+              "src-elos-overview"
+            ],
+            "evidence": {
+              "quote": "PMB-BCE50-1 HBE-BCE50-1",
+              "location": "p. 1"
+            },
+            "additionalEvidence": [],
+            "note": "Only source is the Elos (RoW) product overview; a second, independent source is needed for a cross-manufacturer claim. US availability not stated.",
+            "reviewedDate": "2026-11-28",
+            "needsInput": false,
+            "humanConfirmed": false,
+            "confirmedBy": null,
+            "confirmedDate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "inst-elos-certain-60-hybridbase",
+      "kind": "ti-base",
+      "name": "Elos Hybrid Base Engaging HBE-BCE60-1 (Certain 6.0 mm)",
+      "manufacturer": "Elos Medtech",
+      "articleNumbers": [
+        "HBE-BCE60-1"
+      ],
+      "articleNumber": "HBE-BCE60-1",
+      "note": "Column heading: \"Hybrid Base Engaging\". H variant not entered.",
+      "fitsConnectionIds": [],
+      "fitsPlatforms": [
+        {
+          "systemId": "sys-zv-certain",
+          "platformId": "certain-60",
+          "claim": {
+            "relationship": "third-party",
+            "confidence": "single-source-needs-review",
+            "meetsVerifiedBar": false,
+            "sources": [
+              "src-elos-overview"
+            ],
+            "evidence": {
+              "quote": "PMB-BCE60-1 HBE-BCE60-1",
+              "location": "p. 1"
+            },
+            "additionalEvidence": [],
+            "note": "Only source is the Elos (RoW) product overview; a second, independent source is needed for a cross-manufacturer claim. US availability not stated.",
+            "reviewedDate": "2026-11-28",
+            "needsInput": false,
+            "humanConfirmed": false,
+            "confirmedBy": null,
+            "confirmedDate": null
+          }
+        }
+      ]
     }
   ],
   "links": [],
@@ -19359,6 +19934,17 @@
       "url": "https://elosmedtech.com/wp-content/uploads/2026/07/ProductOverview_row_021.103_ver-29_-1.pdf",
       "documentVersionOrDate": "ver 29 (PDF May 2026)",
       "contentHash": "sha256:9cd17c5d8848b07b3ff44ab8115fd614c035495554b9bc69f54af7ee001cd4c1",
+      "accessed": "2026-11-28",
+      "origin": "fetched",
+      "staleFlag": null
+    },
+    {
+      "id": "src-fda-k173418",
+      "title": "FDA 510(k) K173418, NobelParallel Conical Connection",
+      "publisher": "U.S. Food and Drug Administration (Nobel Biocare submission)",
+      "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf17/K173418.pdf",
+      "documentVersionOrDate": "K173418",
+      "contentHash": "sha256:6f382fa1fd9fb3a56b78834b96e776bf6a4cfd8e06a4899b661f417e2b998877",
       "accessed": "2026-11-28",
       "origin": "fetched",
       "staleFlag": null

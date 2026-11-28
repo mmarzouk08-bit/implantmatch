@@ -13,11 +13,19 @@
   {
    "id": "conn-nobel-cc",
    "name": "Nobel conical (CC)",
-   "type": "conical",
+   "type": "conical-hex",
    "claim": {
     "src": "src-nobel-catalog-2425",
     "page": 6,
-    "quote": "Conical connection"
+    "quote": "Conical connection",
+    "extraSrc": [
+     {
+      "src": "src-fda-k173418",
+      "page": 14,
+      "quote": "has the same internal conical connection (previously named Internal Hex) as the NobelActive Implants"
+     }
+    ],
+    "note": "FDA 510(k) K173418: the CC connection was previously named Internal Hex; chart draws a cone with an internal hex (original schematic)."
    }
   },
   {
@@ -668,7 +676,7 @@
       "page": 20,
       "section": "Implant Retrieval Instruments and Implant Rescue Collars Compatibility",
       "quote": "Internal Tri-Channel WP Replace Select™ Straight",
-      "note": "WP row of the IFU1097 table (checked on the rendered page); the quote alone does not name the platform."
+      "note": "WP row of the IFU1097 table (checked on the rendered page); the extracted text interleaves columns, so the quote alone does not name the platform."
      },
      "implantDiameters": []
     }
@@ -722,7 +730,8 @@
       "page": 20,
       "section": "Implant Retrieval Instruments and Implant Rescue Collars Compatibility",
       "quote": "NobelSpeedy® Replace",
-      "note": "WP row of the IFU1097 table (checked on the rendered page); the quote alone does not name the platform."
+      "note": "WP row of the IFU1097 table (checked on the rendered page); the extracted text interleaves columns, so the quote alone does not name the platform.",
+      "ready": false
      },
      "implantDiameters": []
     }
@@ -776,7 +785,8 @@
       "page": 20,
       "section": "Implant Retrieval Instruments and Implant Rescue Collars Compatibility",
       "quote": "NobelReplace® Straight",
-      "note": "WP row of the IFU1097 table (checked on the rendered page); the quote alone does not name the platform."
+      "note": "WP row of the IFU1097 table (checked on the rendered page); the extracted text interleaves columns, so the quote alone does not name the platform.",
+      "ready": false
      },
      "implantDiameters": []
     }
@@ -820,6 +830,7 @@
       "page": 20,
       "section": "Implant Retrieval Instruments and Implant Rescue Collars Compatibility",
       "quote": "NobelReplace® Tapered Groovy NobelReplace® Tapered PS RP Replace Select™ TC",
+      "ready": false,
       "note": "RP row lists \"NobelReplace Tapered Groovy\" and \"NobelReplace Tapered PS\" (rendered page checked); the extracted text interleaves columns, so the quote is from the NP/RP boundary."
      },
      "implantDiameters": []
@@ -832,7 +843,8 @@
       "page": 20,
       "section": "Implant Retrieval Instruments and Implant Rescue Collars Compatibility",
       "quote": "NobelReplace® Tapered",
-      "note": "WP row of the IFU1097 table (checked on the rendered page); the quote alone does not name the platform."
+      "note": "WP row of the IFU1097 table (checked on the rendered page); the extracted text interleaves columns, so the quote alone does not name the platform.",
+      "ready": false
      },
      "implantDiameters": []
     }

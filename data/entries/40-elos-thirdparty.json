@@ -334,7 +334,335 @@
      "note": "Only source is the Elos (RoW) product overview; a second, independent source is needed for a cross-manufacturer claim. US availability not stated."
     }
    ],
-   "note": "Column heading in the Elos overview: \"Scan Body22\". For the other Certain platforms, the overview prints SB-BCE41-1 in a merged cell, so which platforms it covers is unclear (see TODO-FOR-MAX)."
+   "note": "Column heading in the Elos overview: \"Scan Body22\". For 4.1, 5.0 and 6.0 the overview merged cell lists SB-BCE41-1 (entered separately)."
+  },
+  {
+   "id": "inst-elos-blx-scanbody22",
+   "kind": "scan-body",
+   "name": "Elos ScanBody22™ SB-SBX45-1 (Straumann BLX RB and WB)",
+   "manufacturer": "Elos Medtech",
+   "articleNumbers": [
+    "SB-SBX45-1"
+   ],
+   "fitsConnectionIds": [],
+   "fits": [
+    {
+     "sys": "sys-stmn-blx",
+     "plat": "rb",
+     "src": "src-elos-overview",
+     "page": 1,
+     "section": null,
+     "quote": "- SB-SBX45-1 PMB-SBX45-1 HBE-SBX45-1",
+     "rel": "third-party",
+     "ready": false,
+     "note": "Read from the rendered page: this Elos cell is merged across the RB and WB rows. Only source is the Elos (RoW) product overview; a second, independent source is needed for a cross-manufacturer claim. US availability not stated."
+    },
+    {
+     "sys": "sys-stmn-blx",
+     "plat": "wb",
+     "src": "src-elos-overview",
+     "page": 1,
+     "section": null,
+     "quote": "- SB-SBX45-1 PMB-SBX45-1 HBE-SBX45-1",
+     "rel": "third-party",
+     "ready": false,
+     "note": "Read from the rendered page: this Elos cell is merged across the RB and WB rows. Only source is the Elos (RoW) product overview; a second, independent source is needed for a cross-manufacturer claim. US availability not stated."
+    }
+   ],
+   "note": "Column heading: \"Scan Body22\"."
+  },
+  {
+   "id": "inst-elos-tlx-scanbody22",
+   "kind": "scan-body",
+   "name": "Elos ScanBody22™ SB-STX35-1 (Straumann TLX NT, RT, WT)",
+   "manufacturer": "Elos Medtech",
+   "articleNumbers": [
+    "SB-STX35-1"
+   ],
+   "fitsConnectionIds": [],
+   "fits": [
+    {
+     "sys": "sys-stmn-tlx",
+     "plat": "nt",
+     "src": "src-elos-overview",
+     "page": 1,
+     "section": null,
+     "quote": "RT - SB-STX35-1 PMA-STX48-1",
+     "rel": "third-party",
+     "ready": false,
+     "note": "Read from the rendered page: this Elos cell is merged across the NT, RT and WT rows. Only source is the Elos (RoW) product overview; a second, independent source is needed for a cross-manufacturer claim. US availability not stated."
+    },
+    {
+     "sys": "sys-stmn-tlx",
+     "plat": "rt",
+     "src": "src-elos-overview",
+     "page": 1,
+     "section": null,
+     "quote": "RT - SB-STX35-1 PMA-STX48-1",
+     "rel": "third-party",
+     "ready": false,
+     "note": "Read from the rendered page: this Elos cell is merged across the NT, RT and WT rows. Only source is the Elos (RoW) product overview; a second, independent source is needed for a cross-manufacturer claim. US availability not stated."
+    },
+    {
+     "sys": "sys-stmn-tlx",
+     "plat": "wt",
+     "src": "src-elos-overview",
+     "page": 1,
+     "section": null,
+     "quote": "RT - SB-STX35-1 PMA-STX48-1",
+     "rel": "third-party",
+     "ready": false,
+     "note": "Read from the rendered page: this Elos cell is merged across the NT, RT and WT rows. Only source is the Elos (RoW) product overview; a second, independent source is needed for a cross-manufacturer claim. US availability not stated."
+    }
+   ],
+   "note": "Column heading: \"Scan Body22\"."
+  },
+  {
+   "id": "inst-elos-certain-41-60-scanbody22",
+   "kind": "scan-body",
+   "name": "Elos ScanBody22™ SB-BCE41-1 (Certain 4.1, 5.0, 6.0 mm)",
+   "manufacturer": "Elos Medtech",
+   "articleNumbers": [
+    "SB-BCE41-1"
+   ],
+   "fitsConnectionIds": [],
+   "fits": [
+    {
+     "sys": "sys-zv-certain",
+     "plat": "certain-41",
+     "src": "src-elos-overview",
+     "page": 1,
+     "section": null,
+     "quote": "5.0 - SB-BCE41-1 PMA-BCE50-1",
+     "rel": "third-party",
+     "ready": false,
+     "note": "Read from the rendered page: this Elos cell is merged across the 4.1, 5.0 and 6.0 rows. Only source is the Elos (RoW) product overview; a second, independent source is needed for a cross-manufacturer claim. US availability not stated."
+    },
+    {
+     "sys": "sys-zv-certain",
+     "plat": "certain-50",
+     "src": "src-elos-overview",
+     "page": 1,
+     "section": null,
+     "quote": "5.0 - SB-BCE41-1 PMA-BCE50-1",
+     "rel": "third-party",
+     "ready": false,
+     "note": "Read from the rendered page: this Elos cell is merged across the 4.1, 5.0 and 6.0 rows. Only source is the Elos (RoW) product overview; a second, independent source is needed for a cross-manufacturer claim. US availability not stated."
+    },
+    {
+     "sys": "sys-zv-certain",
+     "plat": "certain-60",
+     "src": "src-elos-overview",
+     "page": 1,
+     "section": null,
+     "quote": "5.0 - SB-BCE41-1 PMA-BCE50-1",
+     "rel": "third-party",
+     "ready": false,
+     "note": "Read from the rendered page: this Elos cell is merged across the 4.1, 5.0 and 6.0 rows. Only source is the Elos (RoW) product overview; a second, independent source is needed for a cross-manufacturer claim. US availability not stated."
+    }
+   ],
+   "note": "Column heading: \"Scan Body22\"."
+  },
+  {
+   "id": "inst-elos-exhex-34-io",
+   "kind": "scan-body",
+   "name": "Elos Accurate® IO scan body IO 7A-A (ZimVie External Hex 3.4 mm)",
+   "manufacturer": "Elos Medtech",
+   "articleNumbers": [
+    "IO 7A-A"
+   ],
+   "fitsConnectionIds": [],
+   "fits": [
+    {
+     "sys": "sys-zv-exhex",
+     "plat": "exhex-34",
+     "src": "src-elos-overview",
+     "page": 1,
+     "section": null,
+     "quote": "3.4 IO 7A-A PMA-BEH34-1",
+     "rel": "third-party",
+     "ready": false,
+     "note": "Only source is the Elos (RoW) product overview; a second, independent source is needed for a cross-manufacturer claim. US availability not stated."
+    }
+   ],
+   "note": "Column heading: \"IO Scan Body\". Elos says IO scan bodies remain available for ZimVie External Hex."
+  },
+  {
+   "id": "inst-elos-exhex-41-60-io",
+   "kind": "scan-body",
+   "name": "Elos Accurate® IO scan body IO 7A-B (ZimVie External Hex 4.1, 5.0, 6.0 mm)",
+   "manufacturer": "Elos Medtech",
+   "articleNumbers": [
+    "IO 7A-B"
+   ],
+   "fitsConnectionIds": [],
+   "fits": [
+    {
+     "sys": "sys-zv-exhex",
+     "plat": "exhex-41",
+     "src": "src-elos-overview",
+     "page": 1,
+     "section": null,
+     "quote": "5.0 IO 7A-B PMA-BEH50-1",
+     "rel": "third-party",
+     "ready": false,
+     "note": "Read from the rendered page: this Elos cell is merged across the 4.1, 5.0 and 6.0 rows. Only source is the Elos (RoW) product overview; a second, independent source is needed for a cross-manufacturer claim. US availability not stated."
+    },
+    {
+     "sys": "sys-zv-exhex",
+     "plat": "exhex-50",
+     "src": "src-elos-overview",
+     "page": 1,
+     "section": null,
+     "quote": "5.0 IO 7A-B PMA-BEH50-1",
+     "rel": "third-party",
+     "ready": false,
+     "note": "Read from the rendered page: this Elos cell is merged across the 4.1, 5.0 and 6.0 rows. Only source is the Elos (RoW) product overview; a second, independent source is needed for a cross-manufacturer claim. US availability not stated."
+    },
+    {
+     "sys": "sys-zv-exhex",
+     "plat": "exhex-60",
+     "src": "src-elos-overview",
+     "page": 1,
+     "section": null,
+     "quote": "5.0 IO 7A-B PMA-BEH50-1",
+     "rel": "third-party",
+     "ready": false,
+     "note": "Read from the rendered page: this Elos cell is merged across the 4.1, 5.0 and 6.0 rows. Only source is the Elos (RoW) product overview; a second, independent source is needed for a cross-manufacturer claim. US availability not stated."
+    }
+   ],
+   "note": "Column heading: \"IO Scan Body\". Consistent with ZimVie: \"The hex size of the 4.1 mm, 5.0 mm, and 6.0 mm is the same.\""
+  },
+  {
+   "id": "inst-elos-blx-hybridbase",
+   "kind": "ti-base",
+   "name": "Elos Hybrid Base Engaging HBE-SBX45-1 (Straumann BLX RB and WB)",
+   "manufacturer": "Elos Medtech",
+   "articleNumbers": [
+    "HBE-SBX45-1"
+   ],
+   "fitsConnectionIds": [],
+   "fits": [
+    {
+     "sys": "sys-stmn-blx",
+     "plat": "rb",
+     "src": "src-elos-overview",
+     "page": 1,
+     "section": null,
+     "quote": "- SB-SBX45-1 PMB-SBX45-1 HBE-SBX45-1",
+     "rel": "third-party",
+     "ready": false,
+     "note": "Read from the rendered page: this Elos cell is merged across the RB and WB rows. Only source is the Elos (RoW) product overview; a second, independent source is needed for a cross-manufacturer claim. US availability not stated."
+    },
+    {
+     "sys": "sys-stmn-blx",
+     "plat": "wb",
+     "src": "src-elos-overview",
+     "page": 1,
+     "section": null,
+     "quote": "- SB-SBX45-1 PMB-SBX45-1 HBE-SBX45-1",
+     "rel": "third-party",
+     "ready": false,
+     "note": "Read from the rendered page: this Elos cell is merged across the RB and WB rows. Only source is the Elos (RoW) product overview; a second, independent source is needed for a cross-manufacturer claim. US availability not stated."
+    }
+   ],
+   "note": "Column heading: \"Hybrid Base Engaging\". Other variants (H, G) not entered."
+  },
+  {
+   "id": "inst-elos-certain-34-hybridbase",
+   "kind": "ti-base",
+   "name": "Elos Hybrid Base Engaging HBE-BCE34-1 (Certain 3.4 mm)",
+   "manufacturer": "Elos Medtech",
+   "articleNumbers": [
+    "HBE-BCE34-1"
+   ],
+   "fitsConnectionIds": [],
+   "fits": [
+    {
+     "sys": "sys-zv-certain",
+     "plat": "certain-34",
+     "src": "src-elos-overview",
+     "page": 1,
+     "section": null,
+     "quote": "PMB-BCE34-1 HBE-BCE34-1",
+     "rel": "third-party",
+     "ready": false,
+     "note": "Only source is the Elos (RoW) product overview; a second, independent source is needed for a cross-manufacturer claim. US availability not stated."
+    }
+   ],
+   "note": "Column heading: \"Hybrid Base Engaging\". H variant not entered."
+  },
+  {
+   "id": "inst-elos-certain-41-hybridbase",
+   "kind": "ti-base",
+   "name": "Elos Hybrid Base Engaging HBE-BCE41-1 (Certain 4.1 mm)",
+   "manufacturer": "Elos Medtech",
+   "articleNumbers": [
+    "HBE-BCE41-1"
+   ],
+   "fitsConnectionIds": [],
+   "fits": [
+    {
+     "sys": "sys-zv-certain",
+     "plat": "certain-41",
+     "src": "src-elos-overview",
+     "page": 1,
+     "section": null,
+     "quote": "PMB-BCE41-1 HBE-BCE41-1",
+     "rel": "third-party",
+     "ready": false,
+     "note": "Only source is the Elos (RoW) product overview; a second, independent source is needed for a cross-manufacturer claim. US availability not stated."
+    }
+   ],
+   "note": "Column heading: \"Hybrid Base Engaging\". H variant not entered."
+  },
+  {
+   "id": "inst-elos-certain-50-hybridbase",
+   "kind": "ti-base",
+   "name": "Elos Hybrid Base Engaging HBE-BCE50-1 (Certain 5.0 mm)",
+   "manufacturer": "Elos Medtech",
+   "articleNumbers": [
+    "HBE-BCE50-1"
+   ],
+   "fitsConnectionIds": [],
+   "fits": [
+    {
+     "sys": "sys-zv-certain",
+     "plat": "certain-50",
+     "src": "src-elos-overview",
+     "page": 1,
+     "section": null,
+     "quote": "PMB-BCE50-1 HBE-BCE50-1",
+     "rel": "third-party",
+     "ready": false,
+     "note": "Only source is the Elos (RoW) product overview; a second, independent source is needed for a cross-manufacturer claim. US availability not stated."
+    }
+   ],
+   "note": "Column heading: \"Hybrid Base Engaging\". H variant not entered."
+  },
+  {
+   "id": "inst-elos-certain-60-hybridbase",
+   "kind": "ti-base",
+   "name": "Elos Hybrid Base Engaging HBE-BCE60-1 (Certain 6.0 mm)",
+   "manufacturer": "Elos Medtech",
+   "articleNumbers": [
+    "HBE-BCE60-1"
+   ],
+   "fitsConnectionIds": [],
+   "fits": [
+    {
+     "sys": "sys-zv-certain",
+     "plat": "certain-60",
+     "src": "src-elos-overview",
+     "page": 1,
+     "section": null,
+     "quote": "PMB-BCE60-1 HBE-BCE60-1",
+     "rel": "third-party",
+     "ready": false,
+     "note": "Only source is the Elos (RoW) product overview; a second, independent source is needed for a cross-manufacturer claim. US availability not stated."
+    }
+   ],
+   "note": "Column heading: \"Hybrid Base Engaging\". H variant not entered."
   }
  ]
 }

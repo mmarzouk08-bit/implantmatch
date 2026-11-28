@@ -1515,50 +1515,77 @@
    "note": "Drives healing abutments (incl. Encode) and abutment screws, not the implant."
   },
   {
-   "id": "inst-zv-asc-driver",
+   "id": "inst-zv-gentek-asc-driver",
    "kind": "driver",
-   "name": "GenTek ASC hexalobular driver and driver tip",
+   "name": "GenTek ASC hexalobular screwdriver (for L-TIRW or TWR)",
    "manufacturer": "ZimVie (Biomet 3i)",
    "articleNumbers": [
-    "ASCDT24",
-    "ASCDT30",
+    "ZFX02HLD21",
+    "ZFX02HLD28",
+    "ZFX02HLD36",
     "TASCT24",
-    "TASCT30"
+    "TASCT30",
+    "TASCD24",
+    "TASCD30"
    ],
    "fitsConnectionIds": [],
    "fits": [
     {
      "sys": "sys-zv-certain",
      "plat": "certain-34",
-     "src": "src-zv-tooling-chart",
-     "page": 1,
-     "section": "Certain® Connection",
-     "quote": "ASCDT24 TASCT24",
+     "src": "src-zv-gentek-2025",
+     "page": 7,
+     "section": "Tools for GenTek Angulated Screw Channel Ti-Bases",
+     "quote": "Compatible with L-TIRW ZFX02HLD28",
      "ready": false,
-     "note": "Tooling chart lists this driver for the whole connection, not per platform. Needs Max to confirm per platform. For GenTek angulated screw channel ti-bases."
+     "note": "GenTek catalogue lists these hexalobular screwdrivers for the ASC ti-bases as a group, not per platform. The Certain tooling chart (ZV3222 p.1) shows TASCT24/30 and ZFX02HLD21/28/36 in the GenTek ASC column.",
+     "extraSrc": [
+      {
+       "src": "src-zv-tooling-chart",
+       "page": 1,
+       "section": "Certain® Connection",
+       "quote": "ZFX02HLD21"
+      }
+     ]
     },
     {
      "sys": "sys-zv-certain",
      "plat": "certain-41",
-     "src": "src-zv-tooling-chart",
-     "page": 1,
-     "section": "Certain® Connection",
-     "quote": "ASCDT24 TASCT24",
+     "src": "src-zv-gentek-2025",
+     "page": 7,
+     "section": "Tools for GenTek Angulated Screw Channel Ti-Bases",
+     "quote": "Compatible with L-TIRW ZFX02HLD28",
      "ready": false,
-     "note": "Tooling chart lists this driver for the whole connection, not per platform. Needs Max to confirm per platform. For GenTek angulated screw channel ti-bases."
+     "note": "GenTek catalogue lists these hexalobular screwdrivers for the ASC ti-bases as a group, not per platform. The Certain tooling chart (ZV3222 p.1) shows TASCT24/30 and ZFX02HLD21/28/36 in the GenTek ASC column.",
+     "extraSrc": [
+      {
+       "src": "src-zv-tooling-chart",
+       "page": 1,
+       "section": "Certain® Connection",
+       "quote": "ZFX02HLD21"
+      }
+     ]
     },
     {
      "sys": "sys-zv-certain",
      "plat": "certain-50",
-     "src": "src-zv-tooling-chart",
-     "page": 1,
-     "section": "Certain® Connection",
-     "quote": "ASCDT24 TASCT24",
+     "src": "src-zv-gentek-2025",
+     "page": 7,
+     "section": "Tools for GenTek Angulated Screw Channel Ti-Bases",
+     "quote": "Compatible with L-TIRW ZFX02HLD28",
      "ready": false,
-     "note": "Tooling chart lists this driver for the whole connection, not per platform. Needs Max to confirm per platform. For GenTek angulated screw channel ti-bases."
+     "note": "GenTek catalogue lists these hexalobular screwdrivers for the ASC ti-bases as a group, not per platform. The Certain tooling chart (ZV3222 p.1) shows TASCT24/30 and ZFX02HLD21/28/36 in the GenTek ASC column.",
+     "extraSrc": [
+      {
+       "src": "src-zv-tooling-chart",
+       "page": 1,
+       "section": "Certain® Connection",
+       "quote": "ZFX02HLD21"
+      }
+     ]
     }
    ],
-   "note": null
+   "note": "Drives the hexalobular retaining screw of GenTek ASC ti-bases. (ASCDT24/30 on the same chart are for BellaTek Flex and Express ti-bases, a different product, and are not listed here.)"
   },
   {
    "id": "inst-zv-gentek-sb-driver",

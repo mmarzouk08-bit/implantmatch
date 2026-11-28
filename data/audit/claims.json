@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28T23:14:08.972Z",
+ "generated": "2026-11-28T23:30:15.865Z",
  "sources": {
   "src-elos-overview": {
    "title": "Elos Accurate Product Overview (021.103 ver 29)",
@@ -9,6 +9,15 @@
    "localFile": "sources/fetched/9cd17c5d8848-ProductOverview_row_021.103_ver-29_-1.pdf",
    "textFile": "sources/text/9cd17c5d8848-ProductOverview_row_021.103_ver-29_-1.pdf.txt",
    "rawTextFile": "sources/text/9cd17c5d8848-ProductOverview_row_021.103_ver-29_-1.pdf.raw.txt"
+  },
+  "src-fda-k181703": {
+   "title": "FDA 510(k) K181703, Straumann BLX implant system (summary)",
+   "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf18/K181703.pdf",
+   "filename": null,
+   "contentHash": "sha256:d819d9898ca97884b744ce0a57160d5c883f1e0a8cf9f33dc888eead02d6193e",
+   "localFile": "sources/fetched/d819d9898ca9-K181703.pdf",
+   "textFile": "sources/text/d819d9898ca9-K181703.pdf.txt",
+   "rawTextFile": "sources/text/d819d9898ca9-K181703.pdf.raw.txt"
   },
   "src-nobel-catalog-2425": {
    "title": "Nobel Biocare Product Catalog 2024/2025, digital update (GMT 102417)",
@@ -54,6 +63,15 @@
    "localFile": "sources/fetched/0cb9d94c4233-GMT_98798_Universal_Base_product_overview_2025_GB_25.1.pdf",
    "textFile": "sources/text/0cb9d94c4233-GMT_98798_Universal_Base_product_overview_2025_GB_25.1.pdf.txt",
    "rawTextFile": "sources/text/0cb9d94c4233-GMT_98798_Universal_Base_product_overview_2025_GB_25.1.pdf.raw.txt"
+  },
+  "src-stmn-blx-brochure": {
+   "title": "Straumann BLX brochure",
+   "url": "https://straumann.com/content/dam/media-center/straumann/en-gb/documents/brochure/general-information/StraumannBLX_Brochure.pdf",
+   "filename": null,
+   "contentHash": "sha256:63644e45284c611b9a5930b69174df87a7a9a1c4250819211d8a49dd449ed6ba",
+   "localFile": "sources/fetched/63644e45284c-StraumannBLX_Brochure.pdf",
+   "textFile": "sources/text/63644e45284c-StraumannBLX_Brochure.pdf.txt",
+   "rawTextFile": "sources/text/63644e45284c-StraumannBLX_Brochure.pdf.raw.txt"
   },
   "src-stmn-iexcel-2026": {
    "title": "Straumann iEXCEL Product Catalog, International edition (450.036)",
@@ -145,6 +163,15 @@
    "textFile": "sources/text/ffe3015e6445-zvinst0191_gentek_restorations_catalogue_final.pdf.txt",
    "rawTextFile": "sources/text/ffe3015e6445-zvinst0191_gentek_restorations_catalogue_final.pdf.raw.txt"
   },
+  "src-zv-restorative-manual": {
+   "title": "T3 / Osseotite Implant Restorative Manual (ZVINST0102)",
+   "url": "https://www.zimvie.com/content/dam/zimvie-corporate/en/dental/literature/zvinst0102/zvinst0102_t3_osseotite_implant_restorative_manual_final_secured.pdf",
+   "filename": null,
+   "contentHash": "sha256:d1c7797af549c3e546e73f60dfe58f6d28c35d0797f6d87a2a1a1b29c1076094",
+   "localFile": "sources/fetched/d1c7797af549-zvinst0102_t3_osseotite_implant_restorative_manual_final_secured.pdf",
+   "textFile": "sources/text/d1c7797af549-zvinst0102_t3_osseotite_implant_restorative_manual_final_secured.pdf.txt",
+   "rawTextFile": "sources/text/d1c7797af549-zvinst0102_t3_osseotite_implant_restorative_manual_final_secured.pdf.raw.txt"
+  },
   "src-zv-tooling-chart": {
    "title": "Restorative Tooling Chart, Certain and External Hex (ZV3222)",
    "url": "https://www.zimvie.com/content/dam/zimvie-corporate/en/dental/literature/zv3222/zv3222_certain_ex_hex_rest_tool_guide_final_secured.pdf",
@@ -158,25 +185,38 @@
  "claims": [
   {
    "key": "conn:conn-stmn-torcfit",
-   "asserts": "Connection \"Straumann TorcFit™\" exists (type recorded as \"unspecified\")",
+   "asserts": "Connection \"Straumann TorcFit™\" exists (type recorded as \"conical-torx\")",
    "claim": {
     "relationship": "manufacturer-claimed",
     "confidence": "single-source-needs-review",
     "meetsVerifiedBar": true,
     "needsInput": false,
     "sources": [
+     "src-stmn-blx-brochure",
+     "src-fda-k181703",
      "src-stmn-variobase-ifu-intl"
     ],
     "evidence": {
-     "quote": "RB (Regular Base, TorcFit™) Parts labeled RB/WB",
-     "location": "§ 9. Compatibility information"
+     "quote": "Hybrid internal conical connection",
+     "location": "p. 5"
     },
-    "additionalEvidence": []
+    "additionalEvidence": [
+     {
+      "source": "src-fda-k181703",
+      "quote": "The connection is identified as conical fitting with Torx style engaging feature.",
+      "location": "p. 5"
+     },
+     {
+      "source": "src-stmn-variobase-ifu-intl",
+      "quote": "RB (Regular Base, TorcFit™) Parts labeled RB/WB",
+      "location": "§ 9. Compatibility information"
+     }
+    ]
    }
   },
   {
    "key": "conn:conn-nobel-trioval",
-   "asserts": "Connection \"Nobel Biocare trioval conical connection\" exists (type recorded as \"internal-conical-trioval\")",
+   "asserts": "Connection \"Nobel trioval (N1)\" exists (type recorded as \"trioval-conical\")",
    "claim": {
     "relationship": "manufacturer-claimed",
     "confidence": "single-source-needs-review",
@@ -194,7 +234,7 @@
   },
   {
    "key": "conn:conn-nobel-cc",
-   "asserts": "Connection \"Nobel Biocare conical connection (CC)\" exists (type recorded as \"internal-conical\")",
+   "asserts": "Connection \"Nobel conical (CC)\" exists (type recorded as \"conical\")",
    "claim": {
     "relationship": "manufacturer-claimed",
     "confidence": "single-source-needs-review",
@@ -212,7 +252,7 @@
   },
   {
    "key": "conn:conn-nobel-exhex",
-   "asserts": "Connection \"Nobel Biocare external hex (Brånemark)\" exists (type recorded as \"external-hex\")",
+   "asserts": "Connection \"Nobel external hex\" exists (type recorded as \"external-hex\")",
    "claim": {
     "relationship": "manufacturer-claimed",
     "confidence": "single-source-needs-review",
@@ -230,7 +270,7 @@
   },
   {
    "key": "conn:conn-nobel-tri",
-   "asserts": "Connection \"Nobel Biocare tri-channel\" exists (type recorded as \"internal-tri-channel\")",
+   "asserts": "Connection \"Nobel tri-channel\" exists (type recorded as \"tri-channel\")",
    "claim": {
     "relationship": "manufacturer-claimed",
     "confidence": "single-source-needs-review",
@@ -248,25 +288,25 @@
   },
   {
    "key": "conn:conn-zv-certain",
-   "asserts": "Connection \"ZimVie (Biomet 3i) Certain internal connection\" exists (type recorded as \"internal-unspecified\")",
+   "asserts": "Connection \"ZimVie Certain (6/12 hex)\" exists (type recorded as \"internal-hex\")",
    "claim": {
     "relationship": "manufacturer-claimed",
     "confidence": "single-source-needs-review",
     "meetsVerifiedBar": true,
     "needsInput": false,
     "sources": [
-     "src-zv-certain-catalog"
+     "src-zv-restorative-manual"
     ],
     "evidence": {
-     "quote": "Tapered Certain Internal Connection Implants",
-     "location": "p. 4"
+     "quote": "The 6/12 hex inside the internal connection incorporates both a 6-point single and a 12-point double hex.",
+     "location": "p. 8, § Certain Internal Connection"
     },
     "additionalEvidence": []
    }
   },
   {
    "key": "conn:conn-zv-exhex",
-   "asserts": "Connection \"ZimVie (Biomet 3i) External Hex\" exists (type recorded as \"external-hex\")",
+   "asserts": "Connection \"ZimVie External Hex\" exists (type recorded as \"external-hex\")",
    "claim": {
     "relationship": "manufacturer-claimed",
     "confidence": "single-source-needs-review",
@@ -284,7 +324,7 @@
   },
   {
    "key": "sys:sys-stmn-blx:0",
-   "asserts": "Straumann BLX is a current product line using connection conn-stmn-torcfit",
+   "asserts": "Straumann BLX has product status \"current\" and uses connection conn-stmn-torcfit",
    "claim": {
     "relationship": "manufacturer-claimed",
     "confidence": "single-source-needs-review",
@@ -384,7 +424,7 @@
   },
   {
    "key": "sys:sys-stmn-tlx:0",
-   "asserts": "Straumann TLX is a current product line using connection conn-stmn-torcfit",
+   "asserts": "Straumann TLX has product status \"current\" and uses connection conn-stmn-torcfit",
    "claim": {
     "relationship": "manufacturer-claimed",
     "confidence": "single-source-needs-review",
@@ -510,7 +550,7 @@
   },
   {
    "key": "sys:sys-nobel-n1:0",
-   "asserts": "Nobel Biocare Nobel Biocare N1 (TCC) is a current product line using connection conn-nobel-trioval",
+   "asserts": "Nobel Biocare Nobel Biocare N1 (TCC) has product status \"current\" and uses connection conn-nobel-trioval",
    "claim": {
     "relationship": "manufacturer-claimed",
     "confidence": "single-source-needs-review",
@@ -586,7 +626,7 @@
   },
   {
    "key": "sys:sys-nobel-active:0",
-   "asserts": "Nobel Biocare NobelActive is a current product line using connection conn-nobel-cc",
+   "asserts": "Nobel Biocare NobelActive has product status \"current\" and uses connection conn-nobel-cc",
    "claim": {
     "relationship": "manufacturer-claimed",
     "confidence": "single-source-needs-review",
@@ -714,7 +754,7 @@
   },
   {
    "key": "sys:sys-nobel-parallel-cc:0",
-   "asserts": "Nobel Biocare NobelParallel Conical Connection is a current product line using connection conn-nobel-cc",
+   "asserts": "Nobel Biocare NobelParallel Conical Connection has product status \"current\" and uses connection conn-nobel-cc",
    "claim": {
     "relationship": "manufacturer-claimed",
     "confidence": "single-source-needs-review",
@@ -816,7 +856,7 @@
   },
   {
    "key": "sys:sys-nobel-replace-cc:0",
-   "asserts": "Nobel Biocare NobelReplace Conical Connection is a current product line using connection conn-nobel-cc",
+   "asserts": "Nobel Biocare NobelReplace Conical Connection has product status \"current\" and uses connection conn-nobel-cc",
    "claim": {
     "relationship": "manufacturer-claimed",
     "confidence": "single-source-needs-review",
@@ -892,7 +932,7 @@
   },
   {
    "key": "sys:sys-nobel-branemark:0",
-   "asserts": "Nobel Biocare Brånemark System Mk III is a current product line using connection conn-nobel-exhex",
+   "asserts": "Nobel Biocare Brånemark System Mk III has product status \"current\" and uses connection conn-nobel-exhex",
    "claim": {
     "relationship": "manufacturer-claimed",
     "confidence": "single-source-needs-review",
@@ -994,7 +1034,7 @@
   },
   {
    "key": "sys:sys-nobel-speedy-groovy:0",
-   "asserts": "Nobel Biocare NobelSpeedy Groovy is a current product line using connection conn-nobel-exhex",
+   "asserts": "Nobel Biocare NobelSpeedy Groovy has product status \"current\" and uses connection conn-nobel-exhex",
    "claim": {
     "relationship": "manufacturer-claimed",
     "confidence": "single-source-needs-review",
@@ -1102,7 +1142,7 @@
   },
   {
    "key": "sys:sys-nobel-replace-select-tapered:0",
-   "asserts": "Nobel Biocare Replace Select Tapered is a current product line using connection conn-nobel-tri",
+   "asserts": "Nobel Biocare Replace Select Tapered has product status \"current\" and uses connection conn-nobel-tri",
    "claim": {
     "relationship": "manufacturer-claimed",
     "confidence": "single-source-needs-review",
@@ -1217,7 +1257,7 @@
   },
   {
    "key": "sys:sys-nobel-replace-select-tc:0",
-   "asserts": "Nobel Biocare Replace Select TC is a current product line using connection conn-nobel-tri",
+   "asserts": "Nobel Biocare Replace Select TC has product status \"current\" and uses connection conn-nobel-tri",
    "claim": {
     "relationship": "manufacturer-claimed",
     "confidence": "single-source-needs-review",
@@ -1287,11 +1327,11 @@
   },
   {
    "key": "sys:sys-nobel-replace-select-straight:0",
-   "asserts": "Nobel Biocare Replace Select Straight is a current product line using connection conn-nobel-tri",
+   "asserts": "Nobel Biocare Replace Select Straight has product status \"discontinued-still-restored\" and uses connection conn-nobel-tri",
    "claim": {
     "relationship": "manufacturer-claimed",
-    "confidence": "single-source-needs-review",
-    "meetsVerifiedBar": true,
+    "confidence": "unverified",
+    "meetsVerifiedBar": false,
     "needsInput": false,
     "sources": [
      "src-nobel-ifu6002"
@@ -1362,11 +1402,11 @@
   },
   {
    "key": "sys:sys-nobel-speedy-replace:0",
-   "asserts": "Nobel Biocare NobelSpeedy Replace is a current product line using connection conn-nobel-tri",
+   "asserts": "Nobel Biocare NobelSpeedy Replace has product status \"discontinued-still-restored\" and uses connection conn-nobel-tri",
    "claim": {
     "relationship": "manufacturer-claimed",
-    "confidence": "single-source-needs-review",
-    "meetsVerifiedBar": true,
+    "confidence": "unverified",
+    "meetsVerifiedBar": false,
     "needsInput": false,
     "sources": [
      "src-nobel-ifu6002"
@@ -1421,8 +1461,8 @@
    "asserts": "Nobel Biocare NobelSpeedy Replace has platform \"WP\"",
    "claim": {
     "relationship": "manufacturer-claimed",
-    "confidence": "single-source-needs-review",
-    "meetsVerifiedBar": true,
+    "confidence": "unverified",
+    "meetsVerifiedBar": false,
     "needsInput": false,
     "sources": [
      "src-nobel-ifu6002"
@@ -1437,11 +1477,11 @@
   },
   {
    "key": "sys:sys-nobel-replace-straight:0",
-   "asserts": "Nobel Biocare NobelReplace Straight is a current product line using connection conn-nobel-tri",
+   "asserts": "Nobel Biocare NobelReplace Straight has product status \"discontinued-still-restored\" and uses connection conn-nobel-tri",
    "claim": {
     "relationship": "manufacturer-claimed",
-    "confidence": "single-source-needs-review",
-    "meetsVerifiedBar": true,
+    "confidence": "unverified",
+    "meetsVerifiedBar": false,
     "needsInput": false,
     "sources": [
      "src-nobel-ifu6002"
@@ -1496,8 +1536,8 @@
    "asserts": "Nobel Biocare NobelReplace Straight has platform \"WP\"",
    "claim": {
     "relationship": "manufacturer-claimed",
-    "confidence": "single-source-needs-review",
-    "meetsVerifiedBar": true,
+    "confidence": "unverified",
+    "meetsVerifiedBar": false,
     "needsInput": false,
     "sources": [
      "src-nobel-ifu6002"
@@ -1512,11 +1552,11 @@
   },
   {
    "key": "sys:sys-nobel-replace-tapered:0",
-   "asserts": "Nobel Biocare NobelReplace Tapered (incl. Groovy, PS) is a current product line using connection conn-nobel-tri",
+   "asserts": "Nobel Biocare NobelReplace Tapered (incl. Groovy, PS) has product status \"discontinued-still-restored\" and uses connection conn-nobel-tri",
    "claim": {
     "relationship": "manufacturer-claimed",
-    "confidence": "single-source-needs-review",
-    "meetsVerifiedBar": true,
+    "confidence": "unverified",
+    "meetsVerifiedBar": false,
     "needsInput": false,
     "sources": [
      "src-nobel-ifu6002"
@@ -1552,8 +1592,8 @@
    "asserts": "Nobel Biocare NobelReplace Tapered (incl. Groovy, PS) has platform \"RP\"",
    "claim": {
     "relationship": "manufacturer-claimed",
-    "confidence": "single-source-needs-review",
-    "meetsVerifiedBar": true,
+    "confidence": "unverified",
+    "meetsVerifiedBar": false,
     "needsInput": false,
     "sources": [
      "src-nobel-ifu6002"
@@ -1571,8 +1611,8 @@
    "asserts": "Nobel Biocare NobelReplace Tapered (incl. Groovy, PS) has platform \"WP\"",
    "claim": {
     "relationship": "manufacturer-claimed",
-    "confidence": "single-source-needs-review",
-    "meetsVerifiedBar": true,
+    "confidence": "unverified",
+    "meetsVerifiedBar": false,
     "needsInput": false,
     "sources": [
      "src-nobel-ifu6002"
@@ -1587,7 +1627,7 @@
   },
   {
    "key": "sys:sys-zv-certain:0",
-   "asserts": "ZimVie (Biomet 3i) Certain (T3 PRO, T3, Osseotite, PREVAIL) is a current product line using connection conn-zv-certain",
+   "asserts": "ZimVie (Biomet 3i) Certain (T3 PRO, T3, Osseotite) has product status \"current\" and uses connection conn-zv-certain",
    "claim": {
     "relationship": "manufacturer-claimed",
     "confidence": "single-source-needs-review",
@@ -1605,7 +1645,7 @@
   },
   {
    "key": "plat:sys-zv-certain/certain-34",
-   "asserts": "ZimVie (Biomet 3i) Certain (T3 PRO, T3, Osseotite, PREVAIL) has platform \"3.4 mm (Certain)\"",
+   "asserts": "ZimVie (Biomet 3i) Certain (T3 PRO, T3, Osseotite) has platform \"3.4 mm (Certain)\" with implant diameter(s) 3.25, 4 (platform-switched 4/3) mm",
    "claim": {
     "relationship": "manufacturer-claimed",
     "confidence": "single-source-needs-review",
@@ -1620,11 +1660,24 @@
     },
     "additionalEvidence": []
    },
-   "implantDiameterEvidence": []
+   "implantDiameterEvidence": [
+    {
+     "mm": "3.25",
+     "source": "src-zv-certain-catalog",
+     "quote": "Length 4/3 mmP 5/4 mmP 6/5 mmP 3.25 mmD 4 mmD 5 mmD 6 mmD",
+     "location": "p. 4"
+    },
+    {
+     "mm": "4 (platform-switched 4/3)",
+     "source": "src-zv-certain-catalog",
+     "quote": "Length 4/3 mmP 5/4 mmP 6/5 mmP 3.25 mmD 4 mmD 5 mmD 6 mmD",
+     "location": "p. 4"
+    }
+   ]
   },
   {
    "key": "plat:sys-zv-certain/certain-41",
-   "asserts": "ZimVie (Biomet 3i) Certain (T3 PRO, T3, Osseotite, PREVAIL) has platform \"4.1 mm (Certain)\"",
+   "asserts": "ZimVie (Biomet 3i) Certain (T3 PRO, T3, Osseotite) has platform \"4.1 mm (Certain)\" with implant diameter(s) 4, 5 (platform-switched 5/4) mm",
    "claim": {
     "relationship": "manufacturer-claimed",
     "confidence": "single-source-needs-review",
@@ -1639,11 +1692,24 @@
     },
     "additionalEvidence": []
    },
-   "implantDiameterEvidence": []
+   "implantDiameterEvidence": [
+    {
+     "mm": "4",
+     "source": "src-zv-certain-catalog",
+     "quote": "Length 4/3 mmP 5/4 mmP 6/5 mmP 3.25 mmD 4 mmD 5 mmD 6 mmD",
+     "location": "p. 4"
+    },
+    {
+     "mm": "5 (platform-switched 5/4)",
+     "source": "src-zv-certain-catalog",
+     "quote": "Length 4/3 mmP 5/4 mmP 6/5 mmP 3.25 mmD 4 mmD 5 mmD 6 mmD",
+     "location": "p. 4"
+    }
+   ]
   },
   {
    "key": "plat:sys-zv-certain/certain-50",
-   "asserts": "ZimVie (Biomet 3i) Certain (T3 PRO, T3, Osseotite, PREVAIL) has platform \"5.0 mm (Certain)\"",
+   "asserts": "ZimVie (Biomet 3i) Certain (T3 PRO, T3, Osseotite) has platform \"5.0 mm (Certain)\" with implant diameter(s) 5, 6 (platform-switched 6/5) mm",
    "claim": {
     "relationship": "manufacturer-claimed",
     "confidence": "single-source-needs-review",
@@ -1658,11 +1724,24 @@
     },
     "additionalEvidence": []
    },
-   "implantDiameterEvidence": []
+   "implantDiameterEvidence": [
+    {
+     "mm": "5",
+     "source": "src-zv-certain-catalog",
+     "quote": "Length 4/3 mmP 5/4 mmP 6/5 mmP 3.25 mmD 4 mmD 5 mmD 6 mmD",
+     "location": "p. 4"
+    },
+    {
+     "mm": "6 (platform-switched 6/5)",
+     "source": "src-zv-certain-catalog",
+     "quote": "Length 4/3 mmP 5/4 mmP 6/5 mmP 3.25 mmD 4 mmD 5 mmD 6 mmD",
+     "location": "p. 4"
+    }
+   ]
   },
   {
    "key": "plat:sys-zv-certain/certain-60",
-   "asserts": "ZimVie (Biomet 3i) Certain (T3 PRO, T3, Osseotite, PREVAIL) has platform \"6.0 mm (Certain)\"",
+   "asserts": "ZimVie (Biomet 3i) Certain (T3 PRO, T3, Osseotite) has platform \"6.0 mm (Certain)\" with implant diameter(s) 6 mm",
    "claim": {
     "relationship": "manufacturer-claimed",
     "confidence": "single-source-needs-review",
@@ -1677,11 +1756,18 @@
     },
     "additionalEvidence": []
    },
-   "implantDiameterEvidence": []
+   "implantDiameterEvidence": [
+    {
+     "mm": "6",
+     "source": "src-zv-certain-catalog",
+     "quote": "Length 4/3 mmP 5/4 mmP 6/5 mmP 3.25 mmD 4 mmD 5 mmD 6 mmD",
+     "location": "p. 4"
+    }
+   ]
   },
   {
    "key": "sys:sys-zv-exhex:0",
-   "asserts": "ZimVie (Biomet 3i) External Hex (T3, Osseotite) is a current product line using connection conn-zv-exhex",
+   "asserts": "ZimVie (Biomet 3i) External Hex (T3, Osseotite) has product status \"current\" and uses connection conn-zv-exhex",
    "claim": {
     "relationship": "manufacturer-claimed",
     "confidence": "single-source-needs-review",
@@ -1699,7 +1785,7 @@
   },
   {
    "key": "plat:sys-zv-exhex/exhex-34",
-   "asserts": "ZimVie (Biomet 3i) External Hex (T3, Osseotite) has platform \"3.4 mm (External Hex)\"",
+   "asserts": "ZimVie (Biomet 3i) External Hex (T3, Osseotite) has platform \"3.4 mm (External Hex)\" with implant diameter(s) 3.25 mm",
    "claim": {
     "relationship": "manufacturer-claimed",
     "confidence": "single-source-needs-review",
@@ -1714,11 +1800,18 @@
     },
     "additionalEvidence": []
    },
-   "implantDiameterEvidence": []
+   "implantDiameterEvidence": [
+    {
+     "mm": "3.25",
+     "source": "src-zv-exhex-ordering",
+     "quote": "3.25 mmD x 3.4 mmP",
+     "location": "p. 2"
+    }
+   ]
   },
   {
    "key": "plat:sys-zv-exhex/exhex-41",
-   "asserts": "ZimVie (Biomet 3i) External Hex (T3, Osseotite) has platform \"4.1 mm (External Hex)\"",
+   "asserts": "ZimVie (Biomet 3i) External Hex (T3, Osseotite) has platform \"4.1 mm (External Hex)\" with implant diameter(s) 3.75, 4.0 mm",
    "claim": {
     "relationship": "manufacturer-claimed",
     "confidence": "single-source-needs-review",
@@ -1733,11 +1826,24 @@
     },
     "additionalEvidence": []
    },
-   "implantDiameterEvidence": []
+   "implantDiameterEvidence": [
+    {
+     "mm": "3.75",
+     "source": "src-zv-exhex-ordering",
+     "quote": "3.75 mmD x 4.1 mmP",
+     "location": "p. 3"
+    },
+    {
+     "mm": "4.0",
+     "source": "src-zv-exhex-ordering",
+     "quote": "4.0 mmD x 4.1 mmP",
+     "location": "p. 2"
+    }
+   ]
   },
   {
    "key": "plat:sys-zv-exhex/exhex-50",
-   "asserts": "ZimVie (Biomet 3i) External Hex (T3, Osseotite) has platform \"5.0 mm (External Hex)\"",
+   "asserts": "ZimVie (Biomet 3i) External Hex (T3, Osseotite) has platform \"5.0 mm (External Hex)\" with implant diameter(s) 5.0 mm",
    "claim": {
     "relationship": "manufacturer-claimed",
     "confidence": "single-source-needs-review",
@@ -1752,11 +1858,18 @@
     },
     "additionalEvidence": []
    },
-   "implantDiameterEvidence": []
+   "implantDiameterEvidence": [
+    {
+     "mm": "5.0",
+     "source": "src-zv-exhex-ordering",
+     "quote": "5.0 mmD x 5.0 mmP",
+     "location": "p. 2"
+    }
+   ]
   },
   {
    "key": "plat:sys-zv-exhex/exhex-60",
-   "asserts": "ZimVie (Biomet 3i) External Hex (T3, Osseotite) has platform \"6.0 mm (External Hex)\"",
+   "asserts": "ZimVie (Biomet 3i) External Hex (T3, Osseotite) has platform \"6.0 mm (External Hex)\" with implant diameter(s) 6.0 mm",
    "claim": {
     "relationship": "manufacturer-claimed",
     "confidence": "single-source-needs-review",
@@ -1771,7 +1884,14 @@
     },
     "additionalEvidence": []
    },
-   "implantDiameterEvidence": []
+   "implantDiameterEvidence": [
+    {
+     "mm": "6.0",
+     "source": "src-zv-exhex-ordering",
+     "quote": "6.0 mmD x 6.0 mmP",
+     "location": "p. 2"
+    }
+   ]
   },
   {
    "key": "fit:inst-stmn-rb-analog@rb",
@@ -16531,7 +16651,7 @@
   },
   {
    "key": "fit:inst-zv-certain-34-digital-analog@certain-34",
-   "asserts": "analog \"Certain 3.4 mm Digital Analog (stone or 3D printed model)\" (ZimVie (Biomet 3i); art. IMMILA) fits ZimVie (Biomet 3i) Certain (T3 PRO, T3, Osseotite, PREVAIL), platform 3.4 mm (Certain)",
+   "asserts": "analog \"Certain 3.4 mm Digital Analog (stone or 3D printed model)\" (ZimVie (Biomet 3i); art. IMMILA) fits ZimVie (Biomet 3i) Certain (T3 PRO, T3, Osseotite), platform 3.4 mm (Certain)",
    "instrument": {
     "id": "inst-zv-certain-34-digital-analog",
     "kind": "analog",
@@ -16607,7 +16727,7 @@
   },
   {
    "key": "fit:inst-zv-certain-41-digital-analog@certain-41",
-   "asserts": "analog \"Certain 4.1 mm Digital Analog (stone or 3D printed model)\" (ZimVie (Biomet 3i); art. IILA20) fits ZimVie (Biomet 3i) Certain (T3 PRO, T3, Osseotite, PREVAIL), platform 4.1 mm (Certain)",
+   "asserts": "analog \"Certain 4.1 mm Digital Analog (stone or 3D printed model)\" (ZimVie (Biomet 3i); art. IILA20) fits ZimVie (Biomet 3i) Certain (T3 PRO, T3, Osseotite), platform 4.1 mm (Certain)",
    "instrument": {
     "id": "inst-zv-certain-41-digital-analog",
     "kind": "analog",
@@ -16683,7 +16803,7 @@
   },
   {
    "key": "fit:inst-zv-certain-50-digital-analog@certain-50",
-   "asserts": "analog \"Certain 5.0 mm Digital Analog (stone or 3D printed model)\" (ZimVie (Biomet 3i); art. IILAW5) fits ZimVie (Biomet 3i) Certain (T3 PRO, T3, Osseotite, PREVAIL), platform 5.0 mm (Certain)",
+   "asserts": "analog \"Certain 5.0 mm Digital Analog (stone or 3D printed model)\" (ZimVie (Biomet 3i); art. IILAW5) fits ZimVie (Biomet 3i) Certain (T3 PRO, T3, Osseotite), platform 5.0 mm (Certain)",
    "instrument": {
     "id": "inst-zv-certain-50-digital-analog",
     "kind": "analog",
@@ -16759,7 +16879,7 @@
   },
   {
    "key": "fit:inst-zv-certain-60-digital-analog@certain-60",
-   "asserts": "analog \"Certain 6.0 mm Digital Analog (stone or 3D printed model)\" (ZimVie (Biomet 3i); art. IILAW6) fits ZimVie (Biomet 3i) Certain (T3 PRO, T3, Osseotite, PREVAIL), platform 6.0 mm (Certain)",
+   "asserts": "analog \"Certain 6.0 mm Digital Analog (stone or 3D printed model)\" (ZimVie (Biomet 3i); art. IILAW6) fits ZimVie (Biomet 3i) Certain (T3 PRO, T3, Osseotite), platform 6.0 mm (Certain)",
    "instrument": {
     "id": "inst-zv-certain-60-digital-analog",
     "kind": "analog",
@@ -16835,7 +16955,7 @@
   },
   {
    "key": "fit:inst-zv-certain-34-encode@certain-34",
-   "asserts": "scan-body \"BellaTek Encode / Encode Emergence healing abutment, Certain 3.4 mm (scanned as the scan body)\" (ZimVie (Biomet 3i); art. IEHA343, IEHA344, IEHA346, IEHA348, IEHA353, IEHA354, IEHA356, IEHA358, IEEHA343, IEEHA345, IEEHA347, IEEHA353, IEEHA355, IEEHA357) fits ZimVie (Biomet 3i) Certain (T3 PRO, T3, Osseotite, PREVAIL), platform 3.4 mm (Certain)",
+   "asserts": "scan-body \"BellaTek Encode / Encode Emergence healing abutment, Certain 3.4 mm (scanned as the scan body)\" (ZimVie (Biomet 3i); art. IEHA343, IEHA344, IEHA346, IEHA348, IEHA353, IEHA354, IEHA356, IEHA358, IEEHA343, IEEHA345, IEEHA347, IEEHA353, IEEHA355, IEEHA357) fits ZimVie (Biomet 3i) Certain (T3 PRO, T3, Osseotite), platform 3.4 mm (Certain)",
    "instrument": {
     "id": "inst-zv-certain-34-encode",
     "kind": "scan-body",
@@ -16888,7 +17008,7 @@
   },
   {
    "key": "fit:inst-zv-certain-41-encode@certain-41",
-   "asserts": "scan-body \"BellaTek Encode / Encode Emergence healing abutment, Certain 4.1 mm (scanned as the scan body)\" (ZimVie (Biomet 3i); art. IEHA443, IEHA444, IEHA446, IEHA448, IEHA453, IEHA454, IEHA456, IEHA458, IEHA463, IEHA464, IEHA466, IEHA468, IEEHA443, IEEHA445, IEEHA447, IEEHA453, IEEHA455, IEEHA457, IEEHA463, IEEHA465, IEEHA467, IEEHA473, IEEHA475, IEEHA477) fits ZimVie (Biomet 3i) Certain (T3 PRO, T3, Osseotite, PREVAIL), platform 4.1 mm (Certain)",
+   "asserts": "scan-body \"BellaTek Encode / Encode Emergence healing abutment, Certain 4.1 mm (scanned as the scan body)\" (ZimVie (Biomet 3i); art. IEHA443, IEHA444, IEHA446, IEHA448, IEHA453, IEHA454, IEHA456, IEHA458, IEHA463, IEHA464, IEHA466, IEHA468, IEEHA443, IEEHA445, IEEHA447, IEEHA453, IEEHA455, IEEHA457, IEEHA463, IEEHA465, IEEHA467, IEEHA473, IEEHA475, IEEHA477) fits ZimVie (Biomet 3i) Certain (T3 PRO, T3, Osseotite), platform 4.1 mm (Certain)",
    "instrument": {
     "id": "inst-zv-certain-41-encode",
     "kind": "scan-body",
@@ -16951,7 +17071,7 @@
   },
   {
    "key": "fit:inst-zv-certain-50-encode@certain-50",
-   "asserts": "scan-body \"BellaTek Encode / Encode Emergence healing abutment, Certain 5.0 mm (scanned as the scan body)\" (ZimVie (Biomet 3i); art. IEHA553, IEHA554, IEHA556, IEHA558, IEHA563, IEHA564, IEHA566, IEHA568, IEEHA553, IEEHA555, IEEHA557, IEEHA563, IEEHA565, IEEHA567, IEEHA573, IEEHA575, IEEHA577) fits ZimVie (Biomet 3i) Certain (T3 PRO, T3, Osseotite, PREVAIL), platform 5.0 mm (Certain)",
+   "asserts": "scan-body \"BellaTek Encode / Encode Emergence healing abutment, Certain 5.0 mm (scanned as the scan body)\" (ZimVie (Biomet 3i); art. IEHA553, IEHA554, IEHA556, IEHA558, IEHA563, IEHA564, IEHA566, IEHA568, IEEHA553, IEEHA555, IEEHA557, IEEHA563, IEEHA565, IEEHA567, IEEHA573, IEEHA575, IEEHA577) fits ZimVie (Biomet 3i) Certain (T3 PRO, T3, Osseotite), platform 5.0 mm (Certain)",
    "instrument": {
     "id": "inst-zv-certain-50-encode",
     "kind": "scan-body",
@@ -17007,7 +17127,7 @@
   },
   {
    "key": "fit:inst-zv-certain-60-encode@certain-60",
-   "asserts": "scan-body \"BellaTek Encode / Encode Emergence healing abutment, Certain 6.0 mm (scanned as the scan body)\" (ZimVie (Biomet 3i); art. IEHA663, IEHA664, IEHA666, IEHA668, IEEHA663, IEEHA665, IEEHA6683, IEEHA6685, IEEHA673, IEEHA675) fits ZimVie (Biomet 3i) Certain (T3 PRO, T3, Osseotite, PREVAIL), platform 6.0 mm (Certain)",
+   "asserts": "scan-body \"BellaTek Encode / Encode Emergence healing abutment, Certain 6.0 mm (scanned as the scan body)\" (ZimVie (Biomet 3i); art. IEHA663, IEHA664, IEHA666, IEHA668, IEEHA663, IEEHA665, IEEHA6683, IEEHA6685, IEEHA673, IEEHA675) fits ZimVie (Biomet 3i) Certain (T3 PRO, T3, Osseotite), platform 6.0 mm (Certain)",
    "instrument": {
     "id": "inst-zv-certain-60-encode",
     "kind": "scan-body",
@@ -17228,7 +17348,7 @@
   },
   {
    "key": "fit:inst-zv-certain-34-gentek-scanbody@certain-34",
-   "asserts": "scan-body \"GenTek Scan Body, Certain 3.4 mm\" (ZimVie (Biomet 3i); art. ZFX05Z-ZB-CE-34) fits ZimVie (Biomet 3i) Certain (T3 PRO, T3, Osseotite, PREVAIL), platform 3.4 mm (Certain)",
+   "asserts": "scan-body \"GenTek Scan Body, Certain 3.4 mm\" (ZimVie (Biomet 3i); art. ZFX05Z-ZB-CE-34) fits ZimVie (Biomet 3i) Certain (T3 PRO, T3, Osseotite), platform 3.4 mm (Certain)",
    "instrument": {
     "id": "inst-zv-certain-34-gentek-scanbody",
     "kind": "scan-body",
@@ -17257,7 +17377,7 @@
   },
   {
    "key": "fit:inst-zv-certain-41-gentek-scanbody@certain-41",
-   "asserts": "scan-body \"GenTek Scan Body, Certain 4.1 mm\" (ZimVie (Biomet 3i); art. ZFX05Z-ZB-CE-41) fits ZimVie (Biomet 3i) Certain (T3 PRO, T3, Osseotite, PREVAIL), platform 4.1 mm (Certain)",
+   "asserts": "scan-body \"GenTek Scan Body, Certain 4.1 mm\" (ZimVie (Biomet 3i); art. ZFX05Z-ZB-CE-41) fits ZimVie (Biomet 3i) Certain (T3 PRO, T3, Osseotite), platform 4.1 mm (Certain)",
    "instrument": {
     "id": "inst-zv-certain-41-gentek-scanbody",
     "kind": "scan-body",
@@ -17286,7 +17406,7 @@
   },
   {
    "key": "fit:inst-zv-certain-50-gentek-scanbody@certain-50",
-   "asserts": "scan-body \"GenTek Scan Body, Certain 5.0 mm\" (ZimVie (Biomet 3i); art. ZFX05Z-ZB-CE-50) fits ZimVie (Biomet 3i) Certain (T3 PRO, T3, Osseotite, PREVAIL), platform 5.0 mm (Certain)",
+   "asserts": "scan-body \"GenTek Scan Body, Certain 5.0 mm\" (ZimVie (Biomet 3i); art. ZFX05Z-ZB-CE-50) fits ZimVie (Biomet 3i) Certain (T3 PRO, T3, Osseotite), platform 5.0 mm (Certain)",
    "instrument": {
     "id": "inst-zv-certain-50-gentek-scanbody",
     "kind": "scan-body",
@@ -17315,7 +17435,7 @@
   },
   {
    "key": "fit:inst-zv-certain-60-gentek-scanbody@certain-60",
-   "asserts": "scan-body \"GenTek Scan Body, Certain 6.0 mm\" (ZimVie (Biomet 3i); art. ZFX05Z-ZB-CE-60) fits ZimVie (Biomet 3i) Certain (T3 PRO, T3, Osseotite, PREVAIL), platform 6.0 mm (Certain)",
+   "asserts": "scan-body \"GenTek Scan Body, Certain 6.0 mm\" (ZimVie (Biomet 3i); art. ZFX05Z-ZB-CE-60) fits ZimVie (Biomet 3i) Certain (T3 PRO, T3, Osseotite), platform 6.0 mm (Certain)",
    "instrument": {
     "id": "inst-zv-certain-60-gentek-scanbody",
     "kind": "scan-body",
@@ -17460,7 +17580,7 @@
   },
   {
    "key": "fit:inst-zv-certain-34-gentek-tibase@certain-34",
-   "asserts": "ti-base \"GenTek Ti-Base with standard post, engaging, Certain 3.4 mm\" (ZimVie (Biomet 3i); art. ZFX11-ZB-CE-3447-ES) fits ZimVie (Biomet 3i) Certain (T3 PRO, T3, Osseotite, PREVAIL), platform 3.4 mm (Certain)",
+   "asserts": "ti-base \"GenTek Ti-Base with standard post, engaging, Certain 3.4 mm\" (ZimVie (Biomet 3i); art. ZFX11-ZB-CE-3447-ES) fits ZimVie (Biomet 3i) Certain (T3 PRO, T3, Osseotite), platform 3.4 mm (Certain)",
    "instrument": {
     "id": "inst-zv-certain-34-gentek-tibase",
     "kind": "ti-base",
@@ -17489,7 +17609,7 @@
   },
   {
    "key": "fit:inst-zv-certain-34-gentek-tibase-ne@certain-34",
-   "asserts": "ti-base \"GenTek Ti-Base with standard post, non-engaging, Certain 3.4 mm\" (ZimVie (Biomet 3i); art. ZFX11-ZB-CE-3447-NES) fits ZimVie (Biomet 3i) Certain (T3 PRO, T3, Osseotite, PREVAIL), platform 3.4 mm (Certain)",
+   "asserts": "ti-base \"GenTek Ti-Base with standard post, non-engaging, Certain 3.4 mm\" (ZimVie (Biomet 3i); art. ZFX11-ZB-CE-3447-NES) fits ZimVie (Biomet 3i) Certain (T3 PRO, T3, Osseotite), platform 3.4 mm (Certain)",
    "instrument": {
     "id": "inst-zv-certain-34-gentek-tibase-ne",
     "kind": "ti-base",
@@ -17518,7 +17638,7 @@
   },
   {
    "key": "fit:inst-zv-certain-41-gentek-tibase@certain-41",
-   "asserts": "ti-base \"GenTek Ti-Base with standard post, engaging, Certain 4.1 mm\" (ZimVie (Biomet 3i); art. ZFX11-ZB-CE-4147-EL) fits ZimVie (Biomet 3i) Certain (T3 PRO, T3, Osseotite, PREVAIL), platform 4.1 mm (Certain)",
+   "asserts": "ti-base \"GenTek Ti-Base with standard post, engaging, Certain 4.1 mm\" (ZimVie (Biomet 3i); art. ZFX11-ZB-CE-4147-EL) fits ZimVie (Biomet 3i) Certain (T3 PRO, T3, Osseotite), platform 4.1 mm (Certain)",
    "instrument": {
     "id": "inst-zv-certain-41-gentek-tibase",
     "kind": "ti-base",
@@ -17547,7 +17667,7 @@
   },
   {
    "key": "fit:inst-zv-certain-41-gentek-tibase-ne@certain-41",
-   "asserts": "ti-base \"GenTek Ti-Base with standard post, non-engaging, Certain 4.1 mm\" (ZimVie (Biomet 3i); art. ZFX11-ZB-CE-4147-NEL) fits ZimVie (Biomet 3i) Certain (T3 PRO, T3, Osseotite, PREVAIL), platform 4.1 mm (Certain)",
+   "asserts": "ti-base \"GenTek Ti-Base with standard post, non-engaging, Certain 4.1 mm\" (ZimVie (Biomet 3i); art. ZFX11-ZB-CE-4147-NEL) fits ZimVie (Biomet 3i) Certain (T3 PRO, T3, Osseotite), platform 4.1 mm (Certain)",
    "instrument": {
     "id": "inst-zv-certain-41-gentek-tibase-ne",
     "kind": "ti-base",
@@ -17576,7 +17696,7 @@
   },
   {
    "key": "fit:inst-zv-certain-50-gentek-tibase@certain-50",
-   "asserts": "ti-base \"GenTek Ti-Base with standard post, engaging, Certain 5.0 mm\" (ZimVie (Biomet 3i); art. ZFX11-ZB-CE-5047-EL) fits ZimVie (Biomet 3i) Certain (T3 PRO, T3, Osseotite, PREVAIL), platform 5.0 mm (Certain)",
+   "asserts": "ti-base \"GenTek Ti-Base with standard post, engaging, Certain 5.0 mm\" (ZimVie (Biomet 3i); art. ZFX11-ZB-CE-5047-EL) fits ZimVie (Biomet 3i) Certain (T3 PRO, T3, Osseotite), platform 5.0 mm (Certain)",
    "instrument": {
     "id": "inst-zv-certain-50-gentek-tibase",
     "kind": "ti-base",
@@ -17605,7 +17725,7 @@
   },
   {
    "key": "fit:inst-zv-certain-50-gentek-tibase-ne@certain-50",
-   "asserts": "ti-base \"GenTek Ti-Base with standard post, non-engaging, Certain 5.0 mm\" (ZimVie (Biomet 3i); art. ZFX11-ZB-CE-5047-NEL) fits ZimVie (Biomet 3i) Certain (T3 PRO, T3, Osseotite, PREVAIL), platform 5.0 mm (Certain)",
+   "asserts": "ti-base \"GenTek Ti-Base with standard post, non-engaging, Certain 5.0 mm\" (ZimVie (Biomet 3i); art. ZFX11-ZB-CE-5047-NEL) fits ZimVie (Biomet 3i) Certain (T3 PRO, T3, Osseotite), platform 5.0 mm (Certain)",
    "instrument": {
     "id": "inst-zv-certain-50-gentek-tibase-ne",
     "kind": "ti-base",
@@ -17634,7 +17754,7 @@
   },
   {
    "key": "fit:inst-zv-certain-34-asc-tibase@certain-34",
-   "asserts": "ti-base \"GenTek ASC (angulated screw channel) Ti-Base engaging, Certain 3.4 mm\" (ZimVie (Biomet 3i); art. ZFX11ZB-CE34ASZ03E, ZFX11ZB-CE34AS13E, ZFX11ZB-CE34AS26E) fits ZimVie (Biomet 3i) Certain (T3 PRO, T3, Osseotite, PREVAIL), platform 3.4 mm (Certain)",
+   "asserts": "ti-base \"GenTek ASC (angulated screw channel) Ti-Base engaging, Certain 3.4 mm\" (ZimVie (Biomet 3i); art. ZFX11ZB-CE34ASZ03E, ZFX11ZB-CE34AS13E, ZFX11ZB-CE34AS26E) fits ZimVie (Biomet 3i) Certain (T3 PRO, T3, Osseotite), platform 3.4 mm (Certain)",
    "instrument": {
     "id": "inst-zv-certain-34-asc-tibase",
     "kind": "ti-base",
@@ -17672,7 +17792,7 @@
   },
   {
    "key": "fit:inst-zv-certain-34-asc-tibase-ne@certain-34",
-   "asserts": "ti-base \"GenTek ASC Ti-Base non-engaging, Certain 3.4 mm\" (ZimVie (Biomet 3i); art. ZFX11ZB-CE34ASZ03N, ZFX11ZB-CE34AS13N) fits ZimVie (Biomet 3i) Certain (T3 PRO, T3, Osseotite, PREVAIL), platform 3.4 mm (Certain)",
+   "asserts": "ti-base \"GenTek ASC Ti-Base non-engaging, Certain 3.4 mm\" (ZimVie (Biomet 3i); art. ZFX11ZB-CE34ASZ03N, ZFX11ZB-CE34AS13N) fits ZimVie (Biomet 3i) Certain (T3 PRO, T3, Osseotite), platform 3.4 mm (Certain)",
    "instrument": {
     "id": "inst-zv-certain-34-asc-tibase-ne",
     "kind": "ti-base",
@@ -17702,7 +17822,7 @@
   },
   {
    "key": "fit:inst-zv-certain-41-asc-tibase@certain-41",
-   "asserts": "ti-base \"GenTek ASC (angulated screw channel) Ti-Base engaging, Certain 4.1 mm\" (ZimVie (Biomet 3i); art. ZFX11ZB-CE41ASZ03E, ZFX11ZB-CE41AS13E, ZFX11ZB-CE41AS26E) fits ZimVie (Biomet 3i) Certain (T3 PRO, T3, Osseotite, PREVAIL), platform 4.1 mm (Certain)",
+   "asserts": "ti-base \"GenTek ASC (angulated screw channel) Ti-Base engaging, Certain 4.1 mm\" (ZimVie (Biomet 3i); art. ZFX11ZB-CE41ASZ03E, ZFX11ZB-CE41AS13E, ZFX11ZB-CE41AS26E) fits ZimVie (Biomet 3i) Certain (T3 PRO, T3, Osseotite), platform 4.1 mm (Certain)",
    "instrument": {
     "id": "inst-zv-certain-41-asc-tibase",
     "kind": "ti-base",
@@ -17740,7 +17860,7 @@
   },
   {
    "key": "fit:inst-zv-certain-41-asc-tibase-ne@certain-41",
-   "asserts": "ti-base \"GenTek ASC Ti-Base non-engaging, Certain 4.1 mm\" (ZimVie (Biomet 3i); art. ZFX11ZB-CE41ASZ03N, ZFX11ZB-CE41AS13N) fits ZimVie (Biomet 3i) Certain (T3 PRO, T3, Osseotite, PREVAIL), platform 4.1 mm (Certain)",
+   "asserts": "ti-base \"GenTek ASC Ti-Base non-engaging, Certain 4.1 mm\" (ZimVie (Biomet 3i); art. ZFX11ZB-CE41ASZ03N, ZFX11ZB-CE41AS13N) fits ZimVie (Biomet 3i) Certain (T3 PRO, T3, Osseotite), platform 4.1 mm (Certain)",
    "instrument": {
     "id": "inst-zv-certain-41-asc-tibase-ne",
     "kind": "ti-base",
@@ -17770,7 +17890,7 @@
   },
   {
    "key": "fit:inst-zv-certain-50-asc-tibase@certain-50",
-   "asserts": "ti-base \"GenTek ASC (angulated screw channel) Ti-Base engaging, Certain 5.0 mm\" (ZimVie (Biomet 3i); art. ZFX11ZB-CE50ASZ03E, ZFX11ZB-CE50AS13E, ZFX11ZB-CE50AS26E) fits ZimVie (Biomet 3i) Certain (T3 PRO, T3, Osseotite, PREVAIL), platform 5.0 mm (Certain)",
+   "asserts": "ti-base \"GenTek ASC (angulated screw channel) Ti-Base engaging, Certain 5.0 mm\" (ZimVie (Biomet 3i); art. ZFX11ZB-CE50ASZ03E, ZFX11ZB-CE50AS13E, ZFX11ZB-CE50AS26E) fits ZimVie (Biomet 3i) Certain (T3 PRO, T3, Osseotite), platform 5.0 mm (Certain)",
    "instrument": {
     "id": "inst-zv-certain-50-asc-tibase",
     "kind": "ti-base",
@@ -17808,7 +17928,7 @@
   },
   {
    "key": "fit:inst-zv-certain-50-asc-tibase-ne@certain-50",
-   "asserts": "ti-base \"GenTek ASC Ti-Base non-engaging, Certain 5.0 mm\" (ZimVie (Biomet 3i); art. ZFX11ZB-CE50ASZ03N, ZFX11ZB-CE50AS13N) fits ZimVie (Biomet 3i) Certain (T3 PRO, T3, Osseotite, PREVAIL), platform 5.0 mm (Certain)",
+   "asserts": "ti-base \"GenTek ASC Ti-Base non-engaging, Certain 5.0 mm\" (ZimVie (Biomet 3i); art. ZFX11ZB-CE50ASZ03N, ZFX11ZB-CE50AS13N) fits ZimVie (Biomet 3i) Certain (T3 PRO, T3, Osseotite), platform 5.0 mm (Certain)",
    "instrument": {
     "id": "inst-zv-certain-50-asc-tibase-ne",
     "kind": "ti-base",
@@ -17928,7 +18048,7 @@
   },
   {
    "key": "fit:inst-zv-large-hex-driver@certain-34",
-   "asserts": "driver \"Large hex driver .048 in / 1.20 mm (finger drivers and latch/ratchet tips)\" (ZimVie (Biomet 3i); art. PHD02N, PHD03N, IHX1.2D, IXL1.2D, RASH3N, RASH8N) fits ZimVie (Biomet 3i) Certain (T3 PRO, T3, Osseotite, PREVAIL), platform 3.4 mm (Certain)",
+   "asserts": "driver \"Large hex driver .048 in / 1.20 mm (finger drivers and latch/ratchet tips)\" (ZimVie (Biomet 3i); art. PHD02N, PHD03N, IHX1.2D, IXL1.2D, RASH3N, RASH8N) fits ZimVie (Biomet 3i) Certain (T3 PRO, T3, Osseotite), platform 3.4 mm (Certain)",
    "instrument": {
     "id": "inst-zv-large-hex-driver",
     "kind": "driver",
@@ -17962,7 +18082,7 @@
   },
   {
    "key": "fit:inst-zv-large-hex-driver@certain-41",
-   "asserts": "driver \"Large hex driver .048 in / 1.20 mm (finger drivers and latch/ratchet tips)\" (ZimVie (Biomet 3i); art. PHD02N, PHD03N, IHX1.2D, IXL1.2D, RASH3N, RASH8N) fits ZimVie (Biomet 3i) Certain (T3 PRO, T3, Osseotite, PREVAIL), platform 4.1 mm (Certain)",
+   "asserts": "driver \"Large hex driver .048 in / 1.20 mm (finger drivers and latch/ratchet tips)\" (ZimVie (Biomet 3i); art. PHD02N, PHD03N, IHX1.2D, IXL1.2D, RASH3N, RASH8N) fits ZimVie (Biomet 3i) Certain (T3 PRO, T3, Osseotite), platform 4.1 mm (Certain)",
    "instrument": {
     "id": "inst-zv-large-hex-driver",
     "kind": "driver",
@@ -17996,7 +18116,7 @@
   },
   {
    "key": "fit:inst-zv-large-hex-driver@certain-50",
-   "asserts": "driver \"Large hex driver .048 in / 1.20 mm (finger drivers and latch/ratchet tips)\" (ZimVie (Biomet 3i); art. PHD02N, PHD03N, IHX1.2D, IXL1.2D, RASH3N, RASH8N) fits ZimVie (Biomet 3i) Certain (T3 PRO, T3, Osseotite, PREVAIL), platform 5.0 mm (Certain)",
+   "asserts": "driver \"Large hex driver .048 in / 1.20 mm (finger drivers and latch/ratchet tips)\" (ZimVie (Biomet 3i); art. PHD02N, PHD03N, IHX1.2D, IXL1.2D, RASH3N, RASH8N) fits ZimVie (Biomet 3i) Certain (T3 PRO, T3, Osseotite), platform 5.0 mm (Certain)",
    "instrument": {
     "id": "inst-zv-large-hex-driver",
     "kind": "driver",
@@ -18030,7 +18150,7 @@
   },
   {
    "key": "fit:inst-zv-large-hex-driver@certain-60",
-   "asserts": "driver \"Large hex driver .048 in / 1.20 mm (finger drivers and latch/ratchet tips)\" (ZimVie (Biomet 3i); art. PHD02N, PHD03N, IHX1.2D, IXL1.2D, RASH3N, RASH8N) fits ZimVie (Biomet 3i) Certain (T3 PRO, T3, Osseotite, PREVAIL), platform 6.0 mm (Certain)",
+   "asserts": "driver \"Large hex driver .048 in / 1.20 mm (finger drivers and latch/ratchet tips)\" (ZimVie (Biomet 3i); art. PHD02N, PHD03N, IHX1.2D, IXL1.2D, RASH3N, RASH8N) fits ZimVie (Biomet 3i) Certain (T3 PRO, T3, Osseotite), platform 6.0 mm (Certain)",
    "instrument": {
     "id": "inst-zv-large-hex-driver",
     "kind": "driver",
@@ -18199,104 +18319,134 @@
    }
   },
   {
-   "key": "fit:inst-zv-asc-driver@certain-34",
-   "asserts": "driver \"GenTek ASC hexalobular driver and driver tip\" (ZimVie (Biomet 3i); art. ASCDT24, ASCDT30, TASCT24, TASCT30) fits ZimVie (Biomet 3i) Certain (T3 PRO, T3, Osseotite, PREVAIL), platform 3.4 mm (Certain)",
+   "key": "fit:inst-zv-gentek-asc-driver@certain-34",
+   "asserts": "driver \"GenTek ASC hexalobular screwdriver (for L-TIRW or TWR)\" (ZimVie (Biomet 3i); art. ZFX02HLD21, ZFX02HLD28, ZFX02HLD36, TASCT24, TASCT30, TASCD24, TASCD30) fits ZimVie (Biomet 3i) Certain (T3 PRO, T3, Osseotite), platform 3.4 mm (Certain)",
    "instrument": {
-    "id": "inst-zv-asc-driver",
+    "id": "inst-zv-gentek-asc-driver",
     "kind": "driver",
-    "name": "GenTek ASC hexalobular driver and driver tip",
+    "name": "GenTek ASC hexalobular screwdriver (for L-TIRW or TWR)",
     "manufacturer": "ZimVie (Biomet 3i)",
     "articleNumbers": [
-     "ASCDT24",
-     "ASCDT30",
+     "ZFX02HLD21",
+     "ZFX02HLD28",
+     "ZFX02HLD36",
      "TASCT24",
-     "TASCT30"
+     "TASCT30",
+     "TASCD24",
+     "TASCD30"
     ]
    },
    "systemId": "sys-zv-certain",
    "platformId": "certain-34",
    "claim": {
     "relationship": "manufacturer-claimed",
-    "confidence": "unverified",
+    "confidence": "single-source-needs-review",
     "meetsVerifiedBar": false,
     "needsInput": false,
     "sources": [
+     "src-zv-gentek-2025",
      "src-zv-tooling-chart"
     ],
     "evidence": {
-     "quote": "ASCDT24 TASCT24",
-     "location": "p. 1, § Certain® Connection"
+     "quote": "Compatible with L-TIRW ZFX02HLD28",
+     "location": "p. 7, § Tools for GenTek Angulated Screw Channel Ti-Bases"
     },
-    "additionalEvidence": []
+    "additionalEvidence": [
+     {
+      "source": "src-zv-tooling-chart",
+      "quote": "ZFX02HLD21",
+      "location": "p. 1, § Certain® Connection"
+     }
+    ]
    }
   },
   {
-   "key": "fit:inst-zv-asc-driver@certain-41",
-   "asserts": "driver \"GenTek ASC hexalobular driver and driver tip\" (ZimVie (Biomet 3i); art. ASCDT24, ASCDT30, TASCT24, TASCT30) fits ZimVie (Biomet 3i) Certain (T3 PRO, T3, Osseotite, PREVAIL), platform 4.1 mm (Certain)",
+   "key": "fit:inst-zv-gentek-asc-driver@certain-41",
+   "asserts": "driver \"GenTek ASC hexalobular screwdriver (for L-TIRW or TWR)\" (ZimVie (Biomet 3i); art. ZFX02HLD21, ZFX02HLD28, ZFX02HLD36, TASCT24, TASCT30, TASCD24, TASCD30) fits ZimVie (Biomet 3i) Certain (T3 PRO, T3, Osseotite), platform 4.1 mm (Certain)",
    "instrument": {
-    "id": "inst-zv-asc-driver",
+    "id": "inst-zv-gentek-asc-driver",
     "kind": "driver",
-    "name": "GenTek ASC hexalobular driver and driver tip",
+    "name": "GenTek ASC hexalobular screwdriver (for L-TIRW or TWR)",
     "manufacturer": "ZimVie (Biomet 3i)",
     "articleNumbers": [
-     "ASCDT24",
-     "ASCDT30",
+     "ZFX02HLD21",
+     "ZFX02HLD28",
+     "ZFX02HLD36",
      "TASCT24",
-     "TASCT30"
+     "TASCT30",
+     "TASCD24",
+     "TASCD30"
     ]
    },
    "systemId": "sys-zv-certain",
    "platformId": "certain-41",
    "claim": {
     "relationship": "manufacturer-claimed",
-    "confidence": "unverified",
+    "confidence": "single-source-needs-review",
     "meetsVerifiedBar": false,
     "needsInput": false,
     "sources": [
+     "src-zv-gentek-2025",
      "src-zv-tooling-chart"
     ],
     "evidence": {
-     "quote": "ASCDT24 TASCT24",
-     "location": "p. 1, § Certain® Connection"
+     "quote": "Compatible with L-TIRW ZFX02HLD28",
+     "location": "p. 7, § Tools for GenTek Angulated Screw Channel Ti-Bases"
     },
-    "additionalEvidence": []
+    "additionalEvidence": [
+     {
+      "source": "src-zv-tooling-chart",
+      "quote": "ZFX02HLD21",
+      "location": "p. 1, § Certain® Connection"
+     }
+    ]
    }
   },
   {
-   "key": "fit:inst-zv-asc-driver@certain-50",
-   "asserts": "driver \"GenTek ASC hexalobular driver and driver tip\" (ZimVie (Biomet 3i); art. ASCDT24, ASCDT30, TASCT24, TASCT30) fits ZimVie (Biomet 3i) Certain (T3 PRO, T3, Osseotite, PREVAIL), platform 5.0 mm (Certain)",
+   "key": "fit:inst-zv-gentek-asc-driver@certain-50",
+   "asserts": "driver \"GenTek ASC hexalobular screwdriver (for L-TIRW or TWR)\" (ZimVie (Biomet 3i); art. ZFX02HLD21, ZFX02HLD28, ZFX02HLD36, TASCT24, TASCT30, TASCD24, TASCD30) fits ZimVie (Biomet 3i) Certain (T3 PRO, T3, Osseotite), platform 5.0 mm (Certain)",
    "instrument": {
-    "id": "inst-zv-asc-driver",
+    "id": "inst-zv-gentek-asc-driver",
     "kind": "driver",
-    "name": "GenTek ASC hexalobular driver and driver tip",
+    "name": "GenTek ASC hexalobular screwdriver (for L-TIRW or TWR)",
     "manufacturer": "ZimVie (Biomet 3i)",
     "articleNumbers": [
-     "ASCDT24",
-     "ASCDT30",
+     "ZFX02HLD21",
+     "ZFX02HLD28",
+     "ZFX02HLD36",
      "TASCT24",
-     "TASCT30"
+     "TASCT30",
+     "TASCD24",
+     "TASCD30"
     ]
    },
    "systemId": "sys-zv-certain",
    "platformId": "certain-50",
    "claim": {
     "relationship": "manufacturer-claimed",
-    "confidence": "unverified",
+    "confidence": "single-source-needs-review",
     "meetsVerifiedBar": false,
     "needsInput": false,
     "sources": [
+     "src-zv-gentek-2025",
      "src-zv-tooling-chart"
     ],
     "evidence": {
-     "quote": "ASCDT24 TASCT24",
-     "location": "p. 1, § Certain® Connection"
+     "quote": "Compatible with L-TIRW ZFX02HLD28",
+     "location": "p. 7, § Tools for GenTek Angulated Screw Channel Ti-Bases"
     },
-    "additionalEvidence": []
+    "additionalEvidence": [
+     {
+      "source": "src-zv-tooling-chart",
+      "quote": "ZFX02HLD21",
+      "location": "p. 1, § Certain® Connection"
+     }
+    ]
    }
   },
   {
    "key": "fit:inst-zv-gentek-sb-driver@certain-34",
-   "asserts": "driver \"GenTek scan-body hex driver .050 in / 1.25 mm (GemLock)\" (ZimVie (Biomet 3i); art. HXGR1.25, HXLGR1.25, HX1.25D, HXL1.25D) fits ZimVie (Biomet 3i) Certain (T3 PRO, T3, Osseotite, PREVAIL), platform 3.4 mm (Certain)",
+   "asserts": "driver \"GenTek scan-body hex driver .050 in / 1.25 mm (GemLock)\" (ZimVie (Biomet 3i); art. HXGR1.25, HXLGR1.25, HX1.25D, HXL1.25D) fits ZimVie (Biomet 3i) Certain (T3 PRO, T3, Osseotite), platform 3.4 mm (Certain)",
    "instrument": {
     "id": "inst-zv-gentek-sb-driver",
     "kind": "driver",
@@ -18328,7 +18478,7 @@
   },
   {
    "key": "fit:inst-zv-gentek-sb-driver@certain-41",
-   "asserts": "driver \"GenTek scan-body hex driver .050 in / 1.25 mm (GemLock)\" (ZimVie (Biomet 3i); art. HXGR1.25, HXLGR1.25, HX1.25D, HXL1.25D) fits ZimVie (Biomet 3i) Certain (T3 PRO, T3, Osseotite, PREVAIL), platform 4.1 mm (Certain)",
+   "asserts": "driver \"GenTek scan-body hex driver .050 in / 1.25 mm (GemLock)\" (ZimVie (Biomet 3i); art. HXGR1.25, HXLGR1.25, HX1.25D, HXL1.25D) fits ZimVie (Biomet 3i) Certain (T3 PRO, T3, Osseotite), platform 4.1 mm (Certain)",
    "instrument": {
     "id": "inst-zv-gentek-sb-driver",
     "kind": "driver",
@@ -18360,7 +18510,7 @@
   },
   {
    "key": "fit:inst-zv-gentek-sb-driver@certain-50",
-   "asserts": "driver \"GenTek scan-body hex driver .050 in / 1.25 mm (GemLock)\" (ZimVie (Biomet 3i); art. HXGR1.25, HXLGR1.25, HX1.25D, HXL1.25D) fits ZimVie (Biomet 3i) Certain (T3 PRO, T3, Osseotite, PREVAIL), platform 5.0 mm (Certain)",
+   "asserts": "driver \"GenTek scan-body hex driver .050 in / 1.25 mm (GemLock)\" (ZimVie (Biomet 3i); art. HXGR1.25, HXLGR1.25, HX1.25D, HXL1.25D) fits ZimVie (Biomet 3i) Certain (T3 PRO, T3, Osseotite), platform 5.0 mm (Certain)",
    "instrument": {
     "id": "inst-zv-gentek-sb-driver",
     "kind": "driver",
@@ -18392,7 +18542,7 @@
   },
   {
    "key": "fit:inst-zv-gentek-sb-driver@certain-60",
-   "asserts": "driver \"GenTek scan-body hex driver .050 in / 1.25 mm (GemLock)\" (ZimVie (Biomet 3i); art. HXGR1.25, HXLGR1.25, HX1.25D, HXL1.25D) fits ZimVie (Biomet 3i) Certain (T3 PRO, T3, Osseotite, PREVAIL), platform 6.0 mm (Certain)",
+   "asserts": "driver \"GenTek scan-body hex driver .050 in / 1.25 mm (GemLock)\" (ZimVie (Biomet 3i); art. HXGR1.25, HXLGR1.25, HX1.25D, HXL1.25D) fits ZimVie (Biomet 3i) Certain (T3 PRO, T3, Osseotite), platform 6.0 mm (Certain)",
    "instrument": {
     "id": "inst-zv-gentek-sb-driver",
     "kind": "driver",
@@ -18825,7 +18975,7 @@
   },
   {
    "key": "fit:inst-elos-certain-34-analog@certain-34",
-   "asserts": "analog \"Elos Accurate® Print Model Analog PMA-BCE34-1 (Certain 3.4 mm)\" (Elos Medtech; art. PMA-BCE34-1) fits ZimVie (Biomet 3i) Certain (T3 PRO, T3, Osseotite, PREVAIL), platform 3.4 mm (Certain)",
+   "asserts": "analog \"Elos Accurate® Print Model Analog PMA-BCE34-1 (Certain 3.4 mm)\" (Elos Medtech; art. PMA-BCE34-1) fits ZimVie (Biomet 3i) Certain (T3 PRO, T3, Osseotite), platform 3.4 mm (Certain)",
    "instrument": {
     "id": "inst-elos-certain-34-analog",
     "kind": "analog",
@@ -18854,7 +19004,7 @@
   },
   {
    "key": "fit:inst-elos-certain-41-analog@certain-41",
-   "asserts": "analog \"Elos Accurate® Print Model Analog PMA-BCE41-1 (Certain 4.1 mm)\" (Elos Medtech; art. PMA-BCE41-1) fits ZimVie (Biomet 3i) Certain (T3 PRO, T3, Osseotite, PREVAIL), platform 4.1 mm (Certain)",
+   "asserts": "analog \"Elos Accurate® Print Model Analog PMA-BCE41-1 (Certain 4.1 mm)\" (Elos Medtech; art. PMA-BCE41-1) fits ZimVie (Biomet 3i) Certain (T3 PRO, T3, Osseotite), platform 4.1 mm (Certain)",
    "instrument": {
     "id": "inst-elos-certain-41-analog",
     "kind": "analog",
@@ -18883,7 +19033,7 @@
   },
   {
    "key": "fit:inst-elos-certain-50-analog@certain-50",
-   "asserts": "analog \"Elos Accurate® Print Model Analog PMA-BCE50-1 (Certain 5.0 mm)\" (Elos Medtech; art. PMA-BCE50-1) fits ZimVie (Biomet 3i) Certain (T3 PRO, T3, Osseotite, PREVAIL), platform 5.0 mm (Certain)",
+   "asserts": "analog \"Elos Accurate® Print Model Analog PMA-BCE50-1 (Certain 5.0 mm)\" (Elos Medtech; art. PMA-BCE50-1) fits ZimVie (Biomet 3i) Certain (T3 PRO, T3, Osseotite), platform 5.0 mm (Certain)",
    "instrument": {
     "id": "inst-elos-certain-50-analog",
     "kind": "analog",
@@ -18912,7 +19062,7 @@
   },
   {
    "key": "fit:inst-elos-certain-60-analog@certain-60",
-   "asserts": "analog \"Elos Accurate® Print Model Analog PMA-BCE60-1 (Certain 6.0 mm)\" (Elos Medtech; art. PMA-BCE60-1) fits ZimVie (Biomet 3i) Certain (T3 PRO, T3, Osseotite, PREVAIL), platform 6.0 mm (Certain)",
+   "asserts": "analog \"Elos Accurate® Print Model Analog PMA-BCE60-1 (Certain 6.0 mm)\" (Elos Medtech; art. PMA-BCE60-1) fits ZimVie (Biomet 3i) Certain (T3 PRO, T3, Osseotite), platform 6.0 mm (Certain)",
    "instrument": {
     "id": "inst-elos-certain-60-analog",
     "kind": "analog",
@@ -19057,7 +19207,7 @@
   },
   {
    "key": "fit:inst-elos-certain-34-scanbody22@certain-34",
-   "asserts": "scan-body \"Elos ScanBody22™ SB-BCE34-1 (Certain 3.4 mm)\" (Elos Medtech; art. SB-BCE34-1) fits ZimVie (Biomet 3i) Certain (T3 PRO, T3, Osseotite, PREVAIL), platform 3.4 mm (Certain)",
+   "asserts": "scan-body \"Elos ScanBody22™ SB-BCE34-1 (Certain 3.4 mm)\" (Elos Medtech; art. SB-BCE34-1) fits ZimVie (Biomet 3i) Certain (T3 PRO, T3, Osseotite), platform 3.4 mm (Certain)",
    "instrument": {
     "id": "inst-elos-certain-34-scanbody22",
     "kind": "scan-body",
@@ -19079,6 +19229,528 @@
     ],
     "evidence": {
      "quote": "3.4 - SB-BCE34-1 PMA-BCE34-1",
+     "location": "p. 1"
+    },
+    "additionalEvidence": []
+   }
+  },
+  {
+   "key": "fit:inst-elos-blx-scanbody22@rb",
+   "asserts": "scan-body \"Elos ScanBody22™ SB-SBX45-1 (Straumann BLX RB and WB)\" (Elos Medtech; art. SB-SBX45-1) fits Straumann BLX, platform RB (Regular Base)",
+   "instrument": {
+    "id": "inst-elos-blx-scanbody22",
+    "kind": "scan-body",
+    "name": "Elos ScanBody22™ SB-SBX45-1 (Straumann BLX RB and WB)",
+    "manufacturer": "Elos Medtech",
+    "articleNumbers": [
+     "SB-SBX45-1"
+    ]
+   },
+   "systemId": "sys-stmn-blx",
+   "platformId": "rb",
+   "claim": {
+    "relationship": "third-party",
+    "confidence": "single-source-needs-review",
+    "meetsVerifiedBar": false,
+    "needsInput": false,
+    "sources": [
+     "src-elos-overview"
+    ],
+    "evidence": {
+     "quote": "- SB-SBX45-1 PMB-SBX45-1 HBE-SBX45-1",
+     "location": "p. 1"
+    },
+    "additionalEvidence": []
+   }
+  },
+  {
+   "key": "fit:inst-elos-blx-scanbody22@wb",
+   "asserts": "scan-body \"Elos ScanBody22™ SB-SBX45-1 (Straumann BLX RB and WB)\" (Elos Medtech; art. SB-SBX45-1) fits Straumann BLX, platform WB (Wide Base)",
+   "instrument": {
+    "id": "inst-elos-blx-scanbody22",
+    "kind": "scan-body",
+    "name": "Elos ScanBody22™ SB-SBX45-1 (Straumann BLX RB and WB)",
+    "manufacturer": "Elos Medtech",
+    "articleNumbers": [
+     "SB-SBX45-1"
+    ]
+   },
+   "systemId": "sys-stmn-blx",
+   "platformId": "wb",
+   "claim": {
+    "relationship": "third-party",
+    "confidence": "single-source-needs-review",
+    "meetsVerifiedBar": false,
+    "needsInput": false,
+    "sources": [
+     "src-elos-overview"
+    ],
+    "evidence": {
+     "quote": "- SB-SBX45-1 PMB-SBX45-1 HBE-SBX45-1",
+     "location": "p. 1"
+    },
+    "additionalEvidence": []
+   }
+  },
+  {
+   "key": "fit:inst-elos-tlx-scanbody22@nt",
+   "asserts": "scan-body \"Elos ScanBody22™ SB-STX35-1 (Straumann TLX NT, RT, WT)\" (Elos Medtech; art. SB-STX35-1) fits Straumann TLX, platform NT (Narrow TorcFit)",
+   "instrument": {
+    "id": "inst-elos-tlx-scanbody22",
+    "kind": "scan-body",
+    "name": "Elos ScanBody22™ SB-STX35-1 (Straumann TLX NT, RT, WT)",
+    "manufacturer": "Elos Medtech",
+    "articleNumbers": [
+     "SB-STX35-1"
+    ]
+   },
+   "systemId": "sys-stmn-tlx",
+   "platformId": "nt",
+   "claim": {
+    "relationship": "third-party",
+    "confidence": "single-source-needs-review",
+    "meetsVerifiedBar": false,
+    "needsInput": false,
+    "sources": [
+     "src-elos-overview"
+    ],
+    "evidence": {
+     "quote": "RT - SB-STX35-1 PMA-STX48-1",
+     "location": "p. 1"
+    },
+    "additionalEvidence": []
+   }
+  },
+  {
+   "key": "fit:inst-elos-tlx-scanbody22@rt",
+   "asserts": "scan-body \"Elos ScanBody22™ SB-STX35-1 (Straumann TLX NT, RT, WT)\" (Elos Medtech; art. SB-STX35-1) fits Straumann TLX, platform RT (Regular TorcFit)",
+   "instrument": {
+    "id": "inst-elos-tlx-scanbody22",
+    "kind": "scan-body",
+    "name": "Elos ScanBody22™ SB-STX35-1 (Straumann TLX NT, RT, WT)",
+    "manufacturer": "Elos Medtech",
+    "articleNumbers": [
+     "SB-STX35-1"
+    ]
+   },
+   "systemId": "sys-stmn-tlx",
+   "platformId": "rt",
+   "claim": {
+    "relationship": "third-party",
+    "confidence": "single-source-needs-review",
+    "meetsVerifiedBar": false,
+    "needsInput": false,
+    "sources": [
+     "src-elos-overview"
+    ],
+    "evidence": {
+     "quote": "RT - SB-STX35-1 PMA-STX48-1",
+     "location": "p. 1"
+    },
+    "additionalEvidence": []
+   }
+  },
+  {
+   "key": "fit:inst-elos-tlx-scanbody22@wt",
+   "asserts": "scan-body \"Elos ScanBody22™ SB-STX35-1 (Straumann TLX NT, RT, WT)\" (Elos Medtech; art. SB-STX35-1) fits Straumann TLX, platform WT (Wide TorcFit)",
+   "instrument": {
+    "id": "inst-elos-tlx-scanbody22",
+    "kind": "scan-body",
+    "name": "Elos ScanBody22™ SB-STX35-1 (Straumann TLX NT, RT, WT)",
+    "manufacturer": "Elos Medtech",
+    "articleNumbers": [
+     "SB-STX35-1"
+    ]
+   },
+   "systemId": "sys-stmn-tlx",
+   "platformId": "wt",
+   "claim": {
+    "relationship": "third-party",
+    "confidence": "single-source-needs-review",
+    "meetsVerifiedBar": false,
+    "needsInput": false,
+    "sources": [
+     "src-elos-overview"
+    ],
+    "evidence": {
+     "quote": "RT - SB-STX35-1 PMA-STX48-1",
+     "location": "p. 1"
+    },
+    "additionalEvidence": []
+   }
+  },
+  {
+   "key": "fit:inst-elos-certain-41-60-scanbody22@certain-41",
+   "asserts": "scan-body \"Elos ScanBody22™ SB-BCE41-1 (Certain 4.1, 5.0, 6.0 mm)\" (Elos Medtech; art. SB-BCE41-1) fits ZimVie (Biomet 3i) Certain (T3 PRO, T3, Osseotite), platform 4.1 mm (Certain)",
+   "instrument": {
+    "id": "inst-elos-certain-41-60-scanbody22",
+    "kind": "scan-body",
+    "name": "Elos ScanBody22™ SB-BCE41-1 (Certain 4.1, 5.0, 6.0 mm)",
+    "manufacturer": "Elos Medtech",
+    "articleNumbers": [
+     "SB-BCE41-1"
+    ]
+   },
+   "systemId": "sys-zv-certain",
+   "platformId": "certain-41",
+   "claim": {
+    "relationship": "third-party",
+    "confidence": "single-source-needs-review",
+    "meetsVerifiedBar": false,
+    "needsInput": false,
+    "sources": [
+     "src-elos-overview"
+    ],
+    "evidence": {
+     "quote": "5.0 - SB-BCE41-1 PMA-BCE50-1",
+     "location": "p. 1"
+    },
+    "additionalEvidence": []
+   }
+  },
+  {
+   "key": "fit:inst-elos-certain-41-60-scanbody22@certain-50",
+   "asserts": "scan-body \"Elos ScanBody22™ SB-BCE41-1 (Certain 4.1, 5.0, 6.0 mm)\" (Elos Medtech; art. SB-BCE41-1) fits ZimVie (Biomet 3i) Certain (T3 PRO, T3, Osseotite), platform 5.0 mm (Certain)",
+   "instrument": {
+    "id": "inst-elos-certain-41-60-scanbody22",
+    "kind": "scan-body",
+    "name": "Elos ScanBody22™ SB-BCE41-1 (Certain 4.1, 5.0, 6.0 mm)",
+    "manufacturer": "Elos Medtech",
+    "articleNumbers": [
+     "SB-BCE41-1"
+    ]
+   },
+   "systemId": "sys-zv-certain",
+   "platformId": "certain-50",
+   "claim": {
+    "relationship": "third-party",
+    "confidence": "single-source-needs-review",
+    "meetsVerifiedBar": false,
+    "needsInput": false,
+    "sources": [
+     "src-elos-overview"
+    ],
+    "evidence": {
+     "quote": "5.0 - SB-BCE41-1 PMA-BCE50-1",
+     "location": "p. 1"
+    },
+    "additionalEvidence": []
+   }
+  },
+  {
+   "key": "fit:inst-elos-certain-41-60-scanbody22@certain-60",
+   "asserts": "scan-body \"Elos ScanBody22™ SB-BCE41-1 (Certain 4.1, 5.0, 6.0 mm)\" (Elos Medtech; art. SB-BCE41-1) fits ZimVie (Biomet 3i) Certain (T3 PRO, T3, Osseotite), platform 6.0 mm (Certain)",
+   "instrument": {
+    "id": "inst-elos-certain-41-60-scanbody22",
+    "kind": "scan-body",
+    "name": "Elos ScanBody22™ SB-BCE41-1 (Certain 4.1, 5.0, 6.0 mm)",
+    "manufacturer": "Elos Medtech",
+    "articleNumbers": [
+     "SB-BCE41-1"
+    ]
+   },
+   "systemId": "sys-zv-certain",
+   "platformId": "certain-60",
+   "claim": {
+    "relationship": "third-party",
+    "confidence": "single-source-needs-review",
+    "meetsVerifiedBar": false,
+    "needsInput": false,
+    "sources": [
+     "src-elos-overview"
+    ],
+    "evidence": {
+     "quote": "5.0 - SB-BCE41-1 PMA-BCE50-1",
+     "location": "p. 1"
+    },
+    "additionalEvidence": []
+   }
+  },
+  {
+   "key": "fit:inst-elos-exhex-34-io@exhex-34",
+   "asserts": "scan-body \"Elos Accurate® IO scan body IO 7A-A (ZimVie External Hex 3.4 mm)\" (Elos Medtech; art. IO 7A-A) fits ZimVie (Biomet 3i) External Hex (T3, Osseotite), platform 3.4 mm (External Hex)",
+   "instrument": {
+    "id": "inst-elos-exhex-34-io",
+    "kind": "scan-body",
+    "name": "Elos Accurate® IO scan body IO 7A-A (ZimVie External Hex 3.4 mm)",
+    "manufacturer": "Elos Medtech",
+    "articleNumbers": [
+     "IO 7A-A"
+    ]
+   },
+   "systemId": "sys-zv-exhex",
+   "platformId": "exhex-34",
+   "claim": {
+    "relationship": "third-party",
+    "confidence": "single-source-needs-review",
+    "meetsVerifiedBar": false,
+    "needsInput": false,
+    "sources": [
+     "src-elos-overview"
+    ],
+    "evidence": {
+     "quote": "3.4 IO 7A-A PMA-BEH34-1",
+     "location": "p. 1"
+    },
+    "additionalEvidence": []
+   }
+  },
+  {
+   "key": "fit:inst-elos-exhex-41-60-io@exhex-41",
+   "asserts": "scan-body \"Elos Accurate® IO scan body IO 7A-B (ZimVie External Hex 4.1, 5.0, 6.0 mm)\" (Elos Medtech; art. IO 7A-B) fits ZimVie (Biomet 3i) External Hex (T3, Osseotite), platform 4.1 mm (External Hex)",
+   "instrument": {
+    "id": "inst-elos-exhex-41-60-io",
+    "kind": "scan-body",
+    "name": "Elos Accurate® IO scan body IO 7A-B (ZimVie External Hex 4.1, 5.0, 6.0 mm)",
+    "manufacturer": "Elos Medtech",
+    "articleNumbers": [
+     "IO 7A-B"
+    ]
+   },
+   "systemId": "sys-zv-exhex",
+   "platformId": "exhex-41",
+   "claim": {
+    "relationship": "third-party",
+    "confidence": "single-source-needs-review",
+    "meetsVerifiedBar": false,
+    "needsInput": false,
+    "sources": [
+     "src-elos-overview"
+    ],
+    "evidence": {
+     "quote": "5.0 IO 7A-B PMA-BEH50-1",
+     "location": "p. 1"
+    },
+    "additionalEvidence": []
+   }
+  },
+  {
+   "key": "fit:inst-elos-exhex-41-60-io@exhex-50",
+   "asserts": "scan-body \"Elos Accurate® IO scan body IO 7A-B (ZimVie External Hex 4.1, 5.0, 6.0 mm)\" (Elos Medtech; art. IO 7A-B) fits ZimVie (Biomet 3i) External Hex (T3, Osseotite), platform 5.0 mm (External Hex)",
+   "instrument": {
+    "id": "inst-elos-exhex-41-60-io",
+    "kind": "scan-body",
+    "name": "Elos Accurate® IO scan body IO 7A-B (ZimVie External Hex 4.1, 5.0, 6.0 mm)",
+    "manufacturer": "Elos Medtech",
+    "articleNumbers": [
+     "IO 7A-B"
+    ]
+   },
+   "systemId": "sys-zv-exhex",
+   "platformId": "exhex-50",
+   "claim": {
+    "relationship": "third-party",
+    "confidence": "single-source-needs-review",
+    "meetsVerifiedBar": false,
+    "needsInput": false,
+    "sources": [
+     "src-elos-overview"
+    ],
+    "evidence": {
+     "quote": "5.0 IO 7A-B PMA-BEH50-1",
+     "location": "p. 1"
+    },
+    "additionalEvidence": []
+   }
+  },
+  {
+   "key": "fit:inst-elos-exhex-41-60-io@exhex-60",
+   "asserts": "scan-body \"Elos Accurate® IO scan body IO 7A-B (ZimVie External Hex 4.1, 5.0, 6.0 mm)\" (Elos Medtech; art. IO 7A-B) fits ZimVie (Biomet 3i) External Hex (T3, Osseotite), platform 6.0 mm (External Hex)",
+   "instrument": {
+    "id": "inst-elos-exhex-41-60-io",
+    "kind": "scan-body",
+    "name": "Elos Accurate® IO scan body IO 7A-B (ZimVie External Hex 4.1, 5.0, 6.0 mm)",
+    "manufacturer": "Elos Medtech",
+    "articleNumbers": [
+     "IO 7A-B"
+    ]
+   },
+   "systemId": "sys-zv-exhex",
+   "platformId": "exhex-60",
+   "claim": {
+    "relationship": "third-party",
+    "confidence": "single-source-needs-review",
+    "meetsVerifiedBar": false,
+    "needsInput": false,
+    "sources": [
+     "src-elos-overview"
+    ],
+    "evidence": {
+     "quote": "5.0 IO 7A-B PMA-BEH50-1",
+     "location": "p. 1"
+    },
+    "additionalEvidence": []
+   }
+  },
+  {
+   "key": "fit:inst-elos-blx-hybridbase@rb",
+   "asserts": "ti-base \"Elos Hybrid Base Engaging HBE-SBX45-1 (Straumann BLX RB and WB)\" (Elos Medtech; art. HBE-SBX45-1) fits Straumann BLX, platform RB (Regular Base)",
+   "instrument": {
+    "id": "inst-elos-blx-hybridbase",
+    "kind": "ti-base",
+    "name": "Elos Hybrid Base Engaging HBE-SBX45-1 (Straumann BLX RB and WB)",
+    "manufacturer": "Elos Medtech",
+    "articleNumbers": [
+     "HBE-SBX45-1"
+    ]
+   },
+   "systemId": "sys-stmn-blx",
+   "platformId": "rb",
+   "claim": {
+    "relationship": "third-party",
+    "confidence": "single-source-needs-review",
+    "meetsVerifiedBar": false,
+    "needsInput": false,
+    "sources": [
+     "src-elos-overview"
+    ],
+    "evidence": {
+     "quote": "- SB-SBX45-1 PMB-SBX45-1 HBE-SBX45-1",
+     "location": "p. 1"
+    },
+    "additionalEvidence": []
+   }
+  },
+  {
+   "key": "fit:inst-elos-blx-hybridbase@wb",
+   "asserts": "ti-base \"Elos Hybrid Base Engaging HBE-SBX45-1 (Straumann BLX RB and WB)\" (Elos Medtech; art. HBE-SBX45-1) fits Straumann BLX, platform WB (Wide Base)",
+   "instrument": {
+    "id": "inst-elos-blx-hybridbase",
+    "kind": "ti-base",
+    "name": "Elos Hybrid Base Engaging HBE-SBX45-1 (Straumann BLX RB and WB)",
+    "manufacturer": "Elos Medtech",
+    "articleNumbers": [
+     "HBE-SBX45-1"
+    ]
+   },
+   "systemId": "sys-stmn-blx",
+   "platformId": "wb",
+   "claim": {
+    "relationship": "third-party",
+    "confidence": "single-source-needs-review",
+    "meetsVerifiedBar": false,
+    "needsInput": false,
+    "sources": [
+     "src-elos-overview"
+    ],
+    "evidence": {
+     "quote": "- SB-SBX45-1 PMB-SBX45-1 HBE-SBX45-1",
+     "location": "p. 1"
+    },
+    "additionalEvidence": []
+   }
+  },
+  {
+   "key": "fit:inst-elos-certain-34-hybridbase@certain-34",
+   "asserts": "ti-base \"Elos Hybrid Base Engaging HBE-BCE34-1 (Certain 3.4 mm)\" (Elos Medtech; art. HBE-BCE34-1) fits ZimVie (Biomet 3i) Certain (T3 PRO, T3, Osseotite), platform 3.4 mm (Certain)",
+   "instrument": {
+    "id": "inst-elos-certain-34-hybridbase",
+    "kind": "ti-base",
+    "name": "Elos Hybrid Base Engaging HBE-BCE34-1 (Certain 3.4 mm)",
+    "manufacturer": "Elos Medtech",
+    "articleNumbers": [
+     "HBE-BCE34-1"
+    ]
+   },
+   "systemId": "sys-zv-certain",
+   "platformId": "certain-34",
+   "claim": {
+    "relationship": "third-party",
+    "confidence": "single-source-needs-review",
+    "meetsVerifiedBar": false,
+    "needsInput": false,
+    "sources": [
+     "src-elos-overview"
+    ],
+    "evidence": {
+     "quote": "PMB-BCE34-1 HBE-BCE34-1",
+     "location": "p. 1"
+    },
+    "additionalEvidence": []
+   }
+  },
+  {
+   "key": "fit:inst-elos-certain-41-hybridbase@certain-41",
+   "asserts": "ti-base \"Elos Hybrid Base Engaging HBE-BCE41-1 (Certain 4.1 mm)\" (Elos Medtech; art. HBE-BCE41-1) fits ZimVie (Biomet 3i) Certain (T3 PRO, T3, Osseotite), platform 4.1 mm (Certain)",
+   "instrument": {
+    "id": "inst-elos-certain-41-hybridbase",
+    "kind": "ti-base",
+    "name": "Elos Hybrid Base Engaging HBE-BCE41-1 (Certain 4.1 mm)",
+    "manufacturer": "Elos Medtech",
+    "articleNumbers": [
+     "HBE-BCE41-1"
+    ]
+   },
+   "systemId": "sys-zv-certain",
+   "platformId": "certain-41",
+   "claim": {
+    "relationship": "third-party",
+    "confidence": "single-source-needs-review",
+    "meetsVerifiedBar": false,
+    "needsInput": false,
+    "sources": [
+     "src-elos-overview"
+    ],
+    "evidence": {
+     "quote": "PMB-BCE41-1 HBE-BCE41-1",
+     "location": "p. 1"
+    },
+    "additionalEvidence": []
+   }
+  },
+  {
+   "key": "fit:inst-elos-certain-50-hybridbase@certain-50",
+   "asserts": "ti-base \"Elos Hybrid Base Engaging HBE-BCE50-1 (Certain 5.0 mm)\" (Elos Medtech; art. HBE-BCE50-1) fits ZimVie (Biomet 3i) Certain (T3 PRO, T3, Osseotite), platform 5.0 mm (Certain)",
+   "instrument": {
+    "id": "inst-elos-certain-50-hybridbase",
+    "kind": "ti-base",
+    "name": "Elos Hybrid Base Engaging HBE-BCE50-1 (Certain 5.0 mm)",
+    "manufacturer": "Elos Medtech",
+    "articleNumbers": [
+     "HBE-BCE50-1"
+    ]
+   },
+   "systemId": "sys-zv-certain",
+   "platformId": "certain-50",
+   "claim": {
+    "relationship": "third-party",
+    "confidence": "single-source-needs-review",
+    "meetsVerifiedBar": false,
+    "needsInput": false,
+    "sources": [
+     "src-elos-overview"
+    ],
+    "evidence": {
+     "quote": "PMB-BCE50-1 HBE-BCE50-1",
+     "location": "p. 1"
+    },
+    "additionalEvidence": []
+   }
+  },
+  {
+   "key": "fit:inst-elos-certain-60-hybridbase@certain-60",
+   "asserts": "ti-base \"Elos Hybrid Base Engaging HBE-BCE60-1 (Certain 6.0 mm)\" (Elos Medtech; art. HBE-BCE60-1) fits ZimVie (Biomet 3i) Certain (T3 PRO, T3, Osseotite), platform 6.0 mm (Certain)",
+   "instrument": {
+    "id": "inst-elos-certain-60-hybridbase",
+    "kind": "ti-base",
+    "name": "Elos Hybrid Base Engaging HBE-BCE60-1 (Certain 6.0 mm)",
+    "manufacturer": "Elos Medtech",
+    "articleNumbers": [
+     "HBE-BCE60-1"
+    ]
+   },
+   "systemId": "sys-zv-certain",
+   "platformId": "certain-60",
+   "claim": {
+    "relationship": "third-party",
+    "confidence": "single-source-needs-review",
+    "meetsVerifiedBar": false,
+    "needsInput": false,
+    "sources": [
+     "src-elos-overview"
+    ],
+    "evidence": {
+     "quote": "PMB-BCE60-1 HBE-BCE60-1",
      "location": "p. 1"
     },
     "additionalEvidence": []

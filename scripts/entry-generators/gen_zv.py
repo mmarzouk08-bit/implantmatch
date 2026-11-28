@@ -98,8 +98,11 @@ fits=[F('sys-zv-certain',f'certain-{p}',TC,1,'Certain® Connection','Torque 20 N
 fits+=[F('sys-zv-exhex',f'exhex-{p}',TC,2,'External Hex Connection','Square: torque 35 Ncm, Hexed: torque 20 Ncm.',ready=False,checkArticles=False,note=rd+' Use: externally hexed Encode healing abutments and abutment screws. The External Hex chart prints the long latch tip as "IHXL1.2D"; the Certain chart and ordering info print IXL1.2D.') for p in CP]
 I('inst-zv-large-hex-driver','driver','Large hex driver .048 in / 1.20 mm (finger drivers and latch/ratchet tips)',ZV,['PHD02N','PHD03N','IHX1.2D','IXL1.2D','RASH3N','RASH8N'],[],fits,
   note='Drives healing abutments (incl. Encode) and abutment screws, not the implant.')
-I('inst-zv-asc-driver','driver','GenTek ASC hexalobular driver and driver tip',ZV,['ASCDT24','ASCDT30','TASCT24','TASCT30'],[],
-  [F('sys-zv-certain',f'certain-{p}',TC,1,'Certain® Connection','ASCDT24 TASCT24',ready=False,note=rd+' For GenTek angulated screw channel ti-bases.') for p in ['34','41','50']])
+I('inst-zv-gentek-asc-driver','driver','GenTek ASC hexalobular screwdriver (for L-TIRW or TWR)',ZV,['ZFX02HLD21','ZFX02HLD28','ZFX02HLD36','TASCT24','TASCT30','TASCD24','TASCD30'],[],
+  [F('sys-zv-certain',f'certain-{p}',GT,7,'Tools for GenTek Angulated Screw Channel Ti-Bases','Compatible with L-TIRW ZFX02HLD28',ready=False,
+     note='GenTek catalogue lists these hexalobular screwdrivers for the ASC ti-bases as a group, not per platform. The Certain tooling chart (ZV3222 p.1) shows TASCT24/30 and ZFX02HLD21/28/36 in the GenTek ASC column.',
+     extraSrc=[dict(src=TC,page=1,section='Certain® Connection',quote='ZFX02HLD21')]) for p in ['34','41','50']],
+  note='Drives the hexalobular retaining screw of GenTek ASC ti-bases. (ASCDT24/30 on the same chart are for BellaTek Flex and Express ti-bases, a different product, and are not listed here.)')
 fits=[F('sys-zv-certain',f'certain-{p}',GT,18,'Certain Restorative Platform Connection','Hex Driver, Short, with GemLock Retention 1.25 mmD, 22 mmL HXGR1.25',ready=False,checkArticles=False,
         note='GenTek catalogue lists these hex drivers for the Certain scan bodies as a group, not per platform.') for p in CP]
 fits+=[F('sys-zv-exhex',f'exhex-{p}',EO,7,'GemLock Screwdriver','Hex Driver, Long, with GemLock Retention',ready=False,checkArticles=False,

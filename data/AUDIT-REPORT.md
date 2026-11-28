@@ -209,3 +209,39 @@ Changes from the first pass:
 | `fit:inst-elos-io-driver@replace-straight-wp` | The catalog additional evidence cites p.82 (Conical connection section), not tri-channel p.116, which lists the same IOS drivers. The driver serves the IO 2A scan bodies, which Elos shows as phased out; The IFU6002 p.20 quote 'NobelReplace® Straight' is generic (it appears in all platform rows), though the WP tri-channel row does list the line. |
 | `fit:inst-elos-io-driver@replace-tapered-wp` | The catalog additional evidence cites p.82 (Conical connection section), not tri-channel p.116, which lists the same IOS drivers. The driver serves the IO 2A scan bodies, which Elos shows as phased out; The IFU6002 p.20 quote 'NobelReplace® Tapered' is generic (it appears in all platform rows), though the WP tri-channel row does list the line. |
 
+## Re-audit 3, 2026-11-28
+
+**Scope.** The 93 claim keys in `data/audit/recheck-keys.json` (new, changed, or previously failed). The auditor worked only from `data/audit/claims.json` and the source files it references. Entries, generators, the build script, conflict/TODO notes, earlier sections of this report and git history were not read.
+
+**Method.**
+- A script checked every evidence quote (primary, `additionalEvidence`, `implantDiameterEvidence`) against the cited page of the extracted text (`textFile`/`rawTextFile`, whitespace-normalized). All quotes were found on the cited page.
+- Pages where meaning depends on layout were rendered with `pdftoppm` and read in place:
+  - Elos overview p.1 (also at 300 dpi for merged cells, the phased-out legend and the IO footnote)
+  - ZimVie Certain catalog p.4, 30 and 33
+  - ZimVie tooling chart p.1
+  - GenTek catalog p.7
+  - Nobel IFU6002 p.20
+- Other pages were checked from the layout-preserving text: GenTek p.4/12/18, digital analogs p.2, External Hex ordering p.2–4, restorative manual p.8, Nobel catalog p.5–7, iEXCEL p.6/11, BLX brochure, K181703 p.5 and the Variobase IFU §9.
+- Platform-switched Certain implants were judged from the p.4 drawings and colour codes. 4/3 mmP has a 3.4 seat (purple), 5/4 mmP a 4.1 seat (blue) and 6/5 mmP a 5.0 seat (yellow).
+- Elos merged cells were confirmed on the page:
+  - SB-SBX45-1 and HBE-SBX45-1 span BLX RB and WB.
+  - SB-STX35-1 spans TLX NT, RT and WT.
+  - SB-BCE41-1 spans Certain 4.1, 5.0 and 6.0.
+  - IO 7A-B spans External Hex 4.1, 5.0 and 6.0.
+  - None of the claimed cells uses the yellow "phased out" fill. The IO footnote names ZimVie External Hex as a current IO system.
+- All 23 Elos claims are labelled `third-party`. The connection types (conical-torx, trioval-conical, conical, external-hex, tri-channel, internal-hex) match their quotes.
+
+**Totals.** 93 audited: **0 FAIL**, **10 CONCERN**, 83 PASS. All 8 earlier failures were among the recheck keys. Each was re-entered with `meetsVerifiedBar=false` and a revised assertion, and none fails now. `data/audit/failures.json` therefore has no entries.
+
+| Key | Verdict | Finding |
+|---|---|---|
+| sys:sys-nobel-replace-select-straight:0 | CONCERN | The tri-channel connection is supported by IFU6002 p.20 ("Internal Tri-Channel NP Replace Select™ TC Replace Select™ Straight…"). The status "discontinued-still-restored" is not stated anywhere. The line is missing from the catalog 2024/25 implant index (p.5–7), which is indirect evidence of discontinuation, and an implant-retrieval table does not show that restorative parts are still supplied. Not a FAIL because meetsVerifiedBar is false. |
+| sys:sys-nobel-speedy-replace:0 | CONCERN | Same as above. |
+| sys:sys-nobel-replace-straight:0 | CONCERN | Same as above. |
+| sys:sys-nobel-replace-tapered:0 | CONCERN | Same as above. The quote is the end of the NP row ("NobelReplace® Tapered Groovy NobelReplace® Tapered PS"), which supports tri-channel only. |
+| plat:sys-nobel-speedy-replace/speedy-replace-wp | CONCERN | The quote "NobelSpeedy® Replace" appears in the NP, RP and WP rows. The WP row (Implant Retrieval Instrument CC RP & Tri-Channel WP 22 mm) does list it, so the claim is correct. Re-quote from the WP row. meetsVerifiedBar is false. |
+| plat:sys-nobel-replace-straight/replace-straight-wp | CONCERN | The quote "NobelReplace® Straight" is generic in the same way. The WP row lists it. meetsVerifiedBar is false. |
+| plat:sys-nobel-replace-tapered/replace-tapered-wp | CONCERN | The quote "NobelReplace® Tapered" is generic in the same way. The WP row lists it. meetsVerifiedBar is false. |
+| plat:sys-nobel-replace-tapered/replace-tapered-rp | CONCERN | The quote runs across the NP row's last entries and the start of the RP row. The RP row itself ends "NobelReplace® Tapered Groovy / NobelReplace® Tapered PS", so the claim is correct. Re-quote from the RP row. meetsVerifiedBar is false. |
+| fit:inst-zv-certain-41-asc-tibase-ne@certain-41 | CONCERN | GenTek p.4 supports the claim ("0.3 ZFX11ZB-CE41ASZ03N", 4.1 row). The Certain catalog p.33 non-engaging table misprints the 4.1/1.3 row as "ZFX11ZB-CE41AS13E", which is the engaging part number. The sources conflict; the claim follows the GenTek source, which is internally consistent. |
+| fit:inst-zv-certain-50-asc-tibase-ne@certain-50 | CONCERN | GenTek p.4 supports the claim ("0.3 ZFX11ZB-CE50ASZ03N", 5.0 row). The Certain catalog p.33 non-engaging table misprints the 5 mm/0.3 row as "ZFX11ZB-CE41AS13N". The sources conflict. |

@@ -239,5 +239,14 @@
   "documentVersionOrDate": "K181703",
   "textFile": "sources/text/d819d9898ca9-K181703.pdf.txt",
   "staleFlag": null
+ },
+ {
+  "id": "src-fda-k173418",
+  "title": "FDA 510(k) K173418, NobelParallel Conical Connection",
+  "publisher": "U.S. Food and Drug Administration (Nobel Biocare submission)",
+  "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf17/K173418.pdf",
+  "documentVersionOrDate": "K173418",
+  "textFile": "sources/text/6f382fa1fd9f-K173418.pdf.txt",
+  "staleFlag": null
  }
 ]

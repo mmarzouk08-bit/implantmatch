@@ -47,7 +47,7 @@
     {
       "id": "conn-nobel-trioval",
       "name": "Nobel Biocare trioval conical connection",
-      "type": "internal-conical-trioval",
+      "type": "trioval-conical",
       "claim": {
         "relationship": "manufacturer-claimed",
         "confidence": "single-source-needs-review",
@@ -70,7 +70,7 @@
     {
       "id": "conn-nobel-cc",
       "name": "Nobel Biocare conical connection (CC)",
-      "type": "internal-conical",
+      "type": "conical",
       "claim": {
         "relationship": "manufacturer-claimed",
         "confidence": "single-source-needs-review",
@@ -116,7 +116,7 @@
     {
       "id": "conn-nobel-tri",
       "name": "Nobel Biocare tri-channel",
-      "type": "internal-tri-channel",
+      "type": "tri-channel",
       "claim": {
         "relationship": "manufacturer-claimed",
         "confidence": "single-source-needs-review",

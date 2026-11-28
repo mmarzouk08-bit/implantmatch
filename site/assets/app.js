@@ -57,7 +57,7 @@
       case 'tri-channel': inner = `<circle cx="${c}" cy="${c}" r="${r}" fill="none" stroke="currentColor" stroke-width="2"/>` + [0, 1, 2].map((i) => { const a = -Math.PI / 2 + (i * 2 * Math.PI) / 3; return `<rect x="${c + r * Math.cos(a) - 4}" y="${c + r * Math.sin(a) - 4}" width="8" height="8" fill="currentColor"/>`; }).join(''); break;
       case 'trioval-conical': inner = `<circle cx="${c}" cy="${c}" r="${r}" fill="none" stroke="currentColor" stroke-width="1.5" stroke-dasharray="3 3"/><path d="M${poly(3, -Math.PI / 2, r * 0.8).split(' ').join(' L')} Z" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>`; break;
       case 'conical': inner = `<circle cx="${c}" cy="${c}" r="${r}" fill="none" stroke="currentColor" stroke-width="2.5"/><circle cx="${c}" cy="${c}" r="${r * 0.55}" fill="none" stroke="currentColor" stroke-width="1.5"/>`; break;
-      default: inner = `<text x="${c}" y="${c + 5}" text-anchor="middle" font-size="14" fill="currentColor">?</text>`;
+      default: inner = `<circle cx="${c}" cy="${c}" r="${r}" fill="none" stroke="currentColor" stroke-width="1.5" stroke-dasharray="2 4"/>`; // geometry not stated in sources
     }
     return `<svg class="conn-ill" viewBox="0 0 ${s} ${s}" width="${s}" height="${s}" role="img" aria-label="Generic schematic of ${esc(type)} connection">${outer}${inner}</svg>`;
   }

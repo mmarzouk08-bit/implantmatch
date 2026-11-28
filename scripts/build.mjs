@@ -10,4 +10,15 @@ fs.cpSync(path.join(ROOT, 'site'), dist, { recursive: true });
 fs.mkdirSync(path.join(dist, 'data'), { recursive: true });
 fs.copyFileSync(dataFile, path.join(dist, 'data', 'compat.json'));
 fs.writeFileSync(path.join(dist, '.nojekyll'), '');
+// Cache-busting: append a content hash to app.js/style.css references so browsers never mix new data with an old script.
+import crypto from 'node:crypto';
+const hash = (f) => crypto.createHash('sha256').update(fs.readFileSync(path.join(dist, 'assets', f))).digest('hex').slice(0, 10);
+const ver = { 'app.js': hash('app.js'), 'style.css': hash('style.css') };
+const walk = (d) => fs.readdirSync(d, { withFileTypes: true }).forEach((e) => {
+  const fp = path.join(d, e.name);
+  if (e.isDirectory()) return walk(fp);
+  if (!fp.endsWith('.html')) return;
+  fs.writeFileSync(fp, fs.readFileSync(fp, 'utf8').replace(/assets\/(app\.js|style\.css)"/g, (m, f) => `assets/${f}?v=${ver[f]}"`));
+});
+walk(dist);
 console.log(`built dist/ from site/ + ${path.relative(ROOT, dataFile)}`);

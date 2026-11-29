@@ -388,7 +388,7 @@
       const sDone = sample.filter(state).length, sRej = sample.filter((x) => state(x) === 'rejected').length;
       const bulkLeft = pool.filter((x) => !state(x)).length;
       $('#spot').innerHTML = sh !== 'spot' ? `<a href="#" id="tospot">Back to the spot check</a>` : `<h2 style="margin-top:0">Spot check: ${sDone} of ${sample.length} done</h2>
-        <p>These ${sample.length} were picked at random from the ${pool.length} catalog claims that passed the independent audit, a few from each brand. Check each one like any other item. If all of them hold up, the button below confirms the rest of those ${pool.length} in one go. Third-party parts and items marked below your verified bar are not included; you can review those under <em>Still to check</em> whenever you like.</p>
+        <p>These ${sample.length} were picked at random from the ${pool.length} catalog claims that passed the independent audit, a few from each brand. Check each one like any other item; if you can't tell, tap <em>Not sure</em> and I'll look at it. If all of them hold up, the button below confirms the rest of those ${pool.length} in one go. Third-party parts and items marked below your verified bar are not included; you can review those under <em>Still to check</em> whenever you like.</p>
         ${sRej ? `<p class="notice"><strong>You rejected ${sRej} of the sample.</strong> Download your answers and send them to me first: I'll find out what went wrong before anything is bulk-confirmed.</p>` : ''}
         <button type="button" id="bulk" ${sDone < sample.length || sRej || !bulkLeft ? 'disabled' : ''}>Confirm the other ${bulkLeft} audited catalog claims</button>
         ${!bulkLeft ? '<p class="muted">Done. Now tap <em>Download my answers</em> and attach the file in our thread.</p>' : sDone < sample.length ? `<p class="muted">Finish the ${sample.length - sDone} left in the sample to unlock this.</p>` : ''}`;
@@ -407,7 +407,7 @@
           ${x.c.evidence?.quote ? `<blockquote>“${esc(x.c.evidence.quote)}” <span class="muted">(${esc(x.c.evidence.location)})</span></blockquote>` : '<p class="muted">No quote.</p>'}
           <p class="adm-src">${srcLink(data, x.c)}</p>
           ${x.c.note ? `<p class="muted adm-note">Note: ${esc(x.c.note)}</p>` : ''}
-          <div class="adm-actions"><button type="button" data-d="confirmed" class="${st === 'confirmed' ? '' : 'secondary'}">✓ Confirm</button><button type="button" data-d="rejected" class="${st === 'rejected' ? 'bad' : 'secondary'}">✗ Reject</button>${dec[x.key] ? '<button type="button" data-d="undo" class="secondary">Undo</button>' : ''}</div>
+          <div class="adm-actions"><button type="button" data-d="confirmed" class="${st === 'confirmed' ? '' : 'secondary'}">✓ Confirm</button><button type="button" data-d="rejected" class="${st === 'rejected' ? 'bad' : 'secondary'}">✗ Reject</button><button type="button" data-d="unsure" class="${st === 'unsure' ? '' : 'secondary'}">? Not sure</button>${dec[x.key] ? '<button type="button" data-d="undo" class="secondary">Undo</button>' : ''}</div>
           ${st === 'rejected' || d.note ? `<label class="adm-notelabel">Why? (optional)<input type="text" data-note value="${esc(d.note || '')}" placeholder="e.g. wrong platform"></label>` : ''}
         </article>`;
       }).join('') + (sh !== 'spot' && list.length > limit ? `<button type="button" id="more" class="secondary adm-more">Show more (${list.length - limit} left)</button>` : '') || '<p class="muted">Nothing here. Change the filters above.</p>';

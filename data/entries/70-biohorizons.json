@@ -1,0 +1,1162 @@
+{
+ "connections": [
+  {
+   "id": "conn-bh-internal",
+   "name": "BioHorizons Internal (internal hex)",
+   "type": "internal-hex",
+   "claim": {
+    "src": "src-fda-k182070",
+    "page": 7,
+    "quote": "internal hex-connection mating",
+    "ready": false,
+    "note": "BioHorizons' own 510(k) (Tapered IM), comparison table; the auditor should confirm the column is the BioHorizons device. The prosthetic catalog itself describes a \"conical connection\" seal at the platform, without naming the hex.",
+    "extraSrc": [
+     {
+      "src": "src-bh-prosthetic-l02008",
+      "page": 3,
+      "quote": "The conical connection includes a small space"
+     }
+    ]
+   }
+  },
+  {
+   "id": "conn-bh-conical",
+   "name": "BioHorizons Tapered Pro Conical (conical with six cams)",
+   "type": "conical",
+   "claim": {
+    "src": "src-fda-k240187",
+    "page": 6,
+    "quote": "Internally, the implant features a deep conical prosthetic connection between implants and abutments with six anti-rotation cams",
+    "note": "Six cams in the implant mate with three cams on the parts; not a hex. Different from the BioHorizons Internal connection."
+   }
+  }
+ ],
+ "systems": [
+  {
+   "id": "sys-bh-internal",
+   "manufacturer": "BioHorizons",
+   "line": "Tapered Internal, Tapered Plus, Tapered Pro (Internal)",
+   "productStatus": "current",
+   "level": "bone-level",
+   "connectionId": "conn-bh-internal",
+   "claims": [
+    {
+     "src": "src-bh-prosthetic-l02008",
+     "page": 39,
+     "quote": "Tapered Internal Plus Implant System",
+     "note": "Current prosthetic catalog L02008 REV O (Aug 2026), platform identification page, which also lists Tapered Pro and Tapered Tissue Level."
+    }
+   ],
+   "notes": "Platforms are color-coded: 3.0 (yellow), 3.5 (green), 4.5 (blue), 5.7 (gray) per BioHorizons. Implant body diameters per platform differ between Tapered Internal, Tapered Plus and Tapered Pro; the catalog has a table for each. Tapered Tissue Level uses the same sizes but is not covered here.",
+   "platforms": [
+    {
+     "id": "bh-30",
+     "label": "3.0 mm platform (BioHorizons Internal)",
+     "claim": {
+      "src": "src-bh-prosthetic-l02008",
+      "page": 39,
+      "quote": "Tapered Internal Implant System Prosthetic connection 3.0mm 3.0mm 3.5mm 4.5mm 5.7mm Body diameter 3.0mm 3.4mm 3.8mm 4.6mm 5.8mm",
+      "note": "Tapered Internal row. Tapered Plus and Tapered Pro rows on the same page map other body diameters to the same 3.0/3.5/4.5/5.7 platforms."
+     },
+     "implantDiameters": [
+      {
+       "mm": "3.0",
+       "src": "src-bh-prosthetic-l02008",
+       "page": 39,
+       "quote": "Tapered Internal Implant System Prosthetic connection 3.0mm 3.0mm 3.5mm 4.5mm 5.7mm Body diameter 3.0mm 3.4mm 3.8mm 4.6mm 5.8mm"
+      },
+      {
+       "mm": "3.4",
+       "src": "src-bh-prosthetic-l02008",
+       "page": 39,
+       "quote": "Tapered Internal Implant System Prosthetic connection 3.0mm 3.0mm 3.5mm 4.5mm 5.7mm Body diameter 3.0mm 3.4mm 3.8mm 4.6mm 5.8mm"
+      }
+     ]
+    },
+    {
+     "id": "bh-35",
+     "label": "3.5 mm platform (BioHorizons Internal)",
+     "claim": {
+      "src": "src-bh-prosthetic-l02008",
+      "page": 39,
+      "quote": "Tapered Internal Implant System Prosthetic connection 3.0mm 3.0mm 3.5mm 4.5mm 5.7mm Body diameter 3.0mm 3.4mm 3.8mm 4.6mm 5.8mm",
+      "note": "Tapered Internal row. Tapered Plus and Tapered Pro rows on the same page map other body diameters to the same 3.0/3.5/4.5/5.7 platforms."
+     },
+     "implantDiameters": [
+      {
+       "mm": "3.8",
+       "src": "src-bh-prosthetic-l02008",
+       "page": 39,
+       "quote": "Tapered Internal Implant System Prosthetic connection 3.0mm 3.0mm 3.5mm 4.5mm 5.7mm Body diameter 3.0mm 3.4mm 3.8mm 4.6mm 5.8mm"
+      }
+     ]
+    },
+    {
+     "id": "bh-45",
+     "label": "4.5 mm platform (BioHorizons Internal)",
+     "claim": {
+      "src": "src-bh-prosthetic-l02008",
+      "page": 39,
+      "quote": "Tapered Internal Implant System Prosthetic connection 3.0mm 3.0mm 3.5mm 4.5mm 5.7mm Body diameter 3.0mm 3.4mm 3.8mm 4.6mm 5.8mm",
+      "note": "Tapered Internal row. Tapered Plus and Tapered Pro rows on the same page map other body diameters to the same 3.0/3.5/4.5/5.7 platforms."
+     },
+     "implantDiameters": [
+      {
+       "mm": "4.6",
+       "src": "src-bh-prosthetic-l02008",
+       "page": 39,
+       "quote": "Tapered Internal Implant System Prosthetic connection 3.0mm 3.0mm 3.5mm 4.5mm 5.7mm Body diameter 3.0mm 3.4mm 3.8mm 4.6mm 5.8mm"
+      }
+     ]
+    },
+    {
+     "id": "bh-57",
+     "label": "5.7 mm platform (BioHorizons Internal)",
+     "claim": {
+      "src": "src-bh-prosthetic-l02008",
+      "page": 39,
+      "quote": "Tapered Internal Implant System Prosthetic connection 3.0mm 3.0mm 3.5mm 4.5mm 5.7mm Body diameter 3.0mm 3.4mm 3.8mm 4.6mm 5.8mm",
+      "note": "Tapered Internal row. Tapered Plus and Tapered Pro rows on the same page map other body diameters to the same 3.0/3.5/4.5/5.7 platforms."
+     },
+     "implantDiameters": [
+      {
+       "mm": "5.8",
+       "src": "src-bh-prosthetic-l02008",
+       "page": 39,
+       "quote": "Tapered Internal Implant System Prosthetic connection 3.0mm 3.0mm 3.5mm 4.5mm 5.7mm Body diameter 3.0mm 3.4mm 3.8mm 4.6mm 5.8mm"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sys-bh-proconical",
+   "manufacturer": "BioHorizons",
+   "line": "Tapered Pro Conical",
+   "productStatus": "current",
+   "level": "bone-level",
+   "connectionId": "conn-bh-conical",
+   "claims": [
+    {
+     "src": "src-bh-conical-l02092",
+     "page": 3,
+     "quote": "The Tapered Pro Conical system uses only two prosthetic",
+     "note": "Current catalog L02092 REV I (Nov 2026)."
+    }
+   ],
+   "notes": "Two platforms, Narrow and Regular; the catalog has a chart mapping each implant body size to its platform.",
+   "platforms": [
+    {
+     "id": "bh-pc-n",
+     "label": "Narrow (Tapered Pro Conical)",
+     "claim": {
+      "src": "src-bh-conical-l02092",
+      "page": 7,
+      "quote": "CNILA Narrow Single unit"
+     },
+     "implantDiameters": []
+    },
+    {
+     "id": "bh-pc-r",
+     "label": "Regular (Tapered Pro Conical)",
+     "claim": {
+      "src": "src-bh-conical-l02092",
+      "page": 7,
+      "quote": "CRILA Regular Single unit"
+     },
+     "implantDiameters": []
+    }
+   ]
+  }
+ ],
+ "instruments": [
+  {
+   "id": "inst-bh-30-tsb",
+   "kind": "scan-body",
+   "name": "Titanium Scan Body 3.0",
+   "manufacturer": "BioHorizons",
+   "articleNumbers": [
+    "TP3TSB"
+   ],
+   "fitsConnectionIds": [
+    "conn-bh-internal"
+   ],
+   "fits": [
+    {
+     "sys": "sys-bh-internal",
+     "plat": "bh-30",
+     "src": "src-bh-prosthetic-l02008",
+     "page": 13,
+     "quote": "TP3TSB 3.0mm platform"
+    }
+   ],
+   "note": "For tabletop or intraoral scanning. Includes abutment screw PXMUAS."
+  },
+  {
+   "id": "inst-bh-30-psa",
+   "kind": "scan-body",
+   "name": "PEEK Scan Abutment 3.0",
+   "manufacturer": "BioHorizons",
+   "articleNumbers": [
+    "TP3PSA"
+   ],
+   "fitsConnectionIds": [
+    "conn-bh-internal"
+   ],
+   "fits": [
+    {
+     "sys": "sys-bh-internal",
+     "plat": "bh-30",
+     "src": "src-bh-prosthetic-l02008",
+     "page": 13,
+     "quote": "TP3PSA 3.0mm platform"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "inst-bh-30-ia",
+   "kind": "analog",
+   "name": "Implant Analog 3.0 (cast or printed model)",
+   "manufacturer": "BioHorizons",
+   "articleNumbers": [
+    "TP3IA",
+    "TP3IA25"
+   ],
+   "fitsConnectionIds": [
+    "conn-bh-internal"
+   ],
+   "fits": [
+    {
+     "sys": "sys-bh-internal",
+     "plat": "bh-30",
+     "src": "src-bh-prosthetic-l02008",
+     "page": 14,
+     "quote": "TP3IA TP3IA25 3.0mm platform",
+     "extraSrc": [
+      {
+       "src": "src-bh-prosthetic-l02008",
+       "page": 14,
+       "quote": "Use in the lab to represent the implant in the working cast or printed model."
+      }
+     ]
+    }
+   ],
+   "note": "BioHorizons: \"Not intended for use with tissue-level implants.\""
+  },
+  {
+   "id": "inst-bh-30-tbl",
+   "kind": "ti-base",
+   "name": "Laser-Lok Titanium Base Abutment 3.0",
+   "manufacturer": "BioHorizons",
+   "articleNumbers": [
+    "TP3TBL"
+   ],
+   "fitsConnectionIds": [
+    "conn-bh-internal"
+   ],
+   "fits": [
+    {
+     "sys": "sys-bh-internal",
+     "plat": "bh-30",
+     "src": "src-bh-prosthetic-l02008",
+     "page": 17,
+     "quote": "TP3TBL 3.0mm platform"
+    }
+   ],
+   "note": "TP3TBL has a 3.0 mm platform connection but the margin flares to 3.5 mm."
+  },
+  {
+   "id": "inst-bh-30-ctb",
+   "kind": "ti-base",
+   "name": "Chairside Ti-Base 3.0 (CEREC)",
+   "manufacturer": "BioHorizons",
+   "articleNumbers": [
+    "TP3CTB1",
+    "TP3CTB2",
+    "TP3CTB3"
+   ],
+   "fitsConnectionIds": [
+    "conn-bh-internal"
+   ],
+   "fits": [
+    {
+     "sys": "sys-bh-internal",
+     "plat": "bh-30",
+     "src": "src-bh-prosthetic-l02008",
+     "page": 18,
+     "quote": "TP3CTB1 TP3CTB2 TP3CTB3 3.0mm platform",
+     "extraSrc": [
+      {
+       "src": "src-bh-prosthetic-l02008",
+       "page": 18,
+       "quote": "BioHorizons Chairside Ti-Bases may be used with the Sirona CAD/CAM System"
+      }
+     ]
+    }
+   ],
+   "note": "Compatible with CEREC size S scanbodies and blocks. Scan with the matching Chairside Scan Post."
+  },
+  {
+   "id": "inst-bh-30-csp",
+   "kind": "scan-body",
+   "name": "Chairside Scan Post 3.0 (CEREC)",
+   "manufacturer": "BioHorizons",
+   "articleNumbers": [
+    "TP3CSP1",
+    "TP3CSP2",
+    "TP3CSP3"
+   ],
+   "fitsConnectionIds": [
+    "conn-bh-internal"
+   ],
+   "fits": [
+    {
+     "sys": "sys-bh-internal",
+     "plat": "bh-30",
+     "src": "src-bh-prosthetic-l02008",
+     "page": 18,
+     "quote": "TP3CSP1 TP3CSP2 TP3CSP3 3.0mm platform"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "inst-bh-35-tsb",
+   "kind": "scan-body",
+   "name": "Titanium Scan Body 3.5",
+   "manufacturer": "BioHorizons",
+   "articleNumbers": [
+    "PYTSB"
+   ],
+   "fitsConnectionIds": [
+    "conn-bh-internal"
+   ],
+   "fits": [
+    {
+     "sys": "sys-bh-internal",
+     "plat": "bh-35",
+     "src": "src-bh-prosthetic-l02008",
+     "page": 13,
+     "quote": "PYTSB 3.5mm platform"
+    }
+   ],
+   "note": "For tabletop or intraoral scanning. Includes abutment screw PXMUAS."
+  },
+  {
+   "id": "inst-bh-35-psa",
+   "kind": "scan-body",
+   "name": "PEEK Scan Abutment 3.5",
+   "manufacturer": "BioHorizons",
+   "articleNumbers": [
+    "PYPSA"
+   ],
+   "fitsConnectionIds": [
+    "conn-bh-internal"
+   ],
+   "fits": [
+    {
+     "sys": "sys-bh-internal",
+     "plat": "bh-35",
+     "src": "src-bh-prosthetic-l02008",
+     "page": 13,
+     "quote": "PYPSA 3.5mm platform"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "inst-bh-35-ia",
+   "kind": "analog",
+   "name": "Implant Analog 3.5 (cast or printed model)",
+   "manufacturer": "BioHorizons",
+   "articleNumbers": [
+    "PYIA",
+    "PYIA25"
+   ],
+   "fitsConnectionIds": [
+    "conn-bh-internal"
+   ],
+   "fits": [
+    {
+     "sys": "sys-bh-internal",
+     "plat": "bh-35",
+     "src": "src-bh-prosthetic-l02008",
+     "page": 14,
+     "quote": "PYIA PYIA25 3.5mm platform",
+     "extraSrc": [
+      {
+       "src": "src-bh-prosthetic-l02008",
+       "page": 14,
+       "quote": "Use in the lab to represent the implant in the working cast or printed model."
+      }
+     ]
+    }
+   ],
+   "note": "BioHorizons: \"Not intended for use with tissue-level implants.\""
+  },
+  {
+   "id": "inst-bh-35-tbl",
+   "kind": "ti-base",
+   "name": "Laser-Lok Titanium Base Abutment 3.5",
+   "manufacturer": "BioHorizons",
+   "articleNumbers": [
+    "PYTBL"
+   ],
+   "fitsConnectionIds": [
+    "conn-bh-internal"
+   ],
+   "fits": [
+    {
+     "sys": "sys-bh-internal",
+     "plat": "bh-35",
+     "src": "src-bh-prosthetic-l02008",
+     "page": 17,
+     "quote": "PYTBL 3.5mm platform"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "inst-bh-35-ctb",
+   "kind": "ti-base",
+   "name": "Chairside Ti-Base 3.5 (CEREC)",
+   "manufacturer": "BioHorizons",
+   "articleNumbers": [
+    "PYCTB1",
+    "PYCTB2",
+    "PYCTB3"
+   ],
+   "fitsConnectionIds": [
+    "conn-bh-internal"
+   ],
+   "fits": [
+    {
+     "sys": "sys-bh-internal",
+     "plat": "bh-35",
+     "src": "src-bh-prosthetic-l02008",
+     "page": 18,
+     "quote": "PYCTB1 PYCTB2 PYCTB3 3.5mm platform",
+     "extraSrc": [
+      {
+       "src": "src-bh-prosthetic-l02008",
+       "page": 18,
+       "quote": "BioHorizons Chairside Ti-Bases may be used with the Sirona CAD/CAM System"
+      }
+     ]
+    }
+   ],
+   "note": "Compatible with CEREC size L scanbodies and blocks. Scan with the matching Chairside Scan Post."
+  },
+  {
+   "id": "inst-bh-35-csp",
+   "kind": "scan-body",
+   "name": "Chairside Scan Post 3.5 (CEREC)",
+   "manufacturer": "BioHorizons",
+   "articleNumbers": [
+    "PYCSP1",
+    "PYCSP2",
+    "PYCSP3"
+   ],
+   "fitsConnectionIds": [
+    "conn-bh-internal"
+   ],
+   "fits": [
+    {
+     "sys": "sys-bh-internal",
+     "plat": "bh-35",
+     "src": "src-bh-prosthetic-l02008",
+     "page": 18,
+     "quote": "PYCSP1 PYCSP2 PYCSP3 3.5mm platform"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "inst-bh-45-tsb",
+   "kind": "scan-body",
+   "name": "Titanium Scan Body 4.5",
+   "manufacturer": "BioHorizons",
+   "articleNumbers": [
+    "PGTSB"
+   ],
+   "fitsConnectionIds": [
+    "conn-bh-internal"
+   ],
+   "fits": [
+    {
+     "sys": "sys-bh-internal",
+     "plat": "bh-45",
+     "src": "src-bh-prosthetic-l02008",
+     "page": 13,
+     "quote": "PGTSB 4.5mm platform"
+    }
+   ],
+   "note": "For tabletop or intraoral scanning. Includes abutment screw PXMUAS."
+  },
+  {
+   "id": "inst-bh-45-psa",
+   "kind": "scan-body",
+   "name": "PEEK Scan Abutment 4.5",
+   "manufacturer": "BioHorizons",
+   "articleNumbers": [
+    "PGPSA"
+   ],
+   "fitsConnectionIds": [
+    "conn-bh-internal"
+   ],
+   "fits": [
+    {
+     "sys": "sys-bh-internal",
+     "plat": "bh-45",
+     "src": "src-bh-prosthetic-l02008",
+     "page": 13,
+     "quote": "PGPSA 4.5mm platform"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "inst-bh-45-ia",
+   "kind": "analog",
+   "name": "Implant Analog 4.5 (cast or printed model)",
+   "manufacturer": "BioHorizons",
+   "articleNumbers": [
+    "PGIA",
+    "PGIA25"
+   ],
+   "fitsConnectionIds": [
+    "conn-bh-internal"
+   ],
+   "fits": [
+    {
+     "sys": "sys-bh-internal",
+     "plat": "bh-45",
+     "src": "src-bh-prosthetic-l02008",
+     "page": 14,
+     "quote": "PGIA PGIA25 4.5mm platform",
+     "extraSrc": [
+      {
+       "src": "src-bh-prosthetic-l02008",
+       "page": 14,
+       "quote": "Use in the lab to represent the implant in the working cast or printed model."
+      }
+     ]
+    }
+   ],
+   "note": "BioHorizons: \"Not intended for use with tissue-level implants.\""
+  },
+  {
+   "id": "inst-bh-45-tbl",
+   "kind": "ti-base",
+   "name": "Laser-Lok Titanium Base Abutment 4.5",
+   "manufacturer": "BioHorizons",
+   "articleNumbers": [
+    "PGTBL"
+   ],
+   "fitsConnectionIds": [
+    "conn-bh-internal"
+   ],
+   "fits": [
+    {
+     "sys": "sys-bh-internal",
+     "plat": "bh-45",
+     "src": "src-bh-prosthetic-l02008",
+     "page": 17,
+     "quote": "PGTBL 4.5mm platform"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "inst-bh-45-ctb",
+   "kind": "ti-base",
+   "name": "Chairside Ti-Base 4.5 (CEREC)",
+   "manufacturer": "BioHorizons",
+   "articleNumbers": [
+    "PGCTB1",
+    "PGCTB2",
+    "PGCTB3"
+   ],
+   "fitsConnectionIds": [
+    "conn-bh-internal"
+   ],
+   "fits": [
+    {
+     "sys": "sys-bh-internal",
+     "plat": "bh-45",
+     "src": "src-bh-prosthetic-l02008",
+     "page": 18,
+     "quote": "PGCTB1 PGCTB2 PGCTB3 4.5mm platform",
+     "extraSrc": [
+      {
+       "src": "src-bh-prosthetic-l02008",
+       "page": 18,
+       "quote": "BioHorizons Chairside Ti-Bases may be used with the Sirona CAD/CAM System"
+      }
+     ]
+    }
+   ],
+   "note": "Compatible with CEREC size L scanbodies and blocks. Scan with the matching Chairside Scan Post."
+  },
+  {
+   "id": "inst-bh-45-csp",
+   "kind": "scan-body",
+   "name": "Chairside Scan Post 4.5 (CEREC)",
+   "manufacturer": "BioHorizons",
+   "articleNumbers": [
+    "PGCSP1",
+    "PGCSP2",
+    "PGCSP3"
+   ],
+   "fitsConnectionIds": [
+    "conn-bh-internal"
+   ],
+   "fits": [
+    {
+     "sys": "sys-bh-internal",
+     "plat": "bh-45",
+     "src": "src-bh-prosthetic-l02008",
+     "page": 18,
+     "quote": "PGCSP1 PGCSP2 PGCSP3 4.5mm platform"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "inst-bh-57-tsb",
+   "kind": "scan-body",
+   "name": "Titanium Scan Body 5.7",
+   "manufacturer": "BioHorizons",
+   "articleNumbers": [
+    "PBTSB"
+   ],
+   "fitsConnectionIds": [
+    "conn-bh-internal"
+   ],
+   "fits": [
+    {
+     "sys": "sys-bh-internal",
+     "plat": "bh-57",
+     "src": "src-bh-prosthetic-l02008",
+     "page": 13,
+     "quote": "PBTSB 5.7mm platform"
+    }
+   ],
+   "note": "For tabletop or intraoral scanning. Includes abutment screw PXMUAS."
+  },
+  {
+   "id": "inst-bh-57-psa",
+   "kind": "scan-body",
+   "name": "PEEK Scan Abutment 5.7",
+   "manufacturer": "BioHorizons",
+   "articleNumbers": [
+    "PBPSA"
+   ],
+   "fitsConnectionIds": [
+    "conn-bh-internal"
+   ],
+   "fits": [
+    {
+     "sys": "sys-bh-internal",
+     "plat": "bh-57",
+     "src": "src-bh-prosthetic-l02008",
+     "page": 13,
+     "quote": "PBPSA 5.7mm platform"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "inst-bh-57-ia",
+   "kind": "analog",
+   "name": "Implant Analog 5.7 (cast or printed model)",
+   "manufacturer": "BioHorizons",
+   "articleNumbers": [
+    "PBIA",
+    "PBIA25"
+   ],
+   "fitsConnectionIds": [
+    "conn-bh-internal"
+   ],
+   "fits": [
+    {
+     "sys": "sys-bh-internal",
+     "plat": "bh-57",
+     "src": "src-bh-prosthetic-l02008",
+     "page": 14,
+     "quote": "PBIA PBIA25 5.7mm platform",
+     "extraSrc": [
+      {
+       "src": "src-bh-prosthetic-l02008",
+       "page": 14,
+       "quote": "Use in the lab to represent the implant in the working cast or printed model."
+      }
+     ]
+    }
+   ],
+   "note": "BioHorizons: \"Not intended for use with tissue-level implants.\""
+  },
+  {
+   "id": "inst-bh-57-tbl",
+   "kind": "ti-base",
+   "name": "Laser-Lok Titanium Base Abutment 5.7",
+   "manufacturer": "BioHorizons",
+   "articleNumbers": [
+    "PBTBL"
+   ],
+   "fitsConnectionIds": [
+    "conn-bh-internal"
+   ],
+   "fits": [
+    {
+     "sys": "sys-bh-internal",
+     "plat": "bh-57",
+     "src": "src-bh-prosthetic-l02008",
+     "page": 17,
+     "quote": "PBTBL 5.7mm platform"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "inst-bh-57-ctb",
+   "kind": "ti-base",
+   "name": "Chairside Ti-Base 5.7 (CEREC)",
+   "manufacturer": "BioHorizons",
+   "articleNumbers": [
+    "PBCTB1",
+    "PBCTB2",
+    "PBCTB3"
+   ],
+   "fitsConnectionIds": [
+    "conn-bh-internal"
+   ],
+   "fits": [
+    {
+     "sys": "sys-bh-internal",
+     "plat": "bh-57",
+     "src": "src-bh-prosthetic-l02008",
+     "page": 18,
+     "quote": "PBCTB1 PBCTB2 PBCTB3 5.7mm platform",
+     "extraSrc": [
+      {
+       "src": "src-bh-prosthetic-l02008",
+       "page": 18,
+       "quote": "BioHorizons Chairside Ti-Bases may be used with the Sirona CAD/CAM System"
+      }
+     ]
+    }
+   ],
+   "note": "Compatible with CEREC size L scanbodies and blocks. Scan with the matching Chairside Scan Post."
+  },
+  {
+   "id": "inst-bh-57-csp",
+   "kind": "scan-body",
+   "name": "Chairside Scan Post 5.7 (CEREC)",
+   "manufacturer": "BioHorizons",
+   "articleNumbers": [
+    "PBCSP1",
+    "PBCSP2",
+    "PBCSP3"
+   ],
+   "fitsConnectionIds": [
+    "conn-bh-internal"
+   ],
+   "fits": [
+    {
+     "sys": "sys-bh-internal",
+     "plat": "bh-57",
+     "src": "src-bh-prosthetic-l02008",
+     "page": 18,
+     "quote": "PBCSP1 PBCSP2 PBCSP3 5.7mm platform"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "inst-bh-hexdriver",
+   "kind": "driver",
+   "name": ".050\" (1.25 mm) Hex Driver (manual / handpiece)",
+   "manufacturer": "BioHorizons",
+   "articleNumbers": [
+    "135-251",
+    "135-351",
+    "135-451",
+    "134-350",
+    "134-450"
+   ],
+   "fitsConnectionIds": [
+    "conn-bh-internal",
+    "conn-bh-conical"
+   ],
+   "fits": [
+    {
+     "sys": "sys-bh-internal",
+     "plat": "bh-30",
+     "src": "src-bh-prosthetic-l02008",
+     "page": 14,
+     "quote": "Fits all implant prosthetic platforms. Low-profile screw head.",
+     "checkArticles": false,
+     "extraSrc": [
+      {
+       "src": "src-bh-prosthetic-l02008",
+       "page": 38,
+       "quote": "135-351 Manual Hex Driver"
+      },
+      {
+       "src": "src-bh-prosthetic-l02008",
+       "page": 14,
+       "quote": "Utilizes the .050” (1.25mm) Hex Driver. Final torque: 30Ncm."
+      }
+     ],
+     "note": "The abutment screw PXAS \"Fits all implant prosthetic platforms\" and \"Utilizes the .050” (1.25mm) Hex Driver\"."
+    },
+    {
+     "sys": "sys-bh-internal",
+     "plat": "bh-35",
+     "src": "src-bh-prosthetic-l02008",
+     "page": 14,
+     "quote": "Fits all implant prosthetic platforms. Low-profile screw head.",
+     "checkArticles": false,
+     "extraSrc": [
+      {
+       "src": "src-bh-prosthetic-l02008",
+       "page": 38,
+       "quote": "135-351 Manual Hex Driver"
+      },
+      {
+       "src": "src-bh-prosthetic-l02008",
+       "page": 14,
+       "quote": "Utilizes the .050” (1.25mm) Hex Driver. Final torque: 30Ncm."
+      }
+     ],
+     "note": "The abutment screw PXAS \"Fits all implant prosthetic platforms\" and \"Utilizes the .050” (1.25mm) Hex Driver\"."
+    },
+    {
+     "sys": "sys-bh-internal",
+     "plat": "bh-45",
+     "src": "src-bh-prosthetic-l02008",
+     "page": 14,
+     "quote": "Fits all implant prosthetic platforms. Low-profile screw head.",
+     "checkArticles": false,
+     "extraSrc": [
+      {
+       "src": "src-bh-prosthetic-l02008",
+       "page": 38,
+       "quote": "135-351 Manual Hex Driver"
+      },
+      {
+       "src": "src-bh-prosthetic-l02008",
+       "page": 14,
+       "quote": "Utilizes the .050” (1.25mm) Hex Driver. Final torque: 30Ncm."
+      }
+     ],
+     "note": "The abutment screw PXAS \"Fits all implant prosthetic platforms\" and \"Utilizes the .050” (1.25mm) Hex Driver\"."
+    },
+    {
+     "sys": "sys-bh-internal",
+     "plat": "bh-57",
+     "src": "src-bh-prosthetic-l02008",
+     "page": 14,
+     "quote": "Fits all implant prosthetic platforms. Low-profile screw head.",
+     "checkArticles": false,
+     "extraSrc": [
+      {
+       "src": "src-bh-prosthetic-l02008",
+       "page": 38,
+       "quote": "135-351 Manual Hex Driver"
+      },
+      {
+       "src": "src-bh-prosthetic-l02008",
+       "page": 14,
+       "quote": "Utilizes the .050” (1.25mm) Hex Driver. Final torque: 30Ncm."
+      }
+     ],
+     "note": "The abutment screw PXAS \"Fits all implant prosthetic platforms\" and \"Utilizes the .050” (1.25mm) Hex Driver\"."
+    },
+    {
+     "sys": "sys-bh-proconical",
+     "plat": "bh-pc-n",
+     "src": "src-bh-conical-l02092",
+     "page": 4,
+     "quote": "Hand-tighten (10-15Ncm) with the 0.50\" (1.25mm) Hex Driver.",
+     "checkArticles": false,
+     "ready": false,
+     "note": "The Pro Conical catalog names the .050\" (1.25 mm) Hex Driver for its parts but does not list driver article numbers; numbers are from the Internal catalog."
+    },
+    {
+     "sys": "sys-bh-proconical",
+     "plat": "bh-pc-r",
+     "src": "src-bh-conical-l02092",
+     "page": 4,
+     "quote": "Hand-tighten (10-15Ncm) with the 0.50\" (1.25mm) Hex Driver.",
+     "checkArticles": false,
+     "ready": false,
+     "note": "The Pro Conical catalog names the .050\" (1.25 mm) Hex Driver for its parts but does not list driver article numbers; numbers are from the Internal catalog."
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "inst-bh-pc-cn-ila",
+   "kind": "analog",
+   "name": "Conical Implant Lab Analog Narrow (printed or cast model)",
+   "manufacturer": "BioHorizons",
+   "articleNumbers": [
+    "CNILA",
+    "CNILA25"
+   ],
+   "fitsConnectionIds": [
+    "conn-bh-conical"
+   ],
+   "fits": [
+    {
+     "sys": "sys-bh-proconical",
+     "plat": "bh-pc-n",
+     "src": "src-bh-conical-l02092",
+     "page": 7,
+     "quote": "CNILA Narrow Single unit",
+     "extraSrc": [
+      {
+       "src": "src-bh-conical-l02092",
+       "page": 7,
+       "quote": "For printed and cast models. Titanium alloy."
+      }
+     ]
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "inst-bh-pc-cn-tsb",
+   "kind": "scan-body",
+   "name": "Scanbody Narrow (Tapered Pro Conical)",
+   "manufacturer": "BioHorizons",
+   "articleNumbers": [
+    "CNTSB"
+   ],
+   "fitsConnectionIds": [
+    "conn-bh-conical"
+   ],
+   "fits": [
+    {
+     "sys": "sys-bh-proconical",
+     "plat": "bh-pc-n",
+     "src": "src-bh-conical-l02092",
+     "page": 12,
+     "quote": "CNTSB Narrow",
+     "extraSrc": [
+      {
+       "src": "src-bh-conical-l02092",
+       "page": 12,
+       "quote": "For optical, 3-dimensional localization of Tapered Pro Conical Implants"
+      }
+     ]
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "inst-bh-pc-cn-csp",
+   "kind": "scan-body",
+   "name": "Scan Post for CEREC Scanbody Narrow (Tapered Pro Conical)",
+   "manufacturer": "BioHorizons",
+   "articleNumbers": [
+    "CNCSP"
+   ],
+   "fitsConnectionIds": [
+    "conn-bh-conical"
+   ],
+   "fits": [
+    {
+     "sys": "sys-bh-proconical",
+     "plat": "bh-pc-n",
+     "src": "src-bh-conical-l02092",
+     "page": 12,
+     "quote": "CNCSP Narrow"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "inst-bh-pc-cn-tibase",
+   "kind": "ti-base",
+   "name": "Conical Ti Base, Engaging / Non-Engaging Narrow",
+   "manufacturer": "BioHorizons",
+   "articleNumbers": [
+    "CNTE0S",
+    "CNTE2S",
+    "CNTE0T",
+    "CNTN0",
+    "CNTN2"
+   ],
+   "fitsConnectionIds": [
+    "conn-bh-conical"
+   ],
+   "fits": [
+    {
+     "sys": "sys-bh-proconical",
+     "plat": "bh-pc-n",
+     "src": "src-bh-conical-l02092",
+     "page": 11,
+     "quote": "CNTE0S 0.8mm 4.7mm"
+    }
+   ],
+   "note": "Short (4.7 mm) and tall (6.5 mm) posts; gingival heights 0.8-4.0 mm. Row read in the Narrow/Regular block of the table."
+  },
+  {
+   "id": "inst-bh-pc-cn-tibase-cerec",
+   "kind": "ti-base",
+   "name": "Conical Ti Base, Engaging, CEREC Compatible Narrow",
+   "manufacturer": "BioHorizons",
+   "articleNumbers": [
+    "CNTE0",
+    "CNTE2"
+   ],
+   "fitsConnectionIds": [
+    "conn-bh-conical"
+   ],
+   "fits": [
+    {
+     "sys": "sys-bh-proconical",
+     "plat": "bh-pc-n",
+     "src": "src-bh-conical-l02092",
+     "page": 11,
+     "quote": "CNTE0 0.8mm Ti Base: Camlog - CONELOG 3.3/0.8"
+    }
+   ],
+   "note": "In CEREC software you select the Camlog CONELOG titanium base of the listed size; this is a software selection, not a statement that Camlog parts fit."
+  },
+  {
+   "id": "inst-bh-pc-cr-ila",
+   "kind": "analog",
+   "name": "Conical Implant Lab Analog Regular (printed or cast model)",
+   "manufacturer": "BioHorizons",
+   "articleNumbers": [
+    "CRILA",
+    "CRILA25"
+   ],
+   "fitsConnectionIds": [
+    "conn-bh-conical"
+   ],
+   "fits": [
+    {
+     "sys": "sys-bh-proconical",
+     "plat": "bh-pc-r",
+     "src": "src-bh-conical-l02092",
+     "page": 7,
+     "quote": "CRILA Regular Single unit",
+     "extraSrc": [
+      {
+       "src": "src-bh-conical-l02092",
+       "page": 7,
+       "quote": "For printed and cast models. Titanium alloy."
+      }
+     ]
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "inst-bh-pc-cr-tsb",
+   "kind": "scan-body",
+   "name": "Scanbody Regular (Tapered Pro Conical)",
+   "manufacturer": "BioHorizons",
+   "articleNumbers": [
+    "CRTSB"
+   ],
+   "fitsConnectionIds": [
+    "conn-bh-conical"
+   ],
+   "fits": [
+    {
+     "sys": "sys-bh-proconical",
+     "plat": "bh-pc-r",
+     "src": "src-bh-conical-l02092",
+     "page": 12,
+     "quote": "CRTSB Regular",
+     "extraSrc": [
+      {
+       "src": "src-bh-conical-l02092",
+       "page": 12,
+       "quote": "For optical, 3-dimensional localization of Tapered Pro Conical Implants"
+      }
+     ]
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "inst-bh-pc-cr-csp",
+   "kind": "scan-body",
+   "name": "Scan Post for CEREC Scanbody Regular (Tapered Pro Conical)",
+   "manufacturer": "BioHorizons",
+   "articleNumbers": [
+    "CRCSP"
+   ],
+   "fitsConnectionIds": [
+    "conn-bh-conical"
+   ],
+   "fits": [
+    {
+     "sys": "sys-bh-proconical",
+     "plat": "bh-pc-r",
+     "src": "src-bh-conical-l02092",
+     "page": 12,
+     "quote": "CRCSP Regular"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "inst-bh-pc-cr-tibase",
+   "kind": "ti-base",
+   "name": "Conical Ti Base, Engaging / Non-Engaging Regular",
+   "manufacturer": "BioHorizons",
+   "articleNumbers": [
+    "CRTE0S",
+    "CRTE2S",
+    "CRTE0T",
+    "CRTN0",
+    "CRTN2"
+   ],
+   "fitsConnectionIds": [
+    "conn-bh-conical"
+   ],
+   "fits": [
+    {
+     "sys": "sys-bh-proconical",
+     "plat": "bh-pc-r",
+     "src": "src-bh-conical-l02092",
+     "page": 11,
+     "quote": "CRTE0S 0.8mm 4.7mm"
+    }
+   ],
+   "note": "Short (4.7 mm) and tall (6.5 mm) posts; gingival heights 0.8-4.0 mm. Row read in the Narrow/Regular block of the table."
+  },
+  {
+   "id": "inst-bh-pc-cr-tibase-cerec",
+   "kind": "ti-base",
+   "name": "Conical Ti Base, Engaging, CEREC Compatible Regular",
+   "manufacturer": "BioHorizons",
+   "articleNumbers": [
+    "CRTE0",
+    "CRTE2"
+   ],
+   "fitsConnectionIds": [
+    "conn-bh-conical"
+   ],
+   "fits": [
+    {
+     "sys": "sys-bh-proconical",
+     "plat": "bh-pc-r",
+     "src": "src-bh-conical-l02092",
+     "page": 11,
+     "quote": "CRTE0 0.8mm Ti Base: Camlog - CONELOG 3.8/0.8"
+    }
+   ],
+   "note": "In CEREC software you select the Camlog CONELOG titanium base of the listed size; this is a software selection, not a statement that Camlog parts fit."
+  }
+ ]
+}

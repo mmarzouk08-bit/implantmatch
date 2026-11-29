@@ -392,5 +392,41 @@
   "documentVersionOrDate": "Rev.00 (2019 upload)",
   "textFile": "sources/text/84d7dd2164b2-Anyone-External_engweb.pdf.txt",
   "staleFlag": "Older international catalog (2019 upload), flagged as older (Max, 2026-11-29)."
+ },
+ {
+  "id": "src-bh-prosthetic-l02008",
+  "title": "BioHorizons Prosthetic solutions product catalog (L02008 REV O)",
+  "publisher": "BioHorizons Implant Systems, Inc.",
+  "url": "https://vsr.biohorizons.com/GetDocument?DocumentId=39182",
+  "documentVersionOrDate": "REV O, Aug 2026",
+  "textFile": "sources/text/6634c21b1223-GetDocument.html.txt",
+  "staleFlag": null
+ },
+ {
+  "id": "src-bh-conical-l02092",
+  "title": "BioHorizons Tapered Pro Conical prosthetic catalog (L02092 REV I)",
+  "publisher": "BioHorizons Implant Systems, Inc.",
+  "url": "https://vsr.biohorizons.com/GetDocument?DocumentID=151949",
+  "documentVersionOrDate": "REV I, Nov 2026",
+  "textFile": "sources/text/b4bea206a1eb-GetDocument.html.txt",
+  "staleFlag": null
+ },
+ {
+  "id": "src-fda-k182070",
+  "title": "FDA 510(k) K182070, BioHorizons Tapered IM Implants (summary)",
+  "publisher": "U.S. FDA",
+  "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf18/K182070.pdf",
+  "documentVersionOrDate": "2018",
+  "textFile": "sources/text/4f148a0d4b90-K182070.pdf.txt",
+  "staleFlag": null
+ },
+ {
+  "id": "src-fda-k240187",
+  "title": "FDA 510(k) K240187, BioHorizons Tapered Pro Conical Implants (summary)",
+  "publisher": "U.S. FDA",
+  "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf24/K240187.pdf",
+  "documentVersionOrDate": "2024",
+  "textFile": "sources/text/81681bc72333-K240187.pdf.txt",
+  "staleFlag": null
  }
 ]

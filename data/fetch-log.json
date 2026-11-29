@@ -18667,6 +18667,24 @@
       "bytes": 7080337,
       "contentHash": "sha256:cf5c73077cacd10e96889b74fc803f37f0da0f494f8312777126edf3ea0068f7",
       "ok": true
+    },
+    {
+      "filename": "Ankylos_Product_Catalog_32671089-USX-2407.pdf",
+      "savedAs": "sources/Ankylos_Product_Catalog_32671089-USX-2407.pdf",
+      "timestamp": "2026-11-29T09:47:26.618Z",
+      "origin": "provided-by-user",
+      "bytes": 16023734,
+      "contentHash": "sha256:953f254f0acd4c3edacb05411adc85de7bc0d4721f13f9cc64ac3429c5351415",
+      "ok": true
+    },
+    {
+      "filename": "Ankylos_Prosthetic_Manual_32670024-USX-2402_text-export.txt",
+      "savedAs": "sources/Ankylos_Prosthetic_Manual_32670024-USX-2402_text-export.txt",
+      "timestamp": "2026-11-29T09:47:26.622Z",
+      "origin": "provided-by-user",
+      "bytes": 146837,
+      "contentHash": "sha256:19d48929a84fa6d0b60d951cdb6ab9f60a044c583633ecb755a750eafd458c5a",
+      "ok": true
     }
   ]
 }

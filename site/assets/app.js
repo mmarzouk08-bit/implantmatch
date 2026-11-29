@@ -322,7 +322,7 @@
   function allClaims(data) {
     const out = [], sysById = new Map(data.systems.map((s) => [s.id, s]));
     const kindLabel = { 'scan-body': 'Scan body', 'ti-base': 'Ti-base', analog: 'Analog', driver: 'Driver', other: 'Other part' };
-    for (const c of data.connections) if (c.claim) out.push({ key: `conn:${c.id}`, group: 'Connections', kind: 'Connection', asserts: `${c.name}: the connection shape is described correctly (filed as "${c.type}")`, c: c.claim });
+    for (const c of data.connections) if (c.claim) out.push({ key: `conn:${c.id}`, group: 'Connections', kind: 'Connection', asserts: `${c.name}: the connection shape is described correctly (filed as "${c.type}"). Used by: ${data.systems.filter((s) => s.connectionId === c.id).map((s) => `${s.manufacturer} ${s.line}`).join('; ') || 'no line yet'}`, c: c.claim });
     for (const s of data.systems) {
       const g = `${s.manufacturer} ${s.line}`;
       (s.claims || []).forEach((c, i) => out.push({ key: `sys:${s.id}:${i}`, group: g, sysId: s.id, kind: 'System', asserts: `${g}: ${s.productStatus === 'current' ? 'current line' : 'older line, still restored'}`, c }));

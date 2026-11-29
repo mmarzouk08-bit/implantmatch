@@ -24104,6 +24104,820 @@
       ]
     },
     {
+      "id": "inst-elos-nc-scan-body",
+      "kind": "scan-body",
+      "name": "Elos Accurate® ScanBody22™ SB-SBO33-1 (Straumann Bone Level NC)",
+      "manufacturer": "Elos Medtech",
+      "articleNumbers": [
+        "SB-SBO33-1"
+      ],
+      "articleNumber": "SB-SBO33-1",
+      "note": "Columns in the Elos overview: SB = Scan Body22, PMA = Print Model Analog, HBE = Hybrid Base engaging.",
+      "fitsConnectionIds": [],
+      "fitsPlatforms": [
+        {
+          "systemId": "sys-stmn-bl",
+          "platformId": "nc",
+          "claim": {
+            "relationship": "third-party",
+            "confidence": "single-source-needs-review",
+            "meetsVerifiedBar": false,
+            "sources": [
+              "src-elos-overview"
+            ],
+            "evidence": {
+              "quote": "Bone Level SBO NC - SB-SBO33-1 PMA-SBO33-1 PMB-SBO33-1 HBE-SBO33-1",
+              "location": "p. 1"
+            },
+            "additionalEvidence": [],
+            "note": "Third-party only: the Elos (RoW) product overview is the only source here; a second independent source is still needed. US availability not stated.",
+            "reviewedDate": "2026-11-29",
+            "needsInput": false,
+            "humanConfirmed": false,
+            "confirmedBy": null,
+            "confirmedDate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "inst-elos-nc-analog",
+      "kind": "analog",
+      "name": "Elos Accurate® Print Model Analog PMA-SBO33-1 (Straumann Bone Level NC)",
+      "manufacturer": "Elos Medtech",
+      "articleNumbers": [
+        "PMA-SBO33-1"
+      ],
+      "articleNumber": "PMA-SBO33-1",
+      "note": "Columns in the Elos overview: SB = Scan Body22, PMA = Print Model Analog, HBE = Hybrid Base engaging.",
+      "fitsConnectionIds": [],
+      "fitsPlatforms": [
+        {
+          "systemId": "sys-stmn-bl",
+          "platformId": "nc",
+          "claim": {
+            "relationship": "third-party",
+            "confidence": "single-source-needs-review",
+            "meetsVerifiedBar": false,
+            "sources": [
+              "src-elos-overview"
+            ],
+            "evidence": {
+              "quote": "Bone Level SBO NC - SB-SBO33-1 PMA-SBO33-1 PMB-SBO33-1 HBE-SBO33-1",
+              "location": "p. 1"
+            },
+            "additionalEvidence": [],
+            "note": "Third-party only: the Elos (RoW) product overview is the only source here; a second independent source is still needed. US availability not stated.",
+            "reviewedDate": "2026-11-29",
+            "needsInput": false,
+            "humanConfirmed": false,
+            "confirmedBy": null,
+            "confirmedDate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "inst-elos-nc-ti-base",
+      "kind": "ti-base",
+      "name": "Elos Accurate® Hybrid Base, engaging HBE-SBO33-1 (Straumann Bone Level NC)",
+      "manufacturer": "Elos Medtech",
+      "articleNumbers": [
+        "HBE-SBO33-1"
+      ],
+      "articleNumber": "HBE-SBO33-1",
+      "note": "Columns in the Elos overview: SB = Scan Body22, PMA = Print Model Analog, HBE = Hybrid Base engaging.",
+      "fitsConnectionIds": [],
+      "fitsPlatforms": [
+        {
+          "systemId": "sys-stmn-bl",
+          "platformId": "nc",
+          "claim": {
+            "relationship": "third-party",
+            "confidence": "single-source-needs-review",
+            "meetsVerifiedBar": false,
+            "sources": [
+              "src-elos-overview"
+            ],
+            "evidence": {
+              "quote": "Bone Level SBO NC - SB-SBO33-1 PMA-SBO33-1 PMB-SBO33-1 HBE-SBO33-1",
+              "location": "p. 1"
+            },
+            "additionalEvidence": [],
+            "note": "Third-party only: the Elos (RoW) product overview is the only source here; a second independent source is still needed. US availability not stated.",
+            "reviewedDate": "2026-11-29",
+            "needsInput": false,
+            "humanConfirmed": false,
+            "confirmedBy": null,
+            "confirmedDate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "inst-elos-rc-scan-body",
+      "kind": "scan-body",
+      "name": "Elos Accurate® ScanBody22™ SB-SBO41-1 (Straumann Bone Level RC)",
+      "manufacturer": "Elos Medtech",
+      "articleNumbers": [
+        "SB-SBO41-1"
+      ],
+      "articleNumber": "SB-SBO41-1",
+      "note": "Columns in the Elos overview: SB = Scan Body22, PMA = Print Model Analog, HBE = Hybrid Base engaging.",
+      "fitsConnectionIds": [],
+      "fitsPlatforms": [
+        {
+          "systemId": "sys-stmn-bl",
+          "platformId": "rc",
+          "claim": {
+            "relationship": "third-party",
+            "confidence": "single-source-needs-review",
+            "meetsVerifiedBar": false,
+            "sources": [
+              "src-elos-overview"
+            ],
+            "evidence": {
+              "quote": "RC - SB-SBO41-1 PMA-SBO41-1 PMB-SBO41-1 HBE-SBO41/48-1",
+              "location": "p. 1"
+            },
+            "additionalEvidence": [],
+            "note": "Third-party only: the Elos (RoW) product overview is the only source here; a second independent source is still needed. US availability not stated.",
+            "reviewedDate": "2026-11-29",
+            "needsInput": false,
+            "humanConfirmed": false,
+            "confirmedBy": null,
+            "confirmedDate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "inst-elos-rc-analog",
+      "kind": "analog",
+      "name": "Elos Accurate® Print Model Analog PMA-SBO41-1 (Straumann Bone Level RC)",
+      "manufacturer": "Elos Medtech",
+      "articleNumbers": [
+        "PMA-SBO41-1"
+      ],
+      "articleNumber": "PMA-SBO41-1",
+      "note": "Columns in the Elos overview: SB = Scan Body22, PMA = Print Model Analog, HBE = Hybrid Base engaging.",
+      "fitsConnectionIds": [],
+      "fitsPlatforms": [
+        {
+          "systemId": "sys-stmn-bl",
+          "platformId": "rc",
+          "claim": {
+            "relationship": "third-party",
+            "confidence": "single-source-needs-review",
+            "meetsVerifiedBar": false,
+            "sources": [
+              "src-elos-overview"
+            ],
+            "evidence": {
+              "quote": "RC - SB-SBO41-1 PMA-SBO41-1 PMB-SBO41-1 HBE-SBO41/48-1",
+              "location": "p. 1"
+            },
+            "additionalEvidence": [],
+            "note": "Third-party only: the Elos (RoW) product overview is the only source here; a second independent source is still needed. US availability not stated.",
+            "reviewedDate": "2026-11-29",
+            "needsInput": false,
+            "humanConfirmed": false,
+            "confirmedBy": null,
+            "confirmedDate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "inst-elos-rc-ti-base",
+      "kind": "ti-base",
+      "name": "Elos Accurate® Hybrid Base, engaging HBE-SBO41/48-1 (Straumann Bone Level RC)",
+      "manufacturer": "Elos Medtech",
+      "articleNumbers": [
+        "HBE-SBO41/48-1"
+      ],
+      "articleNumber": "HBE-SBO41/48-1",
+      "note": "Columns in the Elos overview: SB = Scan Body22, PMA = Print Model Analog, HBE = Hybrid Base engaging.",
+      "fitsConnectionIds": [],
+      "fitsPlatforms": [
+        {
+          "systemId": "sys-stmn-bl",
+          "platformId": "rc",
+          "claim": {
+            "relationship": "third-party",
+            "confidence": "single-source-needs-review",
+            "meetsVerifiedBar": false,
+            "sources": [
+              "src-elos-overview"
+            ],
+            "evidence": {
+              "quote": "RC - SB-SBO41-1 PMA-SBO41-1 PMB-SBO41-1 HBE-SBO41/48-1",
+              "location": "p. 1"
+            },
+            "additionalEvidence": [],
+            "note": "Third-party only: the Elos (RoW) product overview is the only source here; a second independent source is still needed. US availability not stated.",
+            "reviewedDate": "2026-11-29",
+            "needsInput": false,
+            "humanConfirmed": false,
+            "confirmedBy": null,
+            "confirmedDate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "inst-elos-rn-scan-body",
+      "kind": "scan-body",
+      "name": "Elos Accurate® ScanBody22™ SB-SSY48-1 (Straumann Tissue Level RN)",
+      "manufacturer": "Elos Medtech",
+      "articleNumbers": [
+        "SB-SSY48-1"
+      ],
+      "articleNumber": "SB-SSY48-1",
+      "note": "Columns in the Elos overview: SB = Scan Body22, PMA = Print Model Analog, HBE = Hybrid Base engaging.",
+      "fitsConnectionIds": [],
+      "fitsPlatforms": [
+        {
+          "systemId": "sys-stmn-tl",
+          "platformId": "rn",
+          "claim": {
+            "relationship": "third-party",
+            "confidence": "single-source-needs-review",
+            "meetsVerifiedBar": false,
+            "sources": [
+              "src-elos-overview"
+            ],
+            "evidence": {
+              "quote": "Standard RN - SB-SSY48-1 PMA-SSY48-1 PMB-SSY48-1 HBE-SSY48-1",
+              "location": "p. 1"
+            },
+            "additionalEvidence": [],
+            "note": "Third-party only: the Elos (RoW) product overview is the only source here; a second independent source is still needed. US availability not stated.",
+            "reviewedDate": "2026-11-29",
+            "needsInput": false,
+            "humanConfirmed": false,
+            "confirmedBy": null,
+            "confirmedDate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "inst-elos-rn-analog",
+      "kind": "analog",
+      "name": "Elos Accurate® Print Model Analog PMA-SSY48-1 (Straumann Tissue Level RN)",
+      "manufacturer": "Elos Medtech",
+      "articleNumbers": [
+        "PMA-SSY48-1"
+      ],
+      "articleNumber": "PMA-SSY48-1",
+      "note": "Columns in the Elos overview: SB = Scan Body22, PMA = Print Model Analog, HBE = Hybrid Base engaging.",
+      "fitsConnectionIds": [],
+      "fitsPlatforms": [
+        {
+          "systemId": "sys-stmn-tl",
+          "platformId": "rn",
+          "claim": {
+            "relationship": "third-party",
+            "confidence": "single-source-needs-review",
+            "meetsVerifiedBar": false,
+            "sources": [
+              "src-elos-overview"
+            ],
+            "evidence": {
+              "quote": "Standard RN - SB-SSY48-1 PMA-SSY48-1 PMB-SSY48-1 HBE-SSY48-1",
+              "location": "p. 1"
+            },
+            "additionalEvidence": [],
+            "note": "Third-party only: the Elos (RoW) product overview is the only source here; a second independent source is still needed. US availability not stated.",
+            "reviewedDate": "2026-11-29",
+            "needsInput": false,
+            "humanConfirmed": false,
+            "confirmedBy": null,
+            "confirmedDate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "inst-elos-rn-ti-base",
+      "kind": "ti-base",
+      "name": "Elos Accurate® Hybrid Base, engaging HBE-SSY48-1 (Straumann Tissue Level RN)",
+      "manufacturer": "Elos Medtech",
+      "articleNumbers": [
+        "HBE-SSY48-1"
+      ],
+      "articleNumber": "HBE-SSY48-1",
+      "note": "Columns in the Elos overview: SB = Scan Body22, PMA = Print Model Analog, HBE = Hybrid Base engaging.",
+      "fitsConnectionIds": [],
+      "fitsPlatforms": [
+        {
+          "systemId": "sys-stmn-tl",
+          "platformId": "rn",
+          "claim": {
+            "relationship": "third-party",
+            "confidence": "single-source-needs-review",
+            "meetsVerifiedBar": false,
+            "sources": [
+              "src-elos-overview"
+            ],
+            "evidence": {
+              "quote": "Standard RN - SB-SSY48-1 PMA-SSY48-1 PMB-SSY48-1 HBE-SSY48-1",
+              "location": "p. 1"
+            },
+            "additionalEvidence": [],
+            "note": "Third-party only: the Elos (RoW) product overview is the only source here; a second independent source is still needed. US availability not stated.",
+            "reviewedDate": "2026-11-29",
+            "needsInput": false,
+            "humanConfirmed": false,
+            "confirmedBy": null,
+            "confirmedDate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "inst-elos-wn-scan-body",
+      "kind": "scan-body",
+      "name": "Elos Accurate® ScanBody22™ SB-SSY65-1 (Straumann Tissue Level WN)",
+      "manufacturer": "Elos Medtech",
+      "articleNumbers": [
+        "SB-SSY65-1"
+      ],
+      "articleNumber": "SB-SSY65-1",
+      "note": "Columns in the Elos overview: SB = Scan Body22, PMA = Print Model Analog, HBE = Hybrid Base engaging.",
+      "fitsConnectionIds": [],
+      "fitsPlatforms": [
+        {
+          "systemId": "sys-stmn-tl",
+          "platformId": "wn",
+          "claim": {
+            "relationship": "third-party",
+            "confidence": "single-source-needs-review",
+            "meetsVerifiedBar": false,
+            "sources": [
+              "src-elos-overview"
+            ],
+            "evidence": {
+              "quote": "WN - SB-SSY65-1 PMA-SSY65-1 PMB-SSY65-1 HBE-SSY65-1",
+              "location": "p. 1"
+            },
+            "additionalEvidence": [],
+            "note": "Third-party only: the Elos (RoW) product overview is the only source here; a second independent source is still needed. US availability not stated.",
+            "reviewedDate": "2026-11-29",
+            "needsInput": false,
+            "humanConfirmed": false,
+            "confirmedBy": null,
+            "confirmedDate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "inst-elos-wn-analog",
+      "kind": "analog",
+      "name": "Elos Accurate® Print Model Analog PMA-SSY65-1 (Straumann Tissue Level WN)",
+      "manufacturer": "Elos Medtech",
+      "articleNumbers": [
+        "PMA-SSY65-1"
+      ],
+      "articleNumber": "PMA-SSY65-1",
+      "note": "Columns in the Elos overview: SB = Scan Body22, PMA = Print Model Analog, HBE = Hybrid Base engaging.",
+      "fitsConnectionIds": [],
+      "fitsPlatforms": [
+        {
+          "systemId": "sys-stmn-tl",
+          "platformId": "wn",
+          "claim": {
+            "relationship": "third-party",
+            "confidence": "single-source-needs-review",
+            "meetsVerifiedBar": false,
+            "sources": [
+              "src-elos-overview"
+            ],
+            "evidence": {
+              "quote": "WN - SB-SSY65-1 PMA-SSY65-1 PMB-SSY65-1 HBE-SSY65-1",
+              "location": "p. 1"
+            },
+            "additionalEvidence": [],
+            "note": "Third-party only: the Elos (RoW) product overview is the only source here; a second independent source is still needed. US availability not stated.",
+            "reviewedDate": "2026-11-29",
+            "needsInput": false,
+            "humanConfirmed": false,
+            "confirmedBy": null,
+            "confirmedDate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "inst-elos-wn-ti-base",
+      "kind": "ti-base",
+      "name": "Elos Accurate® Hybrid Base, engaging HBE-SSY65-1 (Straumann Tissue Level WN)",
+      "manufacturer": "Elos Medtech",
+      "articleNumbers": [
+        "HBE-SSY65-1"
+      ],
+      "articleNumber": "HBE-SSY65-1",
+      "note": "Columns in the Elos overview: SB = Scan Body22, PMA = Print Model Analog, HBE = Hybrid Base engaging.",
+      "fitsConnectionIds": [],
+      "fitsPlatforms": [
+        {
+          "systemId": "sys-stmn-tl",
+          "platformId": "wn",
+          "claim": {
+            "relationship": "third-party",
+            "confidence": "single-source-needs-review",
+            "meetsVerifiedBar": false,
+            "sources": [
+              "src-elos-overview"
+            ],
+            "evidence": {
+              "quote": "WN - SB-SSY65-1 PMA-SSY65-1 PMB-SSY65-1 HBE-SSY65-1",
+              "location": "p. 1"
+            },
+            "additionalEvidence": [],
+            "note": "Third-party only: the Elos (RoW) product overview is the only source here; a second independent source is still needed. US availability not stated.",
+            "reviewedDate": "2026-11-29",
+            "needsInput": false,
+            "humanConfirmed": false,
+            "confirmedBy": null,
+            "confirmedDate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "inst-elos-bh-30-scan-body",
+      "kind": "scan-body",
+      "name": "Elos Accurate® ScanBody22™ SB-BHI30-1 (BioHorizons Internal 3.0)",
+      "manufacturer": "Elos Medtech",
+      "articleNumbers": [
+        "SB-BHI30-1"
+      ],
+      "articleNumber": "SB-BHI30-1",
+      "note": "Columns in the Elos overview: SB = Scan Body22, PMA = Print Model Analog, HBE = Hybrid Base engaging.",
+      "fitsConnectionIds": [],
+      "fitsPlatforms": [
+        {
+          "systemId": "sys-bh-internal",
+          "platformId": "bh-30",
+          "claim": {
+            "relationship": "third-party",
+            "confidence": "single-source-needs-review",
+            "meetsVerifiedBar": false,
+            "sources": [
+              "src-elos-overview"
+            ],
+            "evidence": {
+              "quote": "3.0 - SB-BHI30-1 PMA-BHI30-1",
+              "location": "p. 1"
+            },
+            "additionalEvidence": [],
+            "note": "Third-party only: the Elos (RoW) product overview is the only source here; a second independent source is still needed. US availability not stated. The Elos overview spells it \"BioHorizons lnternal\".",
+            "reviewedDate": "2026-11-29",
+            "needsInput": false,
+            "humanConfirmed": false,
+            "confirmedBy": null,
+            "confirmedDate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "inst-elos-bh-30-analog",
+      "kind": "analog",
+      "name": "Elos Accurate® Print Model Analog PMA-BHI30-1 (BioHorizons Internal 3.0)",
+      "manufacturer": "Elos Medtech",
+      "articleNumbers": [
+        "PMA-BHI30-1"
+      ],
+      "articleNumber": "PMA-BHI30-1",
+      "note": "Columns in the Elos overview: SB = Scan Body22, PMA = Print Model Analog, HBE = Hybrid Base engaging.",
+      "fitsConnectionIds": [],
+      "fitsPlatforms": [
+        {
+          "systemId": "sys-bh-internal",
+          "platformId": "bh-30",
+          "claim": {
+            "relationship": "third-party",
+            "confidence": "single-source-needs-review",
+            "meetsVerifiedBar": false,
+            "sources": [
+              "src-elos-overview"
+            ],
+            "evidence": {
+              "quote": "3.0 - SB-BHI30-1 PMA-BHI30-1",
+              "location": "p. 1"
+            },
+            "additionalEvidence": [],
+            "note": "Third-party only: the Elos (RoW) product overview is the only source here; a second independent source is still needed. US availability not stated. The Elos overview spells it \"BioHorizons lnternal\".",
+            "reviewedDate": "2026-11-29",
+            "needsInput": false,
+            "humanConfirmed": false,
+            "confirmedBy": null,
+            "confirmedDate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "inst-elos-bh-35-scan-body",
+      "kind": "scan-body",
+      "name": "Elos Accurate® ScanBody22™ SB-BHI35-1 (BioHorizons Internal 3.5)",
+      "manufacturer": "Elos Medtech",
+      "articleNumbers": [
+        "SB-BHI35-1"
+      ],
+      "articleNumber": "SB-BHI35-1",
+      "note": "Columns in the Elos overview: SB = Scan Body22, PMA = Print Model Analog, HBE = Hybrid Base engaging.",
+      "fitsConnectionIds": [],
+      "fitsPlatforms": [
+        {
+          "systemId": "sys-bh-internal",
+          "platformId": "bh-35",
+          "claim": {
+            "relationship": "third-party",
+            "confidence": "single-source-needs-review",
+            "meetsVerifiedBar": false,
+            "sources": [
+              "src-elos-overview"
+            ],
+            "evidence": {
+              "quote": "BioHorizons lnternal BHI 3.5 - SB-BHI35-1 PMA-BHI35-1",
+              "location": "p. 1"
+            },
+            "additionalEvidence": [],
+            "note": "Third-party only: the Elos (RoW) product overview is the only source here; a second independent source is still needed. US availability not stated. The Elos overview spells it \"BioHorizons lnternal\".",
+            "reviewedDate": "2026-11-29",
+            "needsInput": false,
+            "humanConfirmed": false,
+            "confirmedBy": null,
+            "confirmedDate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "inst-elos-bh-35-analog",
+      "kind": "analog",
+      "name": "Elos Accurate® Print Model Analog PMA-BHI35-1 (BioHorizons Internal 3.5)",
+      "manufacturer": "Elos Medtech",
+      "articleNumbers": [
+        "PMA-BHI35-1"
+      ],
+      "articleNumber": "PMA-BHI35-1",
+      "note": "Columns in the Elos overview: SB = Scan Body22, PMA = Print Model Analog, HBE = Hybrid Base engaging.",
+      "fitsConnectionIds": [],
+      "fitsPlatforms": [
+        {
+          "systemId": "sys-bh-internal",
+          "platformId": "bh-35",
+          "claim": {
+            "relationship": "third-party",
+            "confidence": "single-source-needs-review",
+            "meetsVerifiedBar": false,
+            "sources": [
+              "src-elos-overview"
+            ],
+            "evidence": {
+              "quote": "BioHorizons lnternal BHI 3.5 - SB-BHI35-1 PMA-BHI35-1",
+              "location": "p. 1"
+            },
+            "additionalEvidence": [],
+            "note": "Third-party only: the Elos (RoW) product overview is the only source here; a second independent source is still needed. US availability not stated. The Elos overview spells it \"BioHorizons lnternal\".",
+            "reviewedDate": "2026-11-29",
+            "needsInput": false,
+            "humanConfirmed": false,
+            "confirmedBy": null,
+            "confirmedDate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "inst-elos-bh-45-scan-body",
+      "kind": "scan-body",
+      "name": "Elos Accurate® ScanBody22™ SB-BHI45-1 (BioHorizons Internal 4.5)",
+      "manufacturer": "Elos Medtech",
+      "articleNumbers": [
+        "SB-BHI45-1"
+      ],
+      "articleNumber": "SB-BHI45-1",
+      "note": "Columns in the Elos overview: SB = Scan Body22, PMA = Print Model Analog, HBE = Hybrid Base engaging.",
+      "fitsConnectionIds": [],
+      "fitsPlatforms": [
+        {
+          "systemId": "sys-bh-internal",
+          "platformId": "bh-45",
+          "claim": {
+            "relationship": "third-party",
+            "confidence": "single-source-needs-review",
+            "meetsVerifiedBar": false,
+            "sources": [
+              "src-elos-overview"
+            ],
+            "evidence": {
+              "quote": "4.5 - SB-BHI45-1 PMA-BHI45-1",
+              "location": "p. 1"
+            },
+            "additionalEvidence": [],
+            "note": "Third-party only: the Elos (RoW) product overview is the only source here; a second independent source is still needed. US availability not stated. The Elos overview spells it \"BioHorizons lnternal\".",
+            "reviewedDate": "2026-11-29",
+            "needsInput": false,
+            "humanConfirmed": false,
+            "confirmedBy": null,
+            "confirmedDate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "inst-elos-bh-45-analog",
+      "kind": "analog",
+      "name": "Elos Accurate® Print Model Analog PMA-BHI45-1 (BioHorizons Internal 4.5)",
+      "manufacturer": "Elos Medtech",
+      "articleNumbers": [
+        "PMA-BHI45-1"
+      ],
+      "articleNumber": "PMA-BHI45-1",
+      "note": "Columns in the Elos overview: SB = Scan Body22, PMA = Print Model Analog, HBE = Hybrid Base engaging.",
+      "fitsConnectionIds": [],
+      "fitsPlatforms": [
+        {
+          "systemId": "sys-bh-internal",
+          "platformId": "bh-45",
+          "claim": {
+            "relationship": "third-party",
+            "confidence": "single-source-needs-review",
+            "meetsVerifiedBar": false,
+            "sources": [
+              "src-elos-overview"
+            ],
+            "evidence": {
+              "quote": "4.5 - SB-BHI45-1 PMA-BHI45-1",
+              "location": "p. 1"
+            },
+            "additionalEvidence": [],
+            "note": "Third-party only: the Elos (RoW) product overview is the only source here; a second independent source is still needed. US availability not stated. The Elos overview spells it \"BioHorizons lnternal\".",
+            "reviewedDate": "2026-11-29",
+            "needsInput": false,
+            "humanConfirmed": false,
+            "confirmedBy": null,
+            "confirmedDate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "inst-elos-bh-57-scan-body",
+      "kind": "scan-body",
+      "name": "Elos Accurate® ScanBody22™ SB-BHI57-1 (BioHorizons Internal 5.7)",
+      "manufacturer": "Elos Medtech",
+      "articleNumbers": [
+        "SB-BHI57-1"
+      ],
+      "articleNumber": "SB-BHI57-1",
+      "note": "Columns in the Elos overview: SB = Scan Body22, PMA = Print Model Analog, HBE = Hybrid Base engaging.",
+      "fitsConnectionIds": [],
+      "fitsPlatforms": [
+        {
+          "systemId": "sys-bh-internal",
+          "platformId": "bh-57",
+          "claim": {
+            "relationship": "third-party",
+            "confidence": "single-source-needs-review",
+            "meetsVerifiedBar": false,
+            "sources": [
+              "src-elos-overview"
+            ],
+            "evidence": {
+              "quote": "5.7 - SB-BHI57-1 PMA-BHI57-1",
+              "location": "p. 1"
+            },
+            "additionalEvidence": [],
+            "note": "Third-party only: the Elos (RoW) product overview is the only source here; a second independent source is still needed. US availability not stated. The Elos overview spells it \"BioHorizons lnternal\".",
+            "reviewedDate": "2026-11-29",
+            "needsInput": false,
+            "humanConfirmed": false,
+            "confirmedBy": null,
+            "confirmedDate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "inst-elos-bh-57-analog",
+      "kind": "analog",
+      "name": "Elos Accurate® Print Model Analog PMA-BHI57-1 (BioHorizons Internal 5.7)",
+      "manufacturer": "Elos Medtech",
+      "articleNumbers": [
+        "PMA-BHI57-1"
+      ],
+      "articleNumber": "PMA-BHI57-1",
+      "note": "Columns in the Elos overview: SB = Scan Body22, PMA = Print Model Analog, HBE = Hybrid Base engaging.",
+      "fitsConnectionIds": [],
+      "fitsPlatforms": [
+        {
+          "systemId": "sys-bh-internal",
+          "platformId": "bh-57",
+          "claim": {
+            "relationship": "third-party",
+            "confidence": "single-source-needs-review",
+            "meetsVerifiedBar": false,
+            "sources": [
+              "src-elos-overview"
+            ],
+            "evidence": {
+              "quote": "5.7 - SB-BHI57-1 PMA-BHI57-1",
+              "location": "p. 1"
+            },
+            "additionalEvidence": [],
+            "note": "Third-party only: the Elos (RoW) product overview is the only source here; a second independent source is still needed. US availability not stated. The Elos overview spells it \"BioHorizons lnternal\".",
+            "reviewedDate": "2026-11-29",
+            "needsInput": false,
+            "humanConfirmed": false,
+            "confirmedBy": null,
+            "confirmedDate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "inst-elos-mg-anyridge-scan-body",
+      "kind": "scan-body",
+      "name": "Elos Accurate® ScanBody22™ SB-MAR35-1 (MegaGen AnyRidge)",
+      "manufacturer": "Elos Medtech",
+      "articleNumbers": [
+        "SB-MAR35-1"
+      ],
+      "articleNumber": "SB-MAR35-1",
+      "note": "Columns in the Elos overview: SB = Scan Body22, PMA = Print Model Analog, HBE = Hybrid Base engaging.",
+      "fitsConnectionIds": [],
+      "fitsPlatforms": [
+        {
+          "systemId": "sys-mg-anyridge",
+          "platformId": "mg-anyridge",
+          "claim": {
+            "relationship": "third-party",
+            "confidence": "single-source-needs-review",
+            "meetsVerifiedBar": false,
+            "sources": [
+              "src-elos-overview"
+            ],
+            "evidence": {
+              "quote": "AnyRidge® MAR 3.5 - SB-MAR35-1 PMA-MAR35-1",
+              "location": "p. 1"
+            },
+            "additionalEvidence": [],
+            "note": "Third-party only: the Elos (RoW) product overview is the only source here; a second independent source is still needed. US availability not stated. Elos labels the AnyRidge row \"3.5\"; MegaGen says AnyRidge has one connection for all fixtures.",
+            "reviewedDate": "2026-11-29",
+            "needsInput": false,
+            "humanConfirmed": false,
+            "confirmedBy": null,
+            "confirmedDate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "inst-elos-mg-anyridge-analog",
+      "kind": "analog",
+      "name": "Elos Accurate® Print Model Analog PMA-MAR35-1 (MegaGen AnyRidge)",
+      "manufacturer": "Elos Medtech",
+      "articleNumbers": [
+        "PMA-MAR35-1"
+      ],
+      "articleNumber": "PMA-MAR35-1",
+      "note": "Columns in the Elos overview: SB = Scan Body22, PMA = Print Model Analog, HBE = Hybrid Base engaging.",
+      "fitsConnectionIds": [],
+      "fitsPlatforms": [
+        {
+          "systemId": "sys-mg-anyridge",
+          "platformId": "mg-anyridge",
+          "claim": {
+            "relationship": "third-party",
+            "confidence": "single-source-needs-review",
+            "meetsVerifiedBar": false,
+            "sources": [
+              "src-elos-overview"
+            ],
+            "evidence": {
+              "quote": "AnyRidge® MAR 3.5 - SB-MAR35-1 PMA-MAR35-1",
+              "location": "p. 1"
+            },
+            "additionalEvidence": [],
+            "note": "Third-party only: the Elos (RoW) product overview is the only source here; a second independent source is still needed. US availability not stated. Elos labels the AnyRidge row \"3.5\"; MegaGen says AnyRidge has one connection for all fixtures.",
+            "reviewedDate": "2026-11-29",
+            "needsInput": false,
+            "humanConfirmed": false,
+            "confirmedBy": null,
+            "confirmedDate": null
+          }
+        }
+      ]
+    },
+    {
       "id": "inst-jd-evo-scanbody",
       "kind": "scan-body",
       "name": "ScanBody Engaging (JDEvolution / JDEvolution Plus)",

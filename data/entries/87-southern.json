@@ -1,0 +1,2707 @@
+{
+ "connections": [
+  {
+   "id": "conn-si-ex",
+   "name": "Southern Implants External Hex",
+   "type": "external-hex",
+   "claim": {
+    "src": "src-g2-si-2020",
+    "page": 74,
+    "quote": "EXTERNAL HEX CONNECTION Most established and trusted connection with proven clinical success.",
+    "note": "CAT-2020 back page. Five prosthetic interfaces (IP Ø3.0, IBN Ø3.25, IB Ø4.0, BA Ø5.0, BBB Ø6.0); each has its own scan flag, analogue and abutments."
+   }
+  },
+  {
+   "id": "conn-si-dc",
+   "name": "Southern Implants Deep Conical (conical with double hex)",
+   "type": "conical-hex",
+   "claim": {
+    "src": "src-g2-si-2042",
+    "page": 42,
+    "quote": "Double Hex Indexing Providing 12 different prosthetic seating.",
+    "extraSrc": [
+     {
+      "src": "src-g2-si-2042",
+      "page": 42,
+      "quote": "DEEP CONICAL IMPLANT FEATURES"
+     }
+    ],
+    "note": "CAT-2042 \"Deep Conical Implant features\": deep conical connection with double-hex indexing (12 positions)."
+   }
+  },
+  {
+   "id": "conn-si-ih",
+   "name": "Southern Implants Internal Hex (M-Series and Provata)",
+   "type": "internal-hex",
+   "claim": {
+    "src": "src-g2-si-2063",
+    "page": 7,
+    "quote": "compatible with the Deep Conical and Internal Hex (M-Series and PROVATA) implant ranges.",
+    "extraSrc": [
+     {
+      "src": "src-g2-si-2043",
+      "page": 14,
+      "quote": "Standard internal cone interfacing prosthetics"
+     }
+    ],
+    "note": "CAT-2063 names the M-Series and Provata ranges as \"Internal Hex\". Provata Standard and M-Series Standard use the same scan flag, analogue and TIB (CAT-2063 p.28 and p.31); Provata Narrow (3M) and Wide (Z) are other sizes."
+   }
+  },
+  {
+   "id": "conn-si-sp",
+   "name": "Southern Implants Single Platform (SP1), indexing hex",
+   "type": "internal-hex",
+   "claim": {
+    "src": "src-g2-si-2093",
+    "page": 17,
+    "quote": "The dimples are aligned with the corners of the indexing hex to assist with accurate engaging abutment alignment.",
+    "ready": false,
+    "extraSrc": [
+     {
+      "src": "src-g2-si-2093",
+      "page": 9,
+      "quote": "a unified prosthetic platform across all diameters"
+     }
+    ],
+    "note": "CAT-2093 says the implant has an \"indexing hex\" (hex width 2.0 mm across flats, implant table p.18) and one prosthetic platform for all diameters, but it does not name the connection type in words (e.g. whether the seat is conical). Type internal-hex is inferred; Max to confirm."
+   }
+  }
+ ],
+ "systems": [
+  {
+   "id": "sys-si-ex",
+   "manufacturer": "Southern Implants",
+   "line": "External Hex (incl. Piccolo, Co-Axis, MAX)",
+   "productStatus": "current",
+   "level": "bone-level",
+   "connectionId": "conn-si-ex",
+   "claims": [
+    {
+     "src": "src-g2-si-2020",
+     "page": 7,
+     "quote": "Prosthetic Flowchart Ø3.0 mm IP Interface",
+     "note": "CAT-2020 External Hex catalogue (PDF dated 2025-03-18). No sentence in CAT-2020 or CAT-2063 says the Southern External Hex is Brånemark/Nobel compatible, so no cross-brand note is entered."
+    }
+   ],
+   "notes": "Five external-hex interfaces: IP Ø3.0, IBN Ø3.25, IB Ø4.0, BA Ø5.0, BBB Ø6.0. Co-Axis (angled) and reduced-platform implants use a smaller interface than their body diameter; read the interface on the implant label. MAX Ø9.0 has its own interface (MAX-9) and is not entered.",
+   "platforms": [
+    {
+     "id": "si-ex-ip",
+     "label": "Ø3.0 mm IP Interface (External Hex)",
+     "claim": {
+      "src": "src-g2-si-2020",
+      "page": 7,
+      "quote": "Prosthetic Flowchart Ø3.0 mm IP Interface",
+      "extraSrc": [
+       {
+        "src": "src-g2-si-2063",
+        "page": 19,
+        "quote": "External Hex Ø3.0 mm Platform interface"
+       }
+      ],
+      "note": "CAT-2063 p.19 lists the compatible implant codes for this interface. Pick the interface from the implant record: Co-Axis and reduced-platform implants are platform-shifted (CAT-2020 p.72: Ø4.0 mm implants with Ø3.25 mm prosthetics, Ø5.0 mm implants with Ø4.0 mm prosthetics)."
+     },
+     "implantDiameters": []
+    },
+    {
+     "id": "si-ex-ibn",
+     "label": "Ø3.25 mm IBN Interface (External Hex)",
+     "claim": {
+      "src": "src-g2-si-2020",
+      "page": 11,
+      "quote": "Prosthetic Flowchart Ø3.25 mm IBN Interface",
+      "extraSrc": [
+       {
+        "src": "src-g2-si-2063",
+        "page": 20,
+        "quote": "External Hex Ø3.25 mm Platform interface"
+       }
+      ],
+      "note": "CAT-2063 p.20 lists the compatible implant codes for this interface. Pick the interface from the implant record: Co-Axis and reduced-platform implants are platform-shifted (CAT-2020 p.72: Ø4.0 mm implants with Ø3.25 mm prosthetics, Ø5.0 mm implants with Ø4.0 mm prosthetics)."
+     },
+     "implantDiameters": []
+    },
+    {
+     "id": "si-ex-ib",
+     "label": "Ø4.0 mm IB Interface (External Hex)",
+     "claim": {
+      "src": "src-g2-si-2020",
+      "page": 15,
+      "quote": "Prosthetic Flowchart Ø4.0 mm IB Interface",
+      "extraSrc": [
+       {
+        "src": "src-g2-si-2063",
+        "page": 21,
+        "quote": "External Hex Ø4.0 mm Platform interface"
+       }
+      ],
+      "note": "CAT-2063 p.21 lists the compatible implant codes for this interface. Pick the interface from the implant record: Co-Axis and reduced-platform implants are platform-shifted (CAT-2020 p.72: Ø4.0 mm implants with Ø3.25 mm prosthetics, Ø5.0 mm implants with Ø4.0 mm prosthetics)."
+     },
+     "implantDiameters": []
+    },
+    {
+     "id": "si-ex-ba",
+     "label": "Ø5.0 mm BA Interface (External Hex)",
+     "claim": {
+      "src": "src-g2-si-2020",
+      "page": 19,
+      "quote": "Prosthetic Flowchart Ø5.0 mm BA Interface",
+      "extraSrc": [
+       {
+        "src": "src-g2-si-2063",
+        "page": 22,
+        "quote": "External Hex Ø5.0 mm Platform interface"
+       }
+      ],
+      "note": "CAT-2063 p.22 lists the compatible implant codes for this interface. Pick the interface from the implant record: Co-Axis and reduced-platform implants are platform-shifted (CAT-2020 p.72: Ø4.0 mm implants with Ø3.25 mm prosthetics, Ø5.0 mm implants with Ø4.0 mm prosthetics)."
+     },
+     "implantDiameters": []
+    },
+    {
+     "id": "si-ex-bbb",
+     "label": "Ø6.0 mm BBB Interface (External Hex)",
+     "claim": {
+      "src": "src-g2-si-2020",
+      "page": 23,
+      "quote": "Prosthetic Flowchart Ø6.0 mm BBB Interface",
+      "extraSrc": [
+       {
+        "src": "src-g2-si-2063",
+        "page": 23,
+        "quote": "External Hex Ø6.0 mm Platform interface"
+       }
+      ],
+      "note": "CAT-2063 p.23 lists the compatible implant codes for this interface. Pick the interface from the implant record: Co-Axis and reduced-platform implants are platform-shifted (CAT-2020 p.72: Ø4.0 mm implants with Ø3.25 mm prosthetics, Ø5.0 mm implants with Ø4.0 mm prosthetics)."
+     },
+     "implantDiameters": []
+    }
+   ]
+  },
+  {
+   "id": "sys-si-dc",
+   "manufacturer": "Southern Implants",
+   "line": "Deep Conical (DC)",
+   "productStatus": "current",
+   "level": "bone-level",
+   "connectionId": "conn-si-dc",
+   "claims": [
+    {
+     "src": "src-g2-si-2042",
+     "page": 7,
+     "quote": "Prosthetic Flowchart Ø3.0 mm DC3 Interface",
+     "note": "CAT-2042 Deep Conical catalogue (PDF dated 2025-02-06)."
+    }
+   ],
+   "notes": "Interfaces DC3, DC4, DC5 and the platform-matched DCR5 for the Ø5.0 reduced-platform implant. The interface does not follow body diameter (e.g. Ø3.5 Co-Axis is DC3, Ø5.0 Co-Axis is DC4).",
+   "platforms": [
+    {
+     "id": "si-dc3",
+     "label": "Ø3.0 mm DC3 Interface (Deep Conical)",
+     "claim": {
+      "src": "src-g2-si-2042",
+      "page": 7,
+      "quote": "Prosthetic Flowchart Ø3.0 mm DC3 Interface",
+      "extraSrc": [
+       {
+        "src": "src-g2-si-2063",
+        "page": 24,
+        "quote": "Deep Conical (DC) Ø3.0 mm Platform interface"
+       }
+      ],
+      "note": "CAT-2042 implant table (p.39): connection diameter 2.30 for Ø3.0 implants (DCT30/DCC30) and for the Ø3.5 12° Co-Axis implants (DCT35-12D/DCC35-12D), whose flowchart is the DC3 interface."
+     },
+     "implantDiameters": []
+    },
+    {
+     "id": "si-dc4",
+     "label": "Ø4.0 mm DC4 Interface (Deep Conical)",
+     "claim": {
+      "src": "src-g2-si-2042",
+      "page": 12,
+      "quote": "Prosthetic Flowchart Ø4.0 mm DC4 Interface",
+      "extraSrc": [
+       {
+        "src": "src-g2-si-2063",
+        "page": 25,
+        "quote": "Deep Conical (DC) Ø4.0 mm Platform interface"
+       }
+      ],
+      "note": "CAT-2042 implant table (p.39): connection diameter 2.80 for Ø3.5 and Ø4.0 implants, Ø4.0 and Ø5.0 12° Co-Axis, and the Ø5.0 reduced platform DCR50."
+     },
+     "implantDiameters": []
+    },
+    {
+     "id": "si-dc5",
+     "label": "Ø5.0 mm DC5 Interface (Deep Conical)",
+     "claim": {
+      "src": "src-g2-si-2042",
+      "page": 17,
+      "quote": "Ø5.0 mm DC5 Interface",
+      "extraSrc": [
+       {
+        "src": "src-g2-si-2063",
+        "page": 26,
+        "quote": "Deep Conical (DC) Ø5.0 mm Platform interface"
+       }
+      ],
+      "note": "CAT-2042 implant table (p.39): connection diameter 3.83 for Ø5.0 implants (DCT50/DCC50)."
+     },
+     "implantDiameters": []
+    },
+    {
+     "id": "si-dcr5",
+     "label": "Ø5.0 mm Platform Matched Interface (DCR5) (Deep Conical)",
+     "claim": {
+      "src": "src-g2-si-2042",
+      "page": 22,
+      "quote": "Prosthetic Flowchart Platform Matched Interface - For Single Unit Posterior Restorations",
+      "extraSrc": [
+       {
+        "src": "src-g2-si-2063",
+        "page": 27,
+        "quote": "Deep Conical (DC) Ø5.0 mm (Platform matched) Platform interface"
+       }
+      ],
+      "note": "Only for the Ø5.0 mm reduced-platform implants (CAT-2063 p.27 lists \"Platform matched: DCR50xx\"). Uses the DC4 scan flag (SFT-DC4) but its own analogue LAD-DCR5."
+     },
+     "implantDiameters": []
+    }
+   ]
+  },
+  {
+   "id": "sys-si-m",
+   "manufacturer": "Southern Implants",
+   "line": "M-Series Internal Hex (IM-T37/42/50, Co-Axis IM-T42-12D)",
+   "productStatus": "current",
+   "level": "bone-level",
+   "connectionId": "conn-si-ih",
+   "claims": [
+    {
+     "src": "src-g2-si-2043",
+     "page": 3,
+     "quote": "Ø3.75 mm / Ø4.2 mm / Ø5.0 mm Implants (Tapered)",
+     "note": "CAT-2043 Internal Hex catalogue (PDF dated 2024-06-14). It covers the M-Series implants; Provata is entered separately from CAT-2063."
+    }
+   ],
+   "notes": "Standard interface for all M-Series implants; Ø5.0 implants can also take the Platform Matched (M-P45) interface for single posterior teeth.",
+   "platforms": [
+    {
+     "id": "si-m-std",
+     "label": "Standard Interface, M (M-Series Internal Hex)",
+     "claim": {
+      "src": "src-g2-si-2043",
+      "page": 7,
+      "quote": "Prosthetic Flowchart Standard Interface",
+      "extraSrc": [
+       {
+        "src": "src-g2-si-2063",
+        "page": 28,
+        "quote": "M-Series (Internal Hex) M Platform interface"
+       }
+      ],
+      "note": "CAT-2043 implant table: Ø3.75 (IM-T37), Ø4.2 (IM-T42, IM-T42-12D) and Ø5.0 (IM-T50) all take the Standard interface; IM-T50 also takes the Platform Matched one."
+     },
+     "implantDiameters": [
+      {
+       "mm": "3.75",
+       "src": "src-g2-si-2043",
+       "page": 22,
+       "quote": "IM-T37 Ø3.75 mm 3.83 3.75 3.6 Standard"
+      },
+      {
+       "mm": "4.2",
+       "src": "src-g2-si-2043",
+       "page": 22,
+       "quote": "IM-T42 Ø4.2 mm 4.2 3.75 3.6 Standard"
+      },
+      {
+       "mm": "5.0",
+       "src": "src-g2-si-2043",
+       "page": 22,
+       "quote": "IM-T50 Ø5.0 mm 5.0 4.55 3.6 / 4.5 Platform matched"
+      }
+     ]
+    },
+    {
+     "id": "si-m-p45",
+     "label": "Platform Matched Interface, M-P45 (M-Series Ø5.0 only)",
+     "claim": {
+      "src": "src-g2-si-2043",
+      "page": 15,
+      "quote": "Platform Matched Interface",
+      "extraSrc": [
+       {
+        "src": "src-g2-si-2043",
+        "page": 14,
+        "quote": "Warning: these Platform Matched Prosthetics are not compatible with Ø3.7 mm/ Ø4.2 mm Internal Hex implants"
+       }
+      ],
+      "note": "For Ø5.0 mm (IM-T50) implants only (CAT-2063 p.29 lists \"Platform matched: IM-T50xx\")."
+     },
+     "implantDiameters": [
+      {
+       "mm": "5.0",
+       "src": "src-g2-si-2043",
+       "page": 22,
+       "quote": "IM-T50 Ø5.0 mm 5.0 4.55 3.6 / 4.5 Platform matched"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sys-si-pro",
+   "manufacturer": "Southern Implants",
+   "line": "Provata (Internal Hex)",
+   "productStatus": "current",
+   "level": "bone-level",
+   "connectionId": "conn-si-ih",
+   "claims": [
+    {
+     "src": "src-g2-si-2063",
+     "page": 30,
+     "quote": "Provata (Internal Hex) Narrow Platform interface",
+     "note": "Entered from CAT-2063 SIDIGITAL (2026) only; no Provata system catalog is in the source set."
+    }
+   ],
+   "notes": "Four interfaces: Narrow (3M), Standard (M, shared with M-Series), Platform matched (M-P45, shared with M-Series) and Wide (Z).",
+   "platforms": [
+    {
+     "id": "si-pro-n",
+     "label": "Narrow Platform interface (3M) (Provata)",
+     "claim": {
+      "src": "src-g2-si-2063",
+      "page": 30,
+      "quote": "Provata (Internal Hex) Narrow Platform interface",
+      "note": "CAT-2063 lists MSC-PRO3xx and MSC-PRO12D3xx implants. No Provata system catalog is in the source set; CAT-2063 is the only source."
+     },
+     "implantDiameters": []
+    },
+    {
+     "id": "si-pro-std",
+     "label": "Standard Platform interface (M) (Provata)",
+     "claim": {
+      "src": "src-g2-si-2063",
+      "page": 31,
+      "quote": "Provata (Internal Hex) Standard Platform interface",
+      "note": "CAT-2063 lists MSC-PRO4xx, MSC-PRO5xx, their 12° versions and MSC-PROMAX6xx. Same scan flag, analogue and TIB as the M-Series Standard interface. No Provata system catalog is in the source set; CAT-2063 is the only source."
+     },
+     "implantDiameters": []
+    },
+    {
+     "id": "si-pro-pm",
+     "label": "Platform matched interface (M-P45) (Provata)",
+     "claim": {
+      "src": "src-g2-si-2063",
+      "page": 32,
+      "quote": "Platform matched interface",
+      "note": "CAT-2063 lists MSC-PRO5xx and MSC-PRO12D5xx implants. Same scan flag, analogue and TIB as the M-Series Platform Matched interface. No Provata system catalog is in the source set; CAT-2063 is the only source."
+     },
+     "implantDiameters": []
+    },
+    {
+     "id": "si-pro-w",
+     "label": "Wide Platform interface (Z) (Provata)",
+     "claim": {
+      "src": "src-g2-si-2063",
+      "page": 33,
+      "quote": "Provata (Internal Hex) Wide Platform interface",
+      "note": "CAT-2063 lists MSC-PRO6xx and PROMAX7/8/9 implants. No Provata system catalog is in the source set; CAT-2063 is the only source."
+     },
+     "implantDiameters": []
+    }
+   ]
+  },
+  {
+   "id": "sys-si-sp",
+   "manufacturer": "Southern Implants",
+   "line": "Single Platform (SP1)",
+   "productStatus": "current",
+   "level": "bone-level",
+   "connectionId": "conn-si-sp",
+   "claims": [
+    {
+     "src": "src-g2-si-2093",
+     "page": 9,
+     "quote": "a unified prosthetic platform across all diameters",
+     "note": "CAT-2093 SP1 catalogue (PDF dated 2026-02-11)."
+    }
+   ],
+   "notes": "One Standard (SP) interface for all diameters; Ø4.5, Ø5.0 and Ø6.0 implants can also take the Platform Matched (SP-PM) interface.",
+   "platforms": [
+    {
+     "id": "si-sp-std",
+     "label": "Standard (SP) Interface (SP1)",
+     "claim": {
+      "src": "src-g2-si-2093",
+      "page": 5,
+      "quote": "Prosthetic Flowchart Standard (SP) Interface",
+      "extraSrc": [
+       {
+        "src": "src-g2-si-2063",
+        "page": 34,
+        "quote": "Single Platform (SP1) Standard Platform interface"
+       }
+      ],
+      "note": "One prosthetic platform for every SP1 diameter (Ø3.5, 3.75, 4.0, 4.5, 5.0, 6.0 and the Ø4.0 pterygoid PT-SP40), per CAT-2093 p.9 and the CAT-2063 p.34 implant list."
+     },
+     "implantDiameters": []
+    },
+    {
+     "id": "si-sp-pm",
+     "label": "Platform Matched (SP-PM) Interface (SP1 Ø4.5/5.0/6.0 only)",
+     "claim": {
+      "src": "src-g2-si-2093",
+      "page": 8,
+      "quote": "Platform Matched (SP-PM) Interface",
+      "extraSrc": [
+       {
+        "src": "src-g2-si-2093",
+        "page": 7,
+        "quote": "Warning: these platform matched prosthetics are not compatiable with SP1 Ø3.5 or Ø4 mm implants."
+       }
+      ],
+      "note": "For SP1 Ø4.5, Ø5.0 and Ø6.0 implants only (CAT-2093 p.7; CAT-2063 p.35 lists MSC-SP45xx, MSC-SP50xx, MSC-SP60xx)."
+     },
+     "implantDiameters": []
+    }
+   ]
+  }
+ ],
+ "instruments": [
+  {
+   "id": "inst-sft-ex-30",
+   "kind": "scan-body",
+   "name": "Scan flag SFT-EX-30 (SIDigital libraries)",
+   "manufacturer": "Southern Implants",
+   "articleNumbers": [
+    "SFT-EX-30"
+   ],
+   "fitsConnectionIds": [
+    "conn-si-ex"
+   ],
+   "fits": [
+    {
+     "sys": "sys-si-ex",
+     "plat": "si-ex-ip",
+     "src": "src-g2-si-2063",
+     "page": 19,
+     "quote": "SFT-EX-30 LAD-IP",
+     "extraSrc": [
+      {
+       "src": "src-g2-si-2020",
+       "page": 7,
+       "quote": "SFT-EX-30 LAD-IP (scanning flag)"
+      }
+     ],
+     "note": "Workflow table, \"Scan flag\" and \"Digital lab analogue\" columns; row read on the rendered page."
+    }
+   ],
+   "note": "Scan flag for the SIDigital (3Shape, exocad, Dental Wings) libraries. For the Sirona TIB workflow a Sirona scan body (size L or S) is placed on the TIB instead (CAT-2063 p.17)."
+  },
+  {
+   "id": "inst-lad-ip",
+   "kind": "analog",
+   "name": "Digital lab analogue LAD-IP (printed model)",
+   "manufacturer": "Southern Implants",
+   "articleNumbers": [
+    "LAD-IP"
+   ],
+   "fitsConnectionIds": [
+    "conn-si-ex"
+   ],
+   "fits": [
+    {
+     "sys": "sys-si-ex",
+     "plat": "si-ex-ip",
+     "src": "src-g2-si-2063",
+     "page": 19,
+     "quote": "SFT-EX-30 LAD-IP",
+     "extraSrc": [
+      {
+       "src": "src-g2-si-2020",
+       "page": 7,
+       "quote": "LAD-IP"
+      }
+     ],
+     "note": "Workflow table, \"Digital lab analogue\" column; row read on the rendered page."
+    }
+   ],
+   "note": "Digital analogue, supplied with laboratory analogue screw LAD-S (CAT-2020/2043 torque tables)."
+  },
+  {
+   "id": "inst-si-tibs-ip",
+   "kind": "ti-base",
+   "name": "Narrow Ti-Base (TIBS), Sirona-compatible TIBS-EX-30-C1.5, TIBS-EX-30-C3",
+   "manufacturer": "Southern Implants",
+   "articleNumbers": [
+    "TIBS-EX-30-C1.5",
+    "TIBS-EX-30-C3"
+   ],
+   "fitsConnectionIds": [
+    "conn-si-ex"
+   ],
+   "fits": [
+    {
+     "sys": "sys-si-ex",
+     "plat": "si-ex-ip",
+     "src": "src-g2-si-2063",
+     "page": 19,
+     "quote": "SI IP Narrow Ti-Base (TIBS) “SFT-EX-30”",
+     "note": "Workflow table, TIB row; row read on the rendered page. Sirona software selection \"FX 3.8 S\" is a CEREC library choice, not a statement that other brands' parts fit."
+    }
+   ],
+   "note": "Titanium base for CEREC/Sirona workflows; collars 0.6 (no suffix), 1.5 and 3 mm. N in the code = non-engaging. Do not reduce the diameter or shorten it when used with Sirona (CAT-2063 p.15)."
+  },
+  {
+   "id": "inst-si-sib-ip",
+   "kind": "ti-base",
+   "name": "SI-BASE abutment SIB-EX-30 (engaging and non-engaging)",
+   "manufacturer": "Southern Implants",
+   "articleNumbers": [
+    "SIB-EX-30-40C1.5",
+    "SIB-EX-30-40C3",
+    "SIB-EX-30-45C3",
+    "SIB-EX-30-45C5",
+    "SIB-NX-30-40C1.5",
+    "SIB-NX-30-40C3",
+    "SIB-NX-30-45C3",
+    "SIB-NX-30-45C5"
+   ],
+   "fitsConnectionIds": [
+    "conn-si-ex"
+   ],
+   "fits": [
+    {
+     "sys": "sys-si-ex",
+     "plat": "si-ex-ip",
+     "src": "src-g2-si-2063",
+     "page": 19,
+     "quote": "SI IP Si-Base (SIB) “SFT-EX-30”",
+     "note": "Workflow table, SI-BASE row; (H4.5)/(H6)/(H8) after each code in the table are chimney heights in the design library. Row read on the rendered page."
+    }
+   ],
+   "note": "SI-BASE: titanium base with 8 mm chimney (laser-marked at 4.5 and 6 mm), yellow anodised, collars 1.5/3/5 mm, Narrow or Wide abutment platform. N in the code = non-engaging."
+  },
+  {
+   "id": "inst-sft-ex-34",
+   "kind": "scan-body",
+   "name": "Scan flag SFT-EX-34 (SIDigital libraries)",
+   "manufacturer": "Southern Implants",
+   "articleNumbers": [
+    "SFT-EX-34"
+   ],
+   "fitsConnectionIds": [
+    "conn-si-ex"
+   ],
+   "fits": [
+    {
+     "sys": "sys-si-ex",
+     "plat": "si-ex-ibn",
+     "src": "src-g2-si-2063",
+     "page": 20,
+     "quote": "SFT-EX-34 LAD-IBN",
+     "extraSrc": [
+      {
+       "src": "src-g2-si-2020",
+       "page": 11,
+       "quote": "SFT-EX-34"
+      }
+     ],
+     "note": "Workflow table, \"Scan flag\" and \"Digital lab analogue\" columns; row read on the rendered page."
+    }
+   ],
+   "note": "Scan flag for the SIDigital (3Shape, exocad, Dental Wings) libraries. For the Sirona TIB workflow a Sirona scan body (size L or S) is placed on the TIB instead (CAT-2063 p.17)."
+  },
+  {
+   "id": "inst-lad-ibn",
+   "kind": "analog",
+   "name": "Digital lab analogue LAD-IBN (printed model)",
+   "manufacturer": "Southern Implants",
+   "articleNumbers": [
+    "LAD-IBN"
+   ],
+   "fitsConnectionIds": [
+    "conn-si-ex"
+   ],
+   "fits": [
+    {
+     "sys": "sys-si-ex",
+     "plat": "si-ex-ibn",
+     "src": "src-g2-si-2063",
+     "page": 20,
+     "quote": "SFT-EX-34 LAD-IBN",
+     "extraSrc": [
+      {
+       "src": "src-g2-si-2020",
+       "page": 11,
+       "quote": "LAD-IBN"
+      }
+     ],
+     "note": "Workflow table, \"Digital lab analogue\" column; row read on the rendered page."
+    }
+   ],
+   "note": "Digital analogue, supplied with laboratory analogue screw LAD-S (CAT-2020/2043 torque tables)."
+  },
+  {
+   "id": "inst-si-tib-ibn",
+   "kind": "ti-base",
+   "name": "Ti-Base (TIB), Sirona-compatible TIB-EX-34, TIB-EX-34-C1.5, TIB-EX-34-C3, TIB-NX-34, TIB-NX-34-C1.5, TIB-NX-34-C3",
+   "manufacturer": "Southern Implants",
+   "articleNumbers": [
+    "TIB-EX-34",
+    "TIB-EX-34-C1.5",
+    "TIB-EX-34-C3",
+    "TIB-NX-34",
+    "TIB-NX-34-C1.5",
+    "TIB-NX-34-C3"
+   ],
+   "fitsConnectionIds": [
+    "conn-si-ex"
+   ],
+   "fits": [
+    {
+     "sys": "sys-si-ex",
+     "plat": "si-ex-ibn",
+     "src": "src-g2-si-2063",
+     "page": 20,
+     "quote": "SI IBN Ti-Base (TIB) “SFT-EX-34”",
+     "note": "Workflow table, TIB row; row read on the rendered page. Sirona software selection \"BO 3.4L\" is a CEREC library choice, not a statement that other brands' parts fit."
+    }
+   ],
+   "note": "Titanium base for CEREC/Sirona workflows; collars 0.6 (no suffix), 1.5 and 3 mm. N in the code = non-engaging. Do not reduce the diameter or shorten it when used with Sirona (CAT-2063 p.15)."
+  },
+  {
+   "id": "inst-si-sib-ibn",
+   "kind": "ti-base",
+   "name": "SI-BASE abutment SIB-EX-34 (engaging and non-engaging)",
+   "manufacturer": "Southern Implants",
+   "articleNumbers": [
+    "SIB-EX-34-43C1.5",
+    "SIB-EX-34-43C3",
+    "SIB-EX-34-48C3",
+    "SIB-EX-34-48C5",
+    "SIB-NX-34-43C1.5",
+    "SIB-NX-34-43C3",
+    "SIB-NX-34-48C3",
+    "SIB-NX-34-48C5"
+   ],
+   "fitsConnectionIds": [
+    "conn-si-ex"
+   ],
+   "fits": [
+    {
+     "sys": "sys-si-ex",
+     "plat": "si-ex-ibn",
+     "src": "src-g2-si-2063",
+     "page": 20,
+     "quote": "SI IBN Si-Base (SIB) “SFT-EX-34”",
+     "note": "Workflow table, SI-BASE row; (H4.5)/(H6)/(H8) after each code in the table are chimney heights in the design library. Row read on the rendered page."
+    }
+   ],
+   "note": "SI-BASE: titanium base with 8 mm chimney (laser-marked at 4.5 and 6 mm), yellow anodised, collars 1.5/3/5 mm, Narrow or Wide abutment platform. N in the code = non-engaging."
+  },
+  {
+   "id": "inst-sft-ex-40",
+   "kind": "scan-body",
+   "name": "Scan flag SFT-EX-40 (SIDigital libraries)",
+   "manufacturer": "Southern Implants",
+   "articleNumbers": [
+    "SFT-EX-40"
+   ],
+   "fitsConnectionIds": [
+    "conn-si-ex"
+   ],
+   "fits": [
+    {
+     "sys": "sys-si-ex",
+     "plat": "si-ex-ib",
+     "src": "src-g2-si-2063",
+     "page": 21,
+     "quote": "SFT-EX-40 LAD-IB",
+     "extraSrc": [
+      {
+       "src": "src-g2-si-2020",
+       "page": 15,
+       "quote": "SFT-EX-40 LAD-IB (scanning flag)"
+      }
+     ],
+     "note": "Workflow table, \"Scan flag\" and \"Digital lab analogue\" columns; row read on the rendered page."
+    }
+   ],
+   "note": "Scan flag for the SIDigital (3Shape, exocad, Dental Wings) libraries. For the Sirona TIB workflow a Sirona scan body (size L or S) is placed on the TIB instead (CAT-2063 p.17)."
+  },
+  {
+   "id": "inst-lad-ib",
+   "kind": "analog",
+   "name": "Digital lab analogue LAD-IB (printed model)",
+   "manufacturer": "Southern Implants",
+   "articleNumbers": [
+    "LAD-IB"
+   ],
+   "fitsConnectionIds": [
+    "conn-si-ex"
+   ],
+   "fits": [
+    {
+     "sys": "sys-si-ex",
+     "plat": "si-ex-ib",
+     "src": "src-g2-si-2063",
+     "page": 21,
+     "quote": "SFT-EX-40 LAD-IB",
+     "extraSrc": [
+      {
+       "src": "src-g2-si-2020",
+       "page": 15,
+       "quote": "LAD-IB"
+      }
+     ],
+     "note": "Workflow table, \"Digital lab analogue\" column; row read on the rendered page."
+    }
+   ],
+   "note": "Digital analogue, supplied with laboratory analogue screw LAD-S (CAT-2020/2043 torque tables)."
+  },
+  {
+   "id": "inst-si-tib-ib",
+   "kind": "ti-base",
+   "name": "Ti-Base (TIB), Sirona-compatible TIB-EX-40, TIB-EX-40-C1.5, TIB-EX-40-C3, TIB-NX-40, TIB-NX-40-C1.5, TIB-NX-40-C3",
+   "manufacturer": "Southern Implants",
+   "articleNumbers": [
+    "TIB-EX-40",
+    "TIB-EX-40-C1.5",
+    "TIB-EX-40-C3",
+    "TIB-NX-40",
+    "TIB-NX-40-C1.5",
+    "TIB-NX-40-C3"
+   ],
+   "fitsConnectionIds": [
+    "conn-si-ex"
+   ],
+   "fits": [
+    {
+     "sys": "sys-si-ex",
+     "plat": "si-ex-ib",
+     "src": "src-g2-si-2063",
+     "page": 21,
+     "quote": "SI IB Ti-Base (TIB) “SFT-EX-40”",
+     "note": "Workflow table, TIB row; row read on the rendered page. Sirona software selection \"BO 4.1L\" is a CEREC library choice, not a statement that other brands' parts fit."
+    }
+   ],
+   "note": "Titanium base for CEREC/Sirona workflows; collars 0.6 (no suffix), 1.5 and 3 mm. N in the code = non-engaging. Do not reduce the diameter or shorten it when used with Sirona (CAT-2063 p.15)."
+  },
+  {
+   "id": "inst-si-sib-ib",
+   "kind": "ti-base",
+   "name": "SI-BASE abutment SIB-EX-40 (engaging and non-engaging)",
+   "manufacturer": "Southern Implants",
+   "articleNumbers": [
+    "SIB-EX-40-50C1.5",
+    "SIB-EX-40-50C3",
+    "SIB-EX-40-55C3",
+    "SIB-EX-40-55C5",
+    "SIB-NX-40-50C1.5",
+    "SIB-NX-40-50C3",
+    "SIB-NX-40-55C3",
+    "SIB-NX-40-55C5"
+   ],
+   "fitsConnectionIds": [
+    "conn-si-ex"
+   ],
+   "fits": [
+    {
+     "sys": "sys-si-ex",
+     "plat": "si-ex-ib",
+     "src": "src-g2-si-2063",
+     "page": 21,
+     "quote": "SI IB Si-Base (SIB) “SFT-EX-40”",
+     "note": "Workflow table, SI-BASE row; (H4.5)/(H6)/(H8) after each code in the table are chimney heights in the design library. Row read on the rendered page."
+    }
+   ],
+   "note": "SI-BASE: titanium base with 8 mm chimney (laser-marked at 4.5 and 6 mm), yellow anodised, collars 1.5/3/5 mm, Narrow or Wide abutment platform. N in the code = non-engaging."
+  },
+  {
+   "id": "inst-sft-ex-50",
+   "kind": "scan-body",
+   "name": "Scan flag SFT-EX-50 (SIDigital libraries)",
+   "manufacturer": "Southern Implants",
+   "articleNumbers": [
+    "SFT-EX-50"
+   ],
+   "fitsConnectionIds": [
+    "conn-si-ex"
+   ],
+   "fits": [
+    {
+     "sys": "sys-si-ex",
+     "plat": "si-ex-ba",
+     "src": "src-g2-si-2063",
+     "page": 22,
+     "quote": "SFT-EX-50 LAD-BA",
+     "extraSrc": [
+      {
+       "src": "src-g2-si-2020",
+       "page": 19,
+       "quote": "SFT-EX-50 (scanning flag)"
+      }
+     ],
+     "note": "Workflow table, \"Scan flag\" and \"Digital lab analogue\" columns; row read on the rendered page."
+    }
+   ],
+   "note": "Scan flag for the SIDigital (3Shape, exocad, Dental Wings) libraries. For the Sirona TIB workflow a Sirona scan body (size L or S) is placed on the TIB instead (CAT-2063 p.17)."
+  },
+  {
+   "id": "inst-lad-ba",
+   "kind": "analog",
+   "name": "Digital lab analogue LAD-BA (printed model)",
+   "manufacturer": "Southern Implants",
+   "articleNumbers": [
+    "LAD-BA"
+   ],
+   "fitsConnectionIds": [
+    "conn-si-ex"
+   ],
+   "fits": [
+    {
+     "sys": "sys-si-ex",
+     "plat": "si-ex-ba",
+     "src": "src-g2-si-2063",
+     "page": 22,
+     "quote": "SFT-EX-50 LAD-BA",
+     "extraSrc": [
+      {
+       "src": "src-g2-si-2020",
+       "page": 19,
+       "quote": "LAD-BA"
+      }
+     ],
+     "note": "Workflow table, \"Digital lab analogue\" column; row read on the rendered page."
+    }
+   ],
+   "note": "Digital analogue, supplied with laboratory analogue screw LAD-S (CAT-2020/2043 torque tables)."
+  },
+  {
+   "id": "inst-si-tib-ba",
+   "kind": "ti-base",
+   "name": "Ti-Base (TIB), Sirona-compatible TIB-EX-50, TIB-EX-50-C1.5, TIB-EX-50-C3, TIB-NX-50, TIB-NX-50-C1.5, TIB-NX-50-C3",
+   "manufacturer": "Southern Implants",
+   "articleNumbers": [
+    "TIB-EX-50",
+    "TIB-EX-50-C1.5",
+    "TIB-EX-50-C3",
+    "TIB-NX-50",
+    "TIB-NX-50-C1.5",
+    "TIB-NX-50-C3"
+   ],
+   "fitsConnectionIds": [
+    "conn-si-ex"
+   ],
+   "fits": [
+    {
+     "sys": "sys-si-ex",
+     "plat": "si-ex-ba",
+     "src": "src-g2-si-2063",
+     "page": 22,
+     "quote": "SI BA Ti-Base (TIB) “SFT-EX-50”",
+     "note": "Workflow table, TIB row; row read on the rendered page. Sirona software selection \"BO 5.0L\" is a CEREC library choice, not a statement that other brands' parts fit."
+    }
+   ],
+   "note": "Titanium base for CEREC/Sirona workflows; collars 0.6 (no suffix), 1.5 and 3 mm. N in the code = non-engaging. Do not reduce the diameter or shorten it when used with Sirona (CAT-2063 p.15)."
+  },
+  {
+   "id": "inst-si-sib-ba",
+   "kind": "ti-base",
+   "name": "SI-BASE abutment SIB-EX-50 (engaging and non-engaging)",
+   "manufacturer": "Southern Implants",
+   "articleNumbers": [
+    "SIB-EX-50-55C1.5",
+    "SIB-EX-50-55C3",
+    "SIB-EX-50-65C3",
+    "SIB-EX-50-65C5",
+    "SIB-NX-50-55C1.5",
+    "SIB-NX-50-55C3",
+    "SIB-NX-50-65C3",
+    "SIB-NX-50-65C5"
+   ],
+   "fitsConnectionIds": [
+    "conn-si-ex"
+   ],
+   "fits": [
+    {
+     "sys": "sys-si-ex",
+     "plat": "si-ex-ba",
+     "src": "src-g2-si-2063",
+     "page": 22,
+     "quote": "SI BA Si-Base (SIB) “SFT-EX-50”",
+     "note": "Workflow table, SI-BASE row; (H4.5)/(H6)/(H8) after each code in the table are chimney heights in the design library. Row read on the rendered page."
+    }
+   ],
+   "note": "SI-BASE: titanium base with 8 mm chimney (laser-marked at 4.5 and 6 mm), yellow anodised, collars 1.5/3/5 mm, Narrow or Wide abutment platform. N in the code = non-engaging."
+  },
+  {
+   "id": "inst-sft-ex-60",
+   "kind": "scan-body",
+   "name": "Scan flag SFT-EX-60 (SIDigital libraries)",
+   "manufacturer": "Southern Implants",
+   "articleNumbers": [
+    "SFT-EX-60"
+   ],
+   "fitsConnectionIds": [
+    "conn-si-ex"
+   ],
+   "fits": [
+    {
+     "sys": "sys-si-ex",
+     "plat": "si-ex-bbb",
+     "src": "src-g2-si-2063",
+     "page": 23,
+     "quote": "SFT-EX-60 LAD-BBB",
+     "extraSrc": [
+      {
+       "src": "src-g2-si-2020",
+       "page": 23,
+       "quote": "SFT-EX-60 (scanning flag)"
+      }
+     ],
+     "note": "Workflow table, \"Scan flag\" and \"Digital lab analogue\" columns; row read on the rendered page."
+    }
+   ],
+   "note": "Scan flag for the SIDigital (3Shape, exocad, Dental Wings) libraries. For the Sirona TIB workflow a Sirona scan body (size L or S) is placed on the TIB instead (CAT-2063 p.17)."
+  },
+  {
+   "id": "inst-lad-bbb",
+   "kind": "analog",
+   "name": "Digital lab analogue LAD-BBB (printed model)",
+   "manufacturer": "Southern Implants",
+   "articleNumbers": [
+    "LAD-BBB"
+   ],
+   "fitsConnectionIds": [
+    "conn-si-ex"
+   ],
+   "fits": [
+    {
+     "sys": "sys-si-ex",
+     "plat": "si-ex-bbb",
+     "src": "src-g2-si-2063",
+     "page": 23,
+     "quote": "SFT-EX-60 LAD-BBB",
+     "extraSrc": [
+      {
+       "src": "src-g2-si-2020",
+       "page": 23,
+       "quote": "LAD-BBB"
+      }
+     ],
+     "note": "Workflow table, \"Digital lab analogue\" column; row read on the rendered page."
+    }
+   ],
+   "note": "Digital analogue, supplied with laboratory analogue screw LAD-S (CAT-2020/2043 torque tables)."
+  },
+  {
+   "id": "inst-si-tib-bbb",
+   "kind": "ti-base",
+   "name": "Ti-Base (TIB), Sirona-compatible TIB-EX-60, TIB-EX-60-C1.5, TIB-EX-60-C3, TIB-NX-60, TIB-NX-60-C1.5, TIB-NX-60-C3",
+   "manufacturer": "Southern Implants",
+   "articleNumbers": [
+    "TIB-EX-60",
+    "TIB-EX-60-C1.5",
+    "TIB-EX-60-C3",
+    "TIB-NX-60",
+    "TIB-NX-60-C1.5",
+    "TIB-NX-60-C3"
+   ],
+   "fitsConnectionIds": [
+    "conn-si-ex"
+   ],
+   "fits": [
+    {
+     "sys": "sys-si-ex",
+     "plat": "si-ex-bbb",
+     "src": "src-g2-si-2063",
+     "page": 23,
+     "quote": "SI BBB Ti-Base (TIB) “SFT-EX-60”",
+     "note": "Workflow table, TIB row; row read on the rendered page. Sirona software selection \"NB RS 6.0L\" is a CEREC library choice, not a statement that other brands' parts fit."
+    }
+   ],
+   "note": "Titanium base for CEREC/Sirona workflows; collars 0.6 (no suffix), 1.5 and 3 mm. N in the code = non-engaging. Do not reduce the diameter or shorten it when used with Sirona (CAT-2063 p.15)."
+  },
+  {
+   "id": "inst-si-sib-bbb",
+   "kind": "ti-base",
+   "name": "SI-BASE abutment SIB-EX-60 (engaging and non-engaging)",
+   "manufacturer": "Southern Implants",
+   "articleNumbers": [
+    "SIB-EX-60-65C1.5",
+    "SIB-EX-60-65C3",
+    "SIB-EX-60-75C3",
+    "SIB-EX-60-75C5",
+    "SIB-NX-60-65C1.5",
+    "SIB-NX-60-65C3",
+    "SIB-NX-60-75C3",
+    "SIB-NX-60-75C5"
+   ],
+   "fitsConnectionIds": [
+    "conn-si-ex"
+   ],
+   "fits": [
+    {
+     "sys": "sys-si-ex",
+     "plat": "si-ex-bbb",
+     "src": "src-g2-si-2063",
+     "page": 23,
+     "quote": "SI BBB Si-Base (SIB) “SFT-EX-60”",
+     "note": "Workflow table, SI-BASE row; (H4.5)/(H6)/(H8) after each code in the table are chimney heights in the design library. Row read on the rendered page."
+    }
+   ],
+   "note": "SI-BASE: titanium base with 8 mm chimney (laser-marked at 4.5 and 6 mm), yellow anodised, collars 1.5/3/5 mm, Narrow or Wide abutment platform. N in the code = non-engaging."
+  },
+  {
+   "id": "inst-sft-dc3",
+   "kind": "scan-body",
+   "name": "Scan flag SFT-DC3 (SIDigital libraries)",
+   "manufacturer": "Southern Implants",
+   "articleNumbers": [
+    "SFT-DC3"
+   ],
+   "fitsConnectionIds": [
+    "conn-si-dc"
+   ],
+   "fits": [
+    {
+     "sys": "sys-si-dc",
+     "plat": "si-dc3",
+     "src": "src-g2-si-2063",
+     "page": 24,
+     "quote": "SFT-DC3 LAD-DC3",
+     "extraSrc": [
+      {
+       "src": "src-g2-si-2042",
+       "page": 7,
+       "quote": "SFT-DC3 (scanning flag)"
+      }
+     ],
+     "note": "Workflow table, \"Scan flag\" and \"Digital lab analogue\" columns; row read on the rendered page."
+    }
+   ],
+   "note": "Scan flag for the SIDigital (3Shape, exocad, Dental Wings) libraries. For the Sirona TIB workflow a Sirona scan body (size L or S) is placed on the TIB instead (CAT-2063 p.17)."
+  },
+  {
+   "id": "inst-lad-dc3",
+   "kind": "analog",
+   "name": "Digital lab analogue LAD-DC3 (printed model)",
+   "manufacturer": "Southern Implants",
+   "articleNumbers": [
+    "LAD-DC3"
+   ],
+   "fitsConnectionIds": [
+    "conn-si-dc"
+   ],
+   "fits": [
+    {
+     "sys": "sys-si-dc",
+     "plat": "si-dc3",
+     "src": "src-g2-si-2063",
+     "page": 24,
+     "quote": "SFT-DC3 LAD-DC3",
+     "extraSrc": [
+      {
+       "src": "src-g2-si-2042",
+       "page": 7,
+       "quote": "LAD-DC3"
+      }
+     ],
+     "note": "Workflow table, \"Digital lab analogue\" column; row read on the rendered page."
+    }
+   ],
+   "note": "Digital analogue, supplied with laboratory analogue screw LAD-S (CAT-2020/2043 torque tables)."
+  },
+  {
+   "id": "inst-si-tibs-dc3",
+   "kind": "ti-base",
+   "name": "Narrow Ti-Base (TIBS), Sirona-compatible TIBS-DC3-C1.5, TIBS-DC3-C3",
+   "manufacturer": "Southern Implants",
+   "articleNumbers": [
+    "TIBS-DC3-C1.5",
+    "TIBS-DC3-C3"
+   ],
+   "fitsConnectionIds": [
+    "conn-si-dc"
+   ],
+   "fits": [
+    {
+     "sys": "sys-si-dc",
+     "plat": "si-dc3",
+     "src": "src-g2-si-2063",
+     "page": 24,
+     "quote": "SI DC3 Narrow Ti-Base (TIBS) “SFT-DC3”",
+     "note": "Workflow table, TIB row; row read on the rendered page. Sirona software selection \"FX 3.8 S\" is a CEREC library choice, not a statement that other brands' parts fit."
+    }
+   ],
+   "note": "Titanium base for CEREC/Sirona workflows; collars 0.6 (no suffix), 1.5 and 3 mm. N in the code = non-engaging. Do not reduce the diameter or shorten it when used with Sirona (CAT-2063 p.15)."
+  },
+  {
+   "id": "inst-si-sib-dc3",
+   "kind": "ti-base",
+   "name": "SI-BASE abutment SIB-DC3 (engaging and non-engaging)",
+   "manufacturer": "Southern Implants",
+   "articleNumbers": [
+    "SIB-DC3-40C1.5",
+    "SIB-DC3-40C3",
+    "SIB-DC3-45C3",
+    "SIB-DC3-45C5",
+    "SIB-NDC3-40C1.5",
+    "SIB-NDC3-40C3",
+    "SIB-NDC3-45C3",
+    "SIB-NDC3-45C5"
+   ],
+   "fitsConnectionIds": [
+    "conn-si-dc"
+   ],
+   "fits": [
+    {
+     "sys": "sys-si-dc",
+     "plat": "si-dc3",
+     "src": "src-g2-si-2063",
+     "page": 24,
+     "quote": "SI DC3 Si-Base (SIB) “SFT-DC3”",
+     "note": "Workflow table, SI-BASE row; (H4.5)/(H6)/(H8) after each code in the table are chimney heights in the design library. Row read on the rendered page."
+    }
+   ],
+   "note": "SI-BASE: titanium base with 8 mm chimney (laser-marked at 4.5 and 6 mm), yellow anodised, collars 1.5/3/5 mm, Narrow or Wide abutment platform. N in the code = non-engaging."
+  },
+  {
+   "id": "inst-sft-dc4",
+   "kind": "scan-body",
+   "name": "Scan flag SFT-DC4 (SIDigital libraries)",
+   "manufacturer": "Southern Implants",
+   "articleNumbers": [
+    "SFT-DC4"
+   ],
+   "fitsConnectionIds": [
+    "conn-si-dc"
+   ],
+   "fits": [
+    {
+     "sys": "sys-si-dc",
+     "plat": "si-dc4",
+     "src": "src-g2-si-2063",
+     "page": 25,
+     "quote": "SFT-DC4 LAD-DC4",
+     "extraSrc": [
+      {
+       "src": "src-g2-si-2042",
+       "page": 12,
+       "quote": "SFT-DC4 (scanning flag)"
+      }
+     ],
+     "note": "Workflow table, \"Scan flag\" and \"Digital lab analogue\" columns; row read on the rendered page."
+    },
+    {
+     "sys": "sys-si-dc",
+     "plat": "si-dcr5",
+     "src": "src-g2-si-2063",
+     "page": 27,
+     "quote": "SFT-DC4 LAD-DCR5",
+     "extraSrc": [
+      {
+       "src": "src-g2-si-2042",
+       "page": 22,
+       "quote": "SFT-DC4"
+      }
+     ],
+     "note": "Workflow table, \"Scan flag\" and \"Digital lab analogue\" columns; row read on the rendered page."
+    }
+   ],
+   "note": "Scan flag for the SIDigital (3Shape, exocad, Dental Wings) libraries. For the Sirona TIB workflow a Sirona scan body (size L or S) is placed on the TIB instead (CAT-2063 p.17)."
+  },
+  {
+   "id": "inst-lad-dc4",
+   "kind": "analog",
+   "name": "Digital lab analogue LAD-DC4 (printed model)",
+   "manufacturer": "Southern Implants",
+   "articleNumbers": [
+    "LAD-DC4"
+   ],
+   "fitsConnectionIds": [
+    "conn-si-dc"
+   ],
+   "fits": [
+    {
+     "sys": "sys-si-dc",
+     "plat": "si-dc4",
+     "src": "src-g2-si-2063",
+     "page": 25,
+     "quote": "SFT-DC4 LAD-DC4",
+     "extraSrc": [
+      {
+       "src": "src-g2-si-2042",
+       "page": 12,
+       "quote": "LAD-DC4"
+      }
+     ],
+     "note": "Workflow table, \"Digital lab analogue\" column; row read on the rendered page."
+    }
+   ],
+   "note": "Digital analogue, supplied with laboratory analogue screw LAD-S (CAT-2020/2043 torque tables)."
+  },
+  {
+   "id": "inst-si-tib-dc4",
+   "kind": "ti-base",
+   "name": "Ti-Base (TIB), Sirona-compatible TIB-DC4, TIB-DC4-C1.5, TIB-DC4-C3, TIB-NDC4, TIB-NDC4-C1.5, TIB-NDC4-C3",
+   "manufacturer": "Southern Implants",
+   "articleNumbers": [
+    "TIB-DC4",
+    "TIB-DC4-C1.5",
+    "TIB-DC4-C3",
+    "TIB-NDC4",
+    "TIB-NDC4-C1.5",
+    "TIB-NDC4-C3"
+   ],
+   "fitsConnectionIds": [
+    "conn-si-dc"
+   ],
+   "fits": [
+    {
+     "sys": "sys-si-dc",
+     "plat": "si-dc4",
+     "src": "src-g2-si-2063",
+     "page": 25,
+     "quote": "SI DC4 Ti-Base (TIB) “SFT-DC4”",
+     "note": "Workflow table, TIB row; row read on the rendered page. Sirona software selection \"FX 3.8 S\" is a CEREC library choice, not a statement that other brands' parts fit."
+    }
+   ],
+   "note": "Titanium base for CEREC/Sirona workflows; collars 0.6 (no suffix), 1.5 and 3 mm. N in the code = non-engaging. Do not reduce the diameter or shorten it when used with Sirona (CAT-2063 p.15)."
+  },
+  {
+   "id": "inst-si-tibs-dc4",
+   "kind": "ti-base",
+   "name": "Narrow Ti-Base (TIBS), Sirona-compatible TIBS-DC4-C1.5, TIBS-DC4-C3",
+   "manufacturer": "Southern Implants",
+   "articleNumbers": [
+    "TIBS-DC4-C1.5",
+    "TIBS-DC4-C3"
+   ],
+   "fitsConnectionIds": [
+    "conn-si-dc"
+   ],
+   "fits": [
+    {
+     "sys": "sys-si-dc",
+     "plat": "si-dc4",
+     "src": "src-g2-si-2063",
+     "page": 25,
+     "quote": "SI DC4 Narrow Ti-Base (TIBS) “SFT-DC4”",
+     "note": "Workflow table, TIB row; row read on the rendered page. Sirona software selection \"FX 3.8 S\" is a CEREC library choice, not a statement that other brands' parts fit."
+    }
+   ],
+   "note": "Titanium base for CEREC/Sirona workflows; collars 0.6 (no suffix), 1.5 and 3 mm. N in the code = non-engaging. Do not reduce the diameter or shorten it when used with Sirona (CAT-2063 p.15)."
+  },
+  {
+   "id": "inst-si-sib-dc4",
+   "kind": "ti-base",
+   "name": "SI-BASE abutment SIB-DC4 (engaging and non-engaging)",
+   "manufacturer": "Southern Implants",
+   "articleNumbers": [
+    "SIB-DC4-43C1.5",
+    "SIB-DC4-43C3",
+    "SIB-DC4-48C3",
+    "SIB-DC4-48C5",
+    "SIB-NDC4-43C1.5",
+    "SIB-NDC4-43C3",
+    "SIB-NDC4-48C3",
+    "SIB-NDC4-48C5"
+   ],
+   "fitsConnectionIds": [
+    "conn-si-dc"
+   ],
+   "fits": [
+    {
+     "sys": "sys-si-dc",
+     "plat": "si-dc4",
+     "src": "src-g2-si-2063",
+     "page": 25,
+     "quote": "SI DC4 Si-Base (SIB) “SFT-DC4”",
+     "note": "Workflow table, SI-BASE row; (H4.5)/(H6)/(H8) after each code in the table are chimney heights in the design library. Row read on the rendered page."
+    }
+   ],
+   "note": "SI-BASE: titanium base with 8 mm chimney (laser-marked at 4.5 and 6 mm), yellow anodised, collars 1.5/3/5 mm, Narrow or Wide abutment platform. N in the code = non-engaging."
+  },
+  {
+   "id": "inst-sft-dc5",
+   "kind": "scan-body",
+   "name": "Scan flag SFT-DC5 (SIDigital libraries)",
+   "manufacturer": "Southern Implants",
+   "articleNumbers": [
+    "SFT-DC5"
+   ],
+   "fitsConnectionIds": [
+    "conn-si-dc"
+   ],
+   "fits": [
+    {
+     "sys": "sys-si-dc",
+     "plat": "si-dc5",
+     "src": "src-g2-si-2063",
+     "page": 26,
+     "quote": "SFT-DC5 LAD-DC5",
+     "extraSrc": [
+      {
+       "src": "src-g2-si-2042",
+       "page": 17,
+       "quote": "SFT-DC5 (scanning flag)"
+      }
+     ],
+     "note": "Workflow table, \"Scan flag\" and \"Digital lab analogue\" columns; row read on the rendered page."
+    }
+   ],
+   "note": "Scan flag for the SIDigital (3Shape, exocad, Dental Wings) libraries. For the Sirona TIB workflow a Sirona scan body (size L or S) is placed on the TIB instead (CAT-2063 p.17)."
+  },
+  {
+   "id": "inst-lad-dc5",
+   "kind": "analog",
+   "name": "Digital lab analogue LAD-DC5 (printed model)",
+   "manufacturer": "Southern Implants",
+   "articleNumbers": [
+    "LAD-DC5"
+   ],
+   "fitsConnectionIds": [
+    "conn-si-dc"
+   ],
+   "fits": [
+    {
+     "sys": "sys-si-dc",
+     "plat": "si-dc5",
+     "src": "src-g2-si-2063",
+     "page": 26,
+     "quote": "SFT-DC5 LAD-DC5",
+     "extraSrc": [
+      {
+       "src": "src-g2-si-2042",
+       "page": 17,
+       "quote": "LAD-DC5"
+      }
+     ],
+     "note": "Workflow table, \"Digital lab analogue\" column; row read on the rendered page."
+    }
+   ],
+   "note": "Digital analogue, supplied with laboratory analogue screw LAD-S (CAT-2020/2043 torque tables)."
+  },
+  {
+   "id": "inst-si-tib-dc5",
+   "kind": "ti-base",
+   "name": "Ti-Base (TIB), Sirona-compatible TIB-DC5, TIB-DC5-C1.5, TIB-DC5-C3, TIB-NDC5, TIB-NDC5-C1.5, TIB-NDC5-C3",
+   "manufacturer": "Southern Implants",
+   "articleNumbers": [
+    "TIB-DC5",
+    "TIB-DC5-C1.5",
+    "TIB-DC5-C3",
+    "TIB-NDC5",
+    "TIB-NDC5-C1.5",
+    "TIB-NDC5-C3"
+   ],
+   "fitsConnectionIds": [
+    "conn-si-dc"
+   ],
+   "fits": [
+    {
+     "sys": "sys-si-dc",
+     "plat": "si-dc5",
+     "src": "src-g2-si-2063",
+     "page": 26,
+     "quote": "SI DC5 Ti-Base (TIB) “SFT-DC5”",
+     "note": "Workflow table, TIB row; row read on the rendered page."
+    }
+   ],
+   "note": "Titanium base for CEREC/Sirona workflows; collars 0.6 (no suffix), 1.5 and 3 mm. N in the code = non-engaging. Do not reduce the diameter or shorten it when used with Sirona (CAT-2063 p.15)."
+  },
+  {
+   "id": "inst-si-sib-dc5",
+   "kind": "ti-base",
+   "name": "SI-BASE abutment SIB-DC5 (engaging and non-engaging)",
+   "manufacturer": "Southern Implants",
+   "articleNumbers": [
+    "SIB-DC5-55C1.5",
+    "SIB-DC5-55C3",
+    "SIB-DC5-65C3",
+    "SIB-DC5-65C5",
+    "SIB-NDC5-55C1.5",
+    "SIB-NDC5-55C3",
+    "SIB-NDC5-65C3",
+    "SIB-NDC5-65C5"
+   ],
+   "fitsConnectionIds": [
+    "conn-si-dc"
+   ],
+   "fits": [
+    {
+     "sys": "sys-si-dc",
+     "plat": "si-dc5",
+     "src": "src-g2-si-2063",
+     "page": 26,
+     "quote": "SI DC5 Si-Base (SIB) “SFT-DC5”",
+     "note": "Workflow table, SI-BASE row; (H4.5)/(H6)/(H8) after each code in the table are chimney heights in the design library. Row read on the rendered page."
+    }
+   ],
+   "note": "SI-BASE: titanium base with 8 mm chimney (laser-marked at 4.5 and 6 mm), yellow anodised, collars 1.5/3/5 mm, Narrow or Wide abutment platform. N in the code = non-engaging."
+  },
+  {
+   "id": "inst-lad-dcr5",
+   "kind": "analog",
+   "name": "Digital lab analogue LAD-DCR5 (printed model)",
+   "manufacturer": "Southern Implants",
+   "articleNumbers": [
+    "LAD-DCR5"
+   ],
+   "fitsConnectionIds": [
+    "conn-si-dc"
+   ],
+   "fits": [
+    {
+     "sys": "sys-si-dc",
+     "plat": "si-dcr5",
+     "src": "src-g2-si-2063",
+     "page": 27,
+     "quote": "SFT-DC4 LAD-DCR5",
+     "extraSrc": [
+      {
+       "src": "src-g2-si-2042",
+       "page": 22,
+       "quote": "LAD-DCR5"
+      }
+     ],
+     "note": "Workflow table, \"Digital lab analogue\" column; row read on the rendered page."
+    }
+   ],
+   "note": "Digital analogue, supplied with laboratory analogue screw LAD-S (CAT-2020/2043 torque tables)."
+  },
+  {
+   "id": "inst-si-tib-dcr5",
+   "kind": "ti-base",
+   "name": "Ti-Base (TIB), Sirona-compatible TIB-DCR5, TIB-DCR5-C1.5, TIB-DCR5-C3",
+   "manufacturer": "Southern Implants",
+   "articleNumbers": [
+    "TIB-DCR5",
+    "TIB-DCR5-C1.5",
+    "TIB-DCR5-C3"
+   ],
+   "fitsConnectionIds": [
+    "conn-si-dc"
+   ],
+   "fits": [
+    {
+     "sys": "sys-si-dc",
+     "plat": "si-dcr5",
+     "src": "src-g2-si-2063",
+     "page": 27,
+     "quote": "SI DCR5 Ti-Base (TIB) “SFT-DC4”",
+     "note": "Workflow table, TIB row; row read on the rendered page. Sirona software selection \"FX 5.5 L\" is a CEREC library choice, not a statement that other brands' parts fit."
+    }
+   ],
+   "note": "Titanium base for CEREC/Sirona workflows; collars 0.6 (no suffix), 1.5 and 3 mm. N in the code = non-engaging. Do not reduce the diameter or shorten it when used with Sirona (CAT-2063 p.15)."
+  },
+  {
+   "id": "inst-si-sib-dcr5",
+   "kind": "ti-base",
+   "name": "SI-BASE abutment SIB-DCR5 (engaging and non-engaging)",
+   "manufacturer": "Southern Implants",
+   "articleNumbers": [
+    "SIB-DCR5-55C1.5",
+    "SIB-DCR5-55C3"
+   ],
+   "fitsConnectionIds": [
+    "conn-si-dc"
+   ],
+   "fits": [
+    {
+     "sys": "sys-si-dc",
+     "plat": "si-dcr5",
+     "src": "src-g2-si-2063",
+     "page": 27,
+     "quote": "SI DCR5 Si-Base (SIB) “SFT-DC4”",
+     "note": "Workflow table, SI-BASE row; (H4.5)/(H6)/(H8) after each code in the table are chimney heights in the design library. Row read on the rendered page."
+    }
+   ],
+   "note": "SI-BASE: titanium base with 8 mm chimney (laser-marked at 4.5 and 6 mm), yellow anodised, collars 1.5/3/5 mm, Narrow or Wide abutment platform. N in the code = non-engaging."
+  },
+  {
+   "id": "inst-sft-m",
+   "kind": "scan-body",
+   "name": "Scan flag SFT-M (SIDigital libraries)",
+   "manufacturer": "Southern Implants",
+   "articleNumbers": [
+    "SFT-M"
+   ],
+   "fitsConnectionIds": [
+    "conn-si-ih"
+   ],
+   "fits": [
+    {
+     "sys": "sys-si-m",
+     "plat": "si-m-std",
+     "src": "src-g2-si-2063",
+     "page": 28,
+     "quote": "SFT-M LAD-M",
+     "extraSrc": [
+      {
+       "src": "src-g2-si-2043",
+       "page": 7,
+       "quote": "SFT-M (scanning flag)"
+      }
+     ],
+     "note": "Workflow table, \"Scan flag\" and \"Digital lab analogue\" columns; row read on the rendered page."
+    },
+    {
+     "sys": "sys-si-m",
+     "plat": "si-m-p45",
+     "src": "src-g2-si-2063",
+     "page": 29,
+     "quote": "SFT-M LAD-M-P45",
+     "extraSrc": [
+      {
+       "src": "src-g2-si-2043",
+       "page": 15,
+       "quote": "SFT-M (scanning flag)"
+      }
+     ],
+     "note": "Workflow table, \"Scan flag\" and \"Digital lab analogue\" columns; row read on the rendered page."
+    },
+    {
+     "sys": "sys-si-pro",
+     "plat": "si-pro-std",
+     "src": "src-g2-si-2063",
+     "page": 31,
+     "quote": "SFT-M LAD-M",
+     "extraSrc": [],
+     "note": "Workflow table, \"Scan flag\" and \"Digital lab analogue\" columns; row read on the rendered page."
+    },
+    {
+     "sys": "sys-si-pro",
+     "plat": "si-pro-pm",
+     "src": "src-g2-si-2063",
+     "page": 32,
+     "quote": "SFT-M LAD-M-P45",
+     "extraSrc": [],
+     "note": "Workflow table, \"Scan flag\" and \"Digital lab analogue\" columns; row read on the rendered page."
+    }
+   ],
+   "note": "Scan flag for the SIDigital (3Shape, exocad, Dental Wings) libraries. For the Sirona TIB workflow a Sirona scan body (size L or S) is placed on the TIB instead (CAT-2063 p.17)."
+  },
+  {
+   "id": "inst-lad-m",
+   "kind": "analog",
+   "name": "Digital lab analogue LAD-M (printed model)",
+   "manufacturer": "Southern Implants",
+   "articleNumbers": [
+    "LAD-M"
+   ],
+   "fitsConnectionIds": [
+    "conn-si-ih"
+   ],
+   "fits": [
+    {
+     "sys": "sys-si-m",
+     "plat": "si-m-std",
+     "src": "src-g2-si-2063",
+     "page": 28,
+     "quote": "SFT-M LAD-M",
+     "extraSrc": [
+      {
+       "src": "src-g2-si-2043",
+       "page": 7,
+       "quote": "LAD-M"
+      }
+     ],
+     "note": "Workflow table, \"Digital lab analogue\" column; row read on the rendered page."
+    },
+    {
+     "sys": "sys-si-pro",
+     "plat": "si-pro-std",
+     "src": "src-g2-si-2063",
+     "page": 31,
+     "quote": "SFT-M LAD-M",
+     "extraSrc": [],
+     "note": "Workflow table, \"Digital lab analogue\" column; row read on the rendered page."
+    }
+   ],
+   "note": "Digital analogue, supplied with laboratory analogue screw LAD-S (CAT-2020/2043 torque tables)."
+  },
+  {
+   "id": "inst-si-tib-m",
+   "kind": "ti-base",
+   "name": "Ti-Base (TIB), Sirona-compatible TIB-M, TIB-M-C1.5, TIB-M-C3, TIB-NM, TIB-NM-C1.5, TIB-NM-C3",
+   "manufacturer": "Southern Implants",
+   "articleNumbers": [
+    "TIB-M",
+    "TIB-M-C1.5",
+    "TIB-M-C3",
+    "TIB-NM",
+    "TIB-NM-C1.5",
+    "TIB-NM-C3"
+   ],
+   "fitsConnectionIds": [
+    "conn-si-ih"
+   ],
+   "fits": [
+    {
+     "sys": "sys-si-m",
+     "plat": "si-m-std",
+     "src": "src-g2-si-2063",
+     "page": 28,
+     "quote": "SI M Ti-Base (TIB) \"SFT-M\"",
+     "note": "Workflow table, TIB row; row read on the rendered page. Sirona software selection \"NB RS 4.3L\" is a CEREC library choice, not a statement that other brands' parts fit."
+    },
+    {
+     "sys": "sys-si-pro",
+     "plat": "si-pro-std",
+     "src": "src-g2-si-2063",
+     "page": 31,
+     "quote": "SI M Ti-Base (TIB) “SFT-M”",
+     "note": "Workflow table, TIB row; row read on the rendered page. Sirona software selection \"NB RS 4.3L\" is a CEREC library choice, not a statement that other brands' parts fit."
+    }
+   ],
+   "note": "Titanium base for CEREC/Sirona workflows; collars 0.6 (no suffix), 1.5 and 3 mm. N in the code = non-engaging. Do not reduce the diameter or shorten it when used with Sirona (CAT-2063 p.15)."
+  },
+  {
+   "id": "inst-si-sib-m",
+   "kind": "ti-base",
+   "name": "SI-BASE abutment SIB-M (engaging and non-engaging)",
+   "manufacturer": "Southern Implants",
+   "articleNumbers": [
+    "SIB-M-43C1.5",
+    "SIB-M-43C3",
+    "SIB-M-48C3",
+    "SIB-M-48C5",
+    "SIB-NM-43C1.5",
+    "SIB-NM-43C3",
+    "SIB-NM-48C3",
+    "SIB-NM-48C5"
+   ],
+   "fitsConnectionIds": [
+    "conn-si-ih"
+   ],
+   "fits": [
+    {
+     "sys": "sys-si-m",
+     "plat": "si-m-std",
+     "src": "src-g2-si-2063",
+     "page": 28,
+     "quote": "SI M Si-Base (SIB) “SFT-M”",
+     "note": "Workflow table, SI-BASE row; (H4.5)/(H6)/(H8) after each code in the table are chimney heights in the design library. Row read on the rendered page."
+    },
+    {
+     "sys": "sys-si-pro",
+     "plat": "si-pro-std",
+     "src": "src-g2-si-2063",
+     "page": 31,
+     "quote": "SI M Si-Base (SIB) “SFT-M”",
+     "note": "Workflow table, SI-BASE row; (H4.5)/(H6)/(H8) after each code in the table are chimney heights in the design library. Row read on the rendered page."
+    }
+   ],
+   "note": "SI-BASE: titanium base with 8 mm chimney (laser-marked at 4.5 and 6 mm), yellow anodised, collars 1.5/3/5 mm, Narrow or Wide abutment platform. N in the code = non-engaging."
+  },
+  {
+   "id": "inst-lad-m-p45",
+   "kind": "analog",
+   "name": "Digital lab analogue LAD-M-P45 (printed model)",
+   "manufacturer": "Southern Implants",
+   "articleNumbers": [
+    "LAD-M-P45"
+   ],
+   "fitsConnectionIds": [
+    "conn-si-ih"
+   ],
+   "fits": [
+    {
+     "sys": "sys-si-m",
+     "plat": "si-m-p45",
+     "src": "src-g2-si-2063",
+     "page": 29,
+     "quote": "SFT-M LAD-M-P45",
+     "extraSrc": [
+      {
+       "src": "src-g2-si-2043",
+       "page": 15,
+       "quote": "LAD-M-P45"
+      }
+     ],
+     "note": "Workflow table, \"Digital lab analogue\" column; row read on the rendered page."
+    },
+    {
+     "sys": "sys-si-pro",
+     "plat": "si-pro-pm",
+     "src": "src-g2-si-2063",
+     "page": 32,
+     "quote": "SFT-M LAD-M-P45",
+     "extraSrc": [],
+     "note": "Workflow table, \"Digital lab analogue\" column; row read on the rendered page."
+    }
+   ],
+   "note": "Digital analogue, supplied with laboratory analogue screw LAD-S (CAT-2020/2043 torque tables)."
+  },
+  {
+   "id": "inst-si-tib-m-p45",
+   "kind": "ti-base",
+   "name": "Ti-Base (TIB), Sirona-compatible TIB-M-P45",
+   "manufacturer": "Southern Implants",
+   "articleNumbers": [
+    "TIB-M-P45"
+   ],
+   "fitsConnectionIds": [
+    "conn-si-ih"
+   ],
+   "fits": [
+    {
+     "sys": "sys-si-m",
+     "plat": "si-m-p45",
+     "src": "src-g2-si-2063",
+     "page": 29,
+     "quote": "SI M-P45 Ti-Base (TIB) “SFT-M”",
+     "note": "Workflow table, TIB row; row read on the rendered page. Sirona software selection \"NB RS 4.3L\" is a CEREC library choice, not a statement that other brands' parts fit."
+    },
+    {
+     "sys": "sys-si-pro",
+     "plat": "si-pro-pm",
+     "src": "src-g2-si-2063",
+     "page": 32,
+     "quote": "SI M-P45 Ti-Base (TIB) “SFT-M”",
+     "note": "Workflow table, TIB row; row read on the rendered page. Sirona software selection \"NB RS 4.3L\" is a CEREC library choice, not a statement that other brands' parts fit."
+    }
+   ],
+   "note": "Titanium base for CEREC/Sirona workflows; collars 0.6 (no suffix), 1.5 and 3 mm. N in the code = non-engaging. Do not reduce the diameter or shorten it when used with Sirona (CAT-2063 p.15)."
+  },
+  {
+   "id": "inst-si-sib-m-p45",
+   "kind": "ti-base",
+   "name": "SI-BASE abutment SIB-M-PM (engaging and non-engaging)",
+   "manufacturer": "Southern Implants",
+   "articleNumbers": [
+    "SIB-M-PM-48C1.5",
+    "SIB-M-PM-48C3",
+    "SIB-M-PM-55C3",
+    "SIB-M-PM-55C5"
+   ],
+   "fitsConnectionIds": [
+    "conn-si-ih"
+   ],
+   "fits": [
+    {
+     "sys": "sys-si-m",
+     "plat": "si-m-p45",
+     "src": "src-g2-si-2063",
+     "page": 29,
+     "quote": "SI M-P45 Si-Base (SIB) “SFT-M”",
+     "note": "Workflow table, SI-BASE row; (H4.5)/(H6)/(H8) after each code in the table are chimney heights in the design library. Row read on the rendered page."
+    },
+    {
+     "sys": "sys-si-pro",
+     "plat": "si-pro-pm",
+     "src": "src-g2-si-2063",
+     "page": 32,
+     "quote": "SI M-P45 Si-Base (SIB) “SFT-M”",
+     "note": "Workflow table, SI-BASE row; (H4.5)/(H6)/(H8) after each code in the table are chimney heights in the design library. Row read on the rendered page."
+    },
+    {
+     "sys": "sys-si-pro",
+     "plat": "si-pro-w",
+     "src": "src-g2-si-2063",
+     "page": 33,
+     "quote": "SI M-P45 Si-Base (SIB) “SFT-M”",
+     "ready": false,
+     "note": "On the Provata Wide page the SI-BASE row names the M-P45 library (\"SI M-P45 Si-Base (SIB)\", scan flag \"SFT-M\") and SIB-M-PM codes, while the page scan flag and analogue are SFT-Z / LAD-Z. Row read on the rendered page; this looks like a table error. Not ready until Southern confirms."
+    }
+   ],
+   "note": "SI-BASE: titanium base with 8 mm chimney (laser-marked at 4.5 and 6 mm), yellow anodised, collars 1.5/3/5 mm, Narrow or Wide abutment platform. N in the code = non-engaging."
+  },
+  {
+   "id": "inst-sft-pro3",
+   "kind": "scan-body",
+   "name": "Scan flag SFT-PRO3 (SIDigital libraries)",
+   "manufacturer": "Southern Implants",
+   "articleNumbers": [
+    "SFT-PRO3"
+   ],
+   "fitsConnectionIds": [
+    "conn-si-ih"
+   ],
+   "fits": [
+    {
+     "sys": "sys-si-pro",
+     "plat": "si-pro-n",
+     "src": "src-g2-si-2063",
+     "page": 30,
+     "quote": "SFT-PRO3 LAD-3M",
+     "extraSrc": [],
+     "note": "Workflow table, \"Scan flag\" and \"Digital lab analogue\" columns; row read on the rendered page."
+    }
+   ],
+   "note": "Scan flag for the SIDigital (3Shape, exocad, Dental Wings) libraries. For the Sirona TIB workflow a Sirona scan body (size L or S) is placed on the TIB instead (CAT-2063 p.17)."
+  },
+  {
+   "id": "inst-lad-3m",
+   "kind": "analog",
+   "name": "Digital lab analogue LAD-3M (printed model)",
+   "manufacturer": "Southern Implants",
+   "articleNumbers": [
+    "LAD-3M"
+   ],
+   "fitsConnectionIds": [
+    "conn-si-ih"
+   ],
+   "fits": [
+    {
+     "sys": "sys-si-pro",
+     "plat": "si-pro-n",
+     "src": "src-g2-si-2063",
+     "page": 30,
+     "quote": "SFT-PRO3 LAD-3M",
+     "extraSrc": [],
+     "note": "Workflow table, \"Digital lab analogue\" column; row read on the rendered page."
+    }
+   ],
+   "note": "Digital analogue, supplied with laboratory analogue screw LAD-S (CAT-2020/2043 torque tables)."
+  },
+  {
+   "id": "inst-si-tibs-3m",
+   "kind": "ti-base",
+   "name": "Narrow Ti-Base (TIBS), Sirona-compatible TIBS-3M-C1.5, TIBS-3M-C3",
+   "manufacturer": "Southern Implants",
+   "articleNumbers": [
+    "TIBS-3M-C1.5",
+    "TIBS-3M-C3"
+   ],
+   "fitsConnectionIds": [
+    "conn-si-ih"
+   ],
+   "fits": [
+    {
+     "sys": "sys-si-pro",
+     "plat": "si-pro-n",
+     "src": "src-g2-si-2063",
+     "page": 30,
+     "quote": "SI 3M Narrow Ti-Base (TIBS) “SFT-PRO3”",
+     "note": "Workflow table, TIB row; row read on the rendered page. Sirona software selection \"FX 3.8 S\" is a CEREC library choice, not a statement that other brands' parts fit."
+    }
+   ],
+   "note": "Titanium base for CEREC/Sirona workflows; collars 0.6 (no suffix), 1.5 and 3 mm. N in the code = non-engaging. Do not reduce the diameter or shorten it when used with Sirona (CAT-2063 p.15)."
+  },
+  {
+   "id": "inst-si-sib-3m",
+   "kind": "ti-base",
+   "name": "SI-BASE abutment SIB-3M (engaging and non-engaging)",
+   "manufacturer": "Southern Implants",
+   "articleNumbers": [
+    "SIB-3M-40C1.5",
+    "SIB-3M-40C3",
+    "SIB-3M-45C3",
+    "SIB-3M-45C5",
+    "SIB-3NM-40C1.5",
+    "SIB-3NM-40C3",
+    "SIB-3NM-45C3",
+    "SIB-3NM-45C5"
+   ],
+   "fitsConnectionIds": [
+    "conn-si-ih"
+   ],
+   "fits": [
+    {
+     "sys": "sys-si-pro",
+     "plat": "si-pro-n",
+     "src": "src-g2-si-2063",
+     "page": 30,
+     "quote": "SI 3M Si-Base (SIB) “SFT-PRO3”",
+     "note": "Workflow table, SI-BASE row; (H4.5)/(H6)/(H8) after each code in the table are chimney heights in the design library. Row read on the rendered page."
+    }
+   ],
+   "note": "SI-BASE: titanium base with 8 mm chimney (laser-marked at 4.5 and 6 mm), yellow anodised, collars 1.5/3/5 mm, Narrow or Wide abutment platform. N in the code = non-engaging."
+  },
+  {
+   "id": "inst-sft-z",
+   "kind": "scan-body",
+   "name": "Scan flag SFT-Z (SIDigital libraries)",
+   "manufacturer": "Southern Implants",
+   "articleNumbers": [
+    "SFT-Z"
+   ],
+   "fitsConnectionIds": [
+    "conn-si-ih"
+   ],
+   "fits": [
+    {
+     "sys": "sys-si-pro",
+     "plat": "si-pro-w",
+     "src": "src-g2-si-2063",
+     "page": 33,
+     "quote": "SFT-Z LAD-Z",
+     "extraSrc": [],
+     "note": "Workflow table, \"Scan flag\" and \"Digital lab analogue\" columns; row read on the rendered page."
+    }
+   ],
+   "note": "Scan flag for the SIDigital (3Shape, exocad, Dental Wings) libraries. For the Sirona TIB workflow a Sirona scan body (size L or S) is placed on the TIB instead (CAT-2063 p.17)."
+  },
+  {
+   "id": "inst-lad-z",
+   "kind": "analog",
+   "name": "Digital lab analogue LAD-Z (printed model)",
+   "manufacturer": "Southern Implants",
+   "articleNumbers": [
+    "LAD-Z"
+   ],
+   "fitsConnectionIds": [
+    "conn-si-ih"
+   ],
+   "fits": [
+    {
+     "sys": "sys-si-pro",
+     "plat": "si-pro-w",
+     "src": "src-g2-si-2063",
+     "page": 33,
+     "quote": "SFT-Z LAD-Z",
+     "extraSrc": [],
+     "note": "Workflow table, \"Digital lab analogue\" column; row read on the rendered page."
+    }
+   ],
+   "note": "Digital analogue, supplied with laboratory analogue screw LAD-S (CAT-2020/2043 torque tables)."
+  },
+  {
+   "id": "inst-si-tib-z",
+   "kind": "ti-base",
+   "name": "Ti-Base (TIB), Sirona-compatible TIB-NZ, TIB-NZ-C1.5, TIB-NZ-C3, TIB-Z, TIB-Z-C1.5, TIB-Z-C3",
+   "manufacturer": "Southern Implants",
+   "articleNumbers": [
+    "TIB-NZ",
+    "TIB-NZ-C1.5",
+    "TIB-NZ-C3",
+    "TIB-Z",
+    "TIB-Z-C1.5",
+    "TIB-Z-C3"
+   ],
+   "fitsConnectionIds": [
+    "conn-si-ih"
+   ],
+   "fits": [
+    {
+     "sys": "sys-si-pro",
+     "plat": "si-pro-w",
+     "src": "src-g2-si-2063",
+     "page": 33,
+     "quote": "SI Z Ti-Base (TIB) “SFT-Z”",
+     "note": "Workflow table, TIB row; row read on the rendered page. Sirona software selection \"BO 5.0L\" is a CEREC library choice, not a statement that other brands' parts fit."
+    }
+   ],
+   "note": "Titanium base for CEREC/Sirona workflows; collars 0.6 (no suffix), 1.5 and 3 mm. N in the code = non-engaging. Do not reduce the diameter or shorten it when used with Sirona (CAT-2063 p.15)."
+  },
+  {
+   "id": "inst-sft-sp",
+   "kind": "scan-body",
+   "name": "Scan flag SFT-SP (SIDigital libraries)",
+   "manufacturer": "Southern Implants",
+   "articleNumbers": [
+    "SFT-SP"
+   ],
+   "fitsConnectionIds": [
+    "conn-si-sp"
+   ],
+   "fits": [
+    {
+     "sys": "sys-si-sp",
+     "plat": "si-sp-std",
+     "src": "src-g2-si-2063",
+     "page": 34,
+     "quote": "SFT-SP LAD-SP",
+     "extraSrc": [
+      {
+       "src": "src-g2-si-2093",
+       "page": 5,
+       "quote": "SFT-SP"
+      }
+     ],
+     "note": "Workflow table, \"Scan flag\" and \"Digital lab analogue\" columns; row read on the rendered page."
+    },
+    {
+     "sys": "sys-si-sp",
+     "plat": "si-sp-pm",
+     "src": "src-g2-si-2063",
+     "page": 35,
+     "quote": "SFT-SP LAD-SP-PM",
+     "extraSrc": [
+      {
+       "src": "src-g2-si-2093",
+       "page": 8,
+       "quote": "SFT-SP"
+      }
+     ],
+     "note": "Workflow table, \"Scan flag\" and \"Digital lab analogue\" columns; row read on the rendered page."
+    }
+   ],
+   "note": "Scan flag for the SIDigital (3Shape, exocad, Dental Wings) libraries. For the Sirona TIB workflow a Sirona scan body (size L or S) is placed on the TIB instead (CAT-2063 p.17)."
+  },
+  {
+   "id": "inst-lad-sp",
+   "kind": "analog",
+   "name": "Digital lab analogue LAD-SP (printed model)",
+   "manufacturer": "Southern Implants",
+   "articleNumbers": [
+    "LAD-SP"
+   ],
+   "fitsConnectionIds": [
+    "conn-si-sp"
+   ],
+   "fits": [
+    {
+     "sys": "sys-si-sp",
+     "plat": "si-sp-std",
+     "src": "src-g2-si-2063",
+     "page": 34,
+     "quote": "SFT-SP LAD-SP",
+     "extraSrc": [
+      {
+       "src": "src-g2-si-2093",
+       "page": 5,
+       "quote": "LAD-SP"
+      }
+     ],
+     "note": "Workflow table, \"Digital lab analogue\" column; row read on the rendered page."
+    }
+   ],
+   "note": "Digital analogue, supplied with laboratory analogue screw LAD-S (CAT-2020/2043 torque tables)."
+  },
+  {
+   "id": "inst-si-tib-sp",
+   "kind": "ti-base",
+   "name": "Ti-Base (TIB), Sirona-compatible TIB-NSP-C1.5, TIB-NSP-C3, TIB-SP-C1.5, TIB-SP-C3",
+   "manufacturer": "Southern Implants",
+   "articleNumbers": [
+    "TIB-NSP-C1.5",
+    "TIB-NSP-C3",
+    "TIB-SP-C1.5",
+    "TIB-SP-C3"
+   ],
+   "fitsConnectionIds": [
+    "conn-si-sp"
+   ],
+   "fits": [
+    {
+     "sys": "sys-si-sp",
+     "plat": "si-sp-std",
+     "src": "src-g2-si-2063",
+     "page": 34,
+     "quote": "SI SP Ti-Base (TIB) “SFT-SP”",
+     "note": "Workflow table, TIB row; row read on the rendered page. Sirona software selection \"FX 4.5 L\" is a CEREC library choice, not a statement that other brands' parts fit."
+    }
+   ],
+   "note": "Titanium base for CEREC/Sirona workflows; collars 0.6 (no suffix), 1.5 and 3 mm. N in the code = non-engaging. Do not reduce the diameter or shorten it when used with Sirona (CAT-2063 p.15)."
+  },
+  {
+   "id": "inst-si-sib-sp",
+   "kind": "ti-base",
+   "name": "SI-BASE abutment SIB-NSP (engaging and non-engaging)",
+   "manufacturer": "Southern Implants",
+   "articleNumbers": [
+    "SIB-NSP-43C1.5",
+    "SIB-NSP-43C3",
+    "SIB-NSP-48C3",
+    "SIB-NSP-48C5",
+    "SIB-SP-43C1.5",
+    "SIB-SP-43C3",
+    "SIB-SP-48C3",
+    "SIB-SP-48C5"
+   ],
+   "fitsConnectionIds": [
+    "conn-si-sp"
+   ],
+   "fits": [
+    {
+     "sys": "sys-si-sp",
+     "plat": "si-sp-std",
+     "src": "src-g2-si-2063",
+     "page": 34,
+     "quote": "SI SP-PM Si-Base (SIB) “SFT-SP”",
+     "note": "Workflow table, SI-BASE row; (H4.5)/(H6)/(H8) after each code in the table are chimney heights in the design library. Row read on the rendered page. The library name in this row reads \"SP-PM\" on the Standard page; the codes are the standard SIB-SP/SIB-NSP ones."
+    }
+   ],
+   "note": "SI-BASE: titanium base with 8 mm chimney (laser-marked at 4.5 and 6 mm), yellow anodised, collars 1.5/3/5 mm, Narrow or Wide abutment platform. N in the code = non-engaging."
+  },
+  {
+   "id": "inst-lad-sp-pm",
+   "kind": "analog",
+   "name": "Digital lab analogue LAD-SP-PM (printed model)",
+   "manufacturer": "Southern Implants",
+   "articleNumbers": [
+    "LAD-SP-PM"
+   ],
+   "fitsConnectionIds": [
+    "conn-si-sp"
+   ],
+   "fits": [
+    {
+     "sys": "sys-si-sp",
+     "plat": "si-sp-pm",
+     "src": "src-g2-si-2063",
+     "page": 35,
+     "quote": "SFT-SP LAD-SP-PM",
+     "extraSrc": [
+      {
+       "src": "src-g2-si-2093",
+       "page": 8,
+       "quote": "LAD-SP-PM"
+      }
+     ],
+     "note": "Workflow table, \"Digital lab analogue\" column; row read on the rendered page."
+    }
+   ],
+   "note": "Digital analogue, supplied with laboratory analogue screw LAD-S (CAT-2020/2043 torque tables)."
+  },
+  {
+   "id": "inst-si-tib-sp-pm",
+   "kind": "ti-base",
+   "name": "Ti-Base (TIB), Sirona-compatible TIB-SP-PM-C1.5, TIB-SP-PM-C3",
+   "manufacturer": "Southern Implants",
+   "articleNumbers": [
+    "TIB-SP-PM-C1.5",
+    "TIB-SP-PM-C3"
+   ],
+   "fitsConnectionIds": [
+    "conn-si-sp"
+   ],
+   "fits": [
+    {
+     "sys": "sys-si-sp",
+     "plat": "si-sp-pm",
+     "src": "src-g2-si-2063",
+     "page": 35,
+     "quote": "SI SP Ti-Base (TIB) “SFT-SP”",
+     "note": "Workflow table, TIB row; row read on the rendered page. Sirona software selection \"FX 5.5 L\" is a CEREC library choice, not a statement that other brands' parts fit."
+    }
+   ],
+   "note": "Titanium base for CEREC/Sirona workflows; collars 0.6 (no suffix), 1.5 and 3 mm. N in the code = non-engaging. Do not reduce the diameter or shorten it when used with Sirona (CAT-2063 p.15)."
+  },
+  {
+   "id": "inst-si-sib-sp-pm",
+   "kind": "ti-base",
+   "name": "SI-BASE abutment SIB-SP-PM (engaging and non-engaging)",
+   "manufacturer": "Southern Implants",
+   "articleNumbers": [
+    "SIB-SP-PM-55C1.5",
+    "SIB-SP-PM-55C3",
+    "SIB-SP-PM-65C3",
+    "SIB-SP-PM-65C5"
+   ],
+   "fitsConnectionIds": [
+    "conn-si-sp"
+   ],
+   "fits": [
+    {
+     "sys": "sys-si-sp",
+     "plat": "si-sp-pm",
+     "src": "src-g2-si-2063",
+     "page": 35,
+     "quote": "SI SP-PM Si-Base (SIB) “SFT-SP”",
+     "note": "Workflow table, SI-BASE row; (H4.5)/(H6)/(H8) after each code in the table are chimney heights in the design library. Row read on the rendered page."
+    }
+   ],
+   "note": "SI-BASE: titanium base with 8 mm chimney (laser-marked at 4.5 and 6 mm), yellow anodised, collars 1.5/3/5 mm, Narrow or Wide abutment platform. N in the code = non-engaging."
+  },
+  {
+   "id": "inst-si-tibs-sp",
+   "kind": "ti-base",
+   "name": "Narrow Ti-Base (TIBS) TIBS-SP, TIBS-SP-C1.5, TIBS-SP-C3 (SP1)",
+   "manufacturer": "Southern Implants",
+   "articleNumbers": [
+    "TIBS-SP",
+    "TIBS-SP-C1.5",
+    "TIBS-SP-C3"
+   ],
+   "fitsConnectionIds": [
+    "conn-si-sp"
+   ],
+   "fits": [
+    {
+     "sys": "sys-si-sp",
+     "plat": "si-sp-std",
+     "src": "src-g2-si-2093",
+     "page": 5,
+     "quote": "TIBS-SP TIBS-SP-C1.5 TIBS-SP-C3",
+     "note": "CAT-2093 Standard (SP) flowchart, prosthetic components column: engaging, collars 0.75/1.5/3 mm, packaged with titanium screw; read on the rendered page. CAT-2063 (SP1 Standard page) does not list a TIBS for SP1, only TIB-SP/TIB-NSP."
+    }
+   ],
+   "note": "Narrow titanium base for SP1 (engaging only)."
+  },
+  {
+   "id": "inst-si-drv-122",
+   "kind": "driver",
+   "name": "1.22 mm hex driver: handheld I-HD-S/M/L, handpiece I-HHD-22S/M/L, wrench insert I-WI-22S/M/L",
+   "manufacturer": "Southern Implants",
+   "articleNumbers": [
+    "I-HD-S/M/L",
+    "I-HHD-22S/M/L",
+    "I-WI-22S/M/L"
+   ],
+   "fitsConnectionIds": [
+    "conn-si-ex",
+    "conn-si-dc",
+    "conn-si-sp"
+   ],
+   "fits": [
+    {
+     "sys": "sys-si-ex",
+     "plat": "si-ex-ip",
+     "src": "src-g2-si-2063",
+     "page": 44,
+     "quote": "I-HD-S/M/L I-HHD-22S/M/L I-WI-22S/M/L",
+     "extraSrc": [
+      {
+       "src": "src-g2-si-2020",
+       "page": 69,
+       "quote": "Piccolo screws (M1.6) 1.22 Hex"
+      }
+     ],
+     "note": "CAT-2063 drivers page: the 1.22 mm hex drivers are tagged External Hex, Deep Conical, SP1 (and Angled Compact Conical); tags read on the rendered page. External Hex retaining screws also come in slotted and Unigrip heads (TSSZ/TSUZ); this driver is for the hex-head screws (TSHZ, TS-P-16)."
+    },
+    {
+     "sys": "sys-si-ex",
+     "plat": "si-ex-ibn",
+     "src": "src-g2-si-2063",
+     "page": 44,
+     "quote": "I-HD-S/M/L I-HHD-22S/M/L I-WI-22S/M/L",
+     "extraSrc": [
+      {
+       "src": "src-g2-si-2020",
+       "page": 69,
+       "quote": "2 Series screws (M2) 1.22 Hex"
+      }
+     ],
+     "note": "CAT-2063 drivers page: the 1.22 mm hex drivers are tagged External Hex, Deep Conical, SP1 (and Angled Compact Conical); tags read on the rendered page. External Hex retaining screws also come in slotted and Unigrip heads (TSSZ/TSUZ); this driver is for the hex-head screws (TSHZ, TS-P-16)."
+    },
+    {
+     "sys": "sys-si-ex",
+     "plat": "si-ex-ib",
+     "src": "src-g2-si-2063",
+     "page": 44,
+     "quote": "I-HD-S/M/L I-HHD-22S/M/L I-WI-22S/M/L",
+     "extraSrc": [
+      {
+       "src": "src-g2-si-2020",
+       "page": 69,
+       "quote": "2 Series screws (M2) 1.22 Hex"
+      }
+     ],
+     "note": "CAT-2063 drivers page: the 1.22 mm hex drivers are tagged External Hex, Deep Conical, SP1 (and Angled Compact Conical); tags read on the rendered page. External Hex retaining screws also come in slotted and Unigrip heads (TSSZ/TSUZ); this driver is for the hex-head screws (TSHZ, TS-P-16)."
+    },
+    {
+     "sys": "sys-si-ex",
+     "plat": "si-ex-ba",
+     "src": "src-g2-si-2063",
+     "page": 44,
+     "quote": "I-HD-S/M/L I-HHD-22S/M/L I-WI-22S/M/L",
+     "extraSrc": [
+      {
+       "src": "src-g2-si-2020",
+       "page": 69,
+       "quote": "2 Series screws (M2) 1.22 Hex"
+      }
+     ],
+     "note": "CAT-2063 drivers page: the 1.22 mm hex drivers are tagged External Hex, Deep Conical, SP1 (and Angled Compact Conical); tags read on the rendered page. External Hex retaining screws also come in slotted and Unigrip heads (TSSZ/TSUZ); this driver is for the hex-head screws (TSHZ, TS-P-16)."
+    },
+    {
+     "sys": "sys-si-ex",
+     "plat": "si-ex-bbb",
+     "src": "src-g2-si-2063",
+     "page": 44,
+     "quote": "I-HD-S/M/L I-HHD-22S/M/L I-WI-22S/M/L",
+     "extraSrc": [
+      {
+       "src": "src-g2-si-2020",
+       "page": 69,
+       "quote": "2 Series screws (M2) 1.22 Hex"
+      }
+     ],
+     "note": "CAT-2063 drivers page: the 1.22 mm hex drivers are tagged External Hex, Deep Conical, SP1 (and Angled Compact Conical); tags read on the rendered page. External Hex retaining screws also come in slotted and Unigrip heads (TSSZ/TSUZ); this driver is for the hex-head screws (TSHZ, TS-P-16)."
+    },
+    {
+     "sys": "sys-si-dc",
+     "plat": "si-dc3",
+     "src": "src-g2-si-2063",
+     "page": 44,
+     "quote": "I-HD-S/M/L I-HHD-22S/M/L I-WI-22S/M/L",
+     "extraSrc": [
+      {
+       "src": "src-g2-si-2042",
+       "page": 35,
+       "quote": "1.22 Hex Prosthetic screws"
+      }
+     ],
+     "note": "CAT-2063 drivers page: the 1.22 mm hex drivers are tagged External Hex, Deep Conical, SP1 (and Angled Compact Conical); tags read on the rendered page."
+    },
+    {
+     "sys": "sys-si-dc",
+     "plat": "si-dc4",
+     "src": "src-g2-si-2063",
+     "page": 44,
+     "quote": "I-HD-S/M/L I-HHD-22S/M/L I-WI-22S/M/L",
+     "extraSrc": [
+      {
+       "src": "src-g2-si-2042",
+       "page": 35,
+       "quote": "1.22 Hex Prosthetic screws"
+      }
+     ],
+     "note": "CAT-2063 drivers page: the 1.22 mm hex drivers are tagged External Hex, Deep Conical, SP1 (and Angled Compact Conical); tags read on the rendered page."
+    },
+    {
+     "sys": "sys-si-dc",
+     "plat": "si-dc5",
+     "src": "src-g2-si-2063",
+     "page": 44,
+     "quote": "I-HD-S/M/L I-HHD-22S/M/L I-WI-22S/M/L",
+     "extraSrc": [
+      {
+       "src": "src-g2-si-2042",
+       "page": 35,
+       "quote": "1.22 Hex Prosthetic screws"
+      }
+     ],
+     "note": "CAT-2063 drivers page: the 1.22 mm hex drivers are tagged External Hex, Deep Conical, SP1 (and Angled Compact Conical); tags read on the rendered page."
+    },
+    {
+     "sys": "sys-si-dc",
+     "plat": "si-dcr5",
+     "src": "src-g2-si-2063",
+     "page": 44,
+     "quote": "I-HD-S/M/L I-HHD-22S/M/L I-WI-22S/M/L",
+     "extraSrc": [
+      {
+       "src": "src-g2-si-2042",
+       "page": 35,
+       "quote": "1.22 Hex Prosthetic screws"
+      }
+     ],
+     "note": "CAT-2063 drivers page: the 1.22 mm hex drivers are tagged External Hex, Deep Conical, SP1 (and Angled Compact Conical); tags read on the rendered page."
+    },
+    {
+     "sys": "sys-si-sp",
+     "plat": "si-sp-std",
+     "src": "src-g2-si-2063",
+     "page": 44,
+     "quote": "I-HD-S/M/L I-HHD-22S/M/L I-WI-22S/M/L",
+     "extraSrc": [
+      {
+       "src": "src-g2-si-2093",
+       "page": 11,
+       "quote": "Hex (1.22 mm)"
+      }
+     ],
+     "note": "CAT-2063 drivers page: the 1.22 mm hex drivers are tagged External Hex, Deep Conical, SP1 (and Angled Compact Conical); tags read on the rendered page."
+    },
+    {
+     "sys": "sys-si-sp",
+     "plat": "si-sp-pm",
+     "src": "src-g2-si-2063",
+     "page": 44,
+     "quote": "I-HD-S/M/L I-HHD-22S/M/L I-WI-22S/M/L",
+     "extraSrc": [
+      {
+       "src": "src-g2-si-2093",
+       "page": 11,
+       "quote": "Hex (1.22 mm)"
+      }
+     ],
+     "note": "CAT-2063 drivers page: the 1.22 mm hex drivers are tagged External Hex, Deep Conical, SP1 (and Angled Compact Conical); tags read on the rendered page."
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "inst-si-drv-univ",
+   "kind": "driver",
+   "name": "Universal 1.22/1.27 mm hex driver: handheld I-HD-22U-S/M/L, handpiece I-HHD-22U-S/M/L, wrench insert I-WI-22U-S/M/L",
+   "manufacturer": "Southern Implants",
+   "articleNumbers": [
+    "I-HD-22U-S/M/L",
+    "I-HHD-22U-S/M/L",
+    "I-WI-22U-S/M/L"
+   ],
+   "fitsConnectionIds": [
+    "conn-si-ex",
+    "conn-si-dc",
+    "conn-si-ih",
+    "conn-si-sp"
+   ],
+   "fits": [
+    {
+     "sys": "sys-si-ex",
+     "plat": "si-ex-ip",
+     "src": "src-g2-si-2020",
+     "page": 64,
+     "quote": "I-HD-22U-S/M/L",
+     "extraSrc": [
+      {
+       "src": "src-g2-si-2020",
+       "page": 69,
+       "quote": "universal drivers are compatible with both 1.22 and 1.27 Hex screws:"
+      }
+     ],
+     "note": "CAT-2020 prosthetic tray lists the universal 1.22/1.27 hex drivers; for the hex-head retaining screws."
+    },
+    {
+     "sys": "sys-si-ex",
+     "plat": "si-ex-ibn",
+     "src": "src-g2-si-2020",
+     "page": 64,
+     "quote": "I-HD-22U-S/M/L",
+     "extraSrc": [
+      {
+       "src": "src-g2-si-2020",
+       "page": 69,
+       "quote": "universal drivers are compatible with both 1.22 and 1.27 Hex screws:"
+      }
+     ],
+     "note": "CAT-2020 prosthetic tray lists the universal 1.22/1.27 hex drivers; for the hex-head retaining screws."
+    },
+    {
+     "sys": "sys-si-ex",
+     "plat": "si-ex-ib",
+     "src": "src-g2-si-2020",
+     "page": 64,
+     "quote": "I-HD-22U-S/M/L",
+     "extraSrc": [
+      {
+       "src": "src-g2-si-2020",
+       "page": 69,
+       "quote": "universal drivers are compatible with both 1.22 and 1.27 Hex screws:"
+      }
+     ],
+     "note": "CAT-2020 prosthetic tray lists the universal 1.22/1.27 hex drivers; for the hex-head retaining screws."
+    },
+    {
+     "sys": "sys-si-ex",
+     "plat": "si-ex-ba",
+     "src": "src-g2-si-2020",
+     "page": 64,
+     "quote": "I-HD-22U-S/M/L",
+     "extraSrc": [
+      {
+       "src": "src-g2-si-2020",
+       "page": 69,
+       "quote": "universal drivers are compatible with both 1.22 and 1.27 Hex screws:"
+      }
+     ],
+     "note": "CAT-2020 prosthetic tray lists the universal 1.22/1.27 hex drivers; for the hex-head retaining screws."
+    },
+    {
+     "sys": "sys-si-ex",
+     "plat": "si-ex-bbb",
+     "src": "src-g2-si-2020",
+     "page": 64,
+     "quote": "I-HD-22U-S/M/L",
+     "extraSrc": [
+      {
+       "src": "src-g2-si-2020",
+       "page": 69,
+       "quote": "universal drivers are compatible with both 1.22 and 1.27 Hex screws:"
+      }
+     ],
+     "note": "CAT-2020 prosthetic tray lists the universal 1.22/1.27 hex drivers; for the hex-head retaining screws."
+    },
+    {
+     "sys": "sys-si-dc",
+     "plat": "si-dc3",
+     "src": "src-g2-si-2042",
+     "page": 35,
+     "quote": "universal drivers are compatible with both 1.22 and 1.27 hex screws:",
+     "extraSrc": [
+      {
+       "src": "src-g2-si-2042",
+       "page": 35,
+       "quote": "1.22 Hex Prosthetic screws"
+      }
+     ]
+    },
+    {
+     "sys": "sys-si-dc",
+     "plat": "si-dc4",
+     "src": "src-g2-si-2042",
+     "page": 35,
+     "quote": "universal drivers are compatible with both 1.22 and 1.27 hex screws:",
+     "extraSrc": [
+      {
+       "src": "src-g2-si-2042",
+       "page": 35,
+       "quote": "1.22 Hex Prosthetic screws"
+      }
+     ]
+    },
+    {
+     "sys": "sys-si-dc",
+     "plat": "si-dc5",
+     "src": "src-g2-si-2042",
+     "page": 35,
+     "quote": "universal drivers are compatible with both 1.22 and 1.27 hex screws:",
+     "extraSrc": [
+      {
+       "src": "src-g2-si-2042",
+       "page": 35,
+       "quote": "1.22 Hex Prosthetic screws"
+      }
+     ]
+    },
+    {
+     "sys": "sys-si-dc",
+     "plat": "si-dcr5",
+     "src": "src-g2-si-2042",
+     "page": 35,
+     "quote": "universal drivers are compatible with both 1.22 and 1.27 hex screws:",
+     "extraSrc": [
+      {
+       "src": "src-g2-si-2042",
+       "page": 35,
+       "quote": "1.22 Hex Prosthetic screws"
+      }
+     ]
+    },
+    {
+     "sys": "sys-si-m",
+     "plat": "si-m-std",
+     "src": "src-g2-si-2043",
+     "page": 16,
+     "quote": "Universal 1.22/1.27",
+     "extraSrc": [
+      {
+       "src": "src-g2-si-2043",
+       "page": 19,
+       "quote": "universal drivers are compatible with both 1.22 and 1.27 hex screws:"
+      },
+      {
+       "src": "src-g2-si-2043",
+       "page": 19,
+       "quote": "1.27 Hex Prosthetic screws M1.8 TS-Z-18"
+      }
+     ]
+    },
+    {
+     "sys": "sys-si-m",
+     "plat": "si-m-p45",
+     "src": "src-g2-si-2043",
+     "page": 16,
+     "quote": "Universal 1.22/1.27",
+     "extraSrc": [
+      {
+       "src": "src-g2-si-2043",
+       "page": 19,
+       "quote": "universal drivers are compatible with both 1.22 and 1.27 hex screws:"
+      },
+      {
+       "src": "src-g2-si-2043",
+       "page": 19,
+       "quote": "1.27 Hex Prosthetic screws M1.8 TS-Z-18"
+      }
+     ]
+    },
+    {
+     "sys": "sys-si-pro",
+     "plat": "si-pro-n",
+     "src": "src-g2-si-2043",
+     "page": 16,
+     "quote": "Universal 1.22/1.27",
+     "extraSrc": [
+      {
+       "src": "src-g2-si-2043",
+       "page": 19,
+       "quote": "universal drivers are compatible with both 1.22 and 1.27 hex screws:"
+      },
+      {
+       "src": "src-g2-si-2043",
+       "page": 19,
+       "quote": "1.27 Hex Prosthetic screws M1.8 TS-Z-18"
+      }
+     ],
+     "ready": false,
+     "note": "From the M-Series catalog (CAT-2043): the universal driver fits 1.27 hex screws such as TS-Z-18. CAT-2063 lists TS-Z-18 (Standard, Platform matched, Wide) and TS-Z-16 (Narrow) as the Provata retaining screws and tags this driver \"Internal Hex\" (p.44), but no Provata catalog confirms the screw head."
+    },
+    {
+     "sys": "sys-si-pro",
+     "plat": "si-pro-std",
+     "src": "src-g2-si-2043",
+     "page": 16,
+     "quote": "Universal 1.22/1.27",
+     "extraSrc": [
+      {
+       "src": "src-g2-si-2043",
+       "page": 19,
+       "quote": "universal drivers are compatible with both 1.22 and 1.27 hex screws:"
+      },
+      {
+       "src": "src-g2-si-2043",
+       "page": 19,
+       "quote": "1.27 Hex Prosthetic screws M1.8 TS-Z-18"
+      }
+     ],
+     "ready": false,
+     "note": "From the M-Series catalog (CAT-2043): the universal driver fits 1.27 hex screws such as TS-Z-18. CAT-2063 lists TS-Z-18 (Standard, Platform matched, Wide) and TS-Z-16 (Narrow) as the Provata retaining screws and tags this driver \"Internal Hex\" (p.44), but no Provata catalog confirms the screw head."
+    },
+    {
+     "sys": "sys-si-pro",
+     "plat": "si-pro-pm",
+     "src": "src-g2-si-2043",
+     "page": 16,
+     "quote": "Universal 1.22/1.27",
+     "extraSrc": [
+      {
+       "src": "src-g2-si-2043",
+       "page": 19,
+       "quote": "universal drivers are compatible with both 1.22 and 1.27 hex screws:"
+      },
+      {
+       "src": "src-g2-si-2043",
+       "page": 19,
+       "quote": "1.27 Hex Prosthetic screws M1.8 TS-Z-18"
+      }
+     ],
+     "ready": false,
+     "note": "From the M-Series catalog (CAT-2043): the universal driver fits 1.27 hex screws such as TS-Z-18. CAT-2063 lists TS-Z-18 (Standard, Platform matched, Wide) and TS-Z-16 (Narrow) as the Provata retaining screws and tags this driver \"Internal Hex\" (p.44), but no Provata catalog confirms the screw head."
+    },
+    {
+     "sys": "sys-si-pro",
+     "plat": "si-pro-w",
+     "src": "src-g2-si-2043",
+     "page": 16,
+     "quote": "Universal 1.22/1.27",
+     "extraSrc": [
+      {
+       "src": "src-g2-si-2043",
+       "page": 19,
+       "quote": "universal drivers are compatible with both 1.22 and 1.27 hex screws:"
+      },
+      {
+       "src": "src-g2-si-2043",
+       "page": 19,
+       "quote": "1.27 Hex Prosthetic screws M1.8 TS-Z-18"
+      }
+     ],
+     "ready": false,
+     "note": "From the M-Series catalog (CAT-2043): the universal driver fits 1.27 hex screws such as TS-Z-18. CAT-2063 lists TS-Z-18 (Standard, Platform matched, Wide) and TS-Z-16 (Narrow) as the Provata retaining screws and tags this driver \"Internal Hex\" (p.44), but no Provata catalog confirms the screw head."
+    },
+    {
+     "sys": "sys-si-sp",
+     "plat": "si-sp-std",
+     "src": "src-g2-si-2063",
+     "page": 44,
+     "quote": "I-HD-22U/M/L I-HHD-22US/M/L I-WI-22US/M/L",
+     "checkArticles": false,
+     "note": "CAT-2063 p.44 tags the universal 1.22/1.27 drivers for Internal Hex, External Hex, Deep Conical and SP1 (read on the rendered page) but spells the codes \"I-HD-22U/M/L, I-HHD-22US/M/L, I-WI-22US/M/L\"; the codes used here are the system catalogs' spelling. CAT-2093 lists only the 1.22 drivers.",
+     "ready": false
+    },
+    {
+     "sys": "sys-si-sp",
+     "plat": "si-sp-pm",
+     "src": "src-g2-si-2063",
+     "page": 44,
+     "quote": "I-HD-22U/M/L I-HHD-22US/M/L I-WI-22US/M/L",
+     "checkArticles": false,
+     "note": "CAT-2063 p.44 tags the universal 1.22/1.27 drivers for Internal Hex, External Hex, Deep Conical and SP1 (read on the rendered page) but spells the codes \"I-HD-22U/M/L, I-HHD-22US/M/L, I-WI-22US/M/L\"; the codes used here are the system catalogs' spelling. CAT-2093 lists only the 1.22 drivers.",
+     "ready": false
+    }
+   ],
+   "note": null
+  }
+ ]
+}

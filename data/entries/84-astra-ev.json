@@ -1,0 +1,1726 @@
+{
+ "connections": [
+  {
+   "id": "conn-at-ev",
+   "name": "EV connection (Astra Tech Implant System EV, DS PrimeTaper EV, DS OmniTaper EV)",
+   "type": "conical",
+   "claim": {
+    "src": "src-g2-at-01",
+    "page": 5,
+    "quote": "Implant-abutment connection—EV connection",
+    "extraSrc": [
+     {
+      "src": "src-g2-at-03",
+      "page": 5,
+      "quote": "prosthetic procedures on implants with the EV connection"
+     }
+    ],
+    "note": "One EV connection in five sizes (XS, S, M, L, XL). Abutments seat one-position-only (Atlantis), in six indexed positions, or non-indexed; the catalog does not call the index a hex."
+   }
+  }
+ ],
+ "systems": [
+  {
+   "id": "sys-at-ev",
+   "manufacturer": "Dentsply Sirona",
+   "line": "Astra Tech Implant System EV",
+   "productStatus": "current",
+   "level": "bone-level",
+   "connectionId": "conn-at-ev",
+   "claims": [
+    {
+     "src": "src-g2-at-01",
+     "page": 1,
+     "quote": "Astra Tech Implant System® EV",
+     "note": "EV Prosthetics product catalog 32672075-USX-2402 (2024). A newer 2502 edition exists only on a distributor site and is not used."
+    },
+    {
+     "src": "src-g2-at-02",
+     "page": 4,
+     "quote": "The color coding makes it easy to identify the correct connection and to select the right prosthetic components.",
+     "note": "US surgical catalog 32672393-US-2410: the color-coding chart (images) gives Ø3.0 XS, Ø3.6 S, Ø4.2 M, Ø4.8 L, Ø5.4 XL, matching the prosthetic catalog. The Ø4.2 C and Ø4.8 C (conical body) implants keep the 4.2 / 4.8 connection."
+    }
+   ],
+   "notes": "Pick the part by connection size (XS/S/M/L/XL, color coded on the implant label), not by implant diameter.",
+   "platforms": [
+    {
+     "id": "at-ev-xs",
+     "label": "XS connection (Astra Tech Implant EV Ø3.0)",
+     "claim": {
+      "src": "src-g2-at-01",
+      "page": 4,
+      "quote": "Astra Tech Implant EV Ø3.0 mm Ø3.6 mm Ø4.2 mm Ø4.8 mm Ø5.4 mm",
+      "note": "Connection size compatibility chart, Astra Tech Implant EV row. The size badges are images, so the row was read on the rendered page: Ø3.0 = XS, Ø3.6 = S, Ø4.2 = M, Ø4.8 = L, Ø5.4 = XL.",
+      "extraSrc": [
+       {
+        "src": "src-g2-at-03",
+        "page": 4,
+        "quote": "Astra Tech Implant EV Ø3.0 mm Ø3.6 mm Ø4.2 mm Ø4.8 mm Ø5.4 mm"
+       }
+      ]
+     },
+     "implantDiameters": [
+      {
+       "mm": "3.0",
+       "src": "src-g2-at-01",
+       "page": 4,
+       "quote": "Astra Tech Implant EV Ø3.0 mm Ø3.6 mm Ø4.2 mm Ø4.8 mm Ø5.4 mm"
+      }
+     ]
+    },
+    {
+     "id": "at-ev-s",
+     "label": "S connection (Astra Tech Implant EV Ø3.6)",
+     "claim": {
+      "src": "src-g2-at-01",
+      "page": 4,
+      "quote": "Astra Tech Implant EV Ø3.0 mm Ø3.6 mm Ø4.2 mm Ø4.8 mm Ø5.4 mm",
+      "note": "Connection size compatibility chart, Astra Tech Implant EV row. The size badges are images, so the row was read on the rendered page: Ø3.0 = XS, Ø3.6 = S, Ø4.2 = M, Ø4.8 = L, Ø5.4 = XL.",
+      "extraSrc": [
+       {
+        "src": "src-g2-at-03",
+        "page": 4,
+        "quote": "Astra Tech Implant EV Ø3.0 mm Ø3.6 mm Ø4.2 mm Ø4.8 mm Ø5.4 mm"
+       }
+      ]
+     },
+     "implantDiameters": [
+      {
+       "mm": "3.6",
+       "src": "src-g2-at-01",
+       "page": 4,
+       "quote": "Astra Tech Implant EV Ø3.0 mm Ø3.6 mm Ø4.2 mm Ø4.8 mm Ø5.4 mm"
+      }
+     ]
+    },
+    {
+     "id": "at-ev-m",
+     "label": "M connection (Astra Tech Implant EV Ø4.2)",
+     "claim": {
+      "src": "src-g2-at-01",
+      "page": 4,
+      "quote": "Astra Tech Implant EV Ø3.0 mm Ø3.6 mm Ø4.2 mm Ø4.8 mm Ø5.4 mm",
+      "note": "Connection size compatibility chart, Astra Tech Implant EV row. The size badges are images, so the row was read on the rendered page: Ø3.0 = XS, Ø3.6 = S, Ø4.2 = M, Ø4.8 = L, Ø5.4 = XL.",
+      "extraSrc": [
+       {
+        "src": "src-g2-at-03",
+        "page": 4,
+        "quote": "Astra Tech Implant EV Ø3.0 mm Ø3.6 mm Ø4.2 mm Ø4.8 mm Ø5.4 mm"
+       }
+      ]
+     },
+     "implantDiameters": [
+      {
+       "mm": "4.2",
+       "src": "src-g2-at-01",
+       "page": 4,
+       "quote": "Astra Tech Implant EV Ø3.0 mm Ø3.6 mm Ø4.2 mm Ø4.8 mm Ø5.4 mm"
+      }
+     ]
+    },
+    {
+     "id": "at-ev-l",
+     "label": "L connection (Astra Tech Implant EV Ø4.8)",
+     "claim": {
+      "src": "src-g2-at-01",
+      "page": 4,
+      "quote": "Astra Tech Implant EV Ø3.0 mm Ø3.6 mm Ø4.2 mm Ø4.8 mm Ø5.4 mm",
+      "note": "Connection size compatibility chart, Astra Tech Implant EV row. The size badges are images, so the row was read on the rendered page: Ø3.0 = XS, Ø3.6 = S, Ø4.2 = M, Ø4.8 = L, Ø5.4 = XL.",
+      "extraSrc": [
+       {
+        "src": "src-g2-at-03",
+        "page": 4,
+        "quote": "Astra Tech Implant EV Ø3.0 mm Ø3.6 mm Ø4.2 mm Ø4.8 mm Ø5.4 mm"
+       }
+      ]
+     },
+     "implantDiameters": [
+      {
+       "mm": "4.8",
+       "src": "src-g2-at-01",
+       "page": 4,
+       "quote": "Astra Tech Implant EV Ø3.0 mm Ø3.6 mm Ø4.2 mm Ø4.8 mm Ø5.4 mm"
+      }
+     ]
+    },
+    {
+     "id": "at-ev-xl",
+     "label": "XL connection (Astra Tech Implant EV Ø5.4)",
+     "claim": {
+      "src": "src-g2-at-01",
+      "page": 4,
+      "quote": "Astra Tech Implant EV Ø3.0 mm Ø3.6 mm Ø4.2 mm Ø4.8 mm Ø5.4 mm",
+      "note": "Connection size compatibility chart, Astra Tech Implant EV row. The size badges are images, so the row was read on the rendered page: Ø3.0 = XS, Ø3.6 = S, Ø4.2 = M, Ø4.8 = L, Ø5.4 = XL.",
+      "extraSrc": [
+       {
+        "src": "src-g2-at-03",
+        "page": 4,
+        "quote": "Astra Tech Implant EV Ø3.0 mm Ø3.6 mm Ø4.2 mm Ø4.8 mm Ø5.4 mm"
+       }
+      ]
+     },
+     "implantDiameters": [
+      {
+       "mm": "5.4",
+       "src": "src-g2-at-01",
+       "page": 4,
+       "quote": "Astra Tech Implant EV Ø3.0 mm Ø3.6 mm Ø4.2 mm Ø4.8 mm Ø5.4 mm"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sys-at-pt",
+   "manufacturer": "Dentsply Sirona",
+   "line": "DS PrimeTaper EV",
+   "productStatus": "current",
+   "level": "bone-level",
+   "connectionId": "conn-at-ev",
+   "claims": [
+    {
+     "src": "src-g2-at-01",
+     "page": 1,
+     "quote": "DS PrimeTaper® Implant System",
+     "note": "Covered by the same EV Prosthetics catalog. PrimeTaper has no XL: its Ø5.4 implant uses the L connection, and catalog XL parts are marked \"Not applicable for PrimeTaper EV Implant\"."
+    }
+   ],
+   "notes": "Ø4.8 and Ø5.4 PrimeTaper implants both use the L connection.",
+   "platforms": [
+    {
+     "id": "at-pt-xs",
+     "label": "XS connection (DS PrimeTaper EV Ø3.0)",
+     "claim": {
+      "src": "src-g2-at-01",
+      "page": 4,
+      "quote": "PrimeTaper EV Implant Ø3.0 mm Ø3.6 mm Ø4.2 mm Ø4.8 mm Ø5.4 mm",
+      "note": "Connection size compatibility chart, DS PrimeTaper EV row. The size badges are images, so the row was read on the rendered page: Ø3.0 = XS, Ø3.6 = S, Ø4.2 = M, Ø4.8 = L, Ø5.4 = L.",
+      "extraSrc": [
+       {
+        "src": "src-g2-at-03",
+        "page": 4,
+        "quote": "PrimeTaper EV Implant Ø3.0 mm Ø3.6 mm Ø4.2 mm Ø4.8 mm Ø5.4 mm"
+       }
+      ]
+     },
+     "implantDiameters": [
+      {
+       "mm": "3.0",
+       "src": "src-g2-at-01",
+       "page": 4,
+       "quote": "PrimeTaper EV Implant Ø3.0 mm Ø3.6 mm Ø4.2 mm Ø4.8 mm Ø5.4 mm"
+      }
+     ]
+    },
+    {
+     "id": "at-pt-s",
+     "label": "S connection (DS PrimeTaper EV Ø3.6)",
+     "claim": {
+      "src": "src-g2-at-01",
+      "page": 4,
+      "quote": "PrimeTaper EV Implant Ø3.0 mm Ø3.6 mm Ø4.2 mm Ø4.8 mm Ø5.4 mm",
+      "note": "Connection size compatibility chart, DS PrimeTaper EV row. The size badges are images, so the row was read on the rendered page: Ø3.0 = XS, Ø3.6 = S, Ø4.2 = M, Ø4.8 = L, Ø5.4 = L.",
+      "extraSrc": [
+       {
+        "src": "src-g2-at-03",
+        "page": 4,
+        "quote": "PrimeTaper EV Implant Ø3.0 mm Ø3.6 mm Ø4.2 mm Ø4.8 mm Ø5.4 mm"
+       }
+      ]
+     },
+     "implantDiameters": [
+      {
+       "mm": "3.6",
+       "src": "src-g2-at-01",
+       "page": 4,
+       "quote": "PrimeTaper EV Implant Ø3.0 mm Ø3.6 mm Ø4.2 mm Ø4.8 mm Ø5.4 mm"
+      }
+     ]
+    },
+    {
+     "id": "at-pt-m",
+     "label": "M connection (DS PrimeTaper EV Ø4.2)",
+     "claim": {
+      "src": "src-g2-at-01",
+      "page": 4,
+      "quote": "PrimeTaper EV Implant Ø3.0 mm Ø3.6 mm Ø4.2 mm Ø4.8 mm Ø5.4 mm",
+      "note": "Connection size compatibility chart, DS PrimeTaper EV row. The size badges are images, so the row was read on the rendered page: Ø3.0 = XS, Ø3.6 = S, Ø4.2 = M, Ø4.8 = L, Ø5.4 = L.",
+      "extraSrc": [
+       {
+        "src": "src-g2-at-03",
+        "page": 4,
+        "quote": "PrimeTaper EV Implant Ø3.0 mm Ø3.6 mm Ø4.2 mm Ø4.8 mm Ø5.4 mm"
+       }
+      ]
+     },
+     "implantDiameters": [
+      {
+       "mm": "4.2",
+       "src": "src-g2-at-01",
+       "page": 4,
+       "quote": "PrimeTaper EV Implant Ø3.0 mm Ø3.6 mm Ø4.2 mm Ø4.8 mm Ø5.4 mm"
+      }
+     ]
+    },
+    {
+     "id": "at-pt-l",
+     "label": "L connection (DS PrimeTaper EV Ø4.8 / Ø5.4)",
+     "claim": {
+      "src": "src-g2-at-01",
+      "page": 4,
+      "quote": "PrimeTaper EV Implant Ø3.0 mm Ø3.6 mm Ø4.2 mm Ø4.8 mm Ø5.4 mm",
+      "note": "Connection size compatibility chart, DS PrimeTaper EV row. The size badges are images, so the row was read on the rendered page: Ø3.0 = XS, Ø3.6 = S, Ø4.2 = M, Ø4.8 = L, Ø5.4 = L.",
+      "extraSrc": [
+       {
+        "src": "src-g2-at-03",
+        "page": 4,
+        "quote": "PrimeTaper EV Implant Ø3.0 mm Ø3.6 mm Ø4.2 mm Ø4.8 mm Ø5.4 mm"
+       },
+       {
+        "src": "src-g2-at-01",
+        "page": 14,
+        "quote": "XL is not applicable for PrimeTaper EV Implant"
+       }
+      ]
+     },
+     "implantDiameters": [
+      {
+       "mm": "4.8",
+       "src": "src-g2-at-01",
+       "page": 4,
+       "quote": "PrimeTaper EV Implant Ø3.0 mm Ø3.6 mm Ø4.2 mm Ø4.8 mm Ø5.4 mm"
+      },
+      {
+       "mm": "5.4",
+       "src": "src-g2-at-01",
+       "page": 4,
+       "quote": "PrimeTaper EV Implant Ø3.0 mm Ø3.6 mm Ø4.2 mm Ø4.8 mm Ø5.4 mm"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sys-at-ot",
+   "manufacturer": "Dentsply Sirona",
+   "line": "DS OmniTaper EV",
+   "productStatus": "current",
+   "level": "bone-level",
+   "connectionId": "conn-at-ev",
+   "claims": [
+    {
+     "src": "src-g2-at-01",
+     "page": 1,
+     "quote": "DS OmniTaper™ Implant System",
+     "note": "Covered by the same EV Prosthetics catalog. OmniTaper diameters differ from Astra Tech EV (Ø3.4 = S, Ø3.8 = M, Ø4.5 = L, Ø5.5 = XL)."
+    }
+   ],
+   "notes": "OmniTaper implants come with a pre-mounted TempBase; the digital parts below are the common EV connection parts.",
+   "platforms": [
+    {
+     "id": "at-ot-xs",
+     "label": "XS connection (DS OmniTaper EV Ø3.0)",
+     "claim": {
+      "src": "src-g2-at-01",
+      "page": 4,
+      "quote": "OmniTaper EV Implant Ø3.0 mm Ø3.4 mm Ø3.8 mm Ø4.5 mm Ø5.5 mm",
+      "note": "Connection size compatibility chart, DS OmniTaper EV row. The size badges are images, so the row was read on the rendered page: Ø3.0 = XS, Ø3.4 = S, Ø3.8 = M, Ø4.5 = L, Ø5.5 = XL.",
+      "extraSrc": [
+       {
+        "src": "src-g2-at-03",
+        "page": 4,
+        "quote": "OmniTaper EV Implant Ø3.0 mm Ø3.4 mm Ø3.8 mm Ø4.5 mm Ø5.5 mm"
+       }
+      ]
+     },
+     "implantDiameters": [
+      {
+       "mm": "3.0",
+       "src": "src-g2-at-01",
+       "page": 4,
+       "quote": "OmniTaper EV Implant Ø3.0 mm Ø3.4 mm Ø3.8 mm Ø4.5 mm Ø5.5 mm"
+      }
+     ]
+    },
+    {
+     "id": "at-ot-s",
+     "label": "S connection (DS OmniTaper EV Ø3.4)",
+     "claim": {
+      "src": "src-g2-at-01",
+      "page": 4,
+      "quote": "OmniTaper EV Implant Ø3.0 mm Ø3.4 mm Ø3.8 mm Ø4.5 mm Ø5.5 mm",
+      "note": "Connection size compatibility chart, DS OmniTaper EV row. The size badges are images, so the row was read on the rendered page: Ø3.0 = XS, Ø3.4 = S, Ø3.8 = M, Ø4.5 = L, Ø5.5 = XL.",
+      "extraSrc": [
+       {
+        "src": "src-g2-at-03",
+        "page": 4,
+        "quote": "OmniTaper EV Implant Ø3.0 mm Ø3.4 mm Ø3.8 mm Ø4.5 mm Ø5.5 mm"
+       }
+      ]
+     },
+     "implantDiameters": [
+      {
+       "mm": "3.4",
+       "src": "src-g2-at-01",
+       "page": 4,
+       "quote": "OmniTaper EV Implant Ø3.0 mm Ø3.4 mm Ø3.8 mm Ø4.5 mm Ø5.5 mm"
+      }
+     ]
+    },
+    {
+     "id": "at-ot-m",
+     "label": "M connection (DS OmniTaper EV Ø3.8)",
+     "claim": {
+      "src": "src-g2-at-01",
+      "page": 4,
+      "quote": "OmniTaper EV Implant Ø3.0 mm Ø3.4 mm Ø3.8 mm Ø4.5 mm Ø5.5 mm",
+      "note": "Connection size compatibility chart, DS OmniTaper EV row. The size badges are images, so the row was read on the rendered page: Ø3.0 = XS, Ø3.4 = S, Ø3.8 = M, Ø4.5 = L, Ø5.5 = XL.",
+      "extraSrc": [
+       {
+        "src": "src-g2-at-03",
+        "page": 4,
+        "quote": "OmniTaper EV Implant Ø3.0 mm Ø3.4 mm Ø3.8 mm Ø4.5 mm Ø5.5 mm"
+       }
+      ]
+     },
+     "implantDiameters": [
+      {
+       "mm": "3.8",
+       "src": "src-g2-at-01",
+       "page": 4,
+       "quote": "OmniTaper EV Implant Ø3.0 mm Ø3.4 mm Ø3.8 mm Ø4.5 mm Ø5.5 mm"
+      }
+     ]
+    },
+    {
+     "id": "at-ot-l",
+     "label": "L connection (DS OmniTaper EV Ø4.5)",
+     "claim": {
+      "src": "src-g2-at-01",
+      "page": 4,
+      "quote": "OmniTaper EV Implant Ø3.0 mm Ø3.4 mm Ø3.8 mm Ø4.5 mm Ø5.5 mm",
+      "note": "Connection size compatibility chart, DS OmniTaper EV row. The size badges are images, so the row was read on the rendered page: Ø3.0 = XS, Ø3.4 = S, Ø3.8 = M, Ø4.5 = L, Ø5.5 = XL.",
+      "extraSrc": [
+       {
+        "src": "src-g2-at-03",
+        "page": 4,
+        "quote": "OmniTaper EV Implant Ø3.0 mm Ø3.4 mm Ø3.8 mm Ø4.5 mm Ø5.5 mm"
+       }
+      ]
+     },
+     "implantDiameters": [
+      {
+       "mm": "4.5",
+       "src": "src-g2-at-01",
+       "page": 4,
+       "quote": "OmniTaper EV Implant Ø3.0 mm Ø3.4 mm Ø3.8 mm Ø4.5 mm Ø5.5 mm"
+      }
+     ]
+    },
+    {
+     "id": "at-ot-xl",
+     "label": "XL connection (DS OmniTaper EV Ø5.5)",
+     "claim": {
+      "src": "src-g2-at-01",
+      "page": 4,
+      "quote": "OmniTaper EV Implant Ø3.0 mm Ø3.4 mm Ø3.8 mm Ø4.5 mm Ø5.5 mm",
+      "note": "Connection size compatibility chart, DS OmniTaper EV row. The size badges are images, so the row was read on the rendered page: Ø3.0 = XS, Ø3.4 = S, Ø3.8 = M, Ø4.5 = L, Ø5.5 = XL.",
+      "extraSrc": [
+       {
+        "src": "src-g2-at-03",
+        "page": 4,
+        "quote": "OmniTaper EV Implant Ø3.0 mm Ø3.4 mm Ø3.8 mm Ø4.5 mm Ø5.5 mm"
+       }
+      ]
+     },
+     "implantDiameters": [
+      {
+       "mm": "5.5",
+       "src": "src-g2-at-01",
+       "page": 4,
+       "quote": "OmniTaper EV Implant Ø3.0 mm Ø3.4 mm Ø3.8 mm Ø4.5 mm Ø5.5 mm"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "instruments": [
+  {
+   "id": "inst-at-ioflo-xs",
+   "kind": "scan-body",
+   "name": "Atlantis IO FLO IO P-01 (XS), intraoral scan body",
+   "manufacturer": "Dentsply Sirona",
+   "articleNumbers": [
+    "35243"
+   ],
+   "fitsConnectionIds": [
+    "conn-at-ev"
+   ],
+   "fits": [
+    {
+     "sys": "sys-at-ev",
+     "plat": "at-ev-xs",
+     "src": "src-g2-at-01",
+     "page": 74,
+     "quote": "35243 Atlantis IO FLO IO P-01 (XS)",
+     "note": "Catalog index line (the product table on the cited page lists the five sizes as image badges; columns read on the rendered page).",
+     "extraSrc": [
+      {
+       "src": "src-g2-at-01",
+       "page": 23,
+       "quote": "Atlantis IO FLO is a scan body used for"
+      }
+     ]
+    },
+    {
+     "sys": "sys-at-pt",
+     "plat": "at-pt-xs",
+     "src": "src-g2-at-01",
+     "page": 74,
+     "quote": "35243 Atlantis IO FLO IO P-01 (XS)",
+     "note": "Catalog index line (the product table on the cited page lists the five sizes as image badges; columns read on the rendered page).",
+     "extraSrc": [
+      {
+       "src": "src-g2-at-01",
+       "page": 23,
+       "quote": "Atlantis IO FLO is a scan body used for"
+      }
+     ]
+    },
+    {
+     "sys": "sys-at-ot",
+     "plat": "at-ot-xs",
+     "src": "src-g2-at-01",
+     "page": 74,
+     "quote": "35243 Atlantis IO FLO IO P-01 (XS)",
+     "note": "Catalog index line (the product table on the cited page lists the five sizes as image badges; columns read on the rendered page).",
+     "extraSrc": [
+      {
+       "src": "src-g2-at-01",
+       "page": 23,
+       "quote": "Atlantis IO FLO is a scan body used for"
+      }
+     ]
+    }
+   ],
+   "note": "Implant-level scan body for intraoral scans; enables designs onto the TitaniumBase (TitaniumBase library for 3Shape/Exocad). Instruments: Hex Driver."
+  },
+  {
+   "id": "inst-at-flo-xs",
+   "kind": "scan-body",
+   "name": "Atlantis FLO P-01 (XS), lab (model) scan body",
+   "manufacturer": "Dentsply Sirona",
+   "articleNumbers": [
+    "34593"
+   ],
+   "fitsConnectionIds": [
+    "conn-at-ev"
+   ],
+   "fits": [
+    {
+     "sys": "sys-at-ev",
+     "plat": "at-ev-xs",
+     "src": "src-g2-at-01",
+     "page": 74,
+     "quote": "34593 Atlantis FLO P-01 (XS)",
+     "note": "Catalog index line (the product table on the cited page lists the five sizes as image badges; columns read on the rendered page)."
+    },
+    {
+     "sys": "sys-at-pt",
+     "plat": "at-pt-xs",
+     "src": "src-g2-at-01",
+     "page": 74,
+     "quote": "34593 Atlantis FLO P-01 (XS)",
+     "note": "Catalog index line (the product table on the cited page lists the five sizes as image badges; columns read on the rendered page)."
+    },
+    {
+     "sys": "sys-at-ot",
+     "plat": "at-ot-xs",
+     "src": "src-g2-at-01",
+     "page": 74,
+     "quote": "34593 Atlantis FLO P-01 (XS)",
+     "note": "Catalog index line (the product table on the cited page lists the five sizes as image badges; columns read on the rendered page)."
+    }
+   ],
+   "note": "Implant-level scan body for model scanning in the lab. Instrument: Atlantis FLO screwdriver 34601."
+  },
+  {
+   "id": "inst-at-tibase-xs",
+   "kind": "ti-base",
+   "name": "TitaniumBase EV (XS), 1 mm / 2 mm collar",
+   "manufacturer": "Dentsply Sirona",
+   "articleNumbers": [
+    "68012081",
+    "68012082"
+   ],
+   "fitsConnectionIds": [
+    "conn-at-ev"
+   ],
+   "fits": [
+    {
+     "sys": "sys-at-ev",
+     "plat": "at-ev-xs",
+     "src": "src-g2-at-01",
+     "page": 75,
+     "quote": "68012081 TitaniumBase EV (XS) 1mm",
+     "note": "Catalog index line (the product table on the cited page lists the five sizes as image badges; columns read on the rendered page). The TitaniumBase table on p.31 was also read on the rendered page.",
+     "extraSrc": [
+      {
+       "src": "src-g2-at-01",
+       "page": 31,
+       "quote": "TitaniumBase is used in the digital workflow as a base for customized ceramic restorations."
+      }
+     ]
+    },
+    {
+     "sys": "sys-at-pt",
+     "plat": "at-pt-xs",
+     "src": "src-g2-at-01",
+     "page": 75,
+     "quote": "68012081 TitaniumBase EV (XS) 1mm",
+     "note": "Catalog index line (the product table on the cited page lists the five sizes as image badges; columns read on the rendered page). The TitaniumBase table on p.31 was also read on the rendered page.",
+     "extraSrc": [
+      {
+       "src": "src-g2-at-01",
+       "page": 31,
+       "quote": "TitaniumBase is used in the digital workflow as a base for customized ceramic restorations."
+      }
+     ]
+    },
+    {
+     "sys": "sys-at-ot",
+     "plat": "at-ot-xs",
+     "src": "src-g2-at-01",
+     "page": 75,
+     "quote": "68012081 TitaniumBase EV (XS) 1mm",
+     "note": "Catalog index line (the product table on the cited page lists the five sizes as image badges; columns read on the rendered page). The TitaniumBase table on p.31 was also read on the rendered page.",
+     "extraSrc": [
+      {
+       "src": "src-g2-at-01",
+       "page": 31,
+       "quote": "TitaniumBase is used in the digital workflow as a base for customized ceramic restorations."
+      }
+     ]
+    }
+   ],
+   "note": "Six-position indexed; includes the color-coded Abutment Screw EV. Screw-retained use limited to single teeth."
+  },
+  {
+   "id": "inst-at-pma-xs",
+   "kind": "analog",
+   "name": "Printed Model Analog – Implant level (XS) (Elos Accurate PMA-ATE30-1)",
+   "manufacturer": "Dentsply Sirona",
+   "articleNumbers": [
+    "68020083"
+   ],
+   "fitsConnectionIds": [
+    "conn-at-ev"
+   ],
+   "fits": [
+    {
+     "sys": "sys-at-ev",
+     "plat": "at-ev-xs",
+     "src": "src-g2-at-01",
+     "page": 76,
+     "quote": "68020083 PMA – Implant level (XS)",
+     "note": "Catalog index line (the product table on the cited page lists the five sizes as image badges; columns read on the rendered page).",
+     "extraSrc": [
+      {
+       "src": "src-g2-at-01",
+       "page": 25,
+       "quote": "PMA PMA-ATE30-1 PMA-ATE36-1 PMA-ATE42-1 PMA-ATE48-1 PMA-ATE54-1"
+      }
+     ]
+    },
+    {
+     "sys": "sys-at-pt",
+     "plat": "at-pt-xs",
+     "src": "src-g2-at-01",
+     "page": 76,
+     "quote": "68020083 PMA – Implant level (XS)",
+     "note": "Catalog index line (the product table on the cited page lists the five sizes as image badges; columns read on the rendered page).",
+     "extraSrc": [
+      {
+       "src": "src-g2-at-01",
+       "page": 25,
+       "quote": "PMA PMA-ATE30-1 PMA-ATE36-1 PMA-ATE42-1 PMA-ATE48-1 PMA-ATE54-1"
+      }
+     ]
+    },
+    {
+     "sys": "sys-at-ot",
+     "plat": "at-ot-xs",
+     "src": "src-g2-at-01",
+     "page": 76,
+     "quote": "68020083 PMA – Implant level (XS)",
+     "note": "Catalog index line (the product table on the cited page lists the five sizes as image badges; columns read on the rendered page).",
+     "extraSrc": [
+      {
+       "src": "src-g2-at-01",
+       "page": 25,
+       "quote": "PMA PMA-ATE30-1 PMA-ATE36-1 PMA-ATE42-1 PMA-ATE48-1 PMA-ATE54-1"
+      }
+     ]
+    }
+   ],
+   "note": "Elos Accurate analog for in-house 3D-printed models, sold by Dentsply Sirona under its own order number. Elos insertion tools: plier 68020141, pin 68020142, screw 68020143."
+  },
+  {
+   "id": "inst-at-ioflo-s",
+   "kind": "scan-body",
+   "name": "Atlantis IO FLO IO P-02 (S), intraoral scan body",
+   "manufacturer": "Dentsply Sirona",
+   "articleNumbers": [
+    "35244"
+   ],
+   "fitsConnectionIds": [
+    "conn-at-ev"
+   ],
+   "fits": [
+    {
+     "sys": "sys-at-ev",
+     "plat": "at-ev-s",
+     "src": "src-g2-at-01",
+     "page": 74,
+     "quote": "35244 Atlantis IO FLO IO P-02 (S)",
+     "note": "Catalog index line (the product table on the cited page lists the five sizes as image badges; columns read on the rendered page).",
+     "extraSrc": [
+      {
+       "src": "src-g2-at-01",
+       "page": 23,
+       "quote": "Atlantis IO FLO is a scan body used for"
+      }
+     ]
+    },
+    {
+     "sys": "sys-at-pt",
+     "plat": "at-pt-s",
+     "src": "src-g2-at-01",
+     "page": 74,
+     "quote": "35244 Atlantis IO FLO IO P-02 (S)",
+     "note": "Catalog index line (the product table on the cited page lists the five sizes as image badges; columns read on the rendered page).",
+     "extraSrc": [
+      {
+       "src": "src-g2-at-01",
+       "page": 23,
+       "quote": "Atlantis IO FLO is a scan body used for"
+      }
+     ]
+    },
+    {
+     "sys": "sys-at-ot",
+     "plat": "at-ot-s",
+     "src": "src-g2-at-01",
+     "page": 74,
+     "quote": "35244 Atlantis IO FLO IO P-02 (S)",
+     "note": "Catalog index line (the product table on the cited page lists the five sizes as image badges; columns read on the rendered page).",
+     "extraSrc": [
+      {
+       "src": "src-g2-at-01",
+       "page": 23,
+       "quote": "Atlantis IO FLO is a scan body used for"
+      }
+     ]
+    }
+   ],
+   "note": "Implant-level scan body for intraoral scans; enables designs onto the TitaniumBase (TitaniumBase library for 3Shape/Exocad). Instruments: Hex Driver."
+  },
+  {
+   "id": "inst-at-flo-s",
+   "kind": "scan-body",
+   "name": "Atlantis FLO P-02 (S), lab (model) scan body",
+   "manufacturer": "Dentsply Sirona",
+   "articleNumbers": [
+    "34594"
+   ],
+   "fitsConnectionIds": [
+    "conn-at-ev"
+   ],
+   "fits": [
+    {
+     "sys": "sys-at-ev",
+     "plat": "at-ev-s",
+     "src": "src-g2-at-01",
+     "page": 74,
+     "quote": "34594 Atlantis FLO P-02 (S)",
+     "note": "Catalog index line (the product table on the cited page lists the five sizes as image badges; columns read on the rendered page)."
+    },
+    {
+     "sys": "sys-at-pt",
+     "plat": "at-pt-s",
+     "src": "src-g2-at-01",
+     "page": 74,
+     "quote": "34594 Atlantis FLO P-02 (S)",
+     "note": "Catalog index line (the product table on the cited page lists the five sizes as image badges; columns read on the rendered page)."
+    },
+    {
+     "sys": "sys-at-ot",
+     "plat": "at-ot-s",
+     "src": "src-g2-at-01",
+     "page": 74,
+     "quote": "34594 Atlantis FLO P-02 (S)",
+     "note": "Catalog index line (the product table on the cited page lists the five sizes as image badges; columns read on the rendered page)."
+    }
+   ],
+   "note": "Implant-level scan body for model scanning in the lab. Instrument: Atlantis FLO screwdriver 34601."
+  },
+  {
+   "id": "inst-at-tibase-s",
+   "kind": "ti-base",
+   "name": "TitaniumBase EV (S), 1 mm / 2 mm collar",
+   "manufacturer": "Dentsply Sirona",
+   "articleNumbers": [
+    "68012083",
+    "68012084"
+   ],
+   "fitsConnectionIds": [
+    "conn-at-ev"
+   ],
+   "fits": [
+    {
+     "sys": "sys-at-ev",
+     "plat": "at-ev-s",
+     "src": "src-g2-at-01",
+     "page": 75,
+     "quote": "68012083 TitaniumBase EV (S) 1mm",
+     "note": "Catalog index line (the product table on the cited page lists the five sizes as image badges; columns read on the rendered page). The TitaniumBase table on p.31 was also read on the rendered page.",
+     "extraSrc": [
+      {
+       "src": "src-g2-at-01",
+       "page": 31,
+       "quote": "TitaniumBase is used in the digital workflow as a base for customized ceramic restorations."
+      }
+     ]
+    },
+    {
+     "sys": "sys-at-pt",
+     "plat": "at-pt-s",
+     "src": "src-g2-at-01",
+     "page": 75,
+     "quote": "68012083 TitaniumBase EV (S) 1mm",
+     "note": "Catalog index line (the product table on the cited page lists the five sizes as image badges; columns read on the rendered page). The TitaniumBase table on p.31 was also read on the rendered page.",
+     "extraSrc": [
+      {
+       "src": "src-g2-at-01",
+       "page": 31,
+       "quote": "TitaniumBase is used in the digital workflow as a base for customized ceramic restorations."
+      }
+     ]
+    },
+    {
+     "sys": "sys-at-ot",
+     "plat": "at-ot-s",
+     "src": "src-g2-at-01",
+     "page": 75,
+     "quote": "68012083 TitaniumBase EV (S) 1mm",
+     "note": "Catalog index line (the product table on the cited page lists the five sizes as image badges; columns read on the rendered page). The TitaniumBase table on p.31 was also read on the rendered page.",
+     "extraSrc": [
+      {
+       "src": "src-g2-at-01",
+       "page": 31,
+       "quote": "TitaniumBase is used in the digital workflow as a base for customized ceramic restorations."
+      }
+     ]
+    }
+   ],
+   "note": "Six-position indexed; includes the color-coded Abutment Screw EV. Screw-retained use limited to single teeth."
+  },
+  {
+   "id": "inst-at-pma-s",
+   "kind": "analog",
+   "name": "Printed Model Analog – Implant level (S) (Elos Accurate PMA-ATE36-1)",
+   "manufacturer": "Dentsply Sirona",
+   "articleNumbers": [
+    "68020084"
+   ],
+   "fitsConnectionIds": [
+    "conn-at-ev"
+   ],
+   "fits": [
+    {
+     "sys": "sys-at-ev",
+     "plat": "at-ev-s",
+     "src": "src-g2-at-01",
+     "page": 76,
+     "quote": "68020084 PMA – Implant level (S)",
+     "note": "Catalog index line (the product table on the cited page lists the five sizes as image badges; columns read on the rendered page).",
+     "extraSrc": [
+      {
+       "src": "src-g2-at-01",
+       "page": 25,
+       "quote": "PMA PMA-ATE30-1 PMA-ATE36-1 PMA-ATE42-1 PMA-ATE48-1 PMA-ATE54-1"
+      }
+     ]
+    },
+    {
+     "sys": "sys-at-pt",
+     "plat": "at-pt-s",
+     "src": "src-g2-at-01",
+     "page": 76,
+     "quote": "68020084 PMA – Implant level (S)",
+     "note": "Catalog index line (the product table on the cited page lists the five sizes as image badges; columns read on the rendered page).",
+     "extraSrc": [
+      {
+       "src": "src-g2-at-01",
+       "page": 25,
+       "quote": "PMA PMA-ATE30-1 PMA-ATE36-1 PMA-ATE42-1 PMA-ATE48-1 PMA-ATE54-1"
+      }
+     ]
+    },
+    {
+     "sys": "sys-at-ot",
+     "plat": "at-ot-s",
+     "src": "src-g2-at-01",
+     "page": 76,
+     "quote": "68020084 PMA – Implant level (S)",
+     "note": "Catalog index line (the product table on the cited page lists the five sizes as image badges; columns read on the rendered page).",
+     "extraSrc": [
+      {
+       "src": "src-g2-at-01",
+       "page": 25,
+       "quote": "PMA PMA-ATE30-1 PMA-ATE36-1 PMA-ATE42-1 PMA-ATE48-1 PMA-ATE54-1"
+      }
+     ]
+    }
+   ],
+   "note": "Elos Accurate analog for in-house 3D-printed models, sold by Dentsply Sirona under its own order number. Elos insertion tools: plier 68020141, pin 68020142, screw 68020143."
+  },
+  {
+   "id": "inst-at-ioflo-m",
+   "kind": "scan-body",
+   "name": "Atlantis IO FLO IO P-03 (M), intraoral scan body",
+   "manufacturer": "Dentsply Sirona",
+   "articleNumbers": [
+    "35245"
+   ],
+   "fitsConnectionIds": [
+    "conn-at-ev"
+   ],
+   "fits": [
+    {
+     "sys": "sys-at-ev",
+     "plat": "at-ev-m",
+     "src": "src-g2-at-01",
+     "page": 74,
+     "quote": "35245 Atlantis IO FLO IO P-03 (M)",
+     "note": "Catalog index line (the product table on the cited page lists the five sizes as image badges; columns read on the rendered page).",
+     "extraSrc": [
+      {
+       "src": "src-g2-at-01",
+       "page": 23,
+       "quote": "Atlantis IO FLO is a scan body used for"
+      }
+     ]
+    },
+    {
+     "sys": "sys-at-pt",
+     "plat": "at-pt-m",
+     "src": "src-g2-at-01",
+     "page": 74,
+     "quote": "35245 Atlantis IO FLO IO P-03 (M)",
+     "note": "Catalog index line (the product table on the cited page lists the five sizes as image badges; columns read on the rendered page).",
+     "extraSrc": [
+      {
+       "src": "src-g2-at-01",
+       "page": 23,
+       "quote": "Atlantis IO FLO is a scan body used for"
+      }
+     ]
+    },
+    {
+     "sys": "sys-at-ot",
+     "plat": "at-ot-m",
+     "src": "src-g2-at-01",
+     "page": 74,
+     "quote": "35245 Atlantis IO FLO IO P-03 (M)",
+     "note": "Catalog index line (the product table on the cited page lists the five sizes as image badges; columns read on the rendered page).",
+     "extraSrc": [
+      {
+       "src": "src-g2-at-01",
+       "page": 23,
+       "quote": "Atlantis IO FLO is a scan body used for"
+      }
+     ]
+    }
+   ],
+   "note": "Implant-level scan body for intraoral scans; enables designs onto the TitaniumBase (TitaniumBase library for 3Shape/Exocad). Instruments: Hex Driver."
+  },
+  {
+   "id": "inst-at-flo-m",
+   "kind": "scan-body",
+   "name": "Atlantis FLO P-03 (M), lab (model) scan body",
+   "manufacturer": "Dentsply Sirona",
+   "articleNumbers": [
+    "34595"
+   ],
+   "fitsConnectionIds": [
+    "conn-at-ev"
+   ],
+   "fits": [
+    {
+     "sys": "sys-at-ev",
+     "plat": "at-ev-m",
+     "src": "src-g2-at-01",
+     "page": 74,
+     "quote": "34595 Atlantis FLO P-03 (M)",
+     "note": "Catalog index line (the product table on the cited page lists the five sizes as image badges; columns read on the rendered page)."
+    },
+    {
+     "sys": "sys-at-pt",
+     "plat": "at-pt-m",
+     "src": "src-g2-at-01",
+     "page": 74,
+     "quote": "34595 Atlantis FLO P-03 (M)",
+     "note": "Catalog index line (the product table on the cited page lists the five sizes as image badges; columns read on the rendered page)."
+    },
+    {
+     "sys": "sys-at-ot",
+     "plat": "at-ot-m",
+     "src": "src-g2-at-01",
+     "page": 74,
+     "quote": "34595 Atlantis FLO P-03 (M)",
+     "note": "Catalog index line (the product table on the cited page lists the five sizes as image badges; columns read on the rendered page)."
+    }
+   ],
+   "note": "Implant-level scan body for model scanning in the lab. Instrument: Atlantis FLO screwdriver 34601."
+  },
+  {
+   "id": "inst-at-tibase-m",
+   "kind": "ti-base",
+   "name": "TitaniumBase EV (M), 1 mm / 2 mm collar",
+   "manufacturer": "Dentsply Sirona",
+   "articleNumbers": [
+    "68012088",
+    "68012089"
+   ],
+   "fitsConnectionIds": [
+    "conn-at-ev"
+   ],
+   "fits": [
+    {
+     "sys": "sys-at-ev",
+     "plat": "at-ev-m",
+     "src": "src-g2-at-01",
+     "page": 75,
+     "quote": "68012088 TitaniumBase EV (M) 1mm",
+     "note": "Catalog index line (the product table on the cited page lists the five sizes as image badges; columns read on the rendered page). The TitaniumBase table on p.31 was also read on the rendered page.",
+     "extraSrc": [
+      {
+       "src": "src-g2-at-01",
+       "page": 31,
+       "quote": "TitaniumBase is used in the digital workflow as a base for customized ceramic restorations."
+      }
+     ]
+    },
+    {
+     "sys": "sys-at-pt",
+     "plat": "at-pt-m",
+     "src": "src-g2-at-01",
+     "page": 75,
+     "quote": "68012088 TitaniumBase EV (M) 1mm",
+     "note": "Catalog index line (the product table on the cited page lists the five sizes as image badges; columns read on the rendered page). The TitaniumBase table on p.31 was also read on the rendered page.",
+     "extraSrc": [
+      {
+       "src": "src-g2-at-01",
+       "page": 31,
+       "quote": "TitaniumBase is used in the digital workflow as a base for customized ceramic restorations."
+      }
+     ]
+    },
+    {
+     "sys": "sys-at-ot",
+     "plat": "at-ot-m",
+     "src": "src-g2-at-01",
+     "page": 75,
+     "quote": "68012088 TitaniumBase EV (M) 1mm",
+     "note": "Catalog index line (the product table on the cited page lists the five sizes as image badges; columns read on the rendered page). The TitaniumBase table on p.31 was also read on the rendered page.",
+     "extraSrc": [
+      {
+       "src": "src-g2-at-01",
+       "page": 31,
+       "quote": "TitaniumBase is used in the digital workflow as a base for customized ceramic restorations."
+      }
+     ]
+    }
+   ],
+   "note": "Six-position indexed; includes the color-coded Abutment Screw EV. Screw-retained use limited to single teeth."
+  },
+  {
+   "id": "inst-at-pma-m",
+   "kind": "analog",
+   "name": "Printed Model Analog – Implant level (M) (Elos Accurate PMA-ATE42-1)",
+   "manufacturer": "Dentsply Sirona",
+   "articleNumbers": [
+    "68020085"
+   ],
+   "fitsConnectionIds": [
+    "conn-at-ev"
+   ],
+   "fits": [
+    {
+     "sys": "sys-at-ev",
+     "plat": "at-ev-m",
+     "src": "src-g2-at-01",
+     "page": 76,
+     "quote": "68020085 PMA – Implant level (M)",
+     "note": "Catalog index line (the product table on the cited page lists the five sizes as image badges; columns read on the rendered page).",
+     "extraSrc": [
+      {
+       "src": "src-g2-at-01",
+       "page": 25,
+       "quote": "PMA PMA-ATE30-1 PMA-ATE36-1 PMA-ATE42-1 PMA-ATE48-1 PMA-ATE54-1"
+      }
+     ]
+    },
+    {
+     "sys": "sys-at-pt",
+     "plat": "at-pt-m",
+     "src": "src-g2-at-01",
+     "page": 76,
+     "quote": "68020085 PMA – Implant level (M)",
+     "note": "Catalog index line (the product table on the cited page lists the five sizes as image badges; columns read on the rendered page).",
+     "extraSrc": [
+      {
+       "src": "src-g2-at-01",
+       "page": 25,
+       "quote": "PMA PMA-ATE30-1 PMA-ATE36-1 PMA-ATE42-1 PMA-ATE48-1 PMA-ATE54-1"
+      }
+     ]
+    },
+    {
+     "sys": "sys-at-ot",
+     "plat": "at-ot-m",
+     "src": "src-g2-at-01",
+     "page": 76,
+     "quote": "68020085 PMA – Implant level (M)",
+     "note": "Catalog index line (the product table on the cited page lists the five sizes as image badges; columns read on the rendered page).",
+     "extraSrc": [
+      {
+       "src": "src-g2-at-01",
+       "page": 25,
+       "quote": "PMA PMA-ATE30-1 PMA-ATE36-1 PMA-ATE42-1 PMA-ATE48-1 PMA-ATE54-1"
+      }
+     ]
+    }
+   ],
+   "note": "Elos Accurate analog for in-house 3D-printed models, sold by Dentsply Sirona under its own order number. Elos insertion tools: plier 68020141, pin 68020142, screw 68020143."
+  },
+  {
+   "id": "inst-at-ioflo-l",
+   "kind": "scan-body",
+   "name": "Atlantis IO FLO IO P-04 (L), intraoral scan body",
+   "manufacturer": "Dentsply Sirona",
+   "articleNumbers": [
+    "35246"
+   ],
+   "fitsConnectionIds": [
+    "conn-at-ev"
+   ],
+   "fits": [
+    {
+     "sys": "sys-at-ev",
+     "plat": "at-ev-l",
+     "src": "src-g2-at-01",
+     "page": 74,
+     "quote": "35246 Atlantis IO FLO IO P-04 (L)",
+     "note": "Catalog index line (the product table on the cited page lists the five sizes as image badges; columns read on the rendered page).",
+     "extraSrc": [
+      {
+       "src": "src-g2-at-01",
+       "page": 23,
+       "quote": "Atlantis IO FLO is a scan body used for"
+      }
+     ]
+    },
+    {
+     "sys": "sys-at-pt",
+     "plat": "at-pt-l",
+     "src": "src-g2-at-01",
+     "page": 74,
+     "quote": "35246 Atlantis IO FLO IO P-04 (L)",
+     "note": "Catalog index line (the product table on the cited page lists the five sizes as image badges; columns read on the rendered page).",
+     "extraSrc": [
+      {
+       "src": "src-g2-at-01",
+       "page": 23,
+       "quote": "Atlantis IO FLO is a scan body used for"
+      }
+     ]
+    },
+    {
+     "sys": "sys-at-ot",
+     "plat": "at-ot-l",
+     "src": "src-g2-at-01",
+     "page": 74,
+     "quote": "35246 Atlantis IO FLO IO P-04 (L)",
+     "note": "Catalog index line (the product table on the cited page lists the five sizes as image badges; columns read on the rendered page).",
+     "extraSrc": [
+      {
+       "src": "src-g2-at-01",
+       "page": 23,
+       "quote": "Atlantis IO FLO is a scan body used for"
+      }
+     ]
+    }
+   ],
+   "note": "Implant-level scan body for intraoral scans; enables designs onto the TitaniumBase (TitaniumBase library for 3Shape/Exocad). Instruments: Hex Driver."
+  },
+  {
+   "id": "inst-at-flo-l",
+   "kind": "scan-body",
+   "name": "Atlantis FLO P-04 (L), lab (model) scan body",
+   "manufacturer": "Dentsply Sirona",
+   "articleNumbers": [
+    "34596"
+   ],
+   "fitsConnectionIds": [
+    "conn-at-ev"
+   ],
+   "fits": [
+    {
+     "sys": "sys-at-ev",
+     "plat": "at-ev-l",
+     "src": "src-g2-at-01",
+     "page": 74,
+     "quote": "34596 Atlantis FLO P-04 (L)",
+     "note": "Catalog index line (the product table on the cited page lists the five sizes as image badges; columns read on the rendered page)."
+    },
+    {
+     "sys": "sys-at-pt",
+     "plat": "at-pt-l",
+     "src": "src-g2-at-01",
+     "page": 74,
+     "quote": "34596 Atlantis FLO P-04 (L)",
+     "note": "Catalog index line (the product table on the cited page lists the five sizes as image badges; columns read on the rendered page)."
+    },
+    {
+     "sys": "sys-at-ot",
+     "plat": "at-ot-l",
+     "src": "src-g2-at-01",
+     "page": 74,
+     "quote": "34596 Atlantis FLO P-04 (L)",
+     "note": "Catalog index line (the product table on the cited page lists the five sizes as image badges; columns read on the rendered page)."
+    }
+   ],
+   "note": "Implant-level scan body for model scanning in the lab. Instrument: Atlantis FLO screwdriver 34601."
+  },
+  {
+   "id": "inst-at-tibase-l",
+   "kind": "ti-base",
+   "name": "TitaniumBase EV (L), 1 mm / 2 mm collar",
+   "manufacturer": "Dentsply Sirona",
+   "articleNumbers": [
+    "68012090",
+    "68012091"
+   ],
+   "fitsConnectionIds": [
+    "conn-at-ev"
+   ],
+   "fits": [
+    {
+     "sys": "sys-at-ev",
+     "plat": "at-ev-l",
+     "src": "src-g2-at-01",
+     "page": 75,
+     "quote": "68012090 TitaniumBase EV (L) 1mm",
+     "note": "Catalog index line (the product table on the cited page lists the five sizes as image badges; columns read on the rendered page). The TitaniumBase table on p.31 was also read on the rendered page.",
+     "extraSrc": [
+      {
+       "src": "src-g2-at-01",
+       "page": 31,
+       "quote": "TitaniumBase is used in the digital workflow as a base for customized ceramic restorations."
+      }
+     ]
+    },
+    {
+     "sys": "sys-at-pt",
+     "plat": "at-pt-l",
+     "src": "src-g2-at-01",
+     "page": 75,
+     "quote": "68012090 TitaniumBase EV (L) 1mm",
+     "note": "Catalog index line (the product table on the cited page lists the five sizes as image badges; columns read on the rendered page). The TitaniumBase table on p.31 was also read on the rendered page.",
+     "extraSrc": [
+      {
+       "src": "src-g2-at-01",
+       "page": 31,
+       "quote": "TitaniumBase is used in the digital workflow as a base for customized ceramic restorations."
+      }
+     ]
+    },
+    {
+     "sys": "sys-at-ot",
+     "plat": "at-ot-l",
+     "src": "src-g2-at-01",
+     "page": 75,
+     "quote": "68012090 TitaniumBase EV (L) 1mm",
+     "note": "Catalog index line (the product table on the cited page lists the five sizes as image badges; columns read on the rendered page). The TitaniumBase table on p.31 was also read on the rendered page.",
+     "extraSrc": [
+      {
+       "src": "src-g2-at-01",
+       "page": 31,
+       "quote": "TitaniumBase is used in the digital workflow as a base for customized ceramic restorations."
+      }
+     ]
+    }
+   ],
+   "note": "Six-position indexed; includes the color-coded Abutment Screw EV. Screw-retained use limited to single teeth."
+  },
+  {
+   "id": "inst-at-pma-l",
+   "kind": "analog",
+   "name": "Printed Model Analog – Implant level (L) (Elos Accurate PMA-ATE48-1)",
+   "manufacturer": "Dentsply Sirona",
+   "articleNumbers": [
+    "68020086"
+   ],
+   "fitsConnectionIds": [
+    "conn-at-ev"
+   ],
+   "fits": [
+    {
+     "sys": "sys-at-ev",
+     "plat": "at-ev-l",
+     "src": "src-g2-at-01",
+     "page": 76,
+     "quote": "68020086 PMA – Implant level (L)",
+     "note": "Catalog index line (the product table on the cited page lists the five sizes as image badges; columns read on the rendered page).",
+     "extraSrc": [
+      {
+       "src": "src-g2-at-01",
+       "page": 25,
+       "quote": "PMA PMA-ATE30-1 PMA-ATE36-1 PMA-ATE42-1 PMA-ATE48-1 PMA-ATE54-1"
+      }
+     ]
+    },
+    {
+     "sys": "sys-at-pt",
+     "plat": "at-pt-l",
+     "src": "src-g2-at-01",
+     "page": 76,
+     "quote": "68020086 PMA – Implant level (L)",
+     "note": "Catalog index line (the product table on the cited page lists the five sizes as image badges; columns read on the rendered page).",
+     "extraSrc": [
+      {
+       "src": "src-g2-at-01",
+       "page": 25,
+       "quote": "PMA PMA-ATE30-1 PMA-ATE36-1 PMA-ATE42-1 PMA-ATE48-1 PMA-ATE54-1"
+      }
+     ]
+    },
+    {
+     "sys": "sys-at-ot",
+     "plat": "at-ot-l",
+     "src": "src-g2-at-01",
+     "page": 76,
+     "quote": "68020086 PMA – Implant level (L)",
+     "note": "Catalog index line (the product table on the cited page lists the five sizes as image badges; columns read on the rendered page).",
+     "extraSrc": [
+      {
+       "src": "src-g2-at-01",
+       "page": 25,
+       "quote": "PMA PMA-ATE30-1 PMA-ATE36-1 PMA-ATE42-1 PMA-ATE48-1 PMA-ATE54-1"
+      }
+     ]
+    }
+   ],
+   "note": "Elos Accurate analog for in-house 3D-printed models, sold by Dentsply Sirona under its own order number. Elos insertion tools: plier 68020141, pin 68020142, screw 68020143."
+  },
+  {
+   "id": "inst-at-ioflo-xl",
+   "kind": "scan-body",
+   "name": "Atlantis IO FLO IO P-05 (XL), intraoral scan body",
+   "manufacturer": "Dentsply Sirona",
+   "articleNumbers": [
+    "35247"
+   ],
+   "fitsConnectionIds": [
+    "conn-at-ev"
+   ],
+   "fits": [
+    {
+     "sys": "sys-at-ev",
+     "plat": "at-ev-xl",
+     "src": "src-g2-at-01",
+     "page": 74,
+     "quote": "35247 Atlantis IO FLO IO P-05 (XL)",
+     "note": "Catalog index line (the product table on the cited page lists the five sizes as image badges; columns read on the rendered page).",
+     "extraSrc": [
+      {
+       "src": "src-g2-at-01",
+       "page": 23,
+       "quote": "Atlantis IO FLO is a scan body used for"
+      }
+     ]
+    },
+    {
+     "sys": "sys-at-ot",
+     "plat": "at-ot-xl",
+     "src": "src-g2-at-01",
+     "page": 74,
+     "quote": "35247 Atlantis IO FLO IO P-05 (XL)",
+     "note": "Catalog index line (the product table on the cited page lists the five sizes as image badges; columns read on the rendered page).",
+     "extraSrc": [
+      {
+       "src": "src-g2-at-01",
+       "page": 23,
+       "quote": "Atlantis IO FLO is a scan body used for"
+      }
+     ]
+    }
+   ],
+   "note": "Implant-level scan body for intraoral scans; enables designs onto the TitaniumBase (TitaniumBase library for 3Shape/Exocad). Instruments: Hex Driver. Not applicable for PrimeTaper."
+  },
+  {
+   "id": "inst-at-flo-xl",
+   "kind": "scan-body",
+   "name": "Atlantis FLO P-05 (XL), lab (model) scan body",
+   "manufacturer": "Dentsply Sirona",
+   "articleNumbers": [
+    "34597"
+   ],
+   "fitsConnectionIds": [
+    "conn-at-ev"
+   ],
+   "fits": [
+    {
+     "sys": "sys-at-ev",
+     "plat": "at-ev-xl",
+     "src": "src-g2-at-01",
+     "page": 74,
+     "quote": "34597 Atlantis FLO P-05 (XL)",
+     "note": "Catalog index line (the product table on the cited page lists the five sizes as image badges; columns read on the rendered page)."
+    },
+    {
+     "sys": "sys-at-ot",
+     "plat": "at-ot-xl",
+     "src": "src-g2-at-01",
+     "page": 74,
+     "quote": "34597 Atlantis FLO P-05 (XL)",
+     "note": "Catalog index line (the product table on the cited page lists the five sizes as image badges; columns read on the rendered page)."
+    }
+   ],
+   "note": "Implant-level scan body for model scanning in the lab. Instrument: Atlantis FLO screwdriver 34601. Not applicable for PrimeTaper."
+  },
+  {
+   "id": "inst-at-tibase-xl",
+   "kind": "ti-base",
+   "name": "TitaniumBase EV (XL), 1 mm / 2 mm collar",
+   "manufacturer": "Dentsply Sirona",
+   "articleNumbers": [
+    "68012092",
+    "68012093"
+   ],
+   "fitsConnectionIds": [
+    "conn-at-ev"
+   ],
+   "fits": [
+    {
+     "sys": "sys-at-ev",
+     "plat": "at-ev-xl",
+     "src": "src-g2-at-01",
+     "page": 75,
+     "quote": "68012092 TitaniumBase EV (XL) 1mm",
+     "note": "Catalog index line (the product table on the cited page lists the five sizes as image badges; columns read on the rendered page). The TitaniumBase table on p.31 was also read on the rendered page.",
+     "extraSrc": [
+      {
+       "src": "src-g2-at-01",
+       "page": 31,
+       "quote": "TitaniumBase is used in the digital workflow as a base for customized ceramic restorations."
+      }
+     ]
+    },
+    {
+     "sys": "sys-at-ot",
+     "plat": "at-ot-xl",
+     "src": "src-g2-at-01",
+     "page": 75,
+     "quote": "68012092 TitaniumBase EV (XL) 1mm",
+     "note": "Catalog index line (the product table on the cited page lists the five sizes as image badges; columns read on the rendered page). The TitaniumBase table on p.31 was also read on the rendered page.",
+     "extraSrc": [
+      {
+       "src": "src-g2-at-01",
+       "page": 31,
+       "quote": "TitaniumBase is used in the digital workflow as a base for customized ceramic restorations."
+      }
+     ]
+    }
+   ],
+   "note": "Six-position indexed; includes the color-coded Abutment Screw EV. Screw-retained use limited to single teeth. Not applicable for PrimeTaper."
+  },
+  {
+   "id": "inst-at-pma-xl",
+   "kind": "analog",
+   "name": "Printed Model Analog – Implant level (XL) (Elos Accurate PMA-ATE54-1)",
+   "manufacturer": "Dentsply Sirona",
+   "articleNumbers": [
+    "68020087"
+   ],
+   "fitsConnectionIds": [
+    "conn-at-ev"
+   ],
+   "fits": [
+    {
+     "sys": "sys-at-ev",
+     "plat": "at-ev-xl",
+     "src": "src-g2-at-01",
+     "page": 76,
+     "quote": "68020087 PMA – Implant level (XL)",
+     "note": "Catalog index line (the product table on the cited page lists the five sizes as image badges; columns read on the rendered page).",
+     "extraSrc": [
+      {
+       "src": "src-g2-at-01",
+       "page": 25,
+       "quote": "PMA PMA-ATE30-1 PMA-ATE36-1 PMA-ATE42-1 PMA-ATE48-1 PMA-ATE54-1"
+      }
+     ]
+    },
+    {
+     "sys": "sys-at-ot",
+     "plat": "at-ot-xl",
+     "src": "src-g2-at-01",
+     "page": 76,
+     "quote": "68020087 PMA – Implant level (XL)",
+     "note": "Catalog index line (the product table on the cited page lists the five sizes as image badges; columns read on the rendered page).",
+     "extraSrc": [
+      {
+       "src": "src-g2-at-01",
+       "page": 25,
+       "quote": "PMA PMA-ATE30-1 PMA-ATE36-1 PMA-ATE42-1 PMA-ATE48-1 PMA-ATE54-1"
+      }
+     ]
+    }
+   ],
+   "note": "Elos Accurate analog for in-house 3D-printed models, sold by Dentsply Sirona under its own order number. Elos insertion tools: plier 68020141, pin 68020142, screw 68020143. Not applicable for PrimeTaper."
+  },
+  {
+   "id": "inst-at-hexdriver",
+   "kind": "driver",
+   "name": "Hex Driver (manual 20 / 31 mm; machine 20 / 24 / 35 mm)",
+   "manufacturer": "Dentsply Sirona",
+   "articleNumbers": [
+    "25771",
+    "25772",
+    "68015207",
+    "68015205",
+    "68015206"
+   ],
+   "fitsConnectionIds": [
+    "conn-at-ev"
+   ],
+   "fits": [
+    {
+     "sys": "sys-at-ev",
+     "plat": "at-ev-xs",
+     "src": "src-g2-at-01",
+     "page": 54,
+     "quote": "The hex driver is used for tightening screws, surgical and restorative components.",
+     "extraSrc": [
+      {
+       "src": "src-g2-at-01",
+       "page": 31,
+       "quote": "Hex Driver and scanbody"
+      }
+     ],
+     "note": "TitaniumBase EV table: \"Instruments needed: Hex Driver and scanbody\". One hex driver for all EV sizes."
+    },
+    {
+     "sys": "sys-at-ev",
+     "plat": "at-ev-s",
+     "src": "src-g2-at-01",
+     "page": 54,
+     "quote": "The hex driver is used for tightening screws, surgical and restorative components.",
+     "extraSrc": [
+      {
+       "src": "src-g2-at-01",
+       "page": 31,
+       "quote": "Hex Driver and scanbody"
+      }
+     ],
+     "note": "TitaniumBase EV table: \"Instruments needed: Hex Driver and scanbody\". One hex driver for all EV sizes."
+    },
+    {
+     "sys": "sys-at-ev",
+     "plat": "at-ev-m",
+     "src": "src-g2-at-01",
+     "page": 54,
+     "quote": "The hex driver is used for tightening screws, surgical and restorative components.",
+     "extraSrc": [
+      {
+       "src": "src-g2-at-01",
+       "page": 31,
+       "quote": "Hex Driver and scanbody"
+      }
+     ],
+     "note": "TitaniumBase EV table: \"Instruments needed: Hex Driver and scanbody\". One hex driver for all EV sizes."
+    },
+    {
+     "sys": "sys-at-ev",
+     "plat": "at-ev-l",
+     "src": "src-g2-at-01",
+     "page": 54,
+     "quote": "The hex driver is used for tightening screws, surgical and restorative components.",
+     "extraSrc": [
+      {
+       "src": "src-g2-at-01",
+       "page": 31,
+       "quote": "Hex Driver and scanbody"
+      }
+     ],
+     "note": "TitaniumBase EV table: \"Instruments needed: Hex Driver and scanbody\". One hex driver for all EV sizes."
+    },
+    {
+     "sys": "sys-at-ev",
+     "plat": "at-ev-xl",
+     "src": "src-g2-at-01",
+     "page": 54,
+     "quote": "The hex driver is used for tightening screws, surgical and restorative components.",
+     "extraSrc": [
+      {
+       "src": "src-g2-at-01",
+       "page": 31,
+       "quote": "Hex Driver and scanbody"
+      }
+     ],
+     "note": "TitaniumBase EV table: \"Instruments needed: Hex Driver and scanbody\". One hex driver for all EV sizes."
+    },
+    {
+     "sys": "sys-at-pt",
+     "plat": "at-pt-xs",
+     "src": "src-g2-at-01",
+     "page": 54,
+     "quote": "The hex driver is used for tightening screws, surgical and restorative components.",
+     "extraSrc": [
+      {
+       "src": "src-g2-at-01",
+       "page": 31,
+       "quote": "Hex Driver and scanbody"
+      }
+     ],
+     "note": "TitaniumBase EV table: \"Instruments needed: Hex Driver and scanbody\". One hex driver for all EV sizes."
+    },
+    {
+     "sys": "sys-at-pt",
+     "plat": "at-pt-s",
+     "src": "src-g2-at-01",
+     "page": 54,
+     "quote": "The hex driver is used for tightening screws, surgical and restorative components.",
+     "extraSrc": [
+      {
+       "src": "src-g2-at-01",
+       "page": 31,
+       "quote": "Hex Driver and scanbody"
+      }
+     ],
+     "note": "TitaniumBase EV table: \"Instruments needed: Hex Driver and scanbody\". One hex driver for all EV sizes."
+    },
+    {
+     "sys": "sys-at-pt",
+     "plat": "at-pt-m",
+     "src": "src-g2-at-01",
+     "page": 54,
+     "quote": "The hex driver is used for tightening screws, surgical and restorative components.",
+     "extraSrc": [
+      {
+       "src": "src-g2-at-01",
+       "page": 31,
+       "quote": "Hex Driver and scanbody"
+      }
+     ],
+     "note": "TitaniumBase EV table: \"Instruments needed: Hex Driver and scanbody\". One hex driver for all EV sizes."
+    },
+    {
+     "sys": "sys-at-pt",
+     "plat": "at-pt-l",
+     "src": "src-g2-at-01",
+     "page": 54,
+     "quote": "The hex driver is used for tightening screws, surgical and restorative components.",
+     "extraSrc": [
+      {
+       "src": "src-g2-at-01",
+       "page": 31,
+       "quote": "Hex Driver and scanbody"
+      }
+     ],
+     "note": "TitaniumBase EV table: \"Instruments needed: Hex Driver and scanbody\". One hex driver for all EV sizes."
+    },
+    {
+     "sys": "sys-at-ot",
+     "plat": "at-ot-xs",
+     "src": "src-g2-at-01",
+     "page": 54,
+     "quote": "The hex driver is used for tightening screws, surgical and restorative components.",
+     "extraSrc": [
+      {
+       "src": "src-g2-at-01",
+       "page": 31,
+       "quote": "Hex Driver and scanbody"
+      }
+     ],
+     "note": "TitaniumBase EV table: \"Instruments needed: Hex Driver and scanbody\". One hex driver for all EV sizes."
+    },
+    {
+     "sys": "sys-at-ot",
+     "plat": "at-ot-s",
+     "src": "src-g2-at-01",
+     "page": 54,
+     "quote": "The hex driver is used for tightening screws, surgical and restorative components.",
+     "extraSrc": [
+      {
+       "src": "src-g2-at-01",
+       "page": 31,
+       "quote": "Hex Driver and scanbody"
+      }
+     ],
+     "note": "TitaniumBase EV table: \"Instruments needed: Hex Driver and scanbody\". One hex driver for all EV sizes."
+    },
+    {
+     "sys": "sys-at-ot",
+     "plat": "at-ot-m",
+     "src": "src-g2-at-01",
+     "page": 54,
+     "quote": "The hex driver is used for tightening screws, surgical and restorative components.",
+     "extraSrc": [
+      {
+       "src": "src-g2-at-01",
+       "page": 31,
+       "quote": "Hex Driver and scanbody"
+      }
+     ],
+     "note": "TitaniumBase EV table: \"Instruments needed: Hex Driver and scanbody\". One hex driver for all EV sizes."
+    },
+    {
+     "sys": "sys-at-ot",
+     "plat": "at-ot-l",
+     "src": "src-g2-at-01",
+     "page": 54,
+     "quote": "The hex driver is used for tightening screws, surgical and restorative components.",
+     "extraSrc": [
+      {
+       "src": "src-g2-at-01",
+       "page": 31,
+       "quote": "Hex Driver and scanbody"
+      }
+     ],
+     "note": "TitaniumBase EV table: \"Instruments needed: Hex Driver and scanbody\". One hex driver for all EV sizes."
+    },
+    {
+     "sys": "sys-at-ot",
+     "plat": "at-ot-xl",
+     "src": "src-g2-at-01",
+     "page": 54,
+     "quote": "The hex driver is used for tightening screws, surgical and restorative components.",
+     "extraSrc": [
+      {
+       "src": "src-g2-at-01",
+       "page": 31,
+       "quote": "Hex Driver and scanbody"
+      }
+     ],
+     "note": "TitaniumBase EV table: \"Instruments needed: Hex Driver and scanbody\". One hex driver for all EV sizes."
+    }
+   ],
+   "note": "Manual 25771 (20 mm), 25772 (31 mm); 68015207 / 68015205 / 68015206 (20 / 24 / 35 mm). Final abutments 25 Ncm (prosthetic manual)."
+  }
+ ]
+}

@@ -18740,6 +18740,15 @@
       "bytes": 6476024,
       "contentHash": "sha256:63cccf3b35b8ea0ff6cc3429c1036f3e8b6aba79c14c945aca4c84c8ceddde3b",
       "ok": true
+    },
+    {
+      "filename": "Argen_ScanBodies_Compatibility_Chart.pdf",
+      "savedAs": "sources/Argen_ScanBodies_Compatibility_Chart.pdf",
+      "timestamp": "2026-11-29T12:46:15.312Z",
+      "origin": "provided-by-user",
+      "bytes": 200991,
+      "contentHash": "sha256:2a2ff07de7970e6742e1a37340742cbaead3fe11b4d273a21cbf090d588e1dfc",
+      "ok": true
     }
   ]
 }

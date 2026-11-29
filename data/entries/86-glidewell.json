@@ -1,0 +1,625 @@
+{
+ "connections": [
+  {
+   "id": "conn-gl-ht",
+   "name": "Glidewell HT conical internal hex",
+   "type": "conical-hex",
+   "claim": {
+    "src": "src-g2-gl-01",
+    "page": 6,
+    "quote": "All Glidewell HT Implants feature a conical internal hex connection for a secure prosthetic seal."
+   }
+  }
+ ],
+ "systems": [
+  {
+   "id": "sys-gl-ht",
+   "manufacturer": "Glidewell (Prismatik Dentalcraft)",
+   "line": "Glidewell HT (formerly Hahn Tapered)",
+   "productStatus": "current",
+   "level": "bone-level",
+   "connectionId": "conn-gl-ht",
+   "claims": [
+    {
+     "src": "src-g2-gl-01",
+     "page": 3,
+     "quote": "The Glidewell HT™ Implant System, formerly known as the Hahn™ Tapered Implant System",
+     "note": "Product Catalog PK-5337052-100124, © 2025."
+    }
+   ],
+   "notes": "Five restorative platforms named by implant diameter: Ø3.0, Ø3.5/4.3 (shared), Ø5.0, Ø6.0, Ø7.0. Analogs are per implant diameter even on the shared Ø3.5/4.3 platform. No Glidewell HT ti-base was found in the catalog, manual or store page; Glidewell restores with its own milled abutments (titanium abutment blanks).",
+   "platforms": [
+    {
+     "id": "gl-30",
+     "label": "Ø3.0 implant platform (Glidewell HT)",
+     "claim": {
+      "src": "src-g2-gl-01",
+      "page": 10,
+      "quote": "Ø3.0 Implant 70-1190-PRA0054",
+      "note": "Catalog orders parts by implant diameter; the titanium scan body table lists this diameter on its own."
+     },
+     "implantDiameters": [
+      {
+       "mm": "3.0",
+       "src": "src-g2-gl-01",
+       "page": 10,
+       "quote": "Ø3.0 Implant 70-1190-PRA0054"
+      }
+     ]
+    },
+    {
+     "id": "gl-3543",
+     "label": "Ø3.5/4.3 implant platform (Glidewell HT)",
+     "claim": {
+      "src": "src-g2-gl-01",
+      "page": 6,
+      "quote": "3.5 mm and 4.3 mm diameter implants share the same restorative platform.",
+      "extraSrc": [
+       {
+        "src": "src-g2-gl-01",
+        "page": 10,
+        "quote": "Ø3.5/4.3 Implant 70-1190-PRA0055"
+       }
+      ],
+      "note": "Shared for the scan body, temporary, esthetic and multi-unit abutments (one code for Ø3.5/4.3). But the implant analogs (PRC0036 vs PRC0037), healing abutments, impression copings and direction indicators have separate Ø3.5 and Ø4.3 codes in the same catalog."
+     },
+     "implantDiameters": [
+      {
+       "mm": "3.5",
+       "src": "src-g2-gl-01",
+       "page": 10,
+       "quote": "Ø3.5/4.3 Implant 70-1190-PRA0055"
+      },
+      {
+       "mm": "4.3",
+       "src": "src-g2-gl-01",
+       "page": 10,
+       "quote": "Ø3.5/4.3 Implant 70-1190-PRA0055"
+      }
+     ]
+    },
+    {
+     "id": "gl-50",
+     "label": "Ø5.0 implant platform (Glidewell HT)",
+     "claim": {
+      "src": "src-g2-gl-01",
+      "page": 10,
+      "quote": "Ø5.0 Implant 70-1190-PRA0056",
+      "note": "Catalog orders parts by implant diameter; the titanium scan body table lists this diameter on its own. Ø5.0 and Ø6.0 share multi-unit abutments (\"Ø5.0/6.0 Implant\") but have separate scan bodies, analogs and healing parts, so they are kept as separate platforms."
+     },
+     "implantDiameters": [
+      {
+       "mm": "5.0",
+       "src": "src-g2-gl-01",
+       "page": 10,
+       "quote": "Ø5.0 Implant 70-1190-PRA0056"
+      }
+     ]
+    },
+    {
+     "id": "gl-60",
+     "label": "Ø6.0 implant platform (Glidewell HT)",
+     "claim": {
+      "src": "src-g2-gl-01",
+      "page": 10,
+      "quote": "Ø6.0 Implant 70-1190-PRA0064",
+      "note": "Catalog orders parts by implant diameter; the titanium scan body table lists this diameter on its own. Ø5.0 and Ø6.0 share multi-unit abutments (\"Ø5.0/6.0 Implant\") but have separate scan bodies, analogs and healing parts, so they are kept as separate platforms."
+     },
+     "implantDiameters": [
+      {
+       "mm": "6.0",
+       "src": "src-g2-gl-01",
+       "page": 10,
+       "quote": "Ø6.0 Implant 70-1190-PRA0064"
+      }
+     ]
+    },
+    {
+     "id": "gl-70",
+     "label": "Ø7.0 implant platform (Glidewell HT)",
+     "claim": {
+      "src": "src-g2-gl-01",
+      "page": 10,
+      "quote": "Ø7.0 Implant 70-1190-PRA0057",
+      "note": "Catalog orders parts by implant diameter; the titanium scan body table lists this diameter on its own."
+     },
+     "implantDiameters": [
+      {
+       "mm": "7.0",
+       "src": "src-g2-gl-01",
+       "page": 10,
+       "quote": "Ø7.0 Implant 70-1190-PRA0057"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "instruments": [
+  {
+   "id": "inst-gl-30-tsb",
+   "kind": "scan-body",
+   "name": "Glidewell HT Titanium Scan Body Ø3.0 Implant",
+   "manufacturer": "Glidewell (Prismatik Dentalcraft)",
+   "articleNumbers": [
+    "70-1190-PRA0054"
+   ],
+   "fitsConnectionIds": [
+    "conn-gl-ht"
+   ],
+   "fits": [
+    {
+     "sys": "sys-gl-ht",
+     "plat": "gl-30",
+     "src": "src-g2-gl-01",
+     "page": 10,
+     "quote": "Ø3.0 Implant 70-1190-PRA0054",
+     "section": "Glidewell HT™ Implant Titanium Scan Body",
+     "extraSrc": [
+      {
+       "src": "src-g2-gl-03",
+       "page": 18,
+       "quote": "Each scan body is specific to the restorative"
+      }
+     ]
+    }
+   ],
+   "note": "Intraoral or desktop scanning; packaged with a scan body screw, hand-tighten only (Restorative Manual)."
+  },
+  {
+   "id": "inst-gl-30-ia",
+   "kind": "analog",
+   "name": "Glidewell HT Implant Analog Ø3.0 Implant",
+   "manufacturer": "Glidewell (Prismatik Dentalcraft)",
+   "articleNumbers": [
+    "70-1190-PRC0035"
+   ],
+   "fitsConnectionIds": [
+    "conn-gl-ht"
+   ],
+   "fits": [
+    {
+     "sys": "sys-gl-ht",
+     "plat": "gl-30",
+     "src": "src-g2-gl-01",
+     "page": 10,
+     "quote": "Ø3.0 Implant 70-1190-PRC0035",
+     "section": "Glidewell HT™ Implant Analog",
+     "extraSrc": [
+      {
+       "src": "src-g2-gl-03",
+       "page": 20,
+       "quote": "Select the appropriate Glidewell HT Implant Analog based on the diameter of the implant seated in the pa-"
+      }
+     ],
+     "note": null
+    }
+   ],
+   "note": "Standard (cast-model) analog. No Digital Implant Analog for this diameter was found in the sources (the store snapshot shows only page 1 of the listing)."
+  },
+  {
+   "id": "inst-gl-3543-tsb",
+   "kind": "scan-body",
+   "name": "Glidewell HT Titanium Scan Body Ø3.5/4.3 Implant",
+   "manufacturer": "Glidewell (Prismatik Dentalcraft)",
+   "articleNumbers": [
+    "70-1190-PRA0055"
+   ],
+   "fitsConnectionIds": [
+    "conn-gl-ht"
+   ],
+   "fits": [
+    {
+     "sys": "sys-gl-ht",
+     "plat": "gl-3543",
+     "src": "src-g2-gl-01",
+     "page": 10,
+     "quote": "Ø3.5/4.3 Implant 70-1190-PRA0055",
+     "section": "Glidewell HT™ Implant Titanium Scan Body",
+     "extraSrc": [
+      {
+       "src": "src-g2-gl-03",
+       "page": 18,
+       "quote": "Each scan body is specific to the restorative"
+      }
+     ]
+    }
+   ],
+   "note": "Intraoral or desktop scanning; packaged with a scan body screw, hand-tighten only (Restorative Manual)."
+  },
+  {
+   "id": "inst-gl-3543-35-ia",
+   "kind": "analog",
+   "name": "Glidewell HT Implant Analog Ø3.5 Implant",
+   "manufacturer": "Glidewell (Prismatik Dentalcraft)",
+   "articleNumbers": [
+    "70-1190-PRC0036"
+   ],
+   "fitsConnectionIds": [
+    "conn-gl-ht"
+   ],
+   "fits": [
+    {
+     "sys": "sys-gl-ht",
+     "plat": "gl-3543",
+     "src": "src-g2-gl-01",
+     "page": 10,
+     "quote": "Ø3.5 Implant 70-1190-PRC0036",
+     "section": "Glidewell HT™ Implant Analog",
+     "extraSrc": [
+      {
+       "src": "src-g2-gl-03",
+       "page": 20,
+       "quote": "Select the appropriate Glidewell HT Implant Analog based on the diameter of the implant seated in the pa-"
+      }
+     ],
+     "note": "On the shared Ø3.5/4.3 platform the analog is still per implant diameter: use this one for Ø3.5 implants only."
+    }
+   ],
+   "note": "Standard (cast-model) analog. No Digital Implant Analog for this diameter was found in the sources (the store snapshot shows only page 1 of the listing)."
+  },
+  {
+   "id": "inst-gl-3543-43-ia",
+   "kind": "analog",
+   "name": "Glidewell HT Implant Analog Ø4.3 Implant",
+   "manufacturer": "Glidewell (Prismatik Dentalcraft)",
+   "articleNumbers": [
+    "70-1190-PRC0037"
+   ],
+   "fitsConnectionIds": [
+    "conn-gl-ht"
+   ],
+   "fits": [
+    {
+     "sys": "sys-gl-ht",
+     "plat": "gl-3543",
+     "src": "src-g2-gl-01",
+     "page": 10,
+     "quote": "Ø4.3 Implant 70-1190-PRC0037",
+     "section": "Glidewell HT™ Implant Analog",
+     "extraSrc": [
+      {
+       "src": "src-g2-gl-03",
+       "page": 20,
+       "quote": "Select the appropriate Glidewell HT Implant Analog based on the diameter of the implant seated in the pa-"
+      }
+     ],
+     "note": "On the shared Ø3.5/4.3 platform the analog is still per implant diameter: use this one for Ø4.3 implants only."
+    }
+   ],
+   "note": "Standard (cast-model) analog. No Digital Implant Analog for this diameter was found in the sources (the store snapshot shows only page 1 of the listing)."
+  },
+  {
+   "id": "inst-gl-50-tsb",
+   "kind": "scan-body",
+   "name": "Glidewell HT Titanium Scan Body Ø5.0 Implant",
+   "manufacturer": "Glidewell (Prismatik Dentalcraft)",
+   "articleNumbers": [
+    "70-1190-PRA0056"
+   ],
+   "fitsConnectionIds": [
+    "conn-gl-ht"
+   ],
+   "fits": [
+    {
+     "sys": "sys-gl-ht",
+     "plat": "gl-50",
+     "src": "src-g2-gl-01",
+     "page": 10,
+     "quote": "Ø5.0 Implant 70-1190-PRA0056",
+     "section": "Glidewell HT™ Implant Titanium Scan Body",
+     "extraSrc": [
+      {
+       "src": "src-g2-gl-03",
+       "page": 18,
+       "quote": "Each scan body is specific to the restorative"
+      }
+     ]
+    }
+   ],
+   "note": "Intraoral or desktop scanning; packaged with a scan body screw, hand-tighten only (Restorative Manual)."
+  },
+  {
+   "id": "inst-gl-50-ia",
+   "kind": "analog",
+   "name": "Glidewell HT Implant Analog Ø5.0 Implant",
+   "manufacturer": "Glidewell (Prismatik Dentalcraft)",
+   "articleNumbers": [
+    "70-1190-PRC0038"
+   ],
+   "fitsConnectionIds": [
+    "conn-gl-ht"
+   ],
+   "fits": [
+    {
+     "sys": "sys-gl-ht",
+     "plat": "gl-50",
+     "src": "src-g2-gl-01",
+     "page": 10,
+     "quote": "Ø5.0 Implant 70-1190-PRC0038",
+     "section": "Glidewell HT™ Implant Analog",
+     "extraSrc": [
+      {
+       "src": "src-g2-gl-03",
+       "page": 20,
+       "quote": "Select the appropriate Glidewell HT Implant Analog based on the diameter of the implant seated in the pa-"
+      }
+     ],
+     "note": null
+    }
+   ],
+   "note": "Standard (cast-model) analog. No Digital Implant Analog for this diameter was found in the sources (the store snapshot shows only page 1 of the listing)."
+  },
+  {
+   "id": "inst-gl-60-tsb",
+   "kind": "scan-body",
+   "name": "Glidewell HT Titanium Scan Body Ø6.0 Implant",
+   "manufacturer": "Glidewell (Prismatik Dentalcraft)",
+   "articleNumbers": [
+    "70-1190-PRA0064"
+   ],
+   "fitsConnectionIds": [
+    "conn-gl-ht"
+   ],
+   "fits": [
+    {
+     "sys": "sys-gl-ht",
+     "plat": "gl-60",
+     "src": "src-g2-gl-01",
+     "page": 10,
+     "quote": "Ø6.0 Implant 70-1190-PRA0064",
+     "section": "Glidewell HT™ Implant Titanium Scan Body",
+     "extraSrc": [
+      {
+       "src": "src-g2-gl-03",
+       "page": 18,
+       "quote": "Each scan body is specific to the restorative"
+      }
+     ]
+    }
+   ],
+   "note": "Intraoral or desktop scanning; packaged with a scan body screw, hand-tighten only (Restorative Manual)."
+  },
+  {
+   "id": "inst-gl-60-ia",
+   "kind": "analog",
+   "name": "Glidewell HT Implant Analog Ø6.0 Implant",
+   "manufacturer": "Glidewell (Prismatik Dentalcraft)",
+   "articleNumbers": [
+    "70-1190-PRC0062"
+   ],
+   "fitsConnectionIds": [
+    "conn-gl-ht"
+   ],
+   "fits": [
+    {
+     "sys": "sys-gl-ht",
+     "plat": "gl-60",
+     "src": "src-g2-gl-01",
+     "page": 10,
+     "quote": "Ø6.0 Implant 70-1190-PRC0062",
+     "section": "Glidewell HT™ Implant Analog",
+     "extraSrc": [
+      {
+       "src": "src-g2-gl-03",
+       "page": 20,
+       "quote": "Select the appropriate Glidewell HT Implant Analog based on the diameter of the implant seated in the pa-"
+      }
+     ],
+     "note": null
+    }
+   ],
+   "note": "Standard (cast-model) analog. A Digital Implant Analog for Ø6.0 is also sold (see the digital analog entry)."
+  },
+  {
+   "id": "inst-gl-70-tsb",
+   "kind": "scan-body",
+   "name": "Glidewell HT Titanium Scan Body Ø7.0 Implant",
+   "manufacturer": "Glidewell (Prismatik Dentalcraft)",
+   "articleNumbers": [
+    "70-1190-PRA0057"
+   ],
+   "fitsConnectionIds": [
+    "conn-gl-ht"
+   ],
+   "fits": [
+    {
+     "sys": "sys-gl-ht",
+     "plat": "gl-70",
+     "src": "src-g2-gl-01",
+     "page": 10,
+     "quote": "Ø7.0 Implant 70-1190-PRA0057",
+     "section": "Glidewell HT™ Implant Titanium Scan Body",
+     "extraSrc": [
+      {
+       "src": "src-g2-gl-03",
+       "page": 18,
+       "quote": "Each scan body is specific to the restorative"
+      }
+     ]
+    }
+   ],
+   "note": "Intraoral or desktop scanning; packaged with a scan body screw, hand-tighten only (Restorative Manual)."
+  },
+  {
+   "id": "inst-gl-70-ia",
+   "kind": "analog",
+   "name": "Glidewell HT Implant Analog Ø7.0 Implant",
+   "manufacturer": "Glidewell (Prismatik Dentalcraft)",
+   "articleNumbers": [
+    "70-1190-PRC0039"
+   ],
+   "fitsConnectionIds": [
+    "conn-gl-ht"
+   ],
+   "fits": [
+    {
+     "sys": "sys-gl-ht",
+     "plat": "gl-70",
+     "src": "src-g2-gl-01",
+     "page": 10,
+     "quote": "Ø7.0 Implant 70-1190-PRC0039",
+     "section": "Glidewell HT™ Implant Analog",
+     "extraSrc": [
+      {
+       "src": "src-g2-gl-03",
+       "page": 20,
+       "quote": "Select the appropriate Glidewell HT Implant Analog based on the diameter of the implant seated in the pa-"
+      }
+     ],
+     "note": null
+    }
+   ],
+   "note": "Standard (cast-model) analog. No Digital Implant Analog for this diameter was found in the sources (the store snapshot shows only page 1 of the listing)."
+  },
+  {
+   "id": "inst-gl-60-dia",
+   "kind": "analog",
+   "name": "Glidewell HT Digital Implant Analog Ø6.0 Implant (printed model)",
+   "manufacturer": "Glidewell (Prismatik Dentalcraft)",
+   "articleNumbers": [
+    "70-1190-PRC0063"
+   ],
+   "fitsConnectionIds": [
+    "conn-gl-ht"
+   ],
+   "fits": [
+    {
+     "sys": "sys-gl-ht",
+     "plat": "gl-60",
+     "src": "src-g2-gl-02",
+     "page": "section",
+     "quote": "Glidewell HT™ Digital Implant Analog - Ø6.0 Implant 70-1190-PRC0063",
+     "section": "Glidewell HT™ Prosthetics",
+     "extraSrc": [
+      {
+       "src": "src-g2-gl-02",
+       "page": "section",
+       "section": "Glidewell HT™ Prosthetics",
+       "quote": "Glidewell HT™ Digital Implant Analog is a platform-specific replica of a dental implant fixture used in working models"
+      }
+     ]
+    }
+   ],
+   "note": "Only source is the Glidewell Direct store listing (page 1 of 13 saved). Digital analogs for other diameters may exist on later store pages but were not captured."
+  },
+  {
+   "id": "inst-gl-prosdriver",
+   "kind": "driver",
+   "name": "Glidewell HT Prosthetic Driver (Unigrip), 18/24/30/38 mm",
+   "manufacturer": "Glidewell (Prismatik Dentalcraft)",
+   "articleNumbers": [
+    "70-1190-PRC0054",
+    "70-1190-PRC0055",
+    "70-1190-PRC0056",
+    "70-1190-PRC0057"
+   ],
+   "fitsConnectionIds": [
+    "conn-gl-ht"
+   ],
+   "fits": [
+    {
+     "sys": "sys-gl-ht",
+     "plat": "gl-30",
+     "src": "src-g2-gl-03",
+     "page": 9,
+     "quote": "Glidewell HT Drivers",
+     "extraSrc": [
+      {
+       "src": "src-g2-gl-01",
+       "page": 22,
+       "quote": "Glidewell HT™ Prosthetic Driver - 30 mm 70-1190-PRC0056"
+      },
+      {
+       "src": "src-g2-gl-03",
+       "page": 8,
+       "quote": "The Glidewell HT Implant Prosthetic Drivers feature a popular connection widely used in"
+      }
+     ],
+     "note": "Restorative Manual p.9 driver chart: items 1-4 are the HT Prosthetic Drivers 18/24/30/38 mm (PRC0054-0057), labelled \"Glidewell HT Drivers / Unigrip\"; read on the rendered page. The product catalog lists only the 18 mm and 30 mm versions. One driver for all HT platforms."
+    },
+    {
+     "sys": "sys-gl-ht",
+     "plat": "gl-3543",
+     "src": "src-g2-gl-03",
+     "page": 9,
+     "quote": "Glidewell HT Drivers",
+     "extraSrc": [
+      {
+       "src": "src-g2-gl-01",
+       "page": 22,
+       "quote": "Glidewell HT™ Prosthetic Driver - 30 mm 70-1190-PRC0056"
+      },
+      {
+       "src": "src-g2-gl-03",
+       "page": 8,
+       "quote": "The Glidewell HT Implant Prosthetic Drivers feature a popular connection widely used in"
+      }
+     ],
+     "note": "Restorative Manual p.9 driver chart: items 1-4 are the HT Prosthetic Drivers 18/24/30/38 mm (PRC0054-0057), labelled \"Glidewell HT Drivers / Unigrip\"; read on the rendered page. The product catalog lists only the 18 mm and 30 mm versions. One driver for all HT platforms."
+    },
+    {
+     "sys": "sys-gl-ht",
+     "plat": "gl-50",
+     "src": "src-g2-gl-03",
+     "page": 9,
+     "quote": "Glidewell HT Drivers",
+     "extraSrc": [
+      {
+       "src": "src-g2-gl-01",
+       "page": 22,
+       "quote": "Glidewell HT™ Prosthetic Driver - 30 mm 70-1190-PRC0056"
+      },
+      {
+       "src": "src-g2-gl-03",
+       "page": 8,
+       "quote": "The Glidewell HT Implant Prosthetic Drivers feature a popular connection widely used in"
+      }
+     ],
+     "note": "Restorative Manual p.9 driver chart: items 1-4 are the HT Prosthetic Drivers 18/24/30/38 mm (PRC0054-0057), labelled \"Glidewell HT Drivers / Unigrip\"; read on the rendered page. The product catalog lists only the 18 mm and 30 mm versions. One driver for all HT platforms."
+    },
+    {
+     "sys": "sys-gl-ht",
+     "plat": "gl-60",
+     "src": "src-g2-gl-03",
+     "page": 9,
+     "quote": "Glidewell HT Drivers",
+     "extraSrc": [
+      {
+       "src": "src-g2-gl-01",
+       "page": 22,
+       "quote": "Glidewell HT™ Prosthetic Driver - 30 mm 70-1190-PRC0056"
+      },
+      {
+       "src": "src-g2-gl-03",
+       "page": 8,
+       "quote": "The Glidewell HT Implant Prosthetic Drivers feature a popular connection widely used in"
+      }
+     ],
+     "note": "Restorative Manual p.9 driver chart: items 1-4 are the HT Prosthetic Drivers 18/24/30/38 mm (PRC0054-0057), labelled \"Glidewell HT Drivers / Unigrip\"; read on the rendered page. The product catalog lists only the 18 mm and 30 mm versions. One driver for all HT platforms."
+    },
+    {
+     "sys": "sys-gl-ht",
+     "plat": "gl-70",
+     "src": "src-g2-gl-03",
+     "page": 9,
+     "quote": "Glidewell HT Drivers",
+     "extraSrc": [
+      {
+       "src": "src-g2-gl-01",
+       "page": 22,
+       "quote": "Glidewell HT™ Prosthetic Driver - 30 mm 70-1190-PRC0056"
+      },
+      {
+       "src": "src-g2-gl-03",
+       "page": 8,
+       "quote": "The Glidewell HT Implant Prosthetic Drivers feature a popular connection widely used in"
+      }
+     ],
+     "note": "Restorative Manual p.9 driver chart: items 1-4 are the HT Prosthetic Drivers 18/24/30/38 mm (PRC0054-0057), labelled \"Glidewell HT Drivers / Unigrip\"; read on the rendered page. The product catalog lists only the 18 mm and 30 mm versions. One driver for all HT platforms."
+    }
+   ],
+   "note": "Torque (manual p.8): titanium abutment screw 15 Ncm on Ø3.0, 35 Ncm on Ø3.5-7.0. Not the .050\" hex driver, which is for Glidewell IH."
+  }
+ ]
+}

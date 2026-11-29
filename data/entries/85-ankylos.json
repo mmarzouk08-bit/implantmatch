@@ -1,0 +1,457 @@
+{
+ "connections": [
+  {
+   "id": "conn-ak-cx",
+   "name": "Ankylos TissueCare tapered connection, C/X (taper + optional six-position index)",
+   "type": "conical",
+   "claim": {
+    "src": "src-g2-ak-manual",
+    "page": "section",
+    "quote": "The tapered Ankylos TissueCare connection provides both options with optimal stability and rotation locking.",
+    "section": "Indexing option",
+    "note": "C/ parts use the taper only (free rotation); /X parts use the index (six positions); C/X parts work either way."
+   }
+  },
+  {
+   "id": "conn-ak-plus",
+   "name": "Ankylos plus (tapered connection, C/ components only)",
+   "type": "conical",
+   "claim": {
+    "src": "src-g2-ak-manual",
+    "page": "section",
+    "quote": "Restorations using Ankylos plus implants are only possible using components with the C/ marking.",
+    "section": "Prosthetic concept",
+    "note": "Legacy Ankylos plus implants: only C/-marked (non-indexed) components; /X and C/X parts are not for plus."
+   }
+  }
+ ],
+ "systems": [
+  {
+   "id": "sys-ak-cx",
+   "manufacturer": "Dentsply Sirona",
+   "line": "Ankylos C/X",
+   "productStatus": "current",
+   "level": "bone-level",
+   "connectionId": "conn-ak-cx",
+   "claims": [
+    {
+     "src": "src-g2-ak-catalog",
+     "page": 5,
+     "quote": "Ankylos C/X Implant2 (sterile)",
+     "note": "2024 Product Catalog 32671089-USX-2407, implant table p.5 (A Ø3.5, B Ø4.5, C Ø5.5, D Ø7; D row read on the rendered page)."
+    }
+   ],
+   "notes": "One prosthetic connection for all implant diameters (A, B, C, D). C/ parts: non-indexed; /X parts: indexed (six positions); C/X parts: either.",
+   "platforms": [
+    {
+     "id": "ak-cx",
+     "label": "Single connection for all diameters (Ankylos C/X: A, B, C, D)",
+     "claim": {
+      "src": "src-g2-ak-manual",
+      "page": "section",
+      "quote": "tapered connection, identical for all implant diameters, every Ankylos prosthetic abutment fits into every implant of any diameter",
+      "section": "Freely combinable",
+      "extraSrc": [
+       {
+        "src": "src-g2-ak-manual",
+        "page": "section",
+        "quote": "All components marked C/X, C/ or /X will fit Ankylos C/X.",
+        "section": "Prosthetic concept"
+       }
+      ],
+      "note": "Prosthetic Manual USX-2402, cited by section (text export without page numbers)."
+     },
+     "implantDiameters": [
+      {
+       "mm": "3.5",
+       "src": "src-g2-ak-catalog",
+       "page": 5,
+       "quote": "A6.6 A8 A9.5 A11 A14 A17 Ø 3.5 mm"
+      },
+      {
+       "mm": "4.5",
+       "src": "src-g2-ak-catalog",
+       "page": 5,
+       "quote": "B6.6 B8 B9.5 B11 B14 B17 Ø 4.5 mm"
+      },
+      {
+       "mm": "5.5",
+       "src": "src-g2-ak-catalog",
+       "page": 5,
+       "quote": "C6.6 C8 C9.5 C11 C14 C17 Ø 5.5 mm"
+      },
+      {
+       "mm": "7.0",
+       "src": "src-g2-ak-catalog",
+       "page": 5,
+       "quote": "D8 D9.5 D11 D14 Ø 7 mm"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sys-ak-plus",
+   "manufacturer": "Dentsply Sirona",
+   "line": "Ankylos plus (legacy, C/ parts only)",
+   "productStatus": "discontinued-still-restored",
+   "level": "bone-level",
+   "connectionId": "conn-ak-plus",
+   "claims": [
+    {
+     "src": "src-g2-ak-manual",
+     "page": "section",
+     "quote": "Restorations using Ankylos plus implants are only possible using components with the C/ marking.",
+     "section": "Prosthetic concept",
+     "ready": false,
+     "note": "Status is inferred, not sourced: Ankylos plus implants are not in the 2024 catalog, and the manual names them only for this restriction. No document says Ankylos plus is discontinued."
+    }
+   ],
+   "notes": "Only parts marked C/ fit Ankylos plus. Do not use /X or C/X parts (including the C/X printed model analog and indexed scan bodies).",
+   "platforms": [
+    {
+     "id": "ak-plus",
+     "label": "Ankylos plus (C/ components only)",
+     "claim": {
+      "src": "src-g2-ak-manual",
+      "page": "section",
+      "quote": "Restorations using Ankylos plus implants are only possible using components with the C/ marking.",
+      "section": "Prosthetic concept"
+     },
+     "implantDiameters": []
+    }
+   ]
+  }
+ ],
+ "instruments": [
+  {
+   "id": "inst-ak-tibase-c",
+   "kind": "ti-base",
+   "name": "Ankylos TitaniumBase C/ and C/ high (non-indexed)",
+   "manufacturer": "Dentsply Sirona",
+   "articleNumbers": [
+    "3102 2642",
+    "3102 2652"
+   ],
+   "fitsConnectionIds": [
+    "conn-ak-cx",
+    "conn-ak-plus"
+   ],
+   "fits": [
+    {
+     "sys": "sys-ak-cx",
+     "plat": "ak-cx",
+     "src": "src-g2-ak-catalog",
+     "page": 11,
+     "quote": "3102 2642 TitaniumBase C/"
+    },
+    {
+     "sys": "sys-ak-plus",
+     "plat": "ak-plus",
+     "src": "src-g2-ak-catalog",
+     "page": 11,
+     "quote": "3102 2642 TitaniumBase C/",
+     "extraSrc": [
+      {
+       "src": "src-g2-ak-manual",
+       "page": "section",
+       "quote": "Restorations using Ankylos plus implants are only possible using components with the C/ marking.",
+       "section": "Prosthetic concept"
+      }
+     ],
+     "note": "C/-marked, so it fits Ankylos plus per the manual rule."
+    }
+   ],
+   "note": "Head height 4.0 mm, collar 1.0 (C/) or 2.0 (C/ high); two flattened sides. Tighten with the Hex Driver 1.0 mm at 15 Ncm. The 2023 US quick guide (32672809-USX-2309) says \"Ankylos TitaniumBase is not available in US.\""
+  },
+  {
+   "id": "inst-ak-tibase-x",
+   "kind": "ti-base",
+   "name": "Ankylos TitaniumBase /X and /X high (indexed)",
+   "manufacturer": "Dentsply Sirona",
+   "articleNumbers": [
+    "3102 2646",
+    "3102 2656"
+   ],
+   "fitsConnectionIds": [
+    "conn-ak-cx"
+   ],
+   "fits": [
+    {
+     "sys": "sys-ak-cx",
+     "plat": "ak-cx",
+     "src": "src-g2-ak-catalog",
+     "page": 39,
+     "quote": "3102 2646 TitaniumBase /X",
+     "extraSrc": [
+      {
+       "src": "src-g2-ak-03",
+       "page": 3,
+       "quote": "3102 2642 3102 2652 3102 2646 3102 2656"
+      }
+     ]
+    }
+   ],
+   "note": "Indexed (six positions): Ankylos C/X only, not Ankylos plus. The 2023 US quick guide (32672809-USX-2309) says \"Ankylos TitaniumBase is not available in US.\""
+  },
+  {
+   "id": "inst-ak-scanbase-c",
+   "kind": "scan-body",
+   "name": "Ankylos ScanBase C/ and C/ high (model scanning)",
+   "manufacturer": "Dentsply Sirona",
+   "articleNumbers": [
+    "3102 2644",
+    "3102 2654"
+   ],
+   "fitsConnectionIds": [
+    "conn-ak-cx",
+    "conn-ak-plus"
+   ],
+   "fits": [
+    {
+     "sys": "sys-ak-cx",
+     "plat": "ak-cx",
+     "src": "src-g2-ak-catalog",
+     "page": 11,
+     "quote": "3102 2644 ScanBase C/"
+    },
+    {
+     "sys": "sys-ak-plus",
+     "plat": "ak-plus",
+     "src": "src-g2-ak-catalog",
+     "page": 11,
+     "quote": "3102 2644 ScanBase C/",
+     "extraSrc": [
+      {
+       "src": "src-g2-ak-manual",
+       "page": "section",
+       "quote": "Restorations using Ankylos plus implants are only possible using components with the C/ marking.",
+       "section": "Prosthetic concept"
+      }
+     ],
+     "note": "C/-marked, so it fits Ankylos plus per the manual rule."
+    }
+   ],
+   "note": "PEEK copy of the TitaniumBase for scanning the abutment geometry on the model (no scan spray needed)."
+  },
+  {
+   "id": "inst-ak-scanbase-x",
+   "kind": "scan-body",
+   "name": "Ankylos ScanBase /X and /X high (model scanning)",
+   "manufacturer": "Dentsply Sirona",
+   "articleNumbers": [
+    "3102 2648",
+    "3102 2658"
+   ],
+   "fitsConnectionIds": [
+    "conn-ak-cx"
+   ],
+   "fits": [
+    {
+     "sys": "sys-ak-cx",
+     "plat": "ak-cx",
+     "src": "src-g2-ak-catalog",
+     "page": 39,
+     "quote": "3102 2648 ScanBase /X"
+    }
+   ],
+   "note": "PEEK copy of the TitaniumBase for scanning the abutment geometry on the model (no scan spray needed). Indexed: C/X only."
+  },
+  {
+   "id": "inst-ak-scanbody",
+   "kind": "scan-body",
+   "name": "Ankylos ScanBody (implant level, intraoral and model scan)",
+   "manufacturer": "Dentsply Sirona",
+   "articleNumbers": [
+    "6802 0500"
+   ],
+   "fitsConnectionIds": [
+    "conn-ak-cx"
+   ],
+   "fits": [
+    {
+     "sys": "sys-ak-cx",
+     "plat": "ak-cx",
+     "src": "src-g2-ak-catalog",
+     "page": 74,
+     "quote": "6802 0500 Ankylos ScanBody",
+     "extraSrc": [
+      {
+       "src": "src-g2-ak-catalog",
+       "page": 57,
+       "quote": "For implant level digital impressions."
+      }
+     ],
+     "note": "Catalog index line; scan components table p.57 read on the rendered page."
+    }
+   ],
+   "note": "Titanium alloy; suitable for subcrestally placed implants. Instrument: ScanBody Driver 6802 0510. Its C/ or /X marking is not stated, so it is not entered for Ankylos plus."
+  },
+  {
+   "id": "inst-ak-ioflo",
+   "kind": "scan-body",
+   "name": "Atlantis IO FLO for Ankylos (indexed), intraoral scan body",
+   "manufacturer": "Dentsply Sirona",
+   "articleNumbers": [
+    "35235"
+   ],
+   "fitsConnectionIds": [
+    "conn-ak-cx"
+   ],
+   "fits": [
+    {
+     "sys": "sys-ak-cx",
+     "plat": "ak-cx",
+     "src": "src-g2-ak-catalog",
+     "page": 73,
+     "quote": "35235 Atlantis IO FLO indexed",
+     "note": "Catalog index line; scan components table p.57 read on the rendered page."
+    }
+   ],
+   "note": "Indexed, so not for Ankylos plus. Instrument: Hex Driver."
+  },
+  {
+   "id": "inst-ak-flo-ni",
+   "kind": "scan-body",
+   "name": "Atlantis FLO for Ankylos (non-indexed), lab scan body",
+   "manufacturer": "Dentsply Sirona",
+   "articleNumbers": [
+    "34583"
+   ],
+   "fitsConnectionIds": [
+    "conn-ak-cx"
+   ],
+   "fits": [
+    {
+     "sys": "sys-ak-cx",
+     "plat": "ak-cx",
+     "src": "src-g2-ak-catalog",
+     "page": 73,
+     "quote": "34583 Atlantis FLO non-indexed",
+     "note": "Catalog index line; scan components table p.57 read on the rendered page."
+    }
+   ],
+   "note": "Model scanning only. Instrument: Atlantis FLO screwdriver 34601. Not marked C/ in the catalog, so not entered for Ankylos plus. The indexed Atlantis FLO is listed as 34593, the same number the EV catalog gives Atlantis FLO P-01 (XS); not entered until Dentsply clarifies."
+  },
+  {
+   "id": "inst-ak-pma",
+   "kind": "analog",
+   "name": "Printed Model Analog - Ankylos C/X",
+   "manufacturer": "Dentsply Sirona",
+   "articleNumbers": [
+    "6802 0098"
+   ],
+   "fitsConnectionIds": [
+    "conn-ak-cx"
+   ],
+   "fits": [
+    {
+     "sys": "sys-ak-cx",
+     "plat": "ak-cx",
+     "src": "src-g2-ak-catalog",
+     "page": 8,
+     "quote": "6802 0098 Printed Model Analog - Ankylos C/X",
+     "extraSrc": [
+      {
+       "src": "src-g2-ak-catalog",
+       "page": 41,
+       "quote": "Printed Model Analog – Ankylos C/X Implant Analog"
+      }
+     ]
+    }
+   ],
+   "note": "For printed models. Marked C/X, so it is not entered for Ankylos plus."
+  },
+  {
+   "id": "inst-ak-analog-c",
+   "kind": "analog",
+   "name": "Ankylos Balance C/ Implant Analog (conventional model)",
+   "manufacturer": "Dentsply Sirona",
+   "articleNumbers": [
+    "3104 5270"
+   ],
+   "fitsConnectionIds": [
+    "conn-ak-plus"
+   ],
+   "fits": [
+    {
+     "sys": "sys-ak-plus",
+     "plat": "ak-plus",
+     "src": "src-g2-ak-catalog",
+     "page": 8,
+     "quote": "3104 5270 Balance C/ Implant",
+     "extraSrc": [
+      {
+       "src": "src-g2-ak-manual",
+       "page": "section",
+       "quote": "Restorations using Ankylos plus implants are only possible using components with the C/ marking.",
+       "section": "Prosthetic concept"
+      }
+     ],
+     "note": "No C/-marked printed-model analog is listed, so the conventional C/ analog is entered for Ankylos plus. It is a conventional (stone-model) analog."
+    }
+   ],
+   "note": "Non-indexed implant analog. For Ankylos C/X use the printed model analog for digital models."
+  },
+  {
+   "id": "inst-ak-hex10",
+   "kind": "driver",
+   "name": "Ankylos Hexagon Screwdriver 1 mm and Screwdriver Insert 1.0 mm hexagon (long / short)",
+   "manufacturer": "Dentsply Sirona",
+   "articleNumbers": [
+    "3103 3400",
+    "3103 3455",
+    "3103 3456"
+   ],
+   "fitsConnectionIds": [
+    "conn-ak-cx",
+    "conn-ak-plus"
+   ],
+   "fits": [
+    {
+     "sys": "sys-ak-cx",
+     "plat": "ak-cx",
+     "src": "src-g2-ak-catalog",
+     "page": 58,
+     "quote": "Order no. 3103 3455 3103 3456",
+     "extraSrc": [
+      {
+       "src": "src-g2-ak-catalog",
+       "page": 58,
+       "quote": "Screwdriver,6 1 mm"
+      },
+      {
+       "src": "src-g2-ak-manual",
+       "page": "section",
+       "quote": "ratchet and the Hex Driver 1.0 mm",
+       "section": "Placing the TitaniumBase Abutment"
+      }
+     ],
+     "note": "Prosthetic instruments page (read on the rendered page): 3103 3400 Hexagon Screwdriver 1 mm; 3103 3455 / 3103 3456 Screwdriver Insert 1.0 mm hexagon. The manual tightens the TitaniumBase screw with the Hex Driver 1.0 mm at 15 Ncm."
+    },
+    {
+     "sys": "sys-ak-plus",
+     "plat": "ak-plus",
+     "src": "src-g2-ak-catalog",
+     "page": 58,
+     "quote": "Order no. 3103 3455 3103 3456",
+     "extraSrc": [
+      {
+       "src": "src-g2-ak-catalog",
+       "page": 58,
+       "quote": "Screwdriver,6 1 mm"
+      },
+      {
+       "src": "src-g2-ak-manual",
+       "page": "section",
+       "quote": "ratchet and the Hex Driver 1.0 mm",
+       "section": "Placing the TitaniumBase Abutment"
+      }
+     ],
+     "note": "Prosthetic instruments page (read on the rendered page): 3103 3400 Hexagon Screwdriver 1 mm; 3103 3455 / 3103 3456 Screwdriver Insert 1.0 mm hexagon. The manual tightens the TitaniumBase screw with the Hex Driver 1.0 mm at 15 Ncm. For Ankylos plus: the driver for the C/ TitaniumBase screw."
+    }
+   ],
+   "note": "Handles 3103 3410 / 3103 3415 take the inserts. Ratchet inserts 1.0 mm hex 3103 3625 / 3103 3628 are listed in the 2023 quick guide."
+  }
+ ]
+}

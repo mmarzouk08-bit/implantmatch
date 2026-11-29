@@ -1,0 +1,1101 @@
+{
+ "connections": [
+  {
+   "id": "conn-id-legacy",
+   "name": "Implant Direct Legacy (internal hex)",
+   "type": "internal-hex",
+   "claim": {
+    "src": "src-g2-id-legacy",
+    "page": 2,
+    "quote": "Legacy implants feature an industry-standard internal hex connection",
+    "note": "Four platforms 3.0 / 3.5 / 4.5 / 5.7 mm. \"Industry-standard\" is the catalog's wording; it names no other brand, so no cross-brand compatibility is recorded from it."
+   }
+  },
+  {
+   "id": "conn-id-interactive",
+   "name": "Implant Direct InterActive / Simply Iconic (12° conical with hex)",
+   "type": "conical-hex",
+   "claim": {
+    "src": "src-g2-id-interactive",
+    "page": 4,
+    "quote": "12° conical",
+    "extraSrc": [
+     {
+      "src": "src-g2-id-simplyiconic",
+      "page": 3,
+      "quote": "conical hex"
+     },
+     {
+      "src": "src-g2-id-simplyiconic",
+      "page": 9,
+      "quote": "platforms, 3.0mm and 3.4mm, as Implant Direct’s InterActive implant."
+     }
+    ],
+    "note": "InterActive catalog: \"12° conical implant connection\", two platforms 3.0 and 3.4 mm. The Simply Iconic catalog calls it a \"conical hex connection\" with the same two platforms as InterActive."
+   }
+  }
+ ],
+ "systems": [
+  {
+   "id": "sys-id-legacy",
+   "manufacturer": "Implant Direct",
+   "line": "Legacy (Legacy1-4, simplyLegacy)",
+   "productStatus": "current",
+   "level": "bone-level",
+   "connectionId": "conn-id-legacy",
+   "claims": [
+    {
+     "src": "src-g2-id-legacy",
+     "page": 2,
+     "quote": "Legacy implants feature an industry-standard internal hex connection",
+     "note": "Legacy catalog LIT-0041 Rev 18 (©2023), provided by Max."
+    },
+    {
+     "src": "src-g2-id-05",
+     "page": 2,
+     "quote": "Legacy System: Surgically and prosthetically compatible with Zimmer Dental Tapered Screw-Vent system.",
+     "rel": "manufacturer-claimed",
+     "ready": false,
+     "note": "Implant Direct, 2016: Implant Direct states Legacy is surgically and prosthetically compatible with Zimmer Dental Tapered Screw-Vent. This is a 2016 IFU (regulator-hosted copy); the claim is old and must be re-checked before go-live. The 2023 catalogs do not repeat it. No part-level fits are made from it."
+    },
+    {
+     "src": "src-g2-id-05",
+     "page": 2,
+     "quote": "Also prosthetically compatible with BioHorizons and MIS implants.",
+     "ready": false,
+     "note": "Implant Direct, 2016: Implant Direct states Legacy is prosthetically compatible with BioHorizons and MIS implants; it does not say which BioHorizons / MIS lines or platforms. This is a 2016 IFU (regulator-hosted copy); the claim is old and must be re-checked before go-live. The 2023 catalogs do not repeat it. No part-level fits are made from it."
+    }
+   ],
+   "notes": "Platform by implant diameter (Legacy4 table, same in the other Legacy lines): 3.0 mm platform = Ø3.2; 3.5 = Ø3.7/4.2; 4.5 = Ø4.7/5.2; 5.7 = Ø5.7/7.0. Legacy1 has no Ø3.2 or Ø7.0. Catalog is from 2023, the newest Max could get.",
+   "platforms": [
+    {
+     "id": "id-legacy-30",
+     "label": "3.0 mm platform (Legacy)",
+     "claim": {
+      "src": "src-g2-id-legacy",
+      "page": 14,
+      "quote": "3.0mmD Platform Fixture-Mount",
+      "note": "Legacy Selection Chart for this platform."
+     },
+     "implantDiameters": [
+      {
+       "mm": "3.2",
+       "src": "src-g2-id-legacy",
+       "page": 3,
+       "quote": "3.2mmD 3.0mmD SBM 873208"
+      }
+     ]
+    },
+    {
+     "id": "id-legacy-35",
+     "label": "3.5 mm platform (Legacy)",
+     "claim": {
+      "src": "src-g2-id-legacy",
+      "page": 15,
+      "quote": "3.5mmD Platform Fixture-Mount",
+      "note": "Legacy Selection Chart for this platform."
+     },
+     "implantDiameters": [
+      {
+       "mm": "3.7",
+       "src": "src-g2-id-legacy",
+       "page": 3,
+       "quote": "3.7mmD 3.5mmD SBM 873708"
+      },
+      {
+       "mm": "4.2",
+       "src": "src-g2-id-legacy",
+       "page": 3,
+       "quote": "4.2mmD 3.5mmD SBM 874208"
+      }
+     ]
+    },
+    {
+     "id": "id-legacy-45",
+     "label": "4.5 mm platform (Legacy)",
+     "claim": {
+      "src": "src-g2-id-legacy",
+      "page": 16,
+      "quote": "4.5mmD Platform Fixture-Mount",
+      "note": "Legacy Selection Chart for this platform."
+     },
+     "implantDiameters": [
+      {
+       "mm": "4.7",
+       "src": "src-g2-id-legacy",
+       "page": 3,
+       "quote": "4.7mmD 4.5mmD SBM 874708"
+      },
+      {
+       "mm": "5.2",
+       "src": "src-g2-id-legacy",
+       "page": 3,
+       "quote": "5.2mmD 4.5mmD SBM 875208"
+      }
+     ]
+    },
+    {
+     "id": "id-legacy-57",
+     "label": "5.7 mm platform (Legacy)",
+     "claim": {
+      "src": "src-g2-id-legacy",
+      "page": 17,
+      "quote": "5.7mmD Platform Fixture-Mount",
+      "note": "Legacy Selection Chart for this platform."
+     },
+     "implantDiameters": [
+      {
+       "mm": "5.7",
+       "src": "src-g2-id-legacy",
+       "page": 3,
+       "quote": "5.7mmD 5.7mmD SBM 875708"
+      },
+      {
+       "mm": "7.0",
+       "src": "src-g2-id-legacy",
+       "page": 3,
+       "quote": "7.0mmD 5.7mmD SBM 877008"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sys-id-interactive",
+   "manufacturer": "Implant Direct",
+   "line": "InterActive (InterActive, simplyInterActive)",
+   "productStatus": "current",
+   "level": "bone-level",
+   "connectionId": "conn-id-interactive",
+   "claims": [
+    {
+     "src": "src-g2-id-interactive",
+     "page": 4,
+     "quote": "implant connection and a balanced family of four implant diameters and two",
+     "note": "InterActive catalog LIT-0070 Rev 17 (©2023), provided by Max."
+    },
+    {
+     "src": "src-g2-id-05",
+     "page": 2,
+     "quote": "Nobel Biocare conical connection NobelActive™ NP (Narrow Platform – 3.0mm diameter) and NobelActive™ RP (Regular",
+     "ready": false,
+     "extraSrc": [
+      {
+       "src": "src-g2-id-05",
+       "page": 2,
+       "quote": "InterActive implants are prosthetically compatible with InterActive 3.0 and 3.4mm abutments and"
+      },
+      {
+       "src": "src-g2-id-05",
+       "page": 2,
+       "quote": "Platform – 3.4mm diameter) titanium abutments."
+      }
+     ],
+     "note": "Implant Direct, 2016: Implant Direct states InterActive implants are prosthetically compatible with Nobel Biocare NobelActive NP (3.0) and RP (3.4) titanium abutments, and that InterActive 3.0/3.4 abutments fit NobelActive NP/RP. This is a 2016 IFU (regulator-hosted copy); the claim is old and must be re-checked before go-live. The 2023 catalogs do not repeat it. No part-level fits are made from it."
+    }
+   ],
+   "notes": "3.0 mm platform = Ø3.2/3.7 implants; 3.4 mm platform = Ø4.3/5.0. Catalog is from 2023.",
+   "platforms": [
+    {
+     "id": "id-ia-30",
+     "label": "3.0 mm platform (InterActive)",
+     "claim": {
+      "src": "src-g2-id-interactive",
+      "page": 6,
+      "quote": "3.2mmD 3.0mmD SBM 653208",
+      "note": "Implant table: diameter, platform."
+     },
+     "implantDiameters": [
+      {
+       "mm": "3.2",
+       "src": "src-g2-id-interactive",
+       "page": 6,
+       "quote": "3.2mmD 3.0mmD SBM 653208"
+      },
+      {
+       "mm": "3.7",
+       "src": "src-g2-id-interactive",
+       "page": 6,
+       "quote": "3.7mmD 3.0mmD SBM 653708"
+      }
+     ]
+    },
+    {
+     "id": "id-ia-34",
+     "label": "3.4 mm platform (InterActive)",
+     "claim": {
+      "src": "src-g2-id-interactive",
+      "page": 6,
+      "quote": "4.3mmD 3.4mmD SBM 654308",
+      "note": "Implant table: diameter, platform."
+     },
+     "implantDiameters": [
+      {
+       "mm": "4.3",
+       "src": "src-g2-id-interactive",
+       "page": 6,
+       "quote": "4.3mmD 3.4mmD SBM 654308"
+      },
+      {
+       "mm": "5.0",
+       "src": "src-g2-id-interactive",
+       "page": 6,
+       "quote": "5.0mmD 3.4mmD SBM 655008"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sys-id-simplyiconic",
+   "manufacturer": "Implant Direct",
+   "line": "Simply Iconic",
+   "productStatus": "current",
+   "level": "bone-level",
+   "connectionId": "conn-id-interactive",
+   "claims": [
+    {
+     "src": "src-g2-id-simplyiconic",
+     "page": 9,
+     "quote": "platforms, 3.0mm and 3.4mm, as Implant Direct’s InterActive implant.",
+     "note": "Simply Iconic catalog LIT-0053 Rev 03 (©2023), provided by Max. Same two conical platforms as InterActive (Implant Direct's own statement)."
+    }
+   ],
+   "notes": "3.0 mm platform = Ø3.2/3.7/4.2 and Ø4.7 NP; 3.4 mm platform = Ø4.7 RP and Ø5.2/5.7. Ø4.7 exists on both platforms (NP / RP), so check the implant label. The Simply Iconic catalog lists no SMARTbase; InterActive SMARTbase is not entered for Simply Iconic because its own catalog does not list it.",
+   "platforms": [
+    {
+     "id": "id-si-30",
+     "label": "3.0 mm platform (Simply Iconic)",
+     "claim": {
+      "src": "src-g2-id-simplyiconic",
+      "page": 5,
+      "quote": "3.2mmD 3.0mmD - 673208NP",
+      "note": "Implant table: diameter, platform."
+     },
+     "implantDiameters": [
+      {
+       "mm": "3.2",
+       "src": "src-g2-id-simplyiconic",
+       "page": 5,
+       "quote": "3.2mmD 3.0mmD - 673208NP"
+      },
+      {
+       "mm": "3.7",
+       "src": "src-g2-id-simplyiconic",
+       "page": 5,
+       "quote": "3.7mmD 3.0mmD 673706NP"
+      },
+      {
+       "mm": "4.2",
+       "src": "src-g2-id-simplyiconic",
+       "page": 5,
+       "quote": "4.2mmD 3.0mmD 674206NP"
+      },
+      {
+       "mm": "4.7",
+       "src": "src-g2-id-simplyiconic",
+       "page": 5,
+       "quote": "4.7mmD 3.0mmD 674706NP"
+      }
+     ]
+    },
+    {
+     "id": "id-si-34",
+     "label": "3.4 mm platform (Simply Iconic)",
+     "claim": {
+      "src": "src-g2-id-simplyiconic",
+      "page": 5,
+      "quote": "4.7mmD 3.4mmD 674706RP",
+      "note": "Implant table: diameter, platform."
+     },
+     "implantDiameters": [
+      {
+       "mm": "4.7",
+       "src": "src-g2-id-simplyiconic",
+       "page": 5,
+       "quote": "4.7mmD 3.4mmD 674706RP"
+      },
+      {
+       "mm": "5.2",
+       "src": "src-g2-id-simplyiconic",
+       "page": 5,
+       "quote": "5.2mmD 3.4mmD 675206RP"
+      },
+      {
+       "mm": "5.7",
+       "src": "src-g2-id-simplyiconic",
+       "page": 5,
+       "quote": "5.7mmD 3.4mmD 675706RP"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "instruments": [
+  {
+   "id": "inst-id-legacy-30-scanadapter",
+   "kind": "scan-body",
+   "name": "PEEK/Titanium Scan Adapter 3.0 mm (Legacy)",
+   "manufacturer": "Implant Direct",
+   "articleNumbers": [
+    "8730-09PT"
+   ],
+   "fitsConnectionIds": [
+    "conn-id-legacy"
+   ],
+   "fits": [
+    {
+     "sys": "sys-id-legacy",
+     "plat": "id-legacy-30",
+     "section": null,
+     "src": "src-g2-id-legacy",
+     "page": 18,
+     "quote": "8730-09PT 3.0mmD - 1000-20B",
+     "extraSrc": [
+      {
+       "src": "src-g2-id-legacy",
+       "page": 18,
+       "quote": "PEEK/Titanium Scan Adapters Single-Use"
+      }
+     ],
+     "note": "Row read on the rendered page. For the Implant Direct design library; single-use (multi-use in the lab only)."
+    }
+   ],
+   "note": "The Tri-Grip fixation screw is listed beside the Off-Axis drivers (HT1.3SB / HT1.3B / HT1.3LB / HD1.3B); the catalog does not say which driver the Tri-Grip screw takes."
+  },
+  {
+   "id": "inst-id-legacy-30-smartbase",
+   "kind": "ti-base",
+   "name": "Engaging SMARTbase 3.0 mm (Legacy)",
+   "manufacturer": "Implant Direct",
+   "articleNumbers": [
+    "8730-81",
+    "8730-82"
+   ],
+   "fitsConnectionIds": [
+    "conn-id-legacy"
+   ],
+   "fits": [
+    {
+     "sys": "sys-id-legacy",
+     "plat": "id-legacy-30",
+     "section": null,
+     "src": "src-g2-id-legacy",
+     "page": 18,
+     "quote": "8730-81 3.0mmD 1.0mm 3.8mmD 1000-20B",
+     "extraSrc": [
+      {
+       "src": "src-g2-id-legacy",
+       "page": 18,
+       "quote": "Engaging SMARTbase"
+      }
+     ],
+     "note": "Rows for this platform read on the rendered page. Titanium base with coping and fixation screw, for digital and conventional use."
+    }
+   ],
+   "note": "Its Tri-Grip fixation screw is listed beside the Off-Axis drivers (HT1.3SB / HT1.3B / HT1.3LB / HD1.3B); the catalog does not say which driver the Tri-Grip screw takes."
+  },
+  {
+   "id": "inst-id-legacy-30-analog",
+   "kind": "analog",
+   "name": "Implant Analog 3.0 mm (Legacy, printed and stone models)",
+   "manufacturer": "Implant Direct",
+   "articleNumbers": [
+    "8530-06D"
+   ],
+   "fitsConnectionIds": [
+    "conn-id-legacy"
+   ],
+   "fits": [
+    {
+     "sys": "sys-id-legacy",
+     "plat": "id-legacy-30",
+     "section": null,
+     "src": "src-g2-id-legacy",
+     "page": 13,
+     "quote": "8530-06D 3.0mmD",
+     "extraSrc": [
+      {
+       "src": "src-g2-id-legacy",
+       "page": 13,
+       "quote": "Implant Analogs For printed & stone models"
+      }
+     ]
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "inst-id-legacy-35-scanadapter",
+   "kind": "scan-body",
+   "name": "PEEK/Titanium Scan Adapter 3.5 mm (Legacy)",
+   "manufacturer": "Implant Direct",
+   "articleNumbers": [
+    "8735-09PT"
+   ],
+   "fitsConnectionIds": [
+    "conn-id-legacy"
+   ],
+   "fits": [
+    {
+     "sys": "sys-id-legacy",
+     "plat": "id-legacy-35",
+     "section": null,
+     "src": "src-g2-id-legacy",
+     "page": 18,
+     "quote": "8735-09PT 3.5mmD - 1000-01B",
+     "extraSrc": [
+      {
+       "src": "src-g2-id-legacy",
+       "page": 18,
+       "quote": "PEEK/Titanium Scan Adapters Single-Use"
+      }
+     ],
+     "note": "Row read on the rendered page. For the Implant Direct design library; single-use (multi-use in the lab only)."
+    }
+   ],
+   "note": "The Tri-Grip fixation screw is listed beside the Off-Axis drivers (HT1.3SB / HT1.3B / HT1.3LB / HD1.3B); the catalog does not say which driver the Tri-Grip screw takes."
+  },
+  {
+   "id": "inst-id-legacy-35-smartbase",
+   "kind": "ti-base",
+   "name": "Engaging SMARTbase 3.5 mm (Legacy)",
+   "manufacturer": "Implant Direct",
+   "articleNumbers": [
+    "8735-80N",
+    "8735-81",
+    "8735-82"
+   ],
+   "fitsConnectionIds": [
+    "conn-id-legacy"
+   ],
+   "fits": [
+    {
+     "sys": "sys-id-legacy",
+     "plat": "id-legacy-35",
+     "section": null,
+     "src": "src-g2-id-legacy",
+     "page": 18,
+     "quote": "8735-80N 3.5mmD 0.25mm 3.8mmD 1000-24B",
+     "extraSrc": [
+      {
+       "src": "src-g2-id-legacy",
+       "page": 18,
+       "quote": "Engaging SMARTbase"
+      }
+     ],
+     "note": "Rows for this platform read on the rendered page. Titanium base with coping and fixation screw, for digital and conventional use."
+    }
+   ],
+   "note": "Its Tri-Grip fixation screw is listed beside the Off-Axis drivers (HT1.3SB / HT1.3B / HT1.3LB / HD1.3B); the catalog does not say which driver the Tri-Grip screw takes."
+  },
+  {
+   "id": "inst-id-legacy-35-analog",
+   "kind": "analog",
+   "name": "Implant Analog 3.5 mm (Legacy, printed and stone models)",
+   "manufacturer": "Implant Direct",
+   "articleNumbers": [
+    "8035-06D"
+   ],
+   "fitsConnectionIds": [
+    "conn-id-legacy"
+   ],
+   "fits": [
+    {
+     "sys": "sys-id-legacy",
+     "plat": "id-legacy-35",
+     "section": null,
+     "src": "src-g2-id-legacy",
+     "page": 13,
+     "quote": "8035-06D 3.5mmD",
+     "extraSrc": [
+      {
+       "src": "src-g2-id-legacy",
+       "page": 13,
+       "quote": "Implant Analogs For printed & stone models"
+      }
+     ]
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "inst-id-legacy-45-scanadapter",
+   "kind": "scan-body",
+   "name": "PEEK/Titanium Scan Adapter 4.5 mm (Legacy)",
+   "manufacturer": "Implant Direct",
+   "articleNumbers": [
+    "8745-09PT"
+   ],
+   "fitsConnectionIds": [
+    "conn-id-legacy"
+   ],
+   "fits": [
+    {
+     "sys": "sys-id-legacy",
+     "plat": "id-legacy-45",
+     "section": null,
+     "src": "src-g2-id-legacy",
+     "page": 18,
+     "quote": "8745-09PT 4.5mmD - 1000-01B",
+     "extraSrc": [
+      {
+       "src": "src-g2-id-legacy",
+       "page": 18,
+       "quote": "PEEK/Titanium Scan Adapters Single-Use"
+      }
+     ],
+     "note": "Row read on the rendered page. For the Implant Direct design library; single-use (multi-use in the lab only)."
+    }
+   ],
+   "note": "The Tri-Grip fixation screw is listed beside the Off-Axis drivers (HT1.3SB / HT1.3B / HT1.3LB / HD1.3B); the catalog does not say which driver the Tri-Grip screw takes."
+  },
+  {
+   "id": "inst-id-legacy-45-smartbase",
+   "kind": "ti-base",
+   "name": "Engaging SMARTbase 4.5 mm (Legacy)",
+   "manufacturer": "Implant Direct",
+   "articleNumbers": [
+    "8745-80N",
+    "8745-82",
+    "8745-82W"
+   ],
+   "fitsConnectionIds": [
+    "conn-id-legacy"
+   ],
+   "fits": [
+    {
+     "sys": "sys-id-legacy",
+     "plat": "id-legacy-45",
+     "section": null,
+     "src": "src-g2-id-legacy",
+     "page": 18,
+     "quote": "8745-80N 4.5mmD 0.25mm 4.7mmD 1000-24B",
+     "extraSrc": [
+      {
+       "src": "src-g2-id-legacy",
+       "page": 18,
+       "quote": "Engaging SMARTbase"
+      }
+     ],
+     "note": "Rows for this platform read on the rendered page. Titanium base with coping and fixation screw, for digital and conventional use."
+    }
+   ],
+   "note": "Its Tri-Grip fixation screw is listed beside the Off-Axis drivers (HT1.3SB / HT1.3B / HT1.3LB / HD1.3B); the catalog does not say which driver the Tri-Grip screw takes."
+  },
+  {
+   "id": "inst-id-legacy-45-analog",
+   "kind": "analog",
+   "name": "Implant Analog 4.5 mm (Legacy, printed and stone models)",
+   "manufacturer": "Implant Direct",
+   "articleNumbers": [
+    "8045-06D"
+   ],
+   "fitsConnectionIds": [
+    "conn-id-legacy"
+   ],
+   "fits": [
+    {
+     "sys": "sys-id-legacy",
+     "plat": "id-legacy-45",
+     "section": null,
+     "src": "src-g2-id-legacy",
+     "page": 13,
+     "quote": "8045-06D 4.5mmD",
+     "extraSrc": [
+      {
+       "src": "src-g2-id-legacy",
+       "page": 13,
+       "quote": "Implant Analogs For printed & stone models"
+      }
+     ]
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "inst-id-legacy-57-scanadapter",
+   "kind": "scan-body",
+   "name": "PEEK/Titanium Scan Adapter 5.7 mm (Legacy)",
+   "manufacturer": "Implant Direct",
+   "articleNumbers": [
+    "8757-09PT"
+   ],
+   "fitsConnectionIds": [
+    "conn-id-legacy"
+   ],
+   "fits": [
+    {
+     "sys": "sys-id-legacy",
+     "plat": "id-legacy-57",
+     "section": null,
+     "src": "src-g2-id-legacy",
+     "page": 18,
+     "quote": "8757-09PT 5.7mmD - 1000-01B",
+     "extraSrc": [
+      {
+       "src": "src-g2-id-legacy",
+       "page": 18,
+       "quote": "PEEK/Titanium Scan Adapters Single-Use"
+      }
+     ],
+     "note": "Row read on the rendered page. For the Implant Direct design library; single-use (multi-use in the lab only)."
+    }
+   ],
+   "note": "The Tri-Grip fixation screw is listed beside the Off-Axis drivers (HT1.3SB / HT1.3B / HT1.3LB / HD1.3B); the catalog does not say which driver the Tri-Grip screw takes."
+  },
+  {
+   "id": "inst-id-legacy-57-smartbase",
+   "kind": "ti-base",
+   "name": "Engaging SMARTbase 5.7 mm (Legacy)",
+   "manufacturer": "Implant Direct",
+   "articleNumbers": [
+    "8757-80N",
+    "8757-82"
+   ],
+   "fitsConnectionIds": [
+    "conn-id-legacy"
+   ],
+   "fits": [
+    {
+     "sys": "sys-id-legacy",
+     "plat": "id-legacy-57",
+     "section": null,
+     "src": "src-g2-id-legacy",
+     "page": 18,
+     "quote": "8757-80N 5.7mmD 0.25mm 5.7mmD 1000-24B",
+     "extraSrc": [
+      {
+       "src": "src-g2-id-legacy",
+       "page": 18,
+       "quote": "Engaging SMARTbase"
+      }
+     ],
+     "note": "Rows for this platform read on the rendered page. Titanium base with coping and fixation screw, for digital and conventional use."
+    }
+   ],
+   "note": "Its Tri-Grip fixation screw is listed beside the Off-Axis drivers (HT1.3SB / HT1.3B / HT1.3LB / HD1.3B); the catalog does not say which driver the Tri-Grip screw takes."
+  },
+  {
+   "id": "inst-id-legacy-57-analog",
+   "kind": "analog",
+   "name": "Implant Analog 5.7 mm (Legacy, printed and stone models)",
+   "manufacturer": "Implant Direct",
+   "articleNumbers": [
+    "8057-06D"
+   ],
+   "fitsConnectionIds": [
+    "conn-id-legacy"
+   ],
+   "fits": [
+    {
+     "sys": "sys-id-legacy",
+     "plat": "id-legacy-57",
+     "section": null,
+     "src": "src-g2-id-legacy",
+     "page": 13,
+     "quote": "8057-06D 5.7mmD",
+     "extraSrc": [
+      {
+       "src": "src-g2-id-legacy",
+       "page": 13,
+       "quote": "Implant Analogs For printed & stone models"
+      }
+     ]
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "inst-id-ia-30-scanadapter",
+   "kind": "scan-body",
+   "name": "PEEK/Titanium Scan Adapter 3.0 mm (InterActive / Simply Iconic)",
+   "manufacturer": "Implant Direct",
+   "articleNumbers": [
+    "6530-09PT"
+   ],
+   "fitsConnectionIds": [
+    "conn-id-interactive"
+   ],
+   "fits": [
+    {
+     "sys": "sys-id-interactive",
+     "plat": "id-ia-30",
+     "section": null,
+     "src": "src-g2-id-interactive",
+     "page": 14,
+     "quote": "6530-09PT 3.0mmD 1000-34B",
+     "note": "Listed in this line's own catalog. For the Implant Direct design library; single-use (multi-use in the lab only)."
+    },
+    {
+     "sys": "sys-id-simplyiconic",
+     "plat": "id-si-30",
+     "section": null,
+     "src": "src-g2-id-simplyiconic",
+     "page": 14,
+     "quote": "6530-09PT 3.0mmD 1000-34B",
+     "note": "Listed in this line's own catalog. For the Implant Direct design library; single-use (multi-use in the lab only).",
+     "extraSrc": [
+      {
+       "src": "src-g2-id-simplyiconic",
+       "page": 12,
+       "quote": "Simply Iconic™ 3.0 1000-34 6530-06D 6530-09PT"
+      }
+     ]
+    }
+   ],
+   "note": "Fixation screw is a Tri-Grip screw (1000-34B / 1000-32B)."
+  },
+  {
+   "id": "inst-id-ia-30-analog",
+   "kind": "analog",
+   "name": "Implant Analog 3.0 mm (InterActive / Simply Iconic, 3D printed and stone models)",
+   "manufacturer": "Implant Direct",
+   "articleNumbers": [
+    "6530-06D"
+   ],
+   "fitsConnectionIds": [
+    "conn-id-interactive"
+   ],
+   "fits": [
+    {
+     "sys": "sys-id-interactive",
+     "plat": "id-ia-30",
+     "section": null,
+     "src": "src-g2-id-interactive",
+     "page": 14,
+     "quote": "6530-06D 3.0mmD",
+     "extraSrc": [
+      {
+       "src": "src-g2-id-interactive",
+       "page": 14,
+       "quote": "Implant Analogs 3D Printed & Stone Models"
+      }
+     ]
+    },
+    {
+     "sys": "sys-id-simplyiconic",
+     "plat": "id-si-30",
+     "section": null,
+     "src": "src-g2-id-simplyiconic",
+     "page": 14,
+     "quote": "6530-06D 3.0mmD",
+     "extraSrc": [
+      {
+       "src": "src-g2-id-simplyiconic",
+       "page": 14,
+       "quote": "Implant Analogs 3D Printed & Stone Models"
+      }
+     ]
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "inst-id-ia-30-smartbase",
+   "kind": "ti-base",
+   "name": "Engaging SMARTbase 3.0 mm (InterActive)",
+   "manufacturer": "Implant Direct",
+   "articleNumbers": [
+    "6530-81N",
+    "6530-82N",
+    "6530-81",
+    "6530-82"
+   ],
+   "fitsConnectionIds": [
+    "conn-id-interactive",
+    "conn-nobel-cc"
+   ],
+   "fits": [
+    {
+     "sys": "sys-id-interactive",
+     "plat": "id-ia-30",
+     "section": null,
+     "src": "src-g2-id-interactive",
+     "page": 17,
+     "quote": "6530-81N 3.0mmD 1.0mm 3.8mmD 1000-34B",
+     "extraSrc": [
+      {
+       "src": "src-g2-id-interactive",
+       "page": 17,
+       "quote": "Engaging SMARTbase"
+      }
+     ],
+     "note": "Rows for this platform. Titanium base with coping and fixation screw, for digital and conventional use."
+    },
+    {
+     "sys": "sys-nobel-active",
+     "plat": "active-np",
+     "section": null,
+     "src": "src-g2-id-05",
+     "page": 2,
+     "quote": "InterActive 3.0 and 3.4mm abutments are prosthetically compatible with Nobel Biocare conical connection",
+     "rel": "third-party",
+     "ready": false,
+     "checkArticles": false,
+     "extraSrc": [
+      {
+       "src": "src-g2-id-05",
+       "page": 2,
+       "quote": "NobelActive™ NP (Narrow Platform– 3.0mm diameter) and NobelActive™ RP (Regular Platform – 3.4mm diameter)"
+      }
+     ],
+     "note": "Implant Direct, 2016: Implant Direct (not Nobel Biocare) states its InterActive 3.0 mm abutments fit NobelActive NP implants. The IFU gives Ø3.5-5.0 for NP and RP together, not per platform. OLD CLAIM, must be re-checked before go-live; the 2023 catalogs do not repeat it. The IFU says \"abutments\"; applying that to the SMARTbase (a ti-base abutment) is our reading, and the scan adapter and analog are not fitted. No part numbers in the IFU."
+    }
+   ],
+   "note": "Its Tri-Grip fixation screw is listed beside the Off-Axis drivers (HT1.3SB / HT1.3B / HT1.3LB / HD1.3B); the catalog does not say which driver the Tri-Grip screw takes. Not listed in the Simply Iconic catalog, so not entered for Simply Iconic."
+  },
+  {
+   "id": "inst-id-ia-34-scanadapter",
+   "kind": "scan-body",
+   "name": "PEEK/Titanium Scan Adapter 3.4 mm (InterActive / Simply Iconic)",
+   "manufacturer": "Implant Direct",
+   "articleNumbers": [
+    "6534-09PT"
+   ],
+   "fitsConnectionIds": [
+    "conn-id-interactive"
+   ],
+   "fits": [
+    {
+     "sys": "sys-id-interactive",
+     "plat": "id-ia-34",
+     "section": null,
+     "src": "src-g2-id-interactive",
+     "page": 14,
+     "quote": "6534-09PT 3.4mmD 1000-32B",
+     "note": "Listed in this line's own catalog. For the Implant Direct design library; single-use (multi-use in the lab only)."
+    },
+    {
+     "sys": "sys-id-simplyiconic",
+     "plat": "id-si-34",
+     "section": null,
+     "src": "src-g2-id-simplyiconic",
+     "page": 14,
+     "quote": "6534-09PT 3.4mmD 1000-32B",
+     "note": "Listed in this line's own catalog. For the Implant Direct design library; single-use (multi-use in the lab only).",
+     "extraSrc": [
+      {
+       "src": "src-g2-id-simplyiconic",
+       "page": 12,
+       "quote": "Simply Iconic™ 3.4 1000-32 6534-06D 6534-09PT"
+      }
+     ]
+    }
+   ],
+   "note": "Fixation screw is a Tri-Grip screw (1000-34B / 1000-32B)."
+  },
+  {
+   "id": "inst-id-ia-34-analog",
+   "kind": "analog",
+   "name": "Implant Analog 3.4 mm (InterActive / Simply Iconic, 3D printed and stone models)",
+   "manufacturer": "Implant Direct",
+   "articleNumbers": [
+    "6534-06D"
+   ],
+   "fitsConnectionIds": [
+    "conn-id-interactive"
+   ],
+   "fits": [
+    {
+     "sys": "sys-id-interactive",
+     "plat": "id-ia-34",
+     "section": null,
+     "src": "src-g2-id-interactive",
+     "page": 14,
+     "quote": "6534-06D 3.4mmD",
+     "extraSrc": [
+      {
+       "src": "src-g2-id-interactive",
+       "page": 14,
+       "quote": "Implant Analogs 3D Printed & Stone Models"
+      }
+     ]
+    },
+    {
+     "sys": "sys-id-simplyiconic",
+     "plat": "id-si-34",
+     "section": null,
+     "src": "src-g2-id-simplyiconic",
+     "page": 14,
+     "quote": "6534-06D 3.4mmD",
+     "extraSrc": [
+      {
+       "src": "src-g2-id-simplyiconic",
+       "page": 14,
+       "quote": "Implant Analogs 3D Printed & Stone Models"
+      }
+     ]
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "inst-id-ia-34-smartbase",
+   "kind": "ti-base",
+   "name": "Engaging SMARTbase 3.4 mm (InterActive)",
+   "manufacturer": "Implant Direct",
+   "articleNumbers": [
+    "6534-81XN",
+    "6534-82XN",
+    "6534-81N",
+    "6534-82N",
+    "6534-82",
+    "6534-82W"
+   ],
+   "fitsConnectionIds": [
+    "conn-id-interactive",
+    "conn-nobel-cc"
+   ],
+   "fits": [
+    {
+     "sys": "sys-id-interactive",
+     "plat": "id-ia-34",
+     "section": null,
+     "src": "src-g2-id-interactive",
+     "page": 17,
+     "quote": "6534-81XN 3.4mmD 1.0mm 4.4mmD 1000-32B",
+     "extraSrc": [
+      {
+       "src": "src-g2-id-interactive",
+       "page": 17,
+       "quote": "Engaging SMARTbase"
+      }
+     ],
+     "note": "Rows for this platform. Titanium base with coping and fixation screw, for digital and conventional use."
+    },
+    {
+     "sys": "sys-nobel-active",
+     "plat": "active-rp",
+     "section": null,
+     "src": "src-g2-id-05",
+     "page": 2,
+     "quote": "InterActive 3.0 and 3.4mm abutments are prosthetically compatible with Nobel Biocare conical connection",
+     "rel": "third-party",
+     "ready": false,
+     "checkArticles": false,
+     "extraSrc": [
+      {
+       "src": "src-g2-id-05",
+       "page": 2,
+       "quote": "NobelActive™ NP (Narrow Platform– 3.0mm diameter) and NobelActive™ RP (Regular Platform – 3.4mm diameter)"
+      }
+     ],
+     "note": "Implant Direct, 2016: Implant Direct (not Nobel Biocare) states its InterActive 3.4 mm abutments fit NobelActive RP implants. The IFU gives Ø3.5-5.0 for NP and RP together, not per platform. OLD CLAIM, must be re-checked before go-live; the 2023 catalogs do not repeat it. The IFU says \"abutments\"; applying that to the SMARTbase (a ti-base abutment) is our reading, and the scan adapter and analog are not fitted. No part numbers in the IFU."
+    }
+   ],
+   "note": "Its Tri-Grip fixation screw is listed beside the Off-Axis drivers (HT1.3SB / HT1.3B / HT1.3LB / HD1.3B); the catalog does not say which driver the Tri-Grip screw takes. Not listed in the Simply Iconic catalog, so not entered for Simply Iconic."
+  },
+  {
+   "id": "inst-id-hextool125",
+   "kind": "driver",
+   "name": "1.25 mm Hex Tool (straight, for torque wrench) / 1.25 mm Hex Latch Driver",
+   "manufacturer": "Implant Direct",
+   "articleNumbers": [
+    "HT1.25",
+    "HT1.25S",
+    "HD1.25"
+   ],
+   "fitsConnectionIds": [
+    "conn-id-interactive",
+    "conn-id-legacy"
+   ],
+   "fits": [
+    {
+     "sys": "sys-id-legacy",
+     "plat": "id-legacy-30",
+     "section": null,
+     "src": "src-g2-id-legacy",
+     "page": 27,
+     "quote": "HT1.25 1.25mmD Straight Hex Tool Long (For use with Torque Wrench)",
+     "extraSrc": [
+      {
+       "src": "src-g2-id-legacy",
+       "page": 13,
+       "quote": "Replacement Fixation Screws Requires 1.25mmD Hex"
+      }
+     ]
+    },
+    {
+     "sys": "sys-id-legacy",
+     "plat": "id-legacy-35",
+     "section": null,
+     "src": "src-g2-id-legacy",
+     "page": 27,
+     "quote": "HT1.25 1.25mmD Straight Hex Tool Long (For use with Torque Wrench)",
+     "extraSrc": [
+      {
+       "src": "src-g2-id-legacy",
+       "page": 13,
+       "quote": "Replacement Fixation Screws Requires 1.25mmD Hex"
+      }
+     ]
+    },
+    {
+     "sys": "sys-id-legacy",
+     "plat": "id-legacy-45",
+     "section": null,
+     "src": "src-g2-id-legacy",
+     "page": 27,
+     "quote": "HT1.25 1.25mmD Straight Hex Tool Long (For use with Torque Wrench)",
+     "extraSrc": [
+      {
+       "src": "src-g2-id-legacy",
+       "page": 13,
+       "quote": "Replacement Fixation Screws Requires 1.25mmD Hex"
+      }
+     ]
+    },
+    {
+     "sys": "sys-id-legacy",
+     "plat": "id-legacy-57",
+     "section": null,
+     "src": "src-g2-id-legacy",
+     "page": 27,
+     "quote": "HT1.25 1.25mmD Straight Hex Tool Long (For use with Torque Wrench)",
+     "extraSrc": [
+      {
+       "src": "src-g2-id-legacy",
+       "page": 13,
+       "quote": "Replacement Fixation Screws Requires 1.25mmD Hex"
+      }
+     ]
+    },
+    {
+     "sys": "sys-id-interactive",
+     "plat": "id-ia-30",
+     "section": null,
+     "src": "src-g2-id-interactive",
+     "page": 38,
+     "quote": "HT1.25 1.25mmD Straight Hex Tool Long (For use with Torque Wrench)"
+    },
+    {
+     "sys": "sys-id-interactive",
+     "plat": "id-ia-34",
+     "section": null,
+     "src": "src-g2-id-interactive",
+     "page": 38,
+     "quote": "HT1.25 1.25mmD Straight Hex Tool Long (For use with Torque Wrench)"
+    },
+    {
+     "sys": "sys-id-simplyiconic",
+     "plat": "id-si-30",
+     "section": null,
+     "src": "src-g2-id-simplyiconic",
+     "page": 37,
+     "quote": "HT1.25 1.25mmD Straight Hex Tool Long (For use with Torque Wrench)"
+    },
+    {
+     "sys": "sys-id-simplyiconic",
+     "plat": "id-si-34",
+     "section": null,
+     "src": "src-g2-id-simplyiconic",
+     "page": 37,
+     "quote": "HT1.25 1.25mmD Straight Hex Tool Long (For use with Torque Wrench)"
+    }
+   ],
+   "note": "All three catalogs list fixation screws, healing collars and transfers as requiring the 1.25 mm hex tool. Also listed: HT1.25L (extra long, InterActive / Simply Iconic) and tapered THT1.25 / THT1.25S. The SMARTbase / scan adapter Tri-Grip fixation screw is listed beside the Off-Axis drivers (HT1.3SB / HT1.3B / HT1.3LB / HD1.3B); the catalog does not say which driver the Tri-Grip screw takes."
+  }
+ ]
+}

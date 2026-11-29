@@ -1,0 +1,3 @@
+{"failures":[
+ {"key":"sys:sys-ace-imark:0","reason":"Asserts productStatus 'discontinued-still-restored' at meetsVerifiedBar=true, but the only evidence is the 2010 510(k) trade-name line, which says nothing about discontinuation or ongoing restorability. The note's supporting statement ('ACE Surgical is now ACE Southern (Henry Schein) and is not known to sell implants today') has no source. The status is unsupported, and 'still-restored' tells a dentist that parts are available when nothing shows that."}
+]}

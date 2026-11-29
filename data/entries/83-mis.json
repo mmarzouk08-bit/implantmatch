@@ -1,0 +1,1865 @@
+{
+ "connections": [
+  {
+   "id": "conn-mis-conical",
+   "name": "MIS Conical Connection (C1, V3, MIS LYNX)",
+   "type": "conical",
+   "claim": {
+    "src": "src-g2-mis-01",
+    "page": 8,
+    "quote": "MIS LYNX Conical Connection Ø3.30 NP",
+    "extraSrc": [
+     {
+      "src": "src-g2-mis-08",
+      "page": 7,
+      "quote": "Conical, Cone angulation 12°"
+     }
+    ],
+    "note": "The US catalog names the connection \"Conical Connection\" on every implant page. The FDA 510(k) K251647 comparison table gives a 12° cone. Anti-rotation (indexed) and free-rotation parts exist (catalog p.86 \"2 Engagement Types\"); the catalog does not call the index a hex."
+   }
+  },
+  {
+   "id": "conn-mis-ihex",
+   "name": "MIS Internal Hex (SEVEN, M4)",
+   "type": "internal-hex",
+   "claim": {
+    "src": "src-g2-mis-02",
+    "page": 16,
+    "quote": "SEVEN Implant Internal Hex. Ø3.30 NP",
+    "extraSrc": [
+     {
+      "src": "src-g2-mis-02",
+      "page": 26,
+      "quote": "M4 Implant Internal Hex. Ø3.30 NP"
+     }
+    ],
+    "note": "US Internal Hexagon catalog, implant pages."
+   }
+  }
+ ],
+ "systems": [
+  {
+   "id": "sys-mis-c1",
+   "manufacturer": "MIS (Dentsply Sirona)",
+   "line": "C1 (incl. C1 XD)",
+   "productStatus": "current",
+   "level": "bone-level",
+   "connectionId": "conn-mis-conical",
+   "claims": [
+    {
+     "src": "src-g2-mis-01",
+     "page": 28,
+     "quote": "MIS provides sharp and sterile XD drills with each C1 implant",
+     "note": "US Conical Connection catalog Rev.11. C1 XD is the C1 implant supplied with single-use XD drills; it has the same platform table (NP Ø3.30, SP Ø3.75/Ø4.20, WP Ø5) and the same CN- cover screws, so it is entered with C1. Parts tables name the implant line \"C1\"."
+    }
+   ],
+   "notes": "Platforms NP (yellow), SP (purple), WP (green). Parts for C1 are listed under \"MIS LYNX*/C1\" or \"MIS LYNX*/C1/V3*\" in the catalog; C1 shares its NP, SP and WP parts with MIS LYNX.",
+   "platforms": [
+    {
+     "id": "mis-c1-np",
+     "label": "NP (C1, implant Ø3.30)",
+     "claim": {
+      "src": "src-g2-mis-01",
+      "page": 30,
+      "quote": "C1 Conical Connection Ø3.30 NP",
+      "note": "Platform from the implant page header of the US Conical Connection catalog. Parts tables list the platform and, separately, the implant lines each part is for.",
+      "extraSrc": [
+       {
+        "src": "src-g2-mis-01",
+        "page": 20,
+        "quote": "C1 XD Conical Connection Ø3.30 NP"
+       }
+      ]
+     },
+     "implantDiameters": [
+      {
+       "mm": "3.30",
+       "src": "src-g2-mis-01",
+       "page": 30,
+       "quote": "C1 Conical Connection Ø3.30 NP"
+      }
+     ]
+    },
+    {
+     "id": "mis-c1-sp",
+     "label": "SP (C1, implants Ø3.75 / Ø4.20)",
+     "claim": {
+      "src": "src-g2-mis-01",
+      "page": 32,
+      "quote": "C1 Conical Connection Ø3.75 SP",
+      "note": "Platform from the implant page header of the US Conical Connection catalog. Parts tables list the platform and, separately, the implant lines each part is for.",
+      "extraSrc": [
+       {
+        "src": "src-g2-mis-01",
+        "page": 22,
+        "quote": "C1 XD Conical Connection Ø3.75 SP"
+       }
+      ]
+     },
+     "implantDiameters": [
+      {
+       "mm": "3.75",
+       "src": "src-g2-mis-01",
+       "page": 32,
+       "quote": "C1 Conical Connection Ø3.75 SP"
+      },
+      {
+       "mm": "4.20",
+       "src": "src-g2-mis-01",
+       "page": 34,
+       "quote": "C1 Conical Connection Ø4.20 SP"
+      }
+     ]
+    },
+    {
+     "id": "mis-c1-wp",
+     "label": "WP (C1, implant Ø5)",
+     "claim": {
+      "src": "src-g2-mis-01",
+      "page": 36,
+      "quote": "C1 Conical Connection Ø5 WP",
+      "note": "Platform from the implant page header of the US Conical Connection catalog. Parts tables list the platform and, separately, the implant lines each part is for.",
+      "extraSrc": [
+       {
+        "src": "src-g2-mis-01",
+        "page": 26,
+        "quote": "C1 XD Conical Connection Ø5 WP"
+       }
+      ]
+     },
+     "implantDiameters": [
+      {
+       "mm": "5",
+       "src": "src-g2-mis-01",
+       "page": 36,
+       "quote": "C1 Conical Connection Ø5 WP"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sys-mis-lynx",
+   "manufacturer": "MIS (Dentsply Sirona)",
+   "line": "MIS LYNX",
+   "productStatus": "current",
+   "level": "bone-level",
+   "connectionId": "conn-mis-conical",
+   "claims": [
+    {
+     "src": "src-g2-mis-01",
+     "page": 8,
+     "quote": "MIS LYNX implant system is not available in Canada",
+     "note": "US Conical Connection catalog Rev.11."
+    }
+   ],
+   "notes": "Platforms NP, SP, WP. Same parts as C1 at each platform (tables list \"MIS LYNX*/C1\").",
+   "platforms": [
+    {
+     "id": "mis-lynx-np",
+     "label": "NP (MIS LYNX, implant Ø3.30)",
+     "claim": {
+      "src": "src-g2-mis-01",
+      "page": 8,
+      "quote": "MIS LYNX Conical Connection Ø3.30 NP",
+      "note": "Platform from the implant page header of the US Conical Connection catalog. Parts tables list the platform and, separately, the implant lines each part is for."
+     },
+     "implantDiameters": [
+      {
+       "mm": "3.30",
+       "src": "src-g2-mis-01",
+       "page": 8,
+       "quote": "MIS LYNX Conical Connection Ø3.30 NP"
+      }
+     ]
+    },
+    {
+     "id": "mis-lynx-sp",
+     "label": "SP (MIS LYNX, implants Ø3.75 / Ø4.20)",
+     "claim": {
+      "src": "src-g2-mis-01",
+      "page": 10,
+      "quote": "MIS LYNX Conical Connection Ø3.75 SP",
+      "note": "Platform from the implant page header of the US Conical Connection catalog. Parts tables list the platform and, separately, the implant lines each part is for."
+     },
+     "implantDiameters": [
+      {
+       "mm": "3.75",
+       "src": "src-g2-mis-01",
+       "page": 10,
+       "quote": "MIS LYNX Conical Connection Ø3.75 SP"
+      },
+      {
+       "mm": "4.20",
+       "src": "src-g2-mis-01",
+       "page": 12,
+       "quote": "MIS LYNX Conical Connection Ø4.20 SP"
+      }
+     ]
+    },
+    {
+     "id": "mis-lynx-wp",
+     "label": "WP (MIS LYNX, implant Ø5)",
+     "claim": {
+      "src": "src-g2-mis-01",
+      "page": 14,
+      "quote": "MIS LYNX Conical Connection Ø5 WP",
+      "note": "Platform from the implant page header of the US Conical Connection catalog. Parts tables list the platform and, separately, the implant lines each part is for."
+     },
+     "implantDiameters": [
+      {
+       "mm": "5",
+       "src": "src-g2-mis-01",
+       "page": 14,
+       "quote": "MIS LYNX Conical Connection Ø5 WP"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sys-mis-v3",
+   "manufacturer": "MIS (Dentsply Sirona)",
+   "line": "V3",
+   "productStatus": "current",
+   "level": "bone-level",
+   "connectionId": "conn-mis-conical",
+   "claims": [
+    {
+     "src": "src-g2-mis-01",
+     "page": 38,
+     "quote": "V3 Conical Connection Ø3.30 NP",
+     "note": "US Conical Connection catalog Rev.11. V3 has no WP: the Ø5 V3 implant is SP."
+    }
+   ],
+   "notes": "V3 narrow (NP, color code \"VN\" in the parts tables) has its own parts (VN- codes), different from the C1/MIS LYNX NP parts (CN- codes). V3 SP shares the CS- parts with C1 and MIS LYNX. The Ø5 V3 implant is SP, not WP.",
+   "platforms": [
+    {
+     "id": "mis-v3-np",
+     "label": "NP \"VN\" (V3, implant Ø3.30)",
+     "claim": {
+      "src": "src-g2-mis-01",
+      "page": 38,
+      "quote": "V3 Conical Connection Ø3.30 NP",
+      "note": "Platform from the implant page header of the US Conical Connection catalog. Parts tables list the platform and, separately, the implant lines each part is for. The parts tables give V3 NP its own color code \"VN\" (blue) and its own VN- parts (read on the rendered page)."
+     },
+     "implantDiameters": [
+      {
+       "mm": "3.30",
+       "src": "src-g2-mis-01",
+       "page": 38,
+       "quote": "V3 Conical Connection Ø3.30 NP"
+      }
+     ]
+    },
+    {
+     "id": "mis-v3-sp",
+     "label": "SP (V3, implants Ø3.90 / Ø4.30 / Ø5)",
+     "claim": {
+      "src": "src-g2-mis-01",
+      "page": 40,
+      "quote": "V3 Conical Connection Ø3.90 SP",
+      "note": "Platform from the implant page header of the US Conical Connection catalog. Parts tables list the platform and, separately, the implant lines each part is for."
+     },
+     "implantDiameters": [
+      {
+       "mm": "3.90",
+       "src": "src-g2-mis-01",
+       "page": 40,
+       "quote": "V3 Conical Connection Ø3.90 SP"
+      },
+      {
+       "mm": "4.30",
+       "src": "src-g2-mis-01",
+       "page": 42,
+       "quote": "V3 Conical Connection Ø4.30 SP"
+      },
+      {
+       "mm": "5",
+       "src": "src-g2-mis-01",
+       "page": 44,
+       "quote": "V3 Conical Connection Ø5 SP"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sys-mis-seven",
+   "manufacturer": "MIS (Dentsply Sirona)",
+   "line": "SEVEN (incl. SEVEN XD)",
+   "productStatus": "current",
+   "level": "bone-level",
+   "connectionId": "conn-mis-ihex",
+   "claims": [
+    {
+     "src": "src-g2-mis-02",
+     "page": 3,
+     "quote": "SEVEN XD Implant 4-23",
+     "note": "US Internal Hexagon catalog Rev.20 (2024); the international Rev.21 (2025) is one revision newer and lists the same digital parts plus NP H=3 ti-bases. SEVEN XD (Ø3.30-Ø5) is SEVEN supplied with single-use drills; same platform headers."
+    }
+   ],
+   "notes": "Platforms NP, SP, WP. Digital parts are listed per platform for the whole internal-hex catalog (SEVEN and M4).",
+   "platforms": [
+    {
+     "id": "mis-seven-np",
+     "label": "NP (SEVEN, implant Ø3.30)",
+     "claim": {
+      "src": "src-g2-mis-02",
+      "page": 16,
+      "quote": "SEVEN Implant Internal Hex. Ø3.30 NP",
+      "note": "Platform from the implant page header of the US Internal Hexagon catalog. The parts tables list parts by platform only (NP/SP/WP, internal hex), with no implant-line column.",
+      "extraSrc": [
+       {
+        "src": "src-g2-mis-02",
+        "page": 6,
+        "quote": "SEVEN XD Implant Internal Hex. Ø3.30 NP"
+       }
+      ]
+     },
+     "implantDiameters": [
+      {
+       "mm": "3.30",
+       "src": "src-g2-mis-02",
+       "page": 16,
+       "quote": "SEVEN Implant Internal Hex. Ø3.30 NP"
+      }
+     ]
+    },
+    {
+     "id": "mis-seven-sp",
+     "label": "SP (SEVEN, implants Ø3.75 / Ø4.20)",
+     "claim": {
+      "src": "src-g2-mis-02",
+      "page": 18,
+      "quote": "SEVEN Implant Internal Hex. Ø3.75 SP",
+      "note": "Platform from the implant page header of the US Internal Hexagon catalog. The parts tables list parts by platform only (NP/SP/WP, internal hex), with no implant-line column.",
+      "extraSrc": [
+       {
+        "src": "src-g2-mis-02",
+        "page": 8,
+        "quote": "SEVEN XD Implant Internal Hex. Ø3.75 SP"
+       }
+      ]
+     },
+     "implantDiameters": [
+      {
+       "mm": "3.75",
+       "src": "src-g2-mis-02",
+       "page": 18,
+       "quote": "SEVEN Implant Internal Hex. Ø3.75 SP"
+      },
+      {
+       "mm": "4.20",
+       "src": "src-g2-mis-02",
+       "page": 20,
+       "quote": "SEVEN Implant Internal Hex. Ø4.20 SP"
+      }
+     ]
+    },
+    {
+     "id": "mis-seven-wp",
+     "label": "WP (SEVEN, implants Ø5 / Ø6)",
+     "claim": {
+      "src": "src-g2-mis-02",
+      "page": 22,
+      "quote": "SEVEN Implant Internal Hex. Ø5 WP",
+      "note": "Platform from the implant page header of the US Internal Hexagon catalog. The parts tables list parts by platform only (NP/SP/WP, internal hex), with no implant-line column.",
+      "extraSrc": [
+       {
+        "src": "src-g2-mis-02",
+        "page": 12,
+        "quote": "SEVEN XD Implant Internal Hex. Ø5 WP"
+       }
+      ]
+     },
+     "implantDiameters": [
+      {
+       "mm": "5",
+       "src": "src-g2-mis-02",
+       "page": 22,
+       "quote": "SEVEN Implant Internal Hex. Ø5 WP"
+      },
+      {
+       "mm": "6",
+       "src": "src-g2-mis-02",
+       "page": 24,
+       "quote": "SEVEN Implant Internal Hex. Ø6 WP"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sys-mis-m4",
+   "manufacturer": "MIS (Dentsply Sirona)",
+   "line": "M4",
+   "productStatus": "current",
+   "level": "bone-level",
+   "connectionId": "conn-mis-ihex",
+   "claims": [
+    {
+     "src": "src-g2-mis-02",
+     "page": 3,
+     "quote": "M4 Implant 24-33",
+     "note": "US Internal Hexagon catalog Rev.20 (2024)."
+    }
+   ],
+   "notes": "Platforms NP, SP, WP; same digital parts per platform as SEVEN.",
+   "platforms": [
+    {
+     "id": "mis-m4-np",
+     "label": "NP (M4, implant Ø3.30)",
+     "claim": {
+      "src": "src-g2-mis-02",
+      "page": 26,
+      "quote": "M4 Implant Internal Hex. Ø3.30 NP",
+      "note": "Platform from the implant page header of the US Internal Hexagon catalog. The parts tables list parts by platform only (NP/SP/WP, internal hex), with no implant-line column."
+     },
+     "implantDiameters": [
+      {
+       "mm": "3.30",
+       "src": "src-g2-mis-02",
+       "page": 26,
+       "quote": "M4 Implant Internal Hex. Ø3.30 NP"
+      }
+     ]
+    },
+    {
+     "id": "mis-m4-sp",
+     "label": "SP (M4, implants Ø3.75 / Ø4.20)",
+     "claim": {
+      "src": "src-g2-mis-02",
+      "page": 28,
+      "quote": "M4 Implant Internal Hex. Ø3.75 SP",
+      "note": "Platform from the implant page header of the US Internal Hexagon catalog. The parts tables list parts by platform only (NP/SP/WP, internal hex), with no implant-line column."
+     },
+     "implantDiameters": [
+      {
+       "mm": "3.75",
+       "src": "src-g2-mis-02",
+       "page": 28,
+       "quote": "M4 Implant Internal Hex. Ø3.75 SP"
+      },
+      {
+       "mm": "4.20",
+       "src": "src-g2-mis-02",
+       "page": 30,
+       "quote": "M4 Implant Internal Hex. Ø4.20 SP"
+      }
+     ]
+    },
+    {
+     "id": "mis-m4-wp",
+     "label": "WP (M4, implants Ø5 / Ø6)",
+     "claim": {
+      "src": "src-g2-mis-02",
+      "page": 32,
+      "quote": "M4 Implant Internal Hex. Ø5 WP",
+      "note": "Platform from the implant page header of the US Internal Hexagon catalog. The parts tables list parts by platform only (NP/SP/WP, internal hex), with no implant-line column."
+     },
+     "implantDiameters": [
+      {
+       "mm": "5",
+       "src": "src-g2-mis-02",
+       "page": 32,
+       "quote": "M4 Implant Internal Hex. Ø5 WP"
+      },
+      {
+       "mm": "6",
+       "src": "src-g2-mis-02",
+       "page": 34,
+       "quote": "M4 Implant Internal Hex. Ø6 WP"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "instruments": [
+  {
+   "id": "inst-mis-cn-tb-ar",
+   "kind": "ti-base",
+   "name": "Ti-Base, anti-rotation, conical NP (C1 / MIS LYNX)",
+   "manufacturer": "MIS (Dentsply Sirona)",
+   "articleNumbers": [
+    "CN-TB001"
+   ],
+   "fitsConnectionIds": [
+    "conn-mis-conical"
+   ],
+   "fits": [
+    {
+     "sys": "sys-mis-c1",
+     "plat": "mis-c1-np",
+     "src": "src-g2-mis-01",
+     "page": 85,
+     "quote": "CN-TB001 NP MIS LYNX*/C1 Ø4.2, H=0.5, C=4"
+    },
+    {
+     "sys": "sys-mis-lynx",
+     "plat": "mis-lynx-np",
+     "src": "src-g2-mis-01",
+     "page": 85,
+     "quote": "CN-TB001 NP MIS LYNX*/C1 Ø4.2, H=0.5, C=4"
+    }
+   ],
+   "note": "Only the H=0.5 height is listed for C1/MIS LYNX NP (the H=1.5 and H=3 NP anti-rotation ti-bases are VN-, V3 only). Prosthetic screw MN-S0160."
+  },
+  {
+   "id": "inst-mis-vn-tb-ar",
+   "kind": "ti-base",
+   "name": "Ti-Base, anti-rotation, conical NP \"VN\" (V3)",
+   "manufacturer": "MIS (Dentsply Sirona)",
+   "articleNumbers": [
+    "VN-TB001",
+    "VN-TB015",
+    "VN-TB030"
+   ],
+   "fitsConnectionIds": [
+    "conn-mis-conical"
+   ],
+   "fits": [
+    {
+     "sys": "sys-mis-v3",
+     "plat": "mis-v3-np",
+     "src": "src-g2-mis-01",
+     "page": 85,
+     "quote": "VN-TB001* NP V3* Ø4.2, H=0.5, C=4"
+    }
+   ],
+   "note": "Gingival heights 0.5 / 1.5 / 3 mm. Not available in Canada (catalog asterisk). Prosthetic screw MN-S0160."
+  },
+  {
+   "id": "inst-mis-cs-tb-ar",
+   "kind": "ti-base",
+   "name": "Ti-Base, anti-rotation, conical SP (C1 / MIS LYNX / V3)",
+   "manufacturer": "MIS (Dentsply Sirona)",
+   "articleNumbers": [
+    "CS-TB001",
+    "CS-TB015",
+    "CS-TB030"
+   ],
+   "fitsConnectionIds": [
+    "conn-mis-conical"
+   ],
+   "fits": [
+    {
+     "sys": "sys-mis-c1",
+     "plat": "mis-c1-sp",
+     "src": "src-g2-mis-01",
+     "page": 85,
+     "quote": "CS-TB001 SP MIS LYNX*/C1/V3* Ø4.3, H=0.5, C=4"
+    },
+    {
+     "sys": "sys-mis-lynx",
+     "plat": "mis-lynx-sp",
+     "src": "src-g2-mis-01",
+     "page": 85,
+     "quote": "CS-TB001 SP MIS LYNX*/C1/V3* Ø4.3, H=0.5, C=4"
+    },
+    {
+     "sys": "sys-mis-v3",
+     "plat": "mis-v3-sp",
+     "src": "src-g2-mis-01",
+     "page": 85,
+     "quote": "CS-TB001 SP MIS LYNX*/C1/V3* Ø4.3, H=0.5, C=4"
+    }
+   ],
+   "note": "Gingival heights 0.5 / 1.5 / 3 mm. Prosthetic screw MD-S0220."
+  },
+  {
+   "id": "inst-mis-cw-tb-ar",
+   "kind": "ti-base",
+   "name": "Ti-Base, anti-rotation, conical WP (C1 / MIS LYNX)",
+   "manufacturer": "MIS (Dentsply Sirona)",
+   "articleNumbers": [
+    "CW-TB001",
+    "CW-TB015",
+    "CW-TB030"
+   ],
+   "fitsConnectionIds": [
+    "conn-mis-conical"
+   ],
+   "fits": [
+    {
+     "sys": "sys-mis-c1",
+     "plat": "mis-c1-wp",
+     "src": "src-g2-mis-01",
+     "page": 85,
+     "quote": "CW-TB001 WP MIS LYNX*/C1 Ø5.7, H=0.5, C=4"
+    },
+    {
+     "sys": "sys-mis-lynx",
+     "plat": "mis-lynx-wp",
+     "src": "src-g2-mis-01",
+     "page": 85,
+     "quote": "CW-TB001 WP MIS LYNX*/C1 Ø5.7, H=0.5, C=4"
+    }
+   ],
+   "note": "Gingival heights 0.5 / 1.5 / 3 mm. Prosthetic screw MD-S0220."
+  },
+  {
+   "id": "inst-mis-cn-in",
+   "kind": "ti-base",
+   "name": "Incisor esthetic Ti abutment (ti-base, C=6), conical NP (C1 / MIS LYNX)",
+   "manufacturer": "MIS (Dentsply Sirona)",
+   "articleNumbers": [
+    "CN-IN060",
+    "CN-IN160",
+    "CN-IN360"
+   ],
+   "fitsConnectionIds": [
+    "conn-mis-conical"
+   ],
+   "fits": [
+    {
+     "sys": "sys-mis-c1",
+     "plat": "mis-c1-np",
+     "src": "src-g2-mis-01",
+     "page": 86,
+     "quote": "CN-IN160 NP MIS LYNX*/C1 Ø4.2, H=1.5, C=6",
+     "checkArticles": false,
+     "extraSrc": [
+      {
+       "src": "src-g2-mis-01",
+       "page": 85,
+       "quote": "CN-IN060 NP MIS LYNX*/C1 Ø4.2, H=0.5, C=6"
+      }
+     ]
+    },
+    {
+     "sys": "sys-mis-lynx",
+     "plat": "mis-lynx-np",
+     "src": "src-g2-mis-01",
+     "page": 86,
+     "quote": "CN-IN160 NP MIS LYNX*/C1 Ø4.2, H=1.5, C=6",
+     "checkArticles": false,
+     "extraSrc": [
+      {
+       "src": "src-g2-mis-01",
+       "page": 85,
+       "quote": "CN-IN060 NP MIS LYNX*/C1 Ø4.2, H=0.5, C=6"
+      }
+     ]
+    }
+   ],
+   "note": "Listed in the Ti-Bases section of the catalog (crown height C=6). The H=0.5 row is on the previous page, so articles are checked over two pages."
+  },
+  {
+   "id": "inst-mis-vn-in",
+   "kind": "ti-base",
+   "name": "Incisor esthetic Ti abutment (ti-base, C=6), conical NP \"VN\" (V3)",
+   "manufacturer": "MIS (Dentsply Sirona)",
+   "articleNumbers": [
+    "VN-IN060",
+    "VN-IN160",
+    "VN-IN360"
+   ],
+   "fitsConnectionIds": [
+    "conn-mis-conical"
+   ],
+   "fits": [
+    {
+     "sys": "sys-mis-v3",
+     "plat": "mis-v3-np",
+     "src": "src-g2-mis-01",
+     "page": 86,
+     "quote": "VN-IN160* NP V3* Ø4.2, H=1.5, C=6",
+     "checkArticles": false,
+     "extraSrc": [
+      {
+       "src": "src-g2-mis-01",
+       "page": 85,
+       "quote": "VN-IN060* NP V3* Ø4.2, H=0.5, C=6"
+      }
+     ]
+    }
+   ],
+   "note": "Listed in the Ti-Bases section of the catalog (crown height C=6). The H=0.5 row is on the previous page, so articles are checked over two pages. Not available in Canada."
+  },
+  {
+   "id": "inst-mis-cs-in",
+   "kind": "ti-base",
+   "name": "Incisor esthetic Ti abutment (ti-base, C=6), conical SP (C1 / MIS LYNX / V3)",
+   "manufacturer": "MIS (Dentsply Sirona)",
+   "articleNumbers": [
+    "CS-IN060",
+    "CS-IN160",
+    "CS-IN360"
+   ],
+   "fitsConnectionIds": [
+    "conn-mis-conical"
+   ],
+   "fits": [
+    {
+     "sys": "sys-mis-c1",
+     "plat": "mis-c1-sp",
+     "src": "src-g2-mis-01",
+     "page": 86,
+     "quote": "CS-IN160 SP MIS LYNX*/C1/V3* Ø4.3, H=1.5, C=6",
+     "checkArticles": false,
+     "extraSrc": [
+      {
+       "src": "src-g2-mis-01",
+       "page": 85,
+       "quote": "CS-IN060 SP MIS LYNX*/C1/V3* Ø4.3, H=0.5, C=6"
+      }
+     ]
+    },
+    {
+     "sys": "sys-mis-lynx",
+     "plat": "mis-lynx-sp",
+     "src": "src-g2-mis-01",
+     "page": 86,
+     "quote": "CS-IN160 SP MIS LYNX*/C1/V3* Ø4.3, H=1.5, C=6",
+     "checkArticles": false,
+     "extraSrc": [
+      {
+       "src": "src-g2-mis-01",
+       "page": 85,
+       "quote": "CS-IN060 SP MIS LYNX*/C1/V3* Ø4.3, H=0.5, C=6"
+      }
+     ]
+    },
+    {
+     "sys": "sys-mis-v3",
+     "plat": "mis-v3-sp",
+     "src": "src-g2-mis-01",
+     "page": 86,
+     "quote": "CS-IN160 SP MIS LYNX*/C1/V3* Ø4.3, H=1.5, C=6",
+     "checkArticles": false,
+     "extraSrc": [
+      {
+       "src": "src-g2-mis-01",
+       "page": 85,
+       "quote": "CS-IN060 SP MIS LYNX*/C1/V3* Ø4.3, H=0.5, C=6"
+      }
+     ]
+    }
+   ],
+   "note": "Listed in the Ti-Bases section of the catalog (crown height C=6). The H=0.5 row is on the previous page, so articles are checked over two pages. No WP version."
+  },
+  {
+   "id": "inst-mis-cn-tb002",
+   "kind": "ti-base",
+   "name": "Ti-Base, free rotation, conical NP H=0.5 (C1 / MIS LYNX)",
+   "manufacturer": "MIS (Dentsply Sirona)",
+   "articleNumbers": [
+    "CN-TB002"
+   ],
+   "fitsConnectionIds": [
+    "conn-mis-conical"
+   ],
+   "fits": [
+    {
+     "sys": "sys-mis-c1",
+     "plat": "mis-c1-np",
+     "src": "src-g2-mis-01",
+     "page": 86,
+     "quote": "CN-TB002 NP MIS LYNX*/C1 Ø4.25, H=0.5, C=4"
+    },
+    {
+     "sys": "sys-mis-lynx",
+     "plat": "mis-lynx-np",
+     "src": "src-g2-mis-01",
+     "page": 86,
+     "quote": "CN-TB002 NP MIS LYNX*/C1 Ø4.25, H=0.5, C=4"
+    }
+   ],
+   "note": "Free rotation (non-engaging): for multiple-unit screw-retained work the catalog recommends cementing the bridge intra-orally."
+  },
+  {
+   "id": "inst-mis-cn-tbf15",
+   "kind": "ti-base",
+   "name": "Ti-Base, free rotation, conical NP H=1.5 (CN-TBF15)",
+   "manufacturer": "MIS (Dentsply Sirona)",
+   "articleNumbers": [
+    "CN-TBF15"
+   ],
+   "fitsConnectionIds": [
+    "conn-mis-conical"
+   ],
+   "fits": [
+    {
+     "sys": "sys-mis-c1",
+     "plat": "mis-c1-np",
+     "src": "src-g2-mis-01",
+     "page": 86,
+     "quote": "CN-TBF15 NP C1/V3* Ø4.2, H=1.5, C=4",
+     "extraSrc": [
+      {
+       "src": "src-g2-mis-03",
+       "page": 95,
+       "quote": "CN-TBF15 NP MIS LYNX/C1 Ø4.25, H=1.5, C=4"
+      }
+     ],
+     "note": "Row read on the rendered page. The US and the international catalog agree on C1."
+    },
+    {
+     "sys": "sys-mis-v3",
+     "plat": "mis-v3-np",
+     "src": "src-g2-mis-01",
+     "page": 86,
+     "quote": "CN-TBF15 NP C1/V3* Ø4.2, H=1.5, C=4",
+     "ready": false,
+     "extraSrc": [
+      {
+       "src": "src-g2-mis-03",
+       "page": 95,
+       "quote": "CN-TBF15 NP MIS LYNX/C1 Ø4.25, H=1.5, C=4"
+      }
+     ],
+     "note": "Conflict: the US catalog (Rev.11) lists CN-TBF15 for \"C1/V3*\" (Ø4.2), but the international catalog (also Rev.11) lists it for \"MIS LYNX/C1\" (Ø4.25) and not V3. All other V3 NP parts are VN- codes. Left unconfirmed for Max; MIS LYNX NP is not entered for this part."
+    }
+   ],
+   "note": "Free rotation (non-engaging): for multiple-unit screw-retained work the catalog recommends cementing the bridge intra-orally. CN-TBF30 (NP H=3, C1) is marked \"Not available in the USA\" and is not entered."
+  },
+  {
+   "id": "inst-mis-cs-tb-fr",
+   "kind": "ti-base",
+   "name": "Ti-Base, free rotation, conical SP (C1 / MIS LYNX / V3)",
+   "manufacturer": "MIS (Dentsply Sirona)",
+   "articleNumbers": [
+    "CS-TB002",
+    "CS-TBF15",
+    "CS-TBF30"
+   ],
+   "fitsConnectionIds": [
+    "conn-mis-conical"
+   ],
+   "fits": [
+    {
+     "sys": "sys-mis-c1",
+     "plat": "mis-c1-sp",
+     "src": "src-g2-mis-01",
+     "page": 86,
+     "quote": "CS-TB002 SP MIS LYNX*/C1/V3* Ø4.3, H=0.5, C=4"
+    },
+    {
+     "sys": "sys-mis-lynx",
+     "plat": "mis-lynx-sp",
+     "src": "src-g2-mis-01",
+     "page": 86,
+     "quote": "CS-TB002 SP MIS LYNX*/C1/V3* Ø4.3, H=0.5, C=4"
+    },
+    {
+     "sys": "sys-mis-v3",
+     "plat": "mis-v3-sp",
+     "src": "src-g2-mis-01",
+     "page": 86,
+     "quote": "CS-TB002 SP MIS LYNX*/C1/V3* Ø4.3, H=0.5, C=4"
+    }
+   ],
+   "note": "Free rotation (non-engaging): for multiple-unit screw-retained work the catalog recommends cementing the bridge intra-orally. Gingival heights 0.5 / 1.5 / 3 mm."
+  },
+  {
+   "id": "inst-mis-cw-tb-fr",
+   "kind": "ti-base",
+   "name": "Ti-Base, free rotation, conical WP (C1 / MIS LYNX)",
+   "manufacturer": "MIS (Dentsply Sirona)",
+   "articleNumbers": [
+    "CW-TB002",
+    "CW-TBF15",
+    "CW-TBF30"
+   ],
+   "fitsConnectionIds": [
+    "conn-mis-conical"
+   ],
+   "fits": [
+    {
+     "sys": "sys-mis-c1",
+     "plat": "mis-c1-wp",
+     "src": "src-g2-mis-01",
+     "page": 86,
+     "quote": "CW-TB002 WP MIS LYNX*/C1 Ø5.7, H=0.5, C=4"
+    },
+    {
+     "sys": "sys-mis-lynx",
+     "plat": "mis-lynx-wp",
+     "src": "src-g2-mis-01",
+     "page": 86,
+     "quote": "CW-TB002 WP MIS LYNX*/C1 Ø5.7, H=0.5, C=4"
+    }
+   ],
+   "note": "Free rotation (non-engaging): for multiple-unit screw-retained work the catalog recommends cementing the bridge intra-orally. Gingival heights 0.5 / 1.5 / 3 mm."
+  },
+  {
+   "id": "inst-mis-cn-sp",
+   "kind": "scan-body",
+   "name": "Scan post, conical NP (C1 / MIS LYNX)",
+   "manufacturer": "MIS (Dentsply Sirona)",
+   "articleNumbers": [
+    "CN-SP102"
+   ],
+   "fitsConnectionIds": [
+    "conn-mis-conical"
+   ],
+   "fits": [
+    {
+     "sys": "sys-mis-c1",
+     "plat": "mis-c1-np",
+     "src": "src-g2-mis-01",
+     "page": 87,
+     "quote": "CN-SP102 NP MIS LYNX*/C1"
+    },
+    {
+     "sys": "sys-mis-lynx",
+     "plat": "mis-lynx-np",
+     "src": "src-g2-mis-01",
+     "page": 87,
+     "quote": "CN-SP102 NP MIS LYNX*/C1"
+    }
+   ],
+   "note": "Scan post, conical connection, L=10, titanium. Prosthetic screw (20 Ncm) MN-S0160 for NP, MD-S0220 for SP/WP."
+  },
+  {
+   "id": "inst-mis-vn-sp",
+   "kind": "scan-body",
+   "name": "Scan post, conical NP \"VN\" (V3)",
+   "manufacturer": "MIS (Dentsply Sirona)",
+   "articleNumbers": [
+    "VN-SP102"
+   ],
+   "fitsConnectionIds": [
+    "conn-mis-conical"
+   ],
+   "fits": [
+    {
+     "sys": "sys-mis-v3",
+     "plat": "mis-v3-np",
+     "src": "src-g2-mis-01",
+     "page": 87,
+     "quote": "VN-SP102* NP V3* Scan post, conical"
+    }
+   ],
+   "note": "Scan post, conical connection, L=10, titanium. Prosthetic screw (20 Ncm) MN-S0160 for NP, MD-S0220 for SP/WP. Not available in Canada."
+  },
+  {
+   "id": "inst-mis-cs-sp",
+   "kind": "scan-body",
+   "name": "Scan post, conical SP (C1 / MIS LYNX / V3)",
+   "manufacturer": "MIS (Dentsply Sirona)",
+   "articleNumbers": [
+    "CS-SP102"
+   ],
+   "fitsConnectionIds": [
+    "conn-mis-conical"
+   ],
+   "fits": [
+    {
+     "sys": "sys-mis-c1",
+     "plat": "mis-c1-sp",
+     "src": "src-g2-mis-01",
+     "page": 87,
+     "quote": "CS-SP102 SP MIS LYNX*/C1/V3* connection"
+    },
+    {
+     "sys": "sys-mis-lynx",
+     "plat": "mis-lynx-sp",
+     "src": "src-g2-mis-01",
+     "page": 87,
+     "quote": "CS-SP102 SP MIS LYNX*/C1/V3* connection"
+    },
+    {
+     "sys": "sys-mis-v3",
+     "plat": "mis-v3-sp",
+     "src": "src-g2-mis-01",
+     "page": 87,
+     "quote": "CS-SP102 SP MIS LYNX*/C1/V3* connection"
+    }
+   ],
+   "note": "Scan post, conical connection, L=10, titanium. Prosthetic screw (20 Ncm) MN-S0160 for NP, MD-S0220 for SP/WP."
+  },
+  {
+   "id": "inst-mis-cw-sp",
+   "kind": "scan-body",
+   "name": "Scan post, conical WP (C1 / MIS LYNX)",
+   "manufacturer": "MIS (Dentsply Sirona)",
+   "articleNumbers": [
+    "CW-SP102"
+   ],
+   "fitsConnectionIds": [
+    "conn-mis-conical"
+   ],
+   "fits": [
+    {
+     "sys": "sys-mis-c1",
+     "plat": "mis-c1-wp",
+     "src": "src-g2-mis-01",
+     "page": 87,
+     "quote": "CW-SP102 WP MIS LYNX*/C1"
+    },
+    {
+     "sys": "sys-mis-lynx",
+     "plat": "mis-lynx-wp",
+     "src": "src-g2-mis-01",
+     "page": 87,
+     "quote": "CW-SP102 WP MIS LYNX*/C1"
+    }
+   ],
+   "note": "Scan post, conical connection, L=10, titanium. Prosthetic screw (20 Ncm) MN-S0160 for NP, MD-S0220 for SP/WP."
+  },
+  {
+   "id": "inst-mis-cn-man",
+   "kind": "analog",
+   "name": "Digital model analog, conical NP (C1 / MIS LYNX)",
+   "manufacturer": "MIS (Dentsply Sirona)",
+   "articleNumbers": [
+    "CN-MAN10"
+   ],
+   "fitsConnectionIds": [
+    "conn-mis-conical"
+   ],
+   "fits": [
+    {
+     "sys": "sys-mis-c1",
+     "plat": "mis-c1-np",
+     "src": "src-g2-mis-01",
+     "page": 88,
+     "quote": "CN-MAN10 NP MIS LYNX*/C1 Ø3.3, L=10"
+    },
+    {
+     "sys": "sys-mis-lynx",
+     "plat": "mis-lynx-np",
+     "src": "src-g2-mis-01",
+     "page": 88,
+     "quote": "CN-MAN10 NP MIS LYNX*/C1 Ø3.3, L=10"
+    }
+   ],
+   "note": "Digital model analog (for printed models), conical connection, titanium, L=10."
+  },
+  {
+   "id": "inst-mis-vn-man",
+   "kind": "analog",
+   "name": "Digital model analog, conical NP \"VN\" (V3)",
+   "manufacturer": "MIS (Dentsply Sirona)",
+   "articleNumbers": [
+    "VN-MAN10"
+   ],
+   "fitsConnectionIds": [
+    "conn-mis-conical"
+   ],
+   "fits": [
+    {
+     "sys": "sys-mis-v3",
+     "plat": "mis-v3-np",
+     "src": "src-g2-mis-01",
+     "page": 88,
+     "quote": "VN-MAN10* NP V3* Ø3.3, L=10"
+    }
+   ],
+   "note": "Digital model analog (for printed models), conical connection, titanium, L=10. Not available in Canada."
+  },
+  {
+   "id": "inst-mis-cs-man",
+   "kind": "analog",
+   "name": "Digital model analog, conical SP (C1 / MIS LYNX / V3)",
+   "manufacturer": "MIS (Dentsply Sirona)",
+   "articleNumbers": [
+    "CS-MAN10"
+   ],
+   "fitsConnectionIds": [
+    "conn-mis-conical"
+   ],
+   "fits": [
+    {
+     "sys": "sys-mis-c1",
+     "plat": "mis-c1-sp",
+     "src": "src-g2-mis-01",
+     "page": 88,
+     "quote": "CS-MAN10 SP MIS LYNX*/C1/V3* Ø3.8, L=10"
+    },
+    {
+     "sys": "sys-mis-lynx",
+     "plat": "mis-lynx-sp",
+     "src": "src-g2-mis-01",
+     "page": 88,
+     "quote": "CS-MAN10 SP MIS LYNX*/C1/V3* Ø3.8, L=10"
+    },
+    {
+     "sys": "sys-mis-v3",
+     "plat": "mis-v3-sp",
+     "src": "src-g2-mis-01",
+     "page": 88,
+     "quote": "CS-MAN10 SP MIS LYNX*/C1/V3* Ø3.8, L=10"
+    }
+   ],
+   "note": "Digital model analog (for printed models), conical connection, titanium, L=10."
+  },
+  {
+   "id": "inst-mis-cw-man",
+   "kind": "analog",
+   "name": "Digital model analog, conical WP (C1 / MIS LYNX)",
+   "manufacturer": "MIS (Dentsply Sirona)",
+   "articleNumbers": [
+    "CW-MAN10"
+   ],
+   "fitsConnectionIds": [
+    "conn-mis-conical"
+   ],
+   "fits": [
+    {
+     "sys": "sys-mis-c1",
+     "plat": "mis-c1-wp",
+     "src": "src-g2-mis-01",
+     "page": 88,
+     "quote": "CW-MAN10 WP MIS LYNX*/C1 Ø4.6, L=10"
+    },
+    {
+     "sys": "sys-mis-lynx",
+     "plat": "mis-lynx-wp",
+     "src": "src-g2-mis-01",
+     "page": 88,
+     "quote": "CW-MAN10 WP MIS LYNX*/C1 Ø4.6, L=10"
+    }
+   ],
+   "note": "Digital model analog (for printed models), conical connection, titanium, L=10."
+  },
+  {
+   "id": "inst-mis-mn-tb-ar",
+   "kind": "ti-base",
+   "name": "Ti-Base, anti-rotation, internal hex NP (standard + concave)",
+   "manufacturer": "MIS (Dentsply Sirona)",
+   "articleNumbers": [
+    "MN-TB001",
+    "MN-TBC15"
+   ],
+   "fitsConnectionIds": [
+    "conn-mis-ihex"
+   ],
+   "fits": [
+    {
+     "sys": "sys-mis-seven",
+     "plat": "mis-seven-np",
+     "src": "src-g2-mis-02",
+     "page": 88,
+     "quote": "MN-TB001 NP Ø4.2, H=0.5, C=4",
+     "extraSrc": [
+      {
+       "src": "src-g2-mis-02",
+       "page": 88,
+       "quote": "MN-TBC15* NP Ø4.2, H=1.5, C=4"
+      }
+     ]
+    },
+    {
+     "sys": "sys-mis-m4",
+     "plat": "mis-m4-np",
+     "src": "src-g2-mis-02",
+     "page": 88,
+     "quote": "MN-TB001 NP Ø4.2, H=0.5, C=4",
+     "extraSrc": [
+      {
+       "src": "src-g2-mis-02",
+       "page": 88,
+       "quote": "MN-TBC15* NP Ø4.2, H=1.5, C=4"
+      }
+     ]
+    }
+   ],
+   "note": "MN-TB001 straight (H=0.5); MN-TBC15 concave emergence (H=1.5, not available in Canada). Prosthetic screw MN-S0160."
+  },
+  {
+   "id": "inst-mis-md-tb-ar",
+   "kind": "ti-base",
+   "name": "Ti-Base, anti-rotation, internal hex SP (standard + concave)",
+   "manufacturer": "MIS (Dentsply Sirona)",
+   "articleNumbers": [
+    "MD-TB001",
+    "MD-TBC15",
+    "MD-TBC30"
+   ],
+   "fitsConnectionIds": [
+    "conn-mis-ihex"
+   ],
+   "fits": [
+    {
+     "sys": "sys-mis-seven",
+     "plat": "mis-seven-sp",
+     "src": "src-g2-mis-02",
+     "page": 88,
+     "quote": "MD-TB001 SP Ø4.3, H=0.5, C=4",
+     "extraSrc": [
+      {
+       "src": "src-g2-mis-02",
+       "page": 88,
+       "quote": "MD-TBC15* SP Ø4.3, H=1.5, C=4"
+      }
+     ]
+    },
+    {
+     "sys": "sys-mis-m4",
+     "plat": "mis-m4-sp",
+     "src": "src-g2-mis-02",
+     "page": 88,
+     "quote": "MD-TB001 SP Ø4.3, H=0.5, C=4",
+     "extraSrc": [
+      {
+       "src": "src-g2-mis-02",
+       "page": 88,
+       "quote": "MD-TBC15* SP Ø4.3, H=1.5, C=4"
+      }
+     ]
+    }
+   ],
+   "note": "MD-TB001 straight (H=0.5); MD-TBC15 / MD-TBC30 concave emergence (H=1.5 / 3, not available in Canada). Prosthetic screw MD-S0220."
+  },
+  {
+   "id": "inst-mis-mw-tb-ar",
+   "kind": "ti-base",
+   "name": "Ti-Base, anti-rotation, internal hex WP (standard + concave)",
+   "manufacturer": "MIS (Dentsply Sirona)",
+   "articleNumbers": [
+    "MW-TB001",
+    "MW-TBC15",
+    "MW-TBC30"
+   ],
+   "fitsConnectionIds": [
+    "conn-mis-ihex"
+   ],
+   "fits": [
+    {
+     "sys": "sys-mis-seven",
+     "plat": "mis-seven-wp",
+     "src": "src-g2-mis-02",
+     "page": 88,
+     "quote": "MW-TB001 WP Ø5.7, H=0.5, C=4",
+     "extraSrc": [
+      {
+       "src": "src-g2-mis-02",
+       "page": 88,
+       "quote": "MW-TBC15* WP Ø5.7, H=1.5, C=4"
+      }
+     ]
+    },
+    {
+     "sys": "sys-mis-m4",
+     "plat": "mis-m4-wp",
+     "src": "src-g2-mis-02",
+     "page": 88,
+     "quote": "MW-TB001 WP Ø5.7, H=0.5, C=4",
+     "extraSrc": [
+      {
+       "src": "src-g2-mis-02",
+       "page": 88,
+       "quote": "MW-TBC15* WP Ø5.7, H=1.5, C=4"
+      }
+     ]
+    }
+   ],
+   "note": "MW-TB001 straight (H=0.5); MW-TBC15 / MW-TBC30 concave emergence (H=1.5 / 3, not available in Canada). Prosthetic screw MD-S0220."
+  },
+  {
+   "id": "inst-mis-mn-tb-fr",
+   "kind": "ti-base",
+   "name": "Ti-Base, free rotation, internal hex NP (standard + concave)",
+   "manufacturer": "MIS (Dentsply Sirona)",
+   "articleNumbers": [
+    "MN-TB002",
+    "MN-FTB15"
+   ],
+   "fitsConnectionIds": [
+    "conn-mis-ihex"
+   ],
+   "fits": [
+    {
+     "sys": "sys-mis-seven",
+     "plat": "mis-seven-np",
+     "src": "src-g2-mis-02",
+     "page": 88,
+     "quote": "MN-TB002 NP Ø4, H=0.5, C=4"
+    },
+    {
+     "sys": "sys-mis-m4",
+     "plat": "mis-m4-np",
+     "src": "src-g2-mis-02",
+     "page": 88,
+     "quote": "MN-TB002 NP Ø4, H=0.5, C=4"
+    }
+   ],
+   "note": "Free rotation (non-engaging), for multiple-unit work. MN-FTB15 is the concave H=1.5 version (not available in Canada)."
+  },
+  {
+   "id": "inst-mis-md-tb-fr",
+   "kind": "ti-base",
+   "name": "Ti-Base, free rotation, internal hex SP (standard + concave)",
+   "manufacturer": "MIS (Dentsply Sirona)",
+   "articleNumbers": [
+    "MD-TB002",
+    "MD-FTB15",
+    "MD-FTB30"
+   ],
+   "fitsConnectionIds": [
+    "conn-mis-ihex"
+   ],
+   "fits": [
+    {
+     "sys": "sys-mis-seven",
+     "plat": "mis-seven-sp",
+     "src": "src-g2-mis-02",
+     "page": 88,
+     "quote": "MD-TB002 SP Ø4.3, H=0.5, C=4"
+    },
+    {
+     "sys": "sys-mis-m4",
+     "plat": "mis-m4-sp",
+     "src": "src-g2-mis-02",
+     "page": 88,
+     "quote": "MD-TB002 SP Ø4.3, H=0.5, C=4"
+    }
+   ],
+   "note": "Free rotation (non-engaging), for multiple-unit work. MD-FTB15 / MD-FTB30 are concave (not available in Canada)."
+  },
+  {
+   "id": "inst-mis-mw-tb-fr",
+   "kind": "ti-base",
+   "name": "Ti-Base, free rotation, internal hex WP (standard + concave)",
+   "manufacturer": "MIS (Dentsply Sirona)",
+   "articleNumbers": [
+    "MW-TB002",
+    "MW-FTB15",
+    "MW-FTB30"
+   ],
+   "fitsConnectionIds": [
+    "conn-mis-ihex"
+   ],
+   "fits": [
+    {
+     "sys": "sys-mis-seven",
+     "plat": "mis-seven-wp",
+     "src": "src-g2-mis-02",
+     "page": 88,
+     "quote": "MW-TB002 WP Ø5.7, H=0.5, C=4"
+    },
+    {
+     "sys": "sys-mis-m4",
+     "plat": "mis-m4-wp",
+     "src": "src-g2-mis-02",
+     "page": 88,
+     "quote": "MW-TB002 WP Ø5.7, H=0.5, C=4"
+    }
+   ],
+   "note": "Free rotation (non-engaging), for multiple-unit work. MW-FTB15 / MW-FTB30 are concave (not available in Canada)."
+  },
+  {
+   "id": "inst-mis-mn-in",
+   "kind": "ti-base",
+   "name": "Incisor esthetic Ti abutment (ti-base, C=6), internal hex NP",
+   "manufacturer": "MIS (Dentsply Sirona)",
+   "articleNumbers": [
+    "MN-IN060"
+   ],
+   "fitsConnectionIds": [
+    "conn-mis-ihex"
+   ],
+   "fits": [
+    {
+     "sys": "sys-mis-seven",
+     "plat": "mis-seven-np",
+     "src": "src-g2-mis-02",
+     "page": 88,
+     "quote": "MN-IN060 NP Ø4.2, H=0.5, C=6"
+    },
+    {
+     "sys": "sys-mis-m4",
+     "plat": "mis-m4-np",
+     "src": "src-g2-mis-02",
+     "page": 88,
+     "quote": "MN-IN060 NP Ø4.2, H=0.5, C=6"
+    }
+   ],
+   "note": "Listed in the Ti-Bases section of the catalog."
+  },
+  {
+   "id": "inst-mis-md-in",
+   "kind": "ti-base",
+   "name": "Incisor esthetic Ti abutment (ti-base, C=6), internal hex SP",
+   "manufacturer": "MIS (Dentsply Sirona)",
+   "articleNumbers": [
+    "MD-IN060"
+   ],
+   "fitsConnectionIds": [
+    "conn-mis-ihex"
+   ],
+   "fits": [
+    {
+     "sys": "sys-mis-seven",
+     "plat": "mis-seven-sp",
+     "src": "src-g2-mis-02",
+     "page": 88,
+     "quote": "MD-IN060 SP Ø4.3, H=0.5, C=6"
+    },
+    {
+     "sys": "sys-mis-m4",
+     "plat": "mis-m4-sp",
+     "src": "src-g2-mis-02",
+     "page": 88,
+     "quote": "MD-IN060 SP Ø4.3, H=0.5, C=6"
+    }
+   ],
+   "note": "Listed in the Ti-Bases section of the catalog. No WP version."
+  },
+  {
+   "id": "inst-mis-mn-sp",
+   "kind": "scan-body",
+   "name": "Scan post, internal hex NP",
+   "manufacturer": "MIS (Dentsply Sirona)",
+   "articleNumbers": [
+    "MN-SP102"
+   ],
+   "fitsConnectionIds": [
+    "conn-mis-ihex"
+   ],
+   "fits": [
+    {
+     "sys": "sys-mis-seven",
+     "plat": "mis-seven-np",
+     "src": "src-g2-mis-02",
+     "page": 89,
+     "quote": "MN-SP102 NP MD-SP102 SP L=10 Scan post, internal hex."
+    },
+    {
+     "sys": "sys-mis-m4",
+     "plat": "mis-m4-np",
+     "src": "src-g2-mis-02",
+     "page": 89,
+     "quote": "MN-SP102 NP MD-SP102 SP L=10 Scan post, internal hex."
+    }
+   ],
+   "note": "Scan post, internal hex, L=10, titanium (also sold as scan post kit MK-0056). Prosthetic screw (20 Ncm) MN-S0160 for NP, MD-S0220 for SP/WP."
+  },
+  {
+   "id": "inst-mis-md-sp",
+   "kind": "scan-body",
+   "name": "Scan post, internal hex SP",
+   "manufacturer": "MIS (Dentsply Sirona)",
+   "articleNumbers": [
+    "MD-SP102"
+   ],
+   "fitsConnectionIds": [
+    "conn-mis-ihex"
+   ],
+   "fits": [
+    {
+     "sys": "sys-mis-seven",
+     "plat": "mis-seven-sp",
+     "src": "src-g2-mis-02",
+     "page": 89,
+     "quote": "MD-SP102 SP L=10 Scan post, internal hex."
+    },
+    {
+     "sys": "sys-mis-m4",
+     "plat": "mis-m4-sp",
+     "src": "src-g2-mis-02",
+     "page": 89,
+     "quote": "MD-SP102 SP L=10 Scan post, internal hex."
+    }
+   ],
+   "note": "Scan post, internal hex, L=10, titanium (also sold as scan post kit MK-0056). Prosthetic screw (20 Ncm) MN-S0160 for NP, MD-S0220 for SP/WP."
+  },
+  {
+   "id": "inst-mis-mw-sp",
+   "kind": "scan-body",
+   "name": "Scan post, internal hex WP",
+   "manufacturer": "MIS (Dentsply Sirona)",
+   "articleNumbers": [
+    "MW-SP102"
+   ],
+   "fitsConnectionIds": [
+    "conn-mis-ihex"
+   ],
+   "fits": [
+    {
+     "sys": "sys-mis-seven",
+     "plat": "mis-seven-wp",
+     "src": "src-g2-mis-02",
+     "page": 89,
+     "quote": "Scan post, internal hex. Titanium MW-SP102 WP"
+    },
+    {
+     "sys": "sys-mis-m4",
+     "plat": "mis-m4-wp",
+     "src": "src-g2-mis-02",
+     "page": 89,
+     "quote": "Scan post, internal hex. Titanium MW-SP102 WP"
+    }
+   ],
+   "note": "Scan post, internal hex, L=10, titanium (also sold as scan post kit MK-0056). Prosthetic screw (20 Ncm) MN-S0160 for NP, MD-S0220 for SP/WP."
+  },
+  {
+   "id": "inst-mis-mn-man",
+   "kind": "analog",
+   "name": "Digital model analog, internal hex NP",
+   "manufacturer": "MIS (Dentsply Sirona)",
+   "articleNumbers": [
+    "MN-MAN10"
+   ],
+   "fitsConnectionIds": [
+    "conn-mis-ihex"
+   ],
+   "fits": [
+    {
+     "sys": "sys-mis-seven",
+     "plat": "mis-seven-np",
+     "src": "src-g2-mis-02",
+     "page": 90,
+     "quote": "MN-MAN10 NP Ø3.30, L=10",
+     "extraSrc": [
+      {
+       "src": "src-g2-mis-04",
+       "page": 80,
+       "quote": "MN-MAN10"
+      }
+     ]
+    },
+    {
+     "sys": "sys-mis-m4",
+     "plat": "mis-m4-np",
+     "src": "src-g2-mis-02",
+     "page": 90,
+     "quote": "MN-MAN10 NP Ø3.30, L=10",
+     "extraSrc": [
+      {
+       "src": "src-g2-mis-04",
+       "page": 80,
+       "quote": "MN-MAN10"
+      }
+     ]
+    }
+   ],
+   "note": "Digital model analog (for printed models), internal hex, titanium, L=10."
+  },
+  {
+   "id": "inst-mis-md-man",
+   "kind": "analog",
+   "name": "Digital model analog, internal hex SP",
+   "manufacturer": "MIS (Dentsply Sirona)",
+   "articleNumbers": [
+    "MD-MAN10"
+   ],
+   "fitsConnectionIds": [
+    "conn-mis-ihex"
+   ],
+   "fits": [
+    {
+     "sys": "sys-mis-seven",
+     "plat": "mis-seven-sp",
+     "src": "src-g2-mis-02",
+     "page": 90,
+     "quote": "MD-MAN10 SP Ø3.80, L=10",
+     "extraSrc": [
+      {
+       "src": "src-g2-mis-04",
+       "page": 80,
+       "quote": "MD-MAN10"
+      }
+     ]
+    },
+    {
+     "sys": "sys-mis-m4",
+     "plat": "mis-m4-sp",
+     "src": "src-g2-mis-02",
+     "page": 90,
+     "quote": "MD-MAN10 SP Ø3.80, L=10",
+     "extraSrc": [
+      {
+       "src": "src-g2-mis-04",
+       "page": 80,
+       "quote": "MD-MAN10"
+      }
+     ]
+    }
+   ],
+   "note": "Digital model analog (for printed models), internal hex, titanium, L=10."
+  },
+  {
+   "id": "inst-mis-mw-man",
+   "kind": "analog",
+   "name": "Digital model analog, internal hex WP",
+   "manufacturer": "MIS (Dentsply Sirona)",
+   "articleNumbers": [
+    "MW-MAN10"
+   ],
+   "fitsConnectionIds": [
+    "conn-mis-ihex"
+   ],
+   "fits": [
+    {
+     "sys": "sys-mis-seven",
+     "plat": "mis-seven-wp",
+     "src": "src-g2-mis-02",
+     "page": 90,
+     "quote": "MW-MAN10 WP Ø4.60, L=10",
+     "extraSrc": [
+      {
+       "src": "src-g2-mis-04",
+       "page": 80,
+       "quote": "MW-MAN10"
+      }
+     ]
+    },
+    {
+     "sys": "sys-mis-m4",
+     "plat": "mis-m4-wp",
+     "src": "src-g2-mis-02",
+     "page": 90,
+     "quote": "MW-MAN10 WP Ø4.60, L=10",
+     "extraSrc": [
+      {
+       "src": "src-g2-mis-04",
+       "page": 80,
+       "quote": "MW-MAN10"
+      }
+     ]
+    }
+   ],
+   "note": "Digital model analog (for printed models), internal hex, titanium, L=10."
+  },
+  {
+   "id": "inst-mis-driver-005",
+   "kind": "driver",
+   "name": "Driver for 0.05 inch hex (extra-short / short / long / extra-long; short and long motor adapters)",
+   "manufacturer": "MIS (Dentsply Sirona)",
+   "articleNumbers": [
+    "MT-RDM30",
+    "MT-RDS30",
+    "MT-RDL30",
+    "MT-RDE30",
+    "MT-SM005",
+    "MT-LM005"
+   ],
+   "fitsConnectionIds": [
+    "conn-mis-conical",
+    "conn-mis-ihex"
+   ],
+   "fits": [
+    {
+     "sys": "sys-mis-c1",
+     "plat": "mis-c1-np",
+     "src": "src-g2-mis-05",
+     "page": 54,
+     "quote": "MT-RDM30 MT-RDS30 MT-RDL30 MT-RDE30 MT-SM005 MT-LM005",
+     "section": "Prosthetic Screws and Drivers",
+     "extraSrc": [
+      {
+       "src": "src-g2-mis-01",
+       "page": 57,
+       "quote": "MT-RDS30 L=21.3 Short driver for 0.05 inch hex."
+      }
+     ],
+     "note": "Conical Prosthetic Options (US, Rev.15) page \"Prosthetic Screws and Drivers\": the prosthetic screws MN-S0160 (NP) and MD-S0220 are shown with these 0.05 inch hex drivers."
+    },
+    {
+     "sys": "sys-mis-lynx",
+     "plat": "mis-lynx-np",
+     "src": "src-g2-mis-05",
+     "page": 54,
+     "quote": "MT-RDM30 MT-RDS30 MT-RDL30 MT-RDE30 MT-SM005 MT-LM005",
+     "section": "Prosthetic Screws and Drivers",
+     "extraSrc": [
+      {
+       "src": "src-g2-mis-01",
+       "page": 57,
+       "quote": "MT-RDS30 L=21.3 Short driver for 0.05 inch hex."
+      }
+     ],
+     "note": "Conical Prosthetic Options (US, Rev.15) page \"Prosthetic Screws and Drivers\": the prosthetic screws MN-S0160 (NP) and MD-S0220 are shown with these 0.05 inch hex drivers."
+    },
+    {
+     "sys": "sys-mis-c1",
+     "plat": "mis-c1-sp",
+     "src": "src-g2-mis-05",
+     "page": 54,
+     "quote": "MT-RDM30 MT-RDS30 MT-RDL30 MT-RDE30 MT-SM005 MT-LM005",
+     "section": "Prosthetic Screws and Drivers",
+     "extraSrc": [
+      {
+       "src": "src-g2-mis-01",
+       "page": 57,
+       "quote": "MT-RDS30 L=21.3 Short driver for 0.05 inch hex."
+      }
+     ],
+     "note": "Conical Prosthetic Options (US, Rev.15) page \"Prosthetic Screws and Drivers\": the prosthetic screws MN-S0160 (NP) and MD-S0220 are shown with these 0.05 inch hex drivers."
+    },
+    {
+     "sys": "sys-mis-lynx",
+     "plat": "mis-lynx-sp",
+     "src": "src-g2-mis-05",
+     "page": 54,
+     "quote": "MT-RDM30 MT-RDS30 MT-RDL30 MT-RDE30 MT-SM005 MT-LM005",
+     "section": "Prosthetic Screws and Drivers",
+     "extraSrc": [
+      {
+       "src": "src-g2-mis-01",
+       "page": 57,
+       "quote": "MT-RDS30 L=21.3 Short driver for 0.05 inch hex."
+      }
+     ],
+     "note": "Conical Prosthetic Options (US, Rev.15) page \"Prosthetic Screws and Drivers\": the prosthetic screws MN-S0160 (NP) and MD-S0220 are shown with these 0.05 inch hex drivers."
+    },
+    {
+     "sys": "sys-mis-v3",
+     "plat": "mis-v3-sp",
+     "src": "src-g2-mis-05",
+     "page": 54,
+     "quote": "MT-RDM30 MT-RDS30 MT-RDL30 MT-RDE30 MT-SM005 MT-LM005",
+     "section": "Prosthetic Screws and Drivers",
+     "extraSrc": [
+      {
+       "src": "src-g2-mis-01",
+       "page": 57,
+       "quote": "MT-RDS30 L=21.3 Short driver for 0.05 inch hex."
+      }
+     ],
+     "note": "Conical Prosthetic Options (US, Rev.15) page \"Prosthetic Screws and Drivers\": the prosthetic screws MN-S0160 (NP) and MD-S0220 are shown with these 0.05 inch hex drivers."
+    },
+    {
+     "sys": "sys-mis-c1",
+     "plat": "mis-c1-wp",
+     "src": "src-g2-mis-05",
+     "page": 54,
+     "quote": "MT-RDM30 MT-RDS30 MT-RDL30 MT-RDE30 MT-SM005 MT-LM005",
+     "section": "Prosthetic Screws and Drivers",
+     "extraSrc": [
+      {
+       "src": "src-g2-mis-01",
+       "page": 57,
+       "quote": "MT-RDS30 L=21.3 Short driver for 0.05 inch hex."
+      }
+     ],
+     "note": "Conical Prosthetic Options (US, Rev.15) page \"Prosthetic Screws and Drivers\": the prosthetic screws MN-S0160 (NP) and MD-S0220 are shown with these 0.05 inch hex drivers."
+    },
+    {
+     "sys": "sys-mis-lynx",
+     "plat": "mis-lynx-wp",
+     "src": "src-g2-mis-05",
+     "page": 54,
+     "quote": "MT-RDM30 MT-RDS30 MT-RDL30 MT-RDE30 MT-SM005 MT-LM005",
+     "section": "Prosthetic Screws and Drivers",
+     "extraSrc": [
+      {
+       "src": "src-g2-mis-01",
+       "page": 57,
+       "quote": "MT-RDS30 L=21.3 Short driver for 0.05 inch hex."
+      }
+     ],
+     "note": "Conical Prosthetic Options (US, Rev.15) page \"Prosthetic Screws and Drivers\": the prosthetic screws MN-S0160 (NP) and MD-S0220 are shown with these 0.05 inch hex drivers."
+    },
+    {
+     "sys": "sys-mis-v3",
+     "plat": "mis-v3-np",
+     "src": "src-g2-mis-05",
+     "page": 54,
+     "quote": "MT-RDM30 MT-RDS30 MT-RDL30 MT-RDE30 MT-SM005 MT-LM005",
+     "section": "Prosthetic Screws and Drivers",
+     "extraSrc": [
+      {
+       "src": "src-g2-mis-01",
+       "page": 57,
+       "quote": "MT-RDS30 L=21.3 Short driver for 0.05 inch hex."
+      }
+     ],
+     "note": "Conical Prosthetic Options (US, Rev.15) page \"Prosthetic Screws and Drivers\": the prosthetic screws MN-S0160 (NP) and MD-S0220 are shown with these 0.05 inch hex drivers."
+    },
+    {
+     "sys": "sys-mis-seven",
+     "plat": "mis-seven-np",
+     "src": "src-g2-mis-06",
+     "page": 46,
+     "quote": "MT-RDM30 MT-RDS30 MT-RDL30 MT-RDE30 MT-SM005 MT-LM005",
+     "section": "Prosthetic Screws and Drivers",
+     "extraSrc": [
+      {
+       "src": "src-g2-mis-02",
+       "page": 52,
+       "quote": "MT-RDS30 L=21.3 Short driver for 0.05 inch hex."
+      }
+     ],
+     "note": "Internal Hex Prosthetic Options (MC-RIHTE Rev.16; no US edition was found) page \"Prosthetic Screws and Drivers\": the prosthetic screws MN-S0160 (NP) and MD-S0220 are shown with these 0.05 inch hex drivers."
+    },
+    {
+     "sys": "sys-mis-m4",
+     "plat": "mis-m4-np",
+     "src": "src-g2-mis-06",
+     "page": 46,
+     "quote": "MT-RDM30 MT-RDS30 MT-RDL30 MT-RDE30 MT-SM005 MT-LM005",
+     "section": "Prosthetic Screws and Drivers",
+     "extraSrc": [
+      {
+       "src": "src-g2-mis-02",
+       "page": 52,
+       "quote": "MT-RDS30 L=21.3 Short driver for 0.05 inch hex."
+      }
+     ],
+     "note": "Internal Hex Prosthetic Options (MC-RIHTE Rev.16; no US edition was found) page \"Prosthetic Screws and Drivers\": the prosthetic screws MN-S0160 (NP) and MD-S0220 are shown with these 0.05 inch hex drivers."
+    },
+    {
+     "sys": "sys-mis-seven",
+     "plat": "mis-seven-sp",
+     "src": "src-g2-mis-06",
+     "page": 46,
+     "quote": "MT-RDM30 MT-RDS30 MT-RDL30 MT-RDE30 MT-SM005 MT-LM005",
+     "section": "Prosthetic Screws and Drivers",
+     "extraSrc": [
+      {
+       "src": "src-g2-mis-02",
+       "page": 52,
+       "quote": "MT-RDS30 L=21.3 Short driver for 0.05 inch hex."
+      }
+     ],
+     "note": "Internal Hex Prosthetic Options (MC-RIHTE Rev.16; no US edition was found) page \"Prosthetic Screws and Drivers\": the prosthetic screws MN-S0160 (NP) and MD-S0220 are shown with these 0.05 inch hex drivers."
+    },
+    {
+     "sys": "sys-mis-m4",
+     "plat": "mis-m4-sp",
+     "src": "src-g2-mis-06",
+     "page": 46,
+     "quote": "MT-RDM30 MT-RDS30 MT-RDL30 MT-RDE30 MT-SM005 MT-LM005",
+     "section": "Prosthetic Screws and Drivers",
+     "extraSrc": [
+      {
+       "src": "src-g2-mis-02",
+       "page": 52,
+       "quote": "MT-RDS30 L=21.3 Short driver for 0.05 inch hex."
+      }
+     ],
+     "note": "Internal Hex Prosthetic Options (MC-RIHTE Rev.16; no US edition was found) page \"Prosthetic Screws and Drivers\": the prosthetic screws MN-S0160 (NP) and MD-S0220 are shown with these 0.05 inch hex drivers."
+    },
+    {
+     "sys": "sys-mis-seven",
+     "plat": "mis-seven-wp",
+     "src": "src-g2-mis-06",
+     "page": 46,
+     "quote": "MT-RDM30 MT-RDS30 MT-RDL30 MT-RDE30 MT-SM005 MT-LM005",
+     "section": "Prosthetic Screws and Drivers",
+     "extraSrc": [
+      {
+       "src": "src-g2-mis-02",
+       "page": 52,
+       "quote": "MT-RDS30 L=21.3 Short driver for 0.05 inch hex."
+      }
+     ],
+     "note": "Internal Hex Prosthetic Options (MC-RIHTE Rev.16; no US edition was found) page \"Prosthetic Screws and Drivers\": the prosthetic screws MN-S0160 (NP) and MD-S0220 are shown with these 0.05 inch hex drivers."
+    },
+    {
+     "sys": "sys-mis-m4",
+     "plat": "mis-m4-wp",
+     "src": "src-g2-mis-06",
+     "page": 46,
+     "quote": "MT-RDM30 MT-RDS30 MT-RDL30 MT-RDE30 MT-SM005 MT-LM005",
+     "section": "Prosthetic Screws and Drivers",
+     "extraSrc": [
+      {
+       "src": "src-g2-mis-02",
+       "page": 52,
+       "quote": "MT-RDS30 L=21.3 Short driver for 0.05 inch hex."
+      }
+     ],
+     "note": "Internal Hex Prosthetic Options (MC-RIHTE Rev.16; no US edition was found) page \"Prosthetic Screws and Drivers\": the prosthetic screws MN-S0160 (NP) and MD-S0220 are shown with these 0.05 inch hex drivers."
+    }
+   ],
+   "note": "One driver size for all MIS conical and internal-hex prosthetic screws in these brochures. Final torque per the catalog: 30 Ncm (ti-bases), 20 Ncm (scan posts)."
+  }
+ ]
+}

@@ -1,0 +1,832 @@
+{
+ "connections": [
+  {
+   "id": "conn-hi-ek",
+   "name": "Hiossen EK (internal hex, 15° taper, 2.1 hex)",
+   "type": "conical-hex",
+   "claim": {
+    "src": "src-g2-hi-01",
+    "page": 6,
+    "quote": "implant with an internal hex 15° tapered",
+    "extraSrc": [
+     {
+      "src": "src-g2-hi-01",
+      "page": 6,
+      "quote": "Connection - Regular only (2.1 hex single platform)"
+     }
+    ],
+    "note": "Single platform (2.1 hex) for every EK diameter. Same hex size as the ET Mini platform but a different taper (15° vs 11°), so EK and ET parts are listed separately. Osstem names not confirmed in this document: the catalog shows \"EK/KS\" and \"ET/TS\" only as column labels in a screw-removal kit and does not say in words that Osstem KS / TS are the same connection."
+   }
+  },
+  {
+   "id": "conn-hi-et",
+   "name": "Hiossen ET (internal hex, 11° taper; Mini 2.1 / Regular 2.5 hex)",
+   "type": "conical-hex",
+   "claim": {
+    "src": "src-g2-hi-01",
+    "page": 7,
+    "quote": "an internal hex 11° tapered",
+    "extraSrc": [
+     {
+      "src": "src-g2-hi-01",
+      "page": 49,
+      "quote": "level with 11° Morse taper internal hex connection"
+     }
+    ],
+    "note": "Two prosthetic platforms: Mini (hex 2.1) and Regular (hex 2.5). Osstem names not confirmed in this document: the catalog shows \"EK/KS\" and \"ET/TS\" only as column labels in a screw-removal kit and does not say in words that Osstem KS / TS are the same connection."
+   }
+  }
+ ],
+ "systems": [
+  {
+   "id": "sys-hi-ek",
+   "manufacturer": "Hiossen",
+   "line": "EK",
+   "productStatus": "current",
+   "level": "bone-level",
+   "connectionId": "conn-hi-ek",
+   "claims": [
+    {
+     "src": "src-g2-hi-01",
+     "page": 6,
+     "quote": "Connection - Regular only (2.1 hex single platform)",
+     "note": "Current US catalog PC26HPCLTR2.0 (07/2026). Osstem names not confirmed in this document: the catalog shows \"EK/KS\" and \"ET/TS\" only as column labels in a screw-removal kit and does not say in words that Osstem KS / TS are the same connection."
+    }
+   ],
+   "notes": "One prosthetic platform (2.1 hex) for all EK diameters Ø3.3-7.0. Some parts still differ by implant diameter: the digital lab analog has one code for Ø3.3/3.5 implants (EKDLA350) and one for Ø4.0 and up (EKDLA400), and Ø3.3/3.5 implants use their own cover screws.",
+   "platforms": [
+    {
+     "id": "hi-ek",
+     "label": "Single platform, 2.1 hex (EK, all diameters)",
+     "claim": {
+      "src": "src-g2-hi-01",
+      "page": 14,
+      "quote": "Platform Single Hex Hex 2.1 F F3.3 F3.5 F4.0 F4.5 F5.0 F5.5 F6.0 F7.0",
+      "note": "EK implant table: one \"Single\" platform column, Hex 2.1, for F3.3 to F7.0. Row read on the rendered page."
+     },
+     "implantDiameters": [
+      {
+       "mm": "3.3",
+       "src": "src-g2-hi-01",
+       "page": 14,
+       "quote": "Platform Single Hex Hex 2.1 F F3.3 F3.5 F4.0 F4.5 F5.0 F5.5 F6.0 F7.0"
+      },
+      {
+       "mm": "3.5",
+       "src": "src-g2-hi-01",
+       "page": 14,
+       "quote": "Platform Single Hex Hex 2.1 F F3.3 F3.5 F4.0 F4.5 F5.0 F5.5 F6.0 F7.0"
+      },
+      {
+       "mm": "4.0",
+       "src": "src-g2-hi-01",
+       "page": 14,
+       "quote": "Platform Single Hex Hex 2.1 F F3.3 F3.5 F4.0 F4.5 F5.0 F5.5 F6.0 F7.0"
+      },
+      {
+       "mm": "4.5",
+       "src": "src-g2-hi-01",
+       "page": 14,
+       "quote": "Platform Single Hex Hex 2.1 F F3.3 F3.5 F4.0 F4.5 F5.0 F5.5 F6.0 F7.0"
+      },
+      {
+       "mm": "5.0",
+       "src": "src-g2-hi-01",
+       "page": 14,
+       "quote": "Platform Single Hex Hex 2.1 F F3.3 F3.5 F4.0 F4.5 F5.0 F5.5 F6.0 F7.0"
+      },
+      {
+       "mm": "5.5",
+       "src": "src-g2-hi-01",
+       "page": 14,
+       "quote": "Platform Single Hex Hex 2.1 F F3.3 F3.5 F4.0 F4.5 F5.0 F5.5 F6.0 F7.0"
+      },
+      {
+       "mm": "6.0",
+       "src": "src-g2-hi-01",
+       "page": 14,
+       "quote": "Platform Single Hex Hex 2.1 F F3.3 F3.5 F4.0 F4.5 F5.0 F5.5 F6.0 F7.0"
+      },
+      {
+       "mm": "7.0",
+       "src": "src-g2-hi-01",
+       "page": 14,
+       "quote": "Platform Single Hex Hex 2.1 F F3.3 F3.5 F4.0 F4.5 F5.0 F5.5 F6.0 F7.0"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sys-hi-et",
+   "manufacturer": "Hiossen",
+   "line": "ET (ET III, ET IV)",
+   "productStatus": "current",
+   "level": "bone-level",
+   "connectionId": "conn-hi-et",
+   "claims": [
+    {
+     "src": "src-g2-hi-01",
+     "page": 51,
+     "quote": "Mini platform prosthetic parts for Ø3.2 & Ø3.5 implants are yellow",
+     "note": "Current US catalog PC26HPCLTR2.0 (07/2026). Osstem names not confirmed in this document: the catalog shows \"EK/KS\" and \"ET/TS\" only as column labels in a screw-removal kit and does not say in words that Osstem KS / TS are the same connection."
+    }
+   ],
+   "notes": "Two platforms: Mini (hex 2.1) for Ø3.2 and Ø3.5 implants, Regular (hex 2.5) for Ø4.0 and up. The implant tables label Ø6.0/7.0 \"Ultra-Wide\", but with the same Hex 2.5, and the ET brochure names only two connection options (Mini, Regular); the digital parts table has only Mini and Regular. Ø3.2 (Narrow) implants take Mini parts except cover screw, mount and lab analog (the Ø3.2 lab analog has its own code).",
+   "platforms": [
+    {
+     "id": "hi-et-m",
+     "label": "Mini, hex 2.1 (ET Ø3.2 / Ø3.5)",
+     "claim": {
+      "src": "src-g2-hi-01",
+      "page": 51,
+      "quote": "Mini platform prosthetic parts for Ø3.2 & Ø3.5 implants are yellow",
+      "extraSrc": [
+       {
+        "src": "src-g2-hi-02",
+        "page": 4,
+        "quote": "Mini Ø2.8, hex 2.1"
+       }
+      ],
+      "note": "ET III implant table (p.48, rendered page): Mini = Hex 2.1 for F3.2 (Narrow) and F3.5."
+     },
+     "implantDiameters": [
+      {
+       "mm": "3.2",
+       "src": "src-g2-hi-01",
+       "page": 48,
+       "quote": "Platform Mini Regular Ultra-Wide Hex Hex 2.1 Hex 2.5 Hex 2.5 F F3.2 - Narrow F3.5 F4.0 F4.5 F5.0 F5.5 F6.0 F7.0"
+      },
+      {
+       "mm": "3.5",
+       "src": "src-g2-hi-01",
+       "page": 48,
+       "quote": "Platform Mini Regular Ultra-Wide Hex Hex 2.1 Hex 2.5 Hex 2.5 F F3.2 - Narrow F3.5 F4.0 F4.5 F5.0 F5.5 F6.0 F7.0"
+      }
+     ]
+    },
+    {
+     "id": "hi-et-r",
+     "label": "Regular, hex 2.5 (ET Ø4.0-7.0, incl. Ultra-Wide)",
+     "claim": {
+      "src": "src-g2-hi-01",
+      "page": 48,
+      "quote": "Platform Mini Regular Ultra-Wide Hex Hex 2.1 Hex 2.5 Hex 2.5 F F3.2 - Narrow F3.5 F4.0 F4.5 F5.0 F5.5 F6.0 F7.0",
+      "extraSrc": [
+       {
+        "src": "src-g2-hi-02",
+        "page": 4,
+        "quote": "Regular Ø3.35, hex 2.5"
+       }
+      ],
+      "note": "ET III implant table (rendered page): Regular F4.0-F5.5 and \"Ultra-Wide\" F6.0/F7.0 all Hex 2.5. The ET brochure lists only two connection options, Mini (hex 2.1) and Regular (hex 2.5), so Ultra-Wide implants are taken as the Regular platform. This is an inference; Max may want to confirm.",
+      "ready": false
+     },
+     "implantDiameters": [
+      {
+       "mm": "4.0",
+       "src": "src-g2-hi-01",
+       "page": 48,
+       "quote": "Platform Mini Regular Ultra-Wide Hex Hex 2.1 Hex 2.5 Hex 2.5 F F3.2 - Narrow F3.5 F4.0 F4.5 F5.0 F5.5 F6.0 F7.0"
+      },
+      {
+       "mm": "4.5",
+       "src": "src-g2-hi-01",
+       "page": 48,
+       "quote": "Platform Mini Regular Ultra-Wide Hex Hex 2.1 Hex 2.5 Hex 2.5 F F3.2 - Narrow F3.5 F4.0 F4.5 F5.0 F5.5 F6.0 F7.0"
+      },
+      {
+       "mm": "5.0",
+       "src": "src-g2-hi-01",
+       "page": 48,
+       "quote": "Platform Mini Regular Ultra-Wide Hex Hex 2.1 Hex 2.5 Hex 2.5 F F3.2 - Narrow F3.5 F4.0 F4.5 F5.0 F5.5 F6.0 F7.0"
+      },
+      {
+       "mm": "5.5",
+       "src": "src-g2-hi-01",
+       "page": 48,
+       "quote": "Platform Mini Regular Ultra-Wide Hex Hex 2.1 Hex 2.5 Hex 2.5 F F3.2 - Narrow F3.5 F4.0 F4.5 F5.0 F5.5 F6.0 F7.0"
+      },
+      {
+       "mm": "6.0",
+       "src": "src-g2-hi-01",
+       "page": 48,
+       "quote": "Platform Mini Regular Ultra-Wide Hex Hex 2.1 Hex 2.5 Hex 2.5 F F3.2 - Narrow F3.5 F4.0 F4.5 F5.0 F5.5 F6.0 F7.0"
+      },
+      {
+       "mm": "7.0",
+       "src": "src-g2-hi-01",
+       "page": 48,
+       "quote": "Platform Mini Regular Ultra-Wide Hex Hex 2.1 Hex 2.5 Hex 2.5 F F3.2 - Narrow F3.5 F4.0 F4.5 F5.0 F5.5 F6.0 F7.0"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "instruments": [
+  {
+   "id": "inst-hi-ek-scanbody",
+   "kind": "scan-body",
+   "name": "Scan Body EK (short 8 mm / long 12 mm)",
+   "manufacturer": "Hiossen",
+   "articleNumbers": [
+    "EKNSBSTH",
+    "EKNSBLTH"
+   ],
+   "fitsConnectionIds": [
+    "conn-hi-ek"
+   ],
+   "fits": [
+    {
+     "sys": "sys-hi-ek",
+     "plat": "hi-ek",
+     "section": null,
+     "src": "src-g2-hi-01",
+     "page": 118,
+     "quote": "EKNSBSTH EKNSBLTH",
+     "extraSrc": [
+      {
+       "src": "src-g2-hi-01",
+       "page": 118,
+       "quote": "A digital impression coping for"
+      }
+     ],
+     "note": "Row \"EK System\" of the Scan Body table (rendered page). Includes Ti screw; tighten with a 1.2 hex hand driver."
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "inst-hi-et-m-scanbody",
+   "kind": "scan-body",
+   "name": "Scan Body ET Mini (short 8 mm / long 12 mm, yellow screw)",
+   "manufacturer": "Hiossen",
+   "articleNumbers": [
+    "ETNSBMSTH",
+    "ETNSBMLTH"
+   ],
+   "fitsConnectionIds": [
+    "conn-hi-et"
+   ],
+   "fits": [
+    {
+     "sys": "sys-hi-et",
+     "plat": "hi-et-m",
+     "section": null,
+     "src": "src-g2-hi-01",
+     "page": 118,
+     "quote": "ETNSBMSTH ETNSBMLTH",
+     "extraSrc": [
+      {
+       "src": "src-g2-hi-01",
+       "page": 118,
+       "quote": "A digital impression coping for"
+      }
+     ],
+     "note": "Row \"ET System Mini, Screw Coloring: Yellow\" (rendered page)."
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "inst-hi-et-r-scanbody",
+   "kind": "scan-body",
+   "name": "Scan Body ET Regular (short 8 mm / long 12 mm, green screw)",
+   "manufacturer": "Hiossen",
+   "articleNumbers": [
+    "ETNSBRSTH",
+    "ETNSBRLTH"
+   ],
+   "fitsConnectionIds": [
+    "conn-hi-et"
+   ],
+   "fits": [
+    {
+     "sys": "sys-hi-et",
+     "plat": "hi-et-r",
+     "section": null,
+     "src": "src-g2-hi-01",
+     "page": 118,
+     "quote": "ETNSBRSTH ETNSBRLTH",
+     "extraSrc": [
+      {
+       "src": "src-g2-hi-01",
+       "page": 118,
+       "quote": "A digital impression coping for"
+      }
+     ],
+     "note": "Row \"ET System Regular, Screw Coloring: Green\" (rendered page)."
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "inst-hi-ek-scanhealing",
+   "kind": "scan-body",
+   "name": "Scan Healing Abutment EK (Ø4.0-6.0, H 4/5/7/9)",
+   "manufacturer": "Hiossen",
+   "articleNumbers": [
+    "EKSHA404TH",
+    "EKSHA405TH",
+    "EKSHA407TH",
+    "EKSHA409TH",
+    "EKSHA454TH",
+    "EKSHA455TH",
+    "EKSHA457TH",
+    "EKSHA459TH",
+    "EKSHA504TH",
+    "EKSHA505TH",
+    "EKSHA507TH",
+    "EKSHA509TH",
+    "EKSHA604TH",
+    "EKSHA605TH",
+    "EKSHA607TH",
+    "EKSHA609TH"
+   ],
+   "fitsConnectionIds": [
+    "conn-hi-ek"
+   ],
+   "fits": [
+    {
+     "sys": "sys-hi-ek",
+     "plat": "hi-ek",
+     "section": null,
+     "src": "src-g2-hi-01",
+     "page": 119,
+     "quote": "Ø4.0 EKSHA404TH",
+     "extraSrc": [
+      {
+       "src": "src-g2-hi-01",
+       "page": 119,
+       "quote": "Healing Abutment with scan body function"
+      }
+     ],
+     "note": "EK block of the table (rendered page)."
+    }
+   ],
+   "note": "A healing abutment with scan-body function: the indents on its head identify its size. Each length has its own abutment screw (cannot be mixed)."
+  },
+  {
+   "id": "inst-hi-et-m-scanhealing",
+   "kind": "scan-body",
+   "name": "Scan Healing Abutment ET Mini (Ø4.0, H 4/5/7/9)",
+   "manufacturer": "Hiossen",
+   "articleNumbers": [
+    "TSSHA404MTH",
+    "TSSHA405MTH",
+    "TSSHA407MTH",
+    "TSSHA409MTH"
+   ],
+   "fitsConnectionIds": [
+    "conn-hi-et"
+   ],
+   "fits": [
+    {
+     "sys": "sys-hi-et",
+     "plat": "hi-et-m",
+     "section": null,
+     "src": "src-g2-hi-01",
+     "page": 119,
+     "quote": "Ø4.0 TSSHA404MTH",
+     "extraSrc": [
+      {
+       "src": "src-g2-hi-01",
+       "page": 119,
+       "quote": "Healing Abutment with scan body function"
+      }
+     ],
+     "note": "Block marked \"M Mini\" (rendered page); codes end in MTH."
+    }
+   ],
+   "note": "A healing abutment with scan-body function: the indents on its head identify its size. Each length has its own abutment screw (cannot be mixed)."
+  },
+  {
+   "id": "inst-hi-et-r-scanhealing",
+   "kind": "scan-body",
+   "name": "Scan Healing Abutment ET Regular (Ø4.5-6.0, H 4/5/7/9)",
+   "manufacturer": "Hiossen",
+   "articleNumbers": [
+    "TSSHA454RTH",
+    "TSSHA455RTH",
+    "TSSHA457RTH",
+    "TSSHA459RTH",
+    "TSSHA504RTH",
+    "TSSHA505RTH",
+    "TSSHA507RTH",
+    "TSSHA509RTH",
+    "TSSHA604RTH",
+    "TSSHA605RTH",
+    "TSSHA607RTH",
+    "TSSHA609RTH"
+   ],
+   "fitsConnectionIds": [
+    "conn-hi-et"
+   ],
+   "fits": [
+    {
+     "sys": "sys-hi-et",
+     "plat": "hi-et-r",
+     "section": null,
+     "src": "src-g2-hi-01",
+     "page": 119,
+     "quote": "Ø4.5 TSSHA454RTH",
+     "extraSrc": [
+      {
+       "src": "src-g2-hi-01",
+       "page": 119,
+       "quote": "Healing Abutment with scan body function"
+      }
+     ],
+     "note": "Block marked \"R Regular\" (rendered page); codes end in RTH."
+    }
+   ],
+   "note": "A healing abutment with scan-body function: the indents on its head identify its size. Each length has its own abutment screw (cannot be mixed)."
+  },
+  {
+   "id": "inst-hi-et-m-cerecscanpost",
+   "kind": "scan-body",
+   "name": "Scan Post Mini + Scan Body (for CEREC, ET Mini)",
+   "manufacturer": "Hiossen",
+   "articleNumbers": [
+    "HGCSPMHL",
+    "HGCSBG"
+   ],
+   "fitsConnectionIds": [
+    "conn-hi-et"
+   ],
+   "fits": [
+    {
+     "sys": "sys-hi-et",
+     "plat": "hi-et-m",
+     "section": null,
+     "src": "src-g2-hi-01",
+     "page": 122,
+     "quote": "HGCSPMHL HGCSPRHL",
+     "ready": false,
+     "note": "Mini column. The Link Abutment page does not name the implant system; its Mini / Regular rows carry the ET platform marks (M / R) and the matching scan-post screws are ET abutment screws (ETABSML / ETABSSL). EK has no Mini / Regular platforms. Read on the rendered page; not stated in words, so not marked ready.",
+     "extraSrc": [
+      {
+       "src": "src-g2-hi-01",
+       "page": 122,
+       "quote": "Library NB B 3.4"
+      }
+     ]
+    }
+   ],
+   "note": "Scan post plus the CEREC scan body HGCSBG (10 per pack), which is also used on the Link Abutment."
+  },
+  {
+   "id": "inst-hi-et-r-cerecscanpost",
+   "kind": "scan-body",
+   "name": "Scan Post Regular + Scan Body (for CEREC, ET Regular)",
+   "manufacturer": "Hiossen",
+   "articleNumbers": [
+    "HGCSPRHL",
+    "HGCSBG"
+   ],
+   "fitsConnectionIds": [
+    "conn-hi-et"
+   ],
+   "fits": [
+    {
+     "sys": "sys-hi-et",
+     "plat": "hi-et-r",
+     "section": null,
+     "src": "src-g2-hi-01",
+     "page": 122,
+     "quote": "HGCSPMHL HGCSPRHL",
+     "ready": false,
+     "note": "Regular column. The Link Abutment page does not name the implant system; its Mini / Regular rows carry the ET platform marks (M / R) and the matching scan-post screws are ET abutment screws (ETABSML / ETABSSL). EK has no Mini / Regular platforms. Read on the rendered page; not stated in words, so not marked ready.",
+     "extraSrc": [
+      {
+       "src": "src-g2-hi-01",
+       "page": 122,
+       "quote": "Library NB B 3.4"
+      }
+     ]
+    }
+   ],
+   "note": "Scan post plus the CEREC scan body HGCSBG (10 per pack), which is also used on the Link Abutment."
+  },
+  {
+   "id": "inst-hi-et-m-link",
+   "kind": "ti-base",
+   "name": "Link Abutment for CEREC, Mini, Hex / Non-Hex (ET Mini)",
+   "manufacturer": "Hiossen",
+   "articleNumbers": [
+    "HGCTBMHW",
+    "HGCTBMNW"
+   ],
+   "fitsConnectionIds": [
+    "conn-hi-et"
+   ],
+   "fits": [
+    {
+     "sys": "sys-hi-et",
+     "plat": "hi-et-m",
+     "section": null,
+     "src": "src-g2-hi-01",
+     "page": 122,
+     "quote": "Mini HGCTBMHW HGCTBMNW",
+     "ready": false,
+     "note": "The Link Abutment page does not name the implant system; its Mini / Regular rows carry the ET platform marks (M / R) and the matching scan-post screws are ET abutment screws (ETABSML / ETABSSL). EK has no Mini / Regular platforms. Read on the rendered page; not stated in words, so not marked ready.",
+     "extraSrc": [
+      {
+       "src": "src-g2-hi-01",
+       "page": 122,
+       "quote": "Library NB B 3.4"
+      }
+     ]
+    }
+   ],
+   "note": "Titanium base for a CEREC-milled zirconia abutment; 20 Ncm (Mini). CEREC library \"NB B 3.4\"."
+  },
+  {
+   "id": "inst-hi-et-r-link",
+   "kind": "ti-base",
+   "name": "Link Abutment for CEREC, Regular, Hex / Non-Hex (ET Regular)",
+   "manufacturer": "Hiossen",
+   "articleNumbers": [
+    "HGCTBRHW",
+    "HGCTBRNW"
+   ],
+   "fitsConnectionIds": [
+    "conn-hi-et"
+   ],
+   "fits": [
+    {
+     "sys": "sys-hi-et",
+     "plat": "hi-et-r",
+     "section": null,
+     "src": "src-g2-hi-01",
+     "page": 122,
+     "quote": "Regular HGCTBRHW HGCTBRNW",
+     "ready": false,
+     "note": "The Link Abutment page does not name the implant system; its Mini / Regular rows carry the ET platform marks (M / R) and the matching scan-post screws are ET abutment screws (ETABSML / ETABSSL). EK has no Mini / Regular platforms. Read on the rendered page; not stated in words, so not marked ready.",
+     "extraSrc": [
+      {
+       "src": "src-g2-hi-01",
+       "page": 122,
+       "quote": "Library NB B 3.4"
+      }
+     ]
+    }
+   ],
+   "note": "Titanium base for a CEREC-milled zirconia abutment; 30 Ncm (Regular). CEREC library \"NB B 3.4\"."
+  },
+  {
+   "id": "inst-hi-ek-dla350",
+   "kind": "analog",
+   "name": "Digital Lab Analog EK, for Ø3.3 / Ø3.5 implants",
+   "manufacturer": "Hiossen",
+   "articleNumbers": [
+    "EKDLA350"
+   ],
+   "fitsConnectionIds": [
+    "conn-hi-ek"
+   ],
+   "fits": [
+    {
+     "sys": "sys-hi-ek",
+     "plat": "hi-ek",
+     "section": null,
+     "src": "src-g2-hi-01",
+     "page": 121,
+     "quote": "EKDLA350 EKDLA400",
+     "extraSrc": [
+      {
+       "src": "src-g2-hi-01",
+       "page": 121,
+       "quote": "(e.g., 3D-Printed Model)"
+      },
+      {
+       "src": "src-g2-hi-01",
+       "page": 121,
+       "quote": "D Ø3.3 / 3.5 D Ø4.0 & Above"
+      }
+     ],
+     "note": "EK row, column \"D Ø3.3 / 3.5\" (rendered page). EK has one platform, but the analog is chosen by implant diameter."
+    }
+   ],
+   "note": "Digital lab analog for 3D-printed models; seat it with the Reamer Drill and Positioning Jig listed on the same page."
+  },
+  {
+   "id": "inst-hi-ek-dla400",
+   "kind": "analog",
+   "name": "Digital Lab Analog EK, for Ø4.0 and wider implants",
+   "manufacturer": "Hiossen",
+   "articleNumbers": [
+    "EKDLA400"
+   ],
+   "fitsConnectionIds": [
+    "conn-hi-ek"
+   ],
+   "fits": [
+    {
+     "sys": "sys-hi-ek",
+     "plat": "hi-ek",
+     "section": null,
+     "src": "src-g2-hi-01",
+     "page": 121,
+     "quote": "EKDLA350 EKDLA400",
+     "extraSrc": [
+      {
+       "src": "src-g2-hi-01",
+       "page": 121,
+       "quote": "(e.g., 3D-Printed Model)"
+      },
+      {
+       "src": "src-g2-hi-01",
+       "page": 121,
+       "quote": "D Ø3.3 / 3.5 D Ø4.0 & Above"
+      }
+     ],
+     "note": "EK row, column \"D Ø4.0 & Above\" (rendered page). EK has one platform, but the analog is chosen by implant diameter."
+    }
+   ],
+   "note": "Digital lab analog for 3D-printed models; seat it with the Reamer Drill and Positioning Jig listed on the same page."
+  },
+  {
+   "id": "inst-hi-et-m-dla300",
+   "kind": "analog",
+   "name": "Digital Lab Analog ET Mini, for Ø3.2 implants",
+   "manufacturer": "Hiossen",
+   "articleNumbers": [
+    "TSDLA300"
+   ],
+   "fitsConnectionIds": [
+    "conn-hi-et"
+   ],
+   "fits": [
+    {
+     "sys": "sys-hi-et",
+     "plat": "hi-et-m",
+     "section": null,
+     "src": "src-g2-hi-01",
+     "page": 121,
+     "quote": "Ø3.2 TSDLA300",
+     "extraSrc": [
+      {
+       "src": "src-g2-hi-01",
+       "page": 121,
+       "quote": "(e.g., 3D-Printed Model)"
+      }
+     ],
+     "note": "ET row \"Ø3.2\", Mini column (rendered page). The ET catalog says Ø3.2 implants use Mini parts except cover screw, mount and lab analog."
+    }
+   ],
+   "note": "Digital lab analog for 3D-printed models; seat it with the Reamer Drill and Positioning Jig listed on the same page."
+  },
+  {
+   "id": "inst-hi-et-m-dla350",
+   "kind": "analog",
+   "name": "Digital Lab Analog ET Mini, for Ø3.5 implants",
+   "manufacturer": "Hiossen",
+   "articleNumbers": [
+    "TSDLA350"
+   ],
+   "fitsConnectionIds": [
+    "conn-hi-et"
+   ],
+   "fits": [
+    {
+     "sys": "sys-hi-et",
+     "plat": "hi-et-m",
+     "section": null,
+     "src": "src-g2-hi-01",
+     "page": 121,
+     "quote": "Ø3.5 TSDLA350",
+     "extraSrc": [
+      {
+       "src": "src-g2-hi-01",
+       "page": 121,
+       "quote": "(e.g., 3D-Printed Model)"
+      }
+     ],
+     "note": "ET row \"Ø3.5\", Mini column (rendered page)."
+    }
+   ],
+   "note": "Digital lab analog for 3D-printed models; seat it with the Reamer Drill and Positioning Jig listed on the same page."
+  },
+  {
+   "id": "inst-hi-et-r-dla400",
+   "kind": "analog",
+   "name": "Digital Lab Analog ET Regular",
+   "manufacturer": "Hiossen",
+   "articleNumbers": [
+    "TSDLA400"
+   ],
+   "fitsConnectionIds": [
+    "conn-hi-et"
+   ],
+   "fits": [
+    {
+     "sys": "sys-hi-et",
+     "plat": "hi-et-r",
+     "section": null,
+     "src": "src-g2-hi-01",
+     "page": 121,
+     "quote": "Regular - TSDLA400",
+     "extraSrc": [
+      {
+       "src": "src-g2-hi-01",
+       "page": 121,
+       "quote": "(e.g., 3D-Printed Model)"
+      }
+     ],
+     "note": "ET row \"Regular\", Regular column (rendered page)."
+    }
+   ],
+   "note": "Digital lab analog for 3D-printed models; seat it with the Reamer Drill and Positioning Jig listed on the same page."
+  },
+  {
+   "id": "inst-hi-hexdriver12",
+   "kind": "driver",
+   "name": "1.2 Hex Hand Driver / 1.2 Hex Torque Driver",
+   "manufacturer": "Hiossen",
+   "articleNumbers": [
+    "HAHD12MSH",
+    "HAHD12SH",
+    "HAHD12MH",
+    "HAHD12LH",
+    "HAHD12EH",
+    "HTRHD12MS",
+    "HTRHD12S",
+    "HTRHD12M",
+    "HTRHD12L",
+    "HTRHD12SE"
+   ],
+   "fitsConnectionIds": [
+    "conn-hi-ek",
+    "conn-hi-et"
+   ],
+   "fits": [
+    {
+     "sys": "sys-hi-ek",
+     "plat": "hi-ek",
+     "section": null,
+     "src": "src-g2-hi-01",
+     "page": 192,
+     "quote": "Short (13) HAHD09SH HAHD12SH",
+     "extraSrc": [
+      {
+       "src": "src-g2-hi-01",
+       "page": 118,
+       "quote": "Tighten with a 1.2 hex hand driver"
+      },
+      {
+       "src": "src-g2-hi-01",
+       "page": 122,
+       "quote": "Torque using a 1.2 hex driver"
+      }
+     ],
+     "note": "Hand Driver and Torque Driver tables, 1.2 Hex column. The catalog names the 1.2 hex driver for the scan bodies, analogs and Link Abutments; the driver table lists healing abutment, UCLA and cemented abutment screws for 1.2 hex."
+    },
+    {
+     "sys": "sys-hi-et",
+     "plat": "hi-et-m",
+     "section": null,
+     "src": "src-g2-hi-01",
+     "page": 192,
+     "quote": "Short (13) HAHD09SH HAHD12SH",
+     "extraSrc": [
+      {
+       "src": "src-g2-hi-01",
+       "page": 118,
+       "quote": "Tighten with a 1.2 hex hand driver"
+      },
+      {
+       "src": "src-g2-hi-01",
+       "page": 122,
+       "quote": "Torque using a 1.2 hex driver"
+      }
+     ],
+     "note": "Hand Driver and Torque Driver tables, 1.2 Hex column. The catalog names the 1.2 hex driver for the scan bodies, analogs and Link Abutments; the driver table lists healing abutment, UCLA and cemented abutment screws for 1.2 hex."
+    },
+    {
+     "sys": "sys-hi-et",
+     "plat": "hi-et-r",
+     "section": null,
+     "src": "src-g2-hi-01",
+     "page": 192,
+     "quote": "Short (13) HAHD09SH HAHD12SH",
+     "extraSrc": [
+      {
+       "src": "src-g2-hi-01",
+       "page": 118,
+       "quote": "Tighten with a 1.2 hex hand driver"
+      },
+      {
+       "src": "src-g2-hi-01",
+       "page": 122,
+       "quote": "Torque using a 1.2 hex driver"
+      }
+     ],
+     "note": "Hand Driver and Torque Driver tables, 1.2 Hex column. The catalog names the 1.2 hex driver for the scan bodies, analogs and Link Abutments; the driver table lists healing abutment, UCLA and cemented abutment screws for 1.2 hex."
+    }
+   ],
+   "note": "Lengths Ex.Short to Ex.Long. The 0.9 hex drivers on the same page are for other screws."
+  }
+ ]
+}

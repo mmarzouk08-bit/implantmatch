@@ -1,0 +1,749 @@
+{
+ "connections": [
+  {
+   "id": "conn-ne-gm",
+   "name": "Neodent Grand Morse (16° Morse taper with internal indexation)",
+   "type": "conical-hex",
+   "claim": {
+    "src": "src-g2-ne-01",
+    "page": 4,
+    "quote": "a deep 16° Morse Taper including an internal indexation",
+    "extraSrc": [
+     {
+      "src": "src-g2-ne-02",
+      "page": 2,
+      "quote": "16° Morse Taper Connection"
+     },
+     {
+      "src": "src-g2-ne-05",
+      "page": 9,
+      "quote": "with internal hex indexing feature"
+     }
+    ],
+    "note": "The FDA 510(k) K180536 (regulator copy) describes the indexation as an internal hex. One prosthetic platform for all GM implant diameters. GM Narrow is a separate, narrower connection."
+   }
+  },
+  {
+   "id": "conn-ne-gmn",
+   "name": "Neodent GM Narrow (16° Morse taper with internal hex indexation)",
+   "type": "conical-hex",
+   "claim": {
+    "src": "src-g2-ne-01",
+    "page": 110,
+    "quote": "16° Morse Taper connection",
+    "extraSrc": [
+     {
+      "src": "src-g2-ne-01",
+      "page": 110,
+      "quote": "The connection is designed with internal hexagonal indexation"
+     }
+    ],
+    "note": "Only on the Ø2.9 Helix GM Narrow implant. Same 16° concept as Grand Morse but its own scanbody, analog and titanium base (NGM codes); GM parts are not listed for it."
+   }
+  },
+  {
+   "id": "conn-ne-zi",
+   "name": "Neodent ZiLock (ceramic straight internal connection, 6 lobes)",
+   "type": "other",
+   "claim": {
+    "src": "src-g2-ne-01",
+    "page": 149,
+    "quote": "ZiLock™ is a ceramic straight internal connection with",
+    "extraSrc": [
+     {
+      "src": "src-g2-ne-01",
+      "page": 149,
+      "quote": "6 lobes and 6 points."
+     }
+    ],
+    "note": "Zirconia (ceramic) two-piece implant. Not conical and not a hex, so typed \"other\"."
+   }
+  }
+ ],
+ "systems": [
+  {
+   "id": "sys-ne-gm",
+   "manufacturer": "Neodent",
+   "line": "Grand Morse (GM)",
+   "productStatus": "current",
+   "level": "bone-level",
+   "connectionId": "conn-ne-gm",
+   "claims": [
+    {
+     "src": "src-g2-ne-01",
+     "page": 5,
+     "quote": "All Neodent Grand Morse implants feature the Grand Morse connection regardless",
+     "note": "Current US catalog USLIT.2040 (4/2026), \"One prosthetic platform\".",
+     "extraSrc": [
+      {
+       "src": "src-g2-ne-02",
+       "page": 5,
+       "quote": "connection regardless of the implant diameter."
+      }
+     ]
+    }
+   ],
+   "notes": "One prosthetic platform for all GM implant diameters. The Hybrid Repositionable (printed-model) analog still comes in three body sizes, chosen by implant diameter: Ø3.5/3.75, Ø4.0/4.3, Ø5.0/6.0.",
+   "platforms": [
+    {
+     "id": "ne-gm",
+     "label": "Single GM platform (all Grand Morse diameters)",
+     "claim": {
+      "src": "src-g2-ne-01",
+      "page": 5,
+      "quote": "All Neodent Grand Morse implants feature the Grand Morse connection regardless",
+      "note": "Catalog text \"ONE PROSTHETIC PLATFORM\", not a diameter table, so no implant diameters are listed here."
+     },
+     "implantDiameters": []
+    }
+   ]
+  },
+  {
+   "id": "sys-ne-gmn",
+   "manufacturer": "Neodent",
+   "line": "Helix GM Narrow (Ø2.9)",
+   "productStatus": "current",
+   "level": "bone-level",
+   "connectionId": "conn-ne-gmn",
+   "claims": [
+    {
+     "src": "src-g2-ne-01",
+     "page": 110,
+     "quote": "The Ø2.9 mm Helix features the strong and stable GM Narrow connection",
+     "note": "Current US catalog USLIT.2040 (4/2026)."
+    }
+   ],
+   "notes": "Ø2.9 mm implant only. Its parts carry the NGM prefix and are not interchangeable with Grand Morse parts.",
+   "platforms": [
+    {
+     "id": "ne-gmn",
+     "label": "GM Narrow (Helix GM Narrow Ø2.9)",
+     "claim": {
+      "src": "src-g2-ne-01",
+      "page": 110,
+      "quote": "The Ø2.9 mm Helix features the strong and stable GM Narrow connection"
+     },
+     "implantDiameters": []
+    }
+   ]
+  },
+  {
+   "id": "sys-ne-zi",
+   "manufacturer": "Neodent",
+   "line": "Zi Ceramic (zirconia, two-piece)",
+   "productStatus": "current",
+   "level": "bone-level",
+   "connectionId": "conn-ne-zi",
+   "claims": [
+    {
+     "src": "src-g2-ne-01",
+     "page": 152,
+     "quote": "ZiLock™ connection",
+     "note": "Current US catalog USLIT.2040 (4/2026). Implants Ø3.75 and Ø4.3."
+    }
+   ],
+   "notes": "Ceramic implant with ZiLock connection, Ø3.75 and Ø4.3. One scanbody and one analog code are listed for both diameters.",
+   "platforms": [
+    {
+     "id": "ne-zi",
+     "label": "ZiLock (Zi Ø3.75 / Ø4.3)",
+     "claim": {
+      "src": "src-g2-ne-01",
+      "page": 149,
+      "quote": "Ø3.75 mm Ø4.3 mm",
+      "ready": false,
+      "note": "The catalog lists Zi implants Ø3.75 and Ø4.3 and a single Zi scanbody (108.222) and analog (101.080), but does not say in words that both diameters share one prosthetic platform."
+     },
+     "implantDiameters": []
+    }
+   ]
+  }
+ ],
+ "instruments": [
+  {
+   "id": "inst-ne-gm-scanbody",
+   "kind": "scan-body",
+   "name": "GM Exact Implant Intraoral Scanbody (intraoral and model)",
+   "manufacturer": "Neodent",
+   "articleNumbers": [
+    "108.207"
+   ],
+   "fitsConnectionIds": [
+    "conn-ne-gm"
+   ],
+   "fits": [
+    {
+     "sys": "sys-ne-gm",
+     "plat": "ne-gm",
+     "section": null,
+     "src": "src-g2-ne-01",
+     "page": 104,
+     "quote": "108.207 GM Exact Implant Intraoral Scanbody (intraoral and model)",
+     "extraSrc": [
+      {
+       "src": "src-g2-ne-01",
+       "page": 23,
+       "quote": "GM Exact Titanium Base with Removable Screw 4mm"
+      }
+     ]
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "inst-ne-gm-hybridanalog-103",
+   "kind": "analog",
+   "name": "GM Hybrid Repositionable Analog 3.5/3.75 (printed or plaster model)",
+   "manufacturer": "Neodent",
+   "articleNumbers": [
+    "101.103"
+   ],
+   "fitsConnectionIds": [
+    "conn-ne-gm"
+   ],
+   "fits": [
+    {
+     "sys": "sys-ne-gm",
+     "plat": "ne-gm",
+     "section": null,
+     "src": "src-g2-ne-01",
+     "page": 104,
+     "quote": "101.103 GM Hybrid Repositionable Analog 3.5/3.75",
+     "extraSrc": [
+      {
+       "src": "src-g2-ne-01",
+       "page": 104,
+       "quote": "Neodent® Hybrid Repositionable Analogs can be used in prototyped"
+      }
+     ],
+     "note": "Single GM platform; this analog body is for implants Ø3.5 / Ø3.75."
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "inst-ne-gm-hybridanalog-089",
+   "kind": "analog",
+   "name": "GM Hybrid Repositionable Analog 4.0/4.3 (printed or plaster model)",
+   "manufacturer": "Neodent",
+   "articleNumbers": [
+    "101.089"
+   ],
+   "fitsConnectionIds": [
+    "conn-ne-gm"
+   ],
+   "fits": [
+    {
+     "sys": "sys-ne-gm",
+     "plat": "ne-gm",
+     "section": null,
+     "src": "src-g2-ne-01",
+     "page": 104,
+     "quote": "101.089 GM Hybrid Repositionable Analog 4.0/4.3",
+     "extraSrc": [
+      {
+       "src": "src-g2-ne-01",
+       "page": 104,
+       "quote": "Neodent® Hybrid Repositionable Analogs can be used in prototyped"
+      }
+     ],
+     "note": "Single GM platform; this analog body is for implants Ø4.0 / Ø4.3."
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "inst-ne-gm-hybridanalog-090",
+   "kind": "analog",
+   "name": "GM Hybrid Repositionable Analog 5.0/6.0 (printed or plaster model)",
+   "manufacturer": "Neodent",
+   "articleNumbers": [
+    "101.090"
+   ],
+   "fitsConnectionIds": [
+    "conn-ne-gm"
+   ],
+   "fits": [
+    {
+     "sys": "sys-ne-gm",
+     "plat": "ne-gm",
+     "section": null,
+     "src": "src-g2-ne-01",
+     "page": 104,
+     "quote": "101.090 GM Hybrid Repositionable Analog 5.0/6.0",
+     "extraSrc": [
+      {
+       "src": "src-g2-ne-01",
+       "page": 104,
+       "quote": "Neodent® Hybrid Repositionable Analogs can be used in prototyped"
+      }
+     ],
+     "note": "Single GM platform; this analog body is for implants Ø5.0 / Ø6.0."
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "inst-ne-gm-tibase-exact",
+   "kind": "ti-base",
+   "name": "GM Exact Titanium Base with Removable Screw (4 mm / 6 mm post; Ø3.5/4.5/5.5/6.5)",
+   "manufacturer": "Neodent",
+   "articleNumbers": [
+    "135.355",
+    "135.356",
+    "135.357",
+    "135.358",
+    "135.359",
+    "135.367",
+    "135.368",
+    "135.369",
+    "135.370",
+    "135.371",
+    "135.379",
+    "135.380",
+    "135.381",
+    "135.382",
+    "135.383",
+    "135.391",
+    "135.392",
+    "135.393",
+    "135.394",
+    "135.361",
+    "135.362",
+    "135.363",
+    "135.364",
+    "135.365",
+    "135.373",
+    "135.374",
+    "135.375",
+    "135.376",
+    "135.377",
+    "135.385",
+    "135.386",
+    "135.387",
+    "135.388",
+    "135.389",
+    "135.395",
+    "135.396",
+    "135.397",
+    "135.398"
+   ],
+   "fitsConnectionIds": [
+    "conn-ne-gm"
+   ],
+   "fits": [
+    {
+     "sys": "sys-ne-gm",
+     "plat": "ne-gm",
+     "section": null,
+     "src": "src-g2-ne-01",
+     "page": 23,
+     "quote": "GM Exact Titanium Base with Removable Screw 4mm",
+     "note": "Rendered page: engaging (\"Exact\") single-unit titanium base; scan with 108.207 and print the model with the GM Hybrid Repositionable analog. 20 Ncm."
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "inst-ne-gm-tibase-bridge",
+   "kind": "ti-base",
+   "name": "GM Titanium Base for Bridge (multiple-unit, Ø3.5/4.5/5.5)",
+   "manufacturer": "Neodent",
+   "articleNumbers": [
+    "135.399",
+    "135.400",
+    "135.401",
+    "135.402",
+    "135.403",
+    "135.404",
+    "135.405",
+    "135.406",
+    "135.407",
+    "135.408",
+    "135.409",
+    "135.410",
+    "135.411",
+    "135.412",
+    "135.413"
+   ],
+   "fitsConnectionIds": [
+    "conn-ne-gm"
+   ],
+   "fits": [
+    {
+     "sys": "sys-ne-gm",
+     "plat": "ne-gm",
+     "section": null,
+     "src": "src-g2-ne-01",
+     "page": 24,
+     "quote": "GM Titanium Base for Bridge",
+     "note": "Multiple-unit screw-retained base; 20 Ncm."
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "inst-ne-gm-tibase-as",
+   "kind": "ti-base",
+   "name": "GM Titanium Base Angled Solution (AS), up to 15° (Ø4.0/4.5/5.5)",
+   "manufacturer": "Neodent",
+   "articleNumbers": [
+    "135.327",
+    "135.328",
+    "135.329",
+    "135.330",
+    "135.331",
+    "135.332",
+    "135.333",
+    "135.334",
+    "135.335",
+    "135.336",
+    "135.337",
+    "135.338",
+    "135.339",
+    "135.340",
+    "135.341",
+    "135.342",
+    "135.343",
+    "135.344"
+   ],
+   "fitsConnectionIds": [
+    "conn-ne-gm"
+   ],
+   "fits": [
+    {
+     "sys": "sys-ne-gm",
+     "plat": "ne-gm",
+     "section": null,
+     "src": "src-g2-ne-01",
+     "page": 25,
+     "quote": "GM Titanium Base Angled Solution (AS)",
+     "note": "Tighten with the Angled Solution Screwdriver (105.150-105.152 torque wrench, 105.147-105.149 contra-angle), not the Neo Screwdriver."
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "inst-ne-gm-tibase-c",
+   "kind": "ti-base",
+   "name": "Titanium Base C for GM Exact (CEREC, Ø4.65)",
+   "manufacturer": "Neodent",
+   "articleNumbers": [
+    "135.349",
+    "135.350",
+    "135.351",
+    "135.352",
+    "135.353",
+    "135.354"
+   ],
+   "fitsConnectionIds": [
+    "conn-ne-gm"
+   ],
+   "fits": [
+    {
+     "sys": "sys-ne-gm",
+     "plat": "ne-gm",
+     "section": null,
+     "src": "src-g2-ne-01",
+     "page": 26,
+     "quote": "Titanium Base C for GM Exact",
+     "extraSrc": [
+      {
+       "src": "src-g2-ne-01",
+       "page": 26,
+       "quote": "inCoris ZI Neodent® GM, CM, HE, IIPluss"
+      }
+     ],
+     "note": "For Sirona CEREC / inLab: select the comparable third-party Ti-base in the software (rendered page). The CEREC scanbody is bought from Dentsply Sirona, or use the GM Scanbase for C."
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "inst-ne-gm-scanbase-c",
+   "kind": "scan-body",
+   "name": "GM Scanbase for C (CEREC workflow, GH 0.8-5.5)",
+   "manufacturer": "Neodent",
+   "articleNumbers": [
+    "108.228",
+    "108.229",
+    "108.230",
+    "108.231",
+    "108.232",
+    "108.233"
+   ],
+   "fitsConnectionIds": [
+    "conn-ne-gm"
+   ],
+   "fits": [
+    {
+     "sys": "sys-ne-gm",
+     "plat": "ne-gm",
+     "section": null,
+     "src": "src-g2-ne-01",
+     "page": 26,
+     "quote": "GM Scanbase for C",
+     "note": "Alternative to the Titanium Base C for scanning; use the same gingival height as the Titanium Base C. A CEREC scanbody goes on top."
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "inst-ne-gmn-scanbody",
+   "kind": "scan-body",
+   "name": "NGM Implant Scanbody (intraoral and model)",
+   "manufacturer": "Neodent",
+   "articleNumbers": [
+    "108.221"
+   ],
+   "fitsConnectionIds": [
+    "conn-ne-gmn"
+   ],
+   "fits": [
+    {
+     "sys": "sys-ne-gmn",
+     "plat": "ne-gmn",
+     "section": null,
+     "src": "src-g2-ne-01",
+     "page": 104,
+     "quote": "108.221 NGM Implant Scanbody (intraoral and model)",
+     "extraSrc": [
+      {
+       "src": "src-g2-ne-01",
+       "page": 121,
+       "quote": "NGM Exact Titanium Base for Crown Ø3.5"
+      }
+     ]
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "inst-ne-gmn-hybridanalog",
+   "kind": "analog",
+   "name": "NGM Hybrid Analog (printed or plaster model)",
+   "manufacturer": "Neodent",
+   "articleNumbers": [
+    "101.107"
+   ],
+   "fitsConnectionIds": [
+    "conn-ne-gmn"
+   ],
+   "fits": [
+    {
+     "sys": "sys-ne-gmn",
+     "plat": "ne-gmn",
+     "section": null,
+     "src": "src-g2-ne-01",
+     "page": 104,
+     "quote": "101.107 NGM Hybrid Analog",
+     "extraSrc": [
+      {
+       "src": "src-g2-ne-01",
+       "page": 104,
+       "quote": "Neodent® Hybrid Repositionable Analogs can be used in prototyped"
+      }
+     ]
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "inst-ne-gmn-tibase",
+   "kind": "ti-base",
+   "name": "NGM Exact Titanium Base for Crown Ø3.5 (4 mm / 6 mm post)",
+   "manufacturer": "Neodent",
+   "articleNumbers": [
+    "135.414",
+    "135.415",
+    "135.416",
+    "135.417",
+    "135.418",
+    "135.419",
+    "135.420",
+    "135.421",
+    "135.422",
+    "135.423"
+   ],
+   "fitsConnectionIds": [
+    "conn-ne-gmn"
+   ],
+   "fits": [
+    {
+     "sys": "sys-ne-gmn",
+     "plat": "ne-gmn",
+     "section": null,
+     "src": "src-g2-ne-01",
+     "page": 121,
+     "quote": "NGM Exact Titanium Base for Crown Ø3.5",
+     "note": "Engaging single-unit base; 20 Ncm."
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "inst-ne-zi-scanbody",
+   "kind": "scan-body",
+   "name": "Zi Implant Scanbody (intraoral and model)",
+   "manufacturer": "Neodent",
+   "articleNumbers": [
+    "108.222"
+   ],
+   "fitsConnectionIds": [
+    "conn-ne-zi"
+   ],
+   "fits": [
+    {
+     "sys": "sys-ne-zi",
+     "plat": "ne-zi",
+     "section": null,
+     "src": "src-g2-ne-01",
+     "page": 104,
+     "quote": "108.222 Zi Implant Scanbody (intraoral and model)",
+     "extraSrc": [
+      {
+       "src": "src-g2-ne-01",
+       "page": 157,
+       "quote": "Zi Base Neo screwdriver connection;"
+      }
+     ]
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "inst-ne-zi-hybridanalog",
+   "kind": "analog",
+   "name": "Hybrid Repositionable Analog Zi Implant (printed or plaster model)",
+   "manufacturer": "Neodent",
+   "articleNumbers": [
+    "101.080"
+   ],
+   "fitsConnectionIds": [
+    "conn-ne-zi"
+   ],
+   "fits": [
+    {
+     "sys": "sys-ne-zi",
+     "plat": "ne-zi",
+     "section": null,
+     "src": "src-g2-ne-01",
+     "page": 104,
+     "quote": "101.080 Hybrid Repositionable Analog Zi Implant",
+     "extraSrc": [
+      {
+       "src": "src-g2-ne-01",
+       "page": 104,
+       "quote": "Neodent® Hybrid Repositionable Analogs can be used in prototyped"
+      }
+     ]
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "inst-ne-zi-base",
+   "kind": "ti-base",
+   "name": "Zi Base (zirconia base for crowns, Ø3.75 / Ø4.5; not titanium)",
+   "manufacturer": "Neodent",
+   "articleNumbers": [
+    "135.254",
+    "135.255",
+    "135.440",
+    "135.441",
+    "135.256",
+    "135.257",
+    "135.442",
+    "135.443"
+   ],
+   "fitsConnectionIds": [
+    "conn-ne-zi"
+   ],
+   "fits": [
+    {
+     "sys": "sys-ne-zi",
+     "plat": "ne-zi",
+     "section": null,
+     "src": "src-g2-ne-01",
+     "page": 157,
+     "quote": "Zi Base Neo screwdriver connection;",
+     "note": "Ceramic (zirconia) base, the Zi line's equivalent of a titanium base; scan with 108.222. 32 Ncm per the page."
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "inst-ne-neoscrewdriver",
+   "kind": "driver",
+   "name": "Neo Screwdriver (manual; Torque Connection for torque wrench / contra-angle)",
+   "manufacturer": "Neodent",
+   "articleNumbers": [
+    "105.133",
+    "105.132",
+    "105.157",
+    "104.058",
+    "104.060",
+    "104.070",
+    "105.146",
+    "105.135",
+    "105.160",
+    "105.167"
+   ],
+   "fitsConnectionIds": [
+    "conn-ne-gm",
+    "conn-ne-gmn",
+    "conn-ne-zi"
+   ],
+   "fits": [
+    {
+     "sys": "sys-ne-gm",
+     "plat": "ne-gm",
+     "section": null,
+     "src": "src-g2-ne-01",
+     "page": 46,
+     "quote": "Neo Screwdriver Torque Connection - Torque Wrench",
+     "extraSrc": [
+      {
+       "src": "src-g2-ne-01",
+       "page": 5,
+       "quote": "The Neo Screwdriver has a star"
+      }
+     ],
+     "note": "GM catalog: the Neo Screwdriver (star tip) fits all GM healing abutments, cover screws and \"most of the restorative screws\". The GM Titanium Base AS needs the Angled Solution Screwdriver instead."
+    },
+    {
+     "sys": "sys-ne-gmn",
+     "plat": "ne-gmn",
+     "section": null,
+     "src": "src-g2-ne-01",
+     "page": 46,
+     "quote": "Neo Screwdriver Torque Connection - Torque Wrench",
+     "extraSrc": [
+      {
+       "src": "src-g2-ne-01",
+       "page": 111,
+       "quote": "One Screwdriver available both for Neodent® GM and GM Narrow"
+      }
+     ]
+    },
+    {
+     "sys": "sys-ne-zi",
+     "plat": "ne-zi",
+     "section": null,
+     "src": "src-g2-ne-01",
+     "page": 46,
+     "quote": "Neo Screwdriver Torque Connection - Torque Wrench",
+     "extraSrc": [
+      {
+       "src": "src-g2-ne-01",
+       "page": 157,
+       "quote": "Zi Base Neo screwdriver connection;"
+      }
+     ],
+     "note": "Zi pages state \"Neo screwdriver connection\" for the Zi Base and other Zi abutments."
+    }
+   ],
+   "note": "Manual 104.058/104.060/104.070; Torque Connection for torque wrench 105.133/105.132/105.157; for contra-angle 105.146/105.135/105.160/105.167."
+  }
+ ]
+}

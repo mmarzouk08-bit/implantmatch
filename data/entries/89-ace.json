@@ -1,0 +1,52 @@
+{
+ "connections": [
+  {
+   "id": "conn-ace-imark",
+   "name": "ACE iMARK internal hex",
+   "type": "internal-hex",
+   "claim": {
+    "src": "src-g2-ace-03",
+    "page": 2,
+    "quote": "The self tapping internal hex implant features tapered external thread geometry",
+    "note": "FDA 510(k) K102981 summary (2010), device description. No connection dimensions are given."
+   }
+  }
+ ],
+ "systems": [
+  {
+   "id": "sys-ace-imark",
+   "manufacturer": "ACE Surgical Supply",
+   "line": "iMARK Internal Hexagon Dental Implant System",
+   "productStatus": "discontinued-still-restored",
+   "level": "bone-level",
+   "connectionId": "conn-ace-imark",
+   "claims": [
+    {
+     "src": "src-g2-ace-03",
+     "page": 1,
+     "quote": "Device Trade Name: ACE Surgical iMARKTM Internal Hexagon Dental Implant",
+     "ready": false,
+     "note": "Regulator copy, 2010: shows the system existed. Its status is NOT sourced: no document says ACE implants are still sold or that parts are still available. Max says ACE Surgical is now ACE Southern (Henry Schein) and does not appear to make implants. Entered as discontinued-still-restored only because the site has no \"legacy\" status; do not read it as \"parts available\"."
+    },
+    {
+     "src": "src-g2-ace-03",
+     "page": 1,
+     "quote": "Internal Hexagon Dental Implant System is compatible with Zimmer@",
+     "rel": "third-party",
+     "ready": false,
+     "extraSrc": [
+      {
+       "src": "src-g2-ace-03",
+       "page": 1,
+       "quote": "Tapered Screw Vent prosthetics cleared under K01 1028."
+      }
+     ],
+     "note": "ACE's own statement in its 510(k) that iMARK is compatible with Zimmer Tapered Screw Vent prosthetics (cleared under K011028). This is ACE's claim about Zimmer's parts; no Zimmer parts are fitted to iMARK here. \"Zimmer@\" is the OCR of \"Zimmer®\"."
+    }
+   ],
+   "notes": "Legacy. The 510(k) summary names no platforms, diameters or part numbers, so no platforms or parts are entered. The other ACE records in the source set (K103790 TriMark, K041759 Connect, GUDID Infinity) are not registered as their own source text and were not used.",
+   "platforms": []
+  }
+ ],
+ "instruments": []
+}

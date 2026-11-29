@@ -54,7 +54,7 @@
        "quote": "The BLC and TLC implants features the TorcFit connection"
       }
      ],
-     "note": "Straumann's own 510(k) summary (FDA copy)."
+     "note": "Straumann's own 510(k) summary (FDA copy). Table 1 (p.6, read on the page): BLC Ø3.3/3.75 = RB; Ø4.5/5.5/6.5 = WB. This differs from BLX, where Ø4.5 is RB."
     }
    ],
    "platforms": [
@@ -65,7 +65,8 @@
       "src": "src-stmn-variobase-ifu-intl",
       "page": "section",
       "section": "9. Compatibility information",
-      "quote": "RB (Regular Base, TorcFit™) Parts labeled RB/WB"
+      "quote": "RB (Regular Base, TorcFit™) Parts labeled RB/WB",
+      "note": "Diameters listed are for BLX; BLC uses RB for Ø3.3/3.75 and WB for Ø4.5/5.5/6.5."
      },
      "implantDiameters": [
       {
@@ -101,7 +102,8 @@
       "src": "src-stmn-variobase-ifu-intl",
       "page": "section",
       "section": "9. Compatibility information",
-      "quote": "WB (Wide Base, TorcFit™) Parts labeled WB or RB/WB"
+      "quote": "WB (Wide Base, TorcFit™) Parts labeled WB or RB/WB",
+      "note": "Diameters listed are for BLX; BLC uses RB for Ø3.3/3.75 and WB for Ø4.5/5.5/6.5."
      },
      "implantDiameters": [
       {
@@ -125,7 +127,7 @@
      ]
     }
    ],
-   "notes": " BLC (Bone Level Conical body) uses the same TorcFit connection and RB/WB platforms as BLX, so the BLX parts apply."
+   "notes": "BLC (Bone Level Conical body) uses the same TorcFit connection and RB/WB platforms as BLX, so the BLX parts apply. CAUTION: the platform for a given diameter differs: BLC Ø3.3 and Ø3.75 are RB, but BLC Ø4.5, Ø5.5 and Ø6.5 are WB (K230108 Table 1). The diameter lists on the platforms below are for BLX only."
   },
   {
    "id": "sys-stmn-tlx",
@@ -154,7 +156,7 @@
        "quote": "The BLC and TLC implants features the TorcFit connection"
       }
      ],
-     "note": "Straumann's own 510(k) summary (FDA copy)."
+     "note": "Straumann's own 510(k) summary (FDA copy). Table 2 (p.6): TLC Ø3.3/3.75 = NT or RT; Ø4.5 = RT or WT; Ø5.5/6.5 = WT. Check the platform on the implant label, not the diameter."
     }
    ],
    "platforms": [
@@ -165,7 +167,8 @@
       "src": "src-stmn-variobase-ifu-intl",
       "page": "section",
       "section": "9. Compatibility information",
-      "quote": "NT (Narrow TorcFit™) Parts labeled NT"
+      "quote": "NT (Narrow TorcFit™) Parts labeled NT",
+      "note": "Diameters listed are for TLX; TLC maps diameters differently (see system notes)."
      },
      "implantDiameters": [
       {
@@ -189,7 +192,8 @@
       "src": "src-stmn-variobase-ifu-intl",
       "page": "section",
       "section": "9. Compatibility information",
-      "quote": "RT (Regular TorcFit™) Parts labeled RT"
+      "quote": "RT (Regular TorcFit™) Parts labeled RT",
+      "note": "Diameters listed are for TLX; TLC maps diameters differently (see system notes)."
      },
      "implantDiameters": [
       {
@@ -225,7 +229,8 @@
       "src": "src-stmn-variobase-ifu-intl",
       "page": "section",
       "section": "9. Compatibility information",
-      "quote": "WT (Wide TorcFit™) Parts labeled WT"
+      "quote": "WT (Wide TorcFit™) Parts labeled WT",
+      "note": "Diameters listed are for TLX; TLC maps diameters differently (see system notes)."
      },
      "implantDiameters": [
       {
@@ -243,7 +248,7 @@
      ]
     }
    ],
-   "notes": " TLC uses the same TorcFit connection and NT/RT/WT platforms as TLX, so the TLX parts apply."
+   "notes": "TLC uses the same TorcFit connection and NT/RT/WT platforms as TLX, so the TLX parts apply. CAUTION: the platform for a given diameter differs: TLC Ø3.3 and Ø3.75 come as NT or RT, Ø4.5 as RT or WT, Ø5.5 and Ø6.5 as WT (K230108 Table 2). The diameter lists on the platforms below are for TLX only."
   }
  ],
  "instruments": [

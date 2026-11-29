@@ -989,6 +989,14 @@
   "textFile": "sources/text/Ankylos_Product_Catalog_32671089-USX-2407.pdf.txt"
  },
  {
+  "id": "src-g2-argen-chart",
+  "title": "ArgenIS Implant System and Scan Bodies Compatibility chart MKT-18982-Ver5-06/25",
+  "publisher": "The Argen Corporation",
+  "filename": "Argen_ScanBodies_Compatibility_Chart.pdf",
+  "documentVersionOrDate": "MKT-18982 Ver5, 06/2025",
+  "textFile": "sources/text/Argen_ScanBodies_Compatibility_Chart.pdf.txt"
+ },
+ {
   "id": "src-g2-id-legacy",
   "title": "Implant Direct Legacy Product Catalog LIT-0041",
   "publisher": "Implant Direct",

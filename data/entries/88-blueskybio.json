@@ -1,0 +1,845 @@
+{
+ "connections": [
+  {
+   "id": "conn-bsb-max",
+   "name": "BIO | Max / Forte NP connection",
+   "type": "conical-hex",
+   "claim": {
+    "src": "src-g2-bsb-02",
+    "page": "section",
+    "section": "BIO|Max & ForteDigital Base Abutments",
+    "quote": "Non-Hex Conical Seal SKY-Base Titanium Base Abutment, 1mm collar, NP",
+    "ready": false,
+    "note": "The store names a conical seal and sells \"Non-Hex\" (non-engaging) parts beside engaging ones, which implies a conical connection with a hex; the store does not describe the connection in words. Type inferred; Max to confirm."
+   }
+  },
+  {
+   "id": "conn-bsb-ih",
+   "name": "BIO | Internal Hex",
+   "type": "internal-hex",
+   "claim": {
+    "src": "src-g2-bsb-03",
+    "page": "section",
+    "section": "Analogs",
+    "quote": "Blue Sky Bio Internal Hex implants, prosthetics and instrumentation",
+    "note": "Type taken from the line name."
+   }
+  },
+  {
+   "id": "conn-bsb-conus",
+   "name": "BIO | Conus 12",
+   "type": "conical",
+   "claim": {
+    "src": "src-g2-bsb-01",
+    "page": "section",
+    "section": "SKY-Base Titanium Base Abutments",
+    "quote": "BIO | Conus 12 implants, prosthetics and instrumentation",
+    "ready": false,
+    "note": "Type inferred from the line name \"Conus 12\"; the store page does not describe the connection or its anti-rotation feature."
+   }
+  }
+ ],
+ "systems": [
+  {
+   "id": "sys-bsb-max",
+   "manufacturer": "Blue Sky Bio",
+   "line": "BIO | Max (NP)",
+   "productStatus": "current",
+   "level": "bone-level",
+   "connectionId": "conn-bsb-max",
+   "claims": [
+    {
+     "src": "src-g2-bsb-08",
+     "page": "section",
+     "section": "Implant Systems",
+     "quote": "BIO | Max NobelActive ® Compatible",
+     "rel": "third-party",
+     "ready": false,
+     "extraSrc": [
+      {
+       "src": "src-g2-bsb-02",
+       "page": "section",
+       "section": "BIO|Max & ForteDigital Base Abutments",
+       "quote": "BIO | Max & Forte Prosthetics are compatible with NobelActive ® NP implant platform."
+      }
+     ],
+     "note": "Blue Sky Bio states its BIO | Max as \"NobelActive Compatible\" (Implant Systems page). This is Blue Sky Bio's claim about another brand's system, not a statement by that brand; no fits of other brands' parts are entered from it."
+    },
+    {
+     "src": "src-g2-bsb-04",
+     "page": "section",
+     "section": "BIO | Max Systems",
+     "quote": "BIO | Max NP offers the advantage of a single platform for all implant diameters."
+    }
+   ],
+   "notes": "BIO | Max NP has one platform for all implant diameters. A separate BIO | Max DP line (NP and RP platforms) exists per the BIO Max Systems page but no DP parts are in the sources, so it is not entered; the store does not say whether these NP parts also fit Max DP NP implants. Blue Sky Bio: \"does not manufacture parts compatible with NobelBiocare 3.0 and 5.5 platforms.\"",
+   "platforms": [
+    {
+     "id": "bsb-max-np",
+     "label": "NP, single platform (BIO | Max)",
+     "claim": {
+      "src": "src-g2-bsb-04",
+      "page": "section",
+      "section": "BIO | Max Systems",
+      "quote": "BIO | Max NP offers the advantage of a single platform for all implant diameters."
+     },
+     "implantDiameters": []
+    }
+   ]
+  },
+  {
+   "id": "sys-bsb-forte",
+   "manufacturer": "Blue Sky Bio",
+   "line": "BIO | Forte (NP)",
+   "productStatus": "current",
+   "level": "bone-level",
+   "connectionId": "conn-bsb-max",
+   "claims": [
+    {
+     "src": "src-g2-bsb-08",
+     "page": "section",
+     "section": "Implant Systems",
+     "quote": "BIO | Forte NobelActive ® Compatible",
+     "rel": "third-party",
+     "ready": false,
+     "extraSrc": [
+      {
+       "src": "src-g2-bsb-02",
+       "page": "section",
+       "section": "BIO|Max & ForteDigital Base Abutments",
+       "quote": "BIO | Max & Forte Prosthetics are compatible with NobelActive ® NP implant platform."
+      }
+     ],
+     "note": "Blue Sky Bio states its BIO | Forte as \"NobelActive Compatible\" (Implant Systems page). This is Blue Sky Bio's claim about another brand's system, not a statement by that brand; no fits of other brands' parts are entered from it."
+    }
+   ],
+   "notes": "The store sells one set of digital parts for \"BIO|Max & Forte\" (NP). Kept as its own line because the Implant Systems page lists it separately.",
+   "platforms": [
+    {
+     "id": "bsb-forte-np",
+     "label": "NP (BIO | Forte)",
+     "claim": {
+      "src": "src-g2-bsb-02",
+      "page": "section",
+      "section": "BIO|Max & ForteDigital Base Abutments",
+      "quote": "BIO | Max & Forte implants are prosthetically compatible with NobelActive",
+      "note": "The Max & Forte parts page is for the NP platform; Forte having only an NP platform is read from this page, not stated as a platform list."
+     },
+     "implantDiameters": []
+    }
+   ]
+  },
+  {
+   "id": "sys-bsb-ih",
+   "manufacturer": "Blue Sky Bio",
+   "line": "BIO | Internal Hex",
+   "productStatus": "current",
+   "level": "bone-level",
+   "connectionId": "conn-bsb-ih",
+   "claims": [
+    {
+     "src": "src-g2-bsb-08",
+     "page": "section",
+     "section": "Implant Systems",
+     "quote": "BIO | Internal Hex Implant Direct and Zimmer Compatible",
+     "rel": "third-party",
+     "ready": false,
+     "extraSrc": [
+      {
+       "src": "src-g2-bsb-03",
+       "page": "section",
+       "section": "Analogs",
+       "quote": "Blue Sky Bio Internal Hex implants, prosthetics and instrumentation are fully compatible with Implant Direct’s Legacy® implant system"
+      }
+     ],
+     "note": "Blue Sky Bio states its BIO | Internal Hex as \"Implant Direct and Zimmer Compatible\" (Implant Systems page). This is Blue Sky Bio's claim about another brand's system, not a statement by that brand; no fits of other brands' parts are entered from it."
+    }
+   ],
+   "notes": "Platforms 3.5 and 4.5 from the analogs page. No BIO Internal Hex scan body, ti-base or driver is in the sources.",
+   "platforms": [
+    {
+     "id": "bsb-ih-35",
+     "label": "3.5 platform (BIO | Internal Hex)",
+     "claim": {
+      "src": "src-g2-bsb-03",
+      "page": "section",
+      "section": "Analogs",
+      "quote": "3.5 Implant Level Analog, scannable",
+      "ready": false,
+      "note": "Platform size named on the Analogs page. That page does not name the product line: the link to BIO | Internal Hex is inferred from the BIH code prefix and the page-footer sentence about Internal Hex implants."
+     },
+     "implantDiameters": []
+    },
+    {
+     "id": "bsb-ih-45",
+     "label": "4.5 platform (BIO | Internal Hex)",
+     "claim": {
+      "src": "src-g2-bsb-03",
+      "page": "section",
+      "section": "Analogs",
+      "quote": "4.5 Implant Level Analog, scannable",
+      "ready": false,
+      "note": "Platform size named on the Analogs page. That page does not name the product line: the link to BIO | Internal Hex is inferred from the BIH code prefix and the page-footer sentence about Internal Hex implants."
+     },
+     "implantDiameters": []
+    }
+   ]
+  },
+  {
+   "id": "sys-bsb-conus",
+   "manufacturer": "Blue Sky Bio",
+   "line": "BIO | Conus 12",
+   "productStatus": "current",
+   "level": "bone-level",
+   "connectionId": "conn-bsb-conus",
+   "claims": [
+    {
+     "src": "src-g2-bsb-08",
+     "page": "section",
+     "section": "Implant Systems",
+     "quote": "BIO | Conus 12 Astra OsseoSpeed TX Compatible",
+     "rel": "third-party",
+     "ready": false,
+     "extraSrc": [
+      {
+       "src": "src-g2-bsb-01",
+       "page": "section",
+       "section": "SKY-Base Titanium Base Abutments",
+       "quote": "BIO | Conus 12 implants, prosthetics and instrumentation are fully compatible with Astra Tech’s OsseoSpeed™ TX Dental implant system."
+      }
+     ],
+     "note": "Blue Sky Bio states its BIO | Conus 12 as \"Astra OsseoSpeed TX Compatible\" (Implant Systems page). This is Blue Sky Bio's claim about another brand's system, not a statement by that brand; no fits of other brands' parts are entered from it."
+    }
+   ],
+   "notes": "Platforms 3.0, 3.5/4.0 and 4.5/5.0 (named on the SKY-Base listing). No Conus 12 analog or driver is in the sources.",
+   "platforms": [
+    {
+     "id": "bsb-conus-30",
+     "label": "Conus 3.0 Platform (BIO | Conus 12)",
+     "claim": {
+      "src": "src-g2-bsb-01",
+      "page": "section",
+      "section": "SKY-Base Titanium Base Abutments",
+      "quote": "SKY-Base Titanium Base Abutment, 1mm collar, Conus 3.0 Platform"
+     },
+     "implantDiameters": []
+    },
+    {
+     "id": "bsb-conus-3540",
+     "label": "Conus 3.5/4.0 Platform (BIO | Conus 12)",
+     "claim": {
+      "src": "src-g2-bsb-01",
+      "page": "section",
+      "section": "SKY-Base Titanium Base Abutments",
+      "quote": "SKY-Base Titanium Base Abutment, 1mm collar, Conus 3.5/4.0 Platform"
+     },
+     "implantDiameters": []
+    },
+    {
+     "id": "bsb-conus-4550",
+     "label": "Conus 4.5/5.0 Platform (BIO | Conus 12)",
+     "claim": {
+      "src": "src-g2-bsb-01",
+      "page": "section",
+      "section": "SKY-Base Titanium Base Abutments",
+      "quote": "SKY-Base Titanium Base Abutment, 1mm collar, Conus 4.5/5.0 Platform"
+     },
+     "implantDiameters": []
+    }
+   ]
+  }
+ ],
+ "instruments": [
+  {
+   "id": "inst-bsb-max-skybase",
+   "kind": "ti-base",
+   "name": "SKY-Base Titanium Base Abutment NP, collars 1/1.8/2.8/4/5 mm",
+   "manufacturer": "Blue Sky Bio",
+   "articleNumbers": [
+    "ABJHNP10",
+    "ABJHNP18",
+    "ABJHNP28",
+    "ABJHNP40",
+    "ABJHNP50"
+   ],
+   "fitsConnectionIds": [
+    "conn-bsb-max",
+    "conn-nobel-cc"
+   ],
+   "fits": [
+    {
+     "sys": "sys-bsb-max",
+     "plat": "bsb-max-np",
+     "src": "src-g2-bsb-02",
+     "page": "section",
+     "section": "SKY-Base Titanium Base Abutments",
+     "quote": "SKY-Base Titanium Base Abutment, 1mm collar, NP (includes abutment screw)",
+     "note": "Listed on the \"BIO|Max & Forte\" digital parts page for NP."
+    },
+    {
+     "sys": "sys-bsb-forte",
+     "plat": "bsb-forte-np",
+     "src": "src-g2-bsb-02",
+     "page": "section",
+     "section": "SKY-Base Titanium Base Abutments",
+     "quote": "SKY-Base Titanium Base Abutment, 1mm collar, NP (includes abutment screw)",
+     "note": "Listed on the \"BIO|Max & Forte\" digital parts page for NP."
+    },
+    {
+     "sys": "sys-nobel-active",
+     "plat": "active-np",
+     "src": "src-g2-bsb-02",
+     "page": "section",
+     "section": "BIO|Max & ForteDigital Base Abutments",
+     "quote": "BIO | Max & Forte Prosthetics are compatible with NobelActive ® NP implant platform.",
+     "rel": "third-party",
+     "ready": false,
+     "checkArticles": false,
+     "extraSrc": [
+      {
+       "src": "src-g2-bsb-08",
+       "page": "section",
+       "section": "Implant Systems",
+       "quote": "BIO | Max NobelActive ® Compatible"
+      }
+     ],
+     "note": "Blue Sky Bio (not Nobel Biocare) says its Max & Forte NP prosthetics fit the NobelActive NP platform. It also says it makes no parts for the NobelActive 3.0 and WP (5.5) platforms. Needs a second, independent source."
+    }
+   ],
+   "note": "Includes abutment screw (spare: SRJH). Non-hex conical seal version ABJHNPNC was \"Temporarily Unavailable\" in the snapshot and is not entered."
+  },
+  {
+   "id": "inst-bsb-max-miniskybase",
+   "kind": "ti-base",
+   "name": "Mini SKY-Base Titanium Base Abutment NP, collars 0.6/2.8 mm",
+   "manufacturer": "Blue Sky Bio",
+   "articleNumbers": [
+    "ABJHNPMI",
+    "ABJHNPMI28"
+   ],
+   "fitsConnectionIds": [
+    "conn-bsb-max",
+    "conn-nobel-cc"
+   ],
+   "fits": [
+    {
+     "sys": "sys-bsb-max",
+     "plat": "bsb-max-np",
+     "src": "src-g2-bsb-02",
+     "page": "section",
+     "section": "SKY-Base Titanium Base Abutments",
+     "quote": "Mini SKY-Base Titanium Base Abutment, .6 collar, NP",
+     "note": "Listed on the \"BIO|Max & Forte\" digital parts page for NP."
+    },
+    {
+     "sys": "sys-bsb-forte",
+     "plat": "bsb-forte-np",
+     "src": "src-g2-bsb-02",
+     "page": "section",
+     "section": "SKY-Base Titanium Base Abutments",
+     "quote": "Mini SKY-Base Titanium Base Abutment, .6 collar, NP",
+     "note": "Listed on the \"BIO|Max & Forte\" digital parts page for NP."
+    },
+    {
+     "sys": "sys-nobel-active",
+     "plat": "active-np",
+     "src": "src-g2-bsb-02",
+     "page": "section",
+     "section": "BIO|Max & ForteDigital Base Abutments",
+     "quote": "BIO | Max & Forte Prosthetics are compatible with NobelActive ® NP implant platform.",
+     "rel": "third-party",
+     "ready": false,
+     "checkArticles": false,
+     "extraSrc": [
+      {
+       "src": "src-g2-bsb-08",
+       "page": "section",
+       "section": "Implant Systems",
+       "quote": "BIO | Max NobelActive ® Compatible"
+      }
+     ],
+     "note": "Blue Sky Bio (not Nobel Biocare) says its Max & Forte NP prosthetics fit the NobelActive NP platform. It also says it makes no parts for the NobelActive 3.0 and WP (5.5) platforms. Needs a second, independent source."
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "inst-bsb-max-dsb",
+   "kind": "scan-body",
+   "name": "Digital Scan Body NP, short (MIJHD, gingival height up to 4 mm) and long (MIJH, over 4 mm)",
+   "manufacturer": "Blue Sky Bio",
+   "articleNumbers": [
+    "MIJHD",
+    "MIJH"
+   ],
+   "fitsConnectionIds": [
+    "conn-bsb-max",
+    "conn-nobel-cc"
+   ],
+   "fits": [
+    {
+     "sys": "sys-bsb-max",
+     "plat": "bsb-max-np",
+     "src": "src-g2-bsb-02",
+     "page": "section",
+     "section": "BIO|Max & ForteDigital Base Abutments",
+     "quote": "Digital Scan Body, Short, NP",
+     "extraSrc": [
+      {
+       "src": "src-g2-bsb-02",
+       "page": "section",
+       "section": "BIO|Max & ForteDigital Base Abutments",
+       "quote": "Digital Scan Body, Long, NP"
+      }
+     ],
+     "note": "Listed on the \"BIO|Max & Forte\" digital parts page for NP."
+    },
+    {
+     "sys": "sys-bsb-forte",
+     "plat": "bsb-forte-np",
+     "src": "src-g2-bsb-02",
+     "page": "section",
+     "section": "BIO|Max & ForteDigital Base Abutments",
+     "quote": "Digital Scan Body, Short, NP",
+     "extraSrc": [
+      {
+       "src": "src-g2-bsb-02",
+       "page": "section",
+       "section": "BIO|Max & ForteDigital Base Abutments",
+       "quote": "Digital Scan Body, Long, NP"
+      }
+     ],
+     "note": "Listed on the \"BIO|Max & Forte\" digital parts page for NP."
+    },
+    {
+     "sys": "sys-nobel-active",
+     "plat": "active-np",
+     "src": "src-g2-bsb-02",
+     "page": "section",
+     "section": "BIO|Max & ForteDigital Base Abutments",
+     "quote": "BIO | Max & Forte Prosthetics are compatible with NobelActive ® NP implant platform.",
+     "rel": "third-party",
+     "ready": false,
+     "checkArticles": false,
+     "extraSrc": [
+      {
+       "src": "src-g2-bsb-08",
+       "page": "section",
+       "section": "Implant Systems",
+       "quote": "BIO | Max NobelActive ® Compatible"
+      }
+     ],
+     "note": "Blue Sky Bio (not Nobel Biocare) says its Max & Forte NP prosthetics fit the NobelActive NP platform. It also says it makes no parts for the NobelActive 3.0 and WP (5.5) platforms. Needs a second, independent source."
+    }
+   ],
+   "note": "MIJH doubles as a conventional impression transfer (store text)."
+  },
+  {
+   "id": "inst-bsb-max-dess-sb",
+   "kind": "scan-body",
+   "name": "DESS Digital Scan Body, Max NP (sold by Blue Sky Bio)",
+   "manufacturer": "DESS (sold by Blue Sky Bio)",
+   "articleNumbers": [
+    "52.041"
+   ],
+   "fitsConnectionIds": [
+    "conn-bsb-max",
+    "conn-nobel-cc"
+   ],
+   "fits": [
+    {
+     "sys": "sys-bsb-max",
+     "plat": "bsb-max-np",
+     "src": "src-g2-bsb-02",
+     "page": "section",
+     "section": "BIO|Max & ForteDigital Base Abutments",
+     "quote": "DESS Digital Scan Body, Max NP",
+     "note": "Listed on the \"BIO|Max & Forte\" digital parts page for NP. Made by DESS, listed for Max NP by Blue Sky Bio on its own store."
+    },
+    {
+     "sys": "sys-bsb-forte",
+     "plat": "bsb-forte-np",
+     "src": "src-g2-bsb-02",
+     "page": "section",
+     "section": "BIO|Max & ForteDigital Base Abutments",
+     "quote": "DESS Digital Scan Body, Max NP",
+     "note": "Listed on the \"BIO|Max & Forte\" digital parts page for NP. Made by DESS, listed for Max NP by Blue Sky Bio on its own store."
+    },
+    {
+     "sys": "sys-nobel-active",
+     "plat": "active-np",
+     "src": "src-g2-bsb-02",
+     "page": "section",
+     "section": "BIO|Max & ForteDigital Base Abutments",
+     "quote": "BIO | Max & Forte Prosthetics are compatible with NobelActive ® NP implant platform.",
+     "rel": "third-party",
+     "ready": false,
+     "checkArticles": false,
+     "extraSrc": [
+      {
+       "src": "src-g2-bsb-08",
+       "page": "section",
+       "section": "Implant Systems",
+       "quote": "BIO | Max NobelActive ® Compatible"
+      }
+     ],
+     "note": "Blue Sky Bio (not Nobel Biocare) says its Max & Forte NP prosthetics fit the NobelActive NP platform. It also says it makes no parts for the NobelActive 3.0 and WP (5.5) platforms. Needs a second, independent source."
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "inst-bsb-max-analog",
+   "kind": "analog",
+   "name": "Implant Level Analog NP, scannable",
+   "manufacturer": "Blue Sky Bio",
+   "articleNumbers": [
+    "BDSJH"
+   ],
+   "fitsConnectionIds": [
+    "conn-bsb-max",
+    "conn-nobel-cc"
+   ],
+   "fits": [
+    {
+     "sys": "sys-bsb-max",
+     "plat": "bsb-max-np",
+     "src": "src-g2-bsb-02",
+     "page": "section",
+     "section": "BIO|Max & ForteDigital Base Abutments",
+     "quote": "Implant Level Analog, NP, Scannable",
+     "note": "Listed on the \"BIO|Max & Forte\" digital parts page for NP. The store calls it \"scannable\"; it does not say whether it is meant for printed models."
+    },
+    {
+     "sys": "sys-bsb-forte",
+     "plat": "bsb-forte-np",
+     "src": "src-g2-bsb-02",
+     "page": "section",
+     "section": "BIO|Max & ForteDigital Base Abutments",
+     "quote": "Implant Level Analog, NP, Scannable",
+     "note": "Listed on the \"BIO|Max & Forte\" digital parts page for NP. The store calls it \"scannable\"; it does not say whether it is meant for printed models."
+    },
+    {
+     "sys": "sys-nobel-active",
+     "plat": "active-np",
+     "src": "src-g2-bsb-02",
+     "page": "section",
+     "section": "BIO|Max & ForteDigital Base Abutments",
+     "quote": "BIO | Max & Forte Prosthetics are compatible with NobelActive ® NP implant platform.",
+     "rel": "third-party",
+     "ready": false,
+     "checkArticles": false,
+     "extraSrc": [
+      {
+       "src": "src-g2-bsb-08",
+       "page": "section",
+       "section": "Implant Systems",
+       "quote": "BIO | Max NobelActive ® Compatible"
+      }
+     ],
+     "note": "Blue Sky Bio (not Nobel Biocare) says its Max & Forte NP prosthetics fit the NobelActive NP platform. It also says it makes no parts for the NobelActive 3.0 and WP (5.5) platforms. Needs a second, independent source."
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "inst-bsb-ih-35-analog",
+   "kind": "analog",
+   "name": "3.5 Implant Level Analog, scannable (BIO | Internal Hex)",
+   "manufacturer": "Blue Sky Bio",
+   "articleNumbers": [
+    "BIH35"
+   ],
+   "fitsConnectionIds": [
+    "conn-bsb-ih",
+    "conn-id-legacy"
+   ],
+   "fits": [
+    {
+     "sys": "sys-bsb-ih",
+     "plat": "bsb-ih-35",
+     "src": "src-g2-bsb-03",
+     "page": "section",
+     "section": "Analogs",
+     "quote": "3.5 Implant Level Analog, scannable BIH35",
+     "ready": false,
+     "note": "The store calls it \"scannable\"; it does not say whether it is meant for printed models. The Analogs page does not name the product line; BIO | Internal Hex is inferred from the BIH prefix and the page footer."
+    },
+    {
+     "sys": "sys-id-legacy",
+     "plat": "id-legacy-35",
+     "src": "src-g2-bsb-03",
+     "page": "section",
+     "section": "Analogs",
+     "quote": "Blue Sky Bio Internal Hex implants, prosthetics and instrumentation are fully compatible with Implant Direct’s Legacy® implant system",
+     "rel": "third-party",
+     "ready": false,
+     "checkArticles": false,
+     "extraSrc": [
+      {
+       "src": "src-g2-bsb-08",
+       "page": "section",
+       "section": "Implant Systems",
+       "quote": "BIO | Internal Hex Implant Direct and Zimmer Compatible"
+      }
+     ],
+     "note": "Blue Sky Bio (not Implant Direct) says its Internal Hex line is fully compatible with Implant Direct Legacy. It does not map its platforms to Legacy platforms; 3.5 is matched to the Legacy 3.5 mm platform by the shared size label only. Needs a second, independent source."
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "inst-bsb-ih-45-analog",
+   "kind": "analog",
+   "name": "4.5 Implant Level Analog, scannable (BIO | Internal Hex)",
+   "manufacturer": "Blue Sky Bio",
+   "articleNumbers": [
+    "BIH45"
+   ],
+   "fitsConnectionIds": [
+    "conn-bsb-ih",
+    "conn-id-legacy"
+   ],
+   "fits": [
+    {
+     "sys": "sys-bsb-ih",
+     "plat": "bsb-ih-45",
+     "src": "src-g2-bsb-03",
+     "page": "section",
+     "section": "Analogs",
+     "quote": "4.5 Implant Level Analog, scannable BIH45",
+     "ready": false,
+     "note": "The store calls it \"scannable\"; it does not say whether it is meant for printed models. The Analogs page does not name the product line; BIO | Internal Hex is inferred from the BIH prefix and the page footer."
+    },
+    {
+     "sys": "sys-id-legacy",
+     "plat": "id-legacy-45",
+     "src": "src-g2-bsb-03",
+     "page": "section",
+     "section": "Analogs",
+     "quote": "Blue Sky Bio Internal Hex implants, prosthetics and instrumentation are fully compatible with Implant Direct’s Legacy® implant system",
+     "rel": "third-party",
+     "ready": false,
+     "checkArticles": false,
+     "extraSrc": [
+      {
+       "src": "src-g2-bsb-08",
+       "page": "section",
+       "section": "Implant Systems",
+       "quote": "BIO | Internal Hex Implant Direct and Zimmer Compatible"
+      }
+     ],
+     "note": "Blue Sky Bio (not Implant Direct) says its Internal Hex line is fully compatible with Implant Direct Legacy. It does not map its platforms to Legacy platforms; 4.5 is matched to the Legacy 4.5 mm platform by the shared size label only. Needs a second, independent source."
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "inst-bsb-conus-30-skybase",
+   "kind": "ti-base",
+   "name": "SKY-Base Titanium Base Abutment, 1 mm collar, Conus 3.0",
+   "manufacturer": "Blue Sky Bio",
+   "articleNumbers": [
+    "ABDH30"
+   ],
+   "fitsConnectionIds": [
+    "conn-bsb-conus"
+   ],
+   "fits": [
+    {
+     "sys": "sys-bsb-conus",
+     "plat": "bsb-conus-30",
+     "src": "src-g2-bsb-01",
+     "page": "section",
+     "section": "SKY-Base Titanium Base Abutments",
+     "quote": "SKY-Base Titanium Base Abutment, 1mm collar, Conus 3.0 Platform"
+    }
+   ],
+   "note": "Includes abutment screw."
+  },
+  {
+   "id": "inst-bsb-conus-30-dess-sb",
+   "kind": "scan-body",
+   "name": "DESS Scan Body, Conus 3.0 (sold by Blue Sky Bio)",
+   "manufacturer": "DESS (sold by Blue Sky Bio)",
+   "articleNumbers": [
+    "52.023"
+   ],
+   "fitsConnectionIds": [
+    "conn-bsb-conus"
+   ],
+   "fits": [
+    {
+     "sys": "sys-bsb-conus",
+     "plat": "bsb-conus-30",
+     "src": "src-g2-bsb-01",
+     "page": "section",
+     "section": "SKY-Base Titanium Base Abutments",
+     "quote": "DESS Scan Body, Conus 3.0 Platform",
+     "note": "Made by DESS, listed for the Conus platform by Blue Sky Bio on its own store. CAUTION: the same page says \"only abutment level plastic scan bodies should be used. Implant level scan posts should not be used.\" for SKY-Base work, so Blue Sky Bio recommends OPTICSTB on the SKY-Base instead."
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "inst-bsb-conus-3540-skybase",
+   "kind": "ti-base",
+   "name": "SKY-Base Titanium Base Abutment, 1 mm collar, Conus 3.5/4.0",
+   "manufacturer": "Blue Sky Bio",
+   "articleNumbers": [
+    "ABDH35"
+   ],
+   "fitsConnectionIds": [
+    "conn-bsb-conus"
+   ],
+   "fits": [
+    {
+     "sys": "sys-bsb-conus",
+     "plat": "bsb-conus-3540",
+     "src": "src-g2-bsb-01",
+     "page": "section",
+     "section": "SKY-Base Titanium Base Abutments",
+     "quote": "SKY-Base Titanium Base Abutment, 1mm collar, Conus 3.5/4.0 Platform"
+    }
+   ],
+   "note": "Includes abutment screw."
+  },
+  {
+   "id": "inst-bsb-conus-3540-dess-sb",
+   "kind": "scan-body",
+   "name": "DESS Scan Body, Conus 3.5/4.0 (sold by Blue Sky Bio)",
+   "manufacturer": "DESS (sold by Blue Sky Bio)",
+   "articleNumbers": [
+    "52.024"
+   ],
+   "fitsConnectionIds": [
+    "conn-bsb-conus"
+   ],
+   "fits": [
+    {
+     "sys": "sys-bsb-conus",
+     "plat": "bsb-conus-3540",
+     "src": "src-g2-bsb-01",
+     "page": "section",
+     "section": "SKY-Base Titanium Base Abutments",
+     "quote": "DESS Scan Body, Conus 3.5/4.0 Platform (Aqua)",
+     "note": "Made by DESS, listed for the Conus platform by Blue Sky Bio on its own store. CAUTION: the same page says \"only abutment level plastic scan bodies should be used. Implant level scan posts should not be used.\" for SKY-Base work, so Blue Sky Bio recommends OPTICSTB on the SKY-Base instead."
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "inst-bsb-conus-4550-skybase",
+   "kind": "ti-base",
+   "name": "SKY-Base Titanium Base Abutment, 1 mm collar, Conus 4.5/5.0",
+   "manufacturer": "Blue Sky Bio",
+   "articleNumbers": [
+    "ABDH50"
+   ],
+   "fitsConnectionIds": [
+    "conn-bsb-conus"
+   ],
+   "fits": [
+    {
+     "sys": "sys-bsb-conus",
+     "plat": "bsb-conus-4550",
+     "src": "src-g2-bsb-01",
+     "page": "section",
+     "section": "SKY-Base Titanium Base Abutments",
+     "quote": "SKY-Base Titanium Base Abutment, 1mm collar, Conus 4.5/5.0 Platform"
+    }
+   ],
+   "note": "Includes abutment screw."
+  },
+  {
+   "id": "inst-bsb-conus-4550-dess-sb",
+   "kind": "scan-body",
+   "name": "DESS Scan Body, Conus 4.5/5.0 (sold by Blue Sky Bio)",
+   "manufacturer": "DESS (sold by Blue Sky Bio)",
+   "articleNumbers": [
+    "52.025"
+   ],
+   "fitsConnectionIds": [
+    "conn-bsb-conus"
+   ],
+   "fits": [
+    {
+     "sys": "sys-bsb-conus",
+     "plat": "bsb-conus-4550",
+     "src": "src-g2-bsb-01",
+     "page": "section",
+     "section": "SKY-Base Titanium Base Abutments",
+     "quote": "DESS Scan Body, Conus 4.5/5.0 (Lilac)",
+     "note": "Made by DESS, listed for the Conus platform by Blue Sky Bio on its own store. CAUTION: the same page says \"only abutment level plastic scan bodies should be used. Implant level scan posts should not be used.\" for SKY-Base work, so Blue Sky Bio recommends OPTICSTB on the SKY-Base instead."
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "inst-bsb-conus-opticstb",
+   "kind": "scan-body",
+   "name": "Scan Body for SKY-Base Titanium Base Abutments (abutment level)",
+   "manufacturer": "Blue Sky Bio",
+   "articleNumbers": [
+    "OPTICSTB"
+   ],
+   "fitsConnectionIds": [
+    "conn-bsb-conus"
+   ],
+   "fits": [
+    {
+     "sys": "sys-bsb-conus",
+     "plat": "bsb-conus-30",
+     "src": "src-g2-bsb-01",
+     "page": "section",
+     "section": "SKY-Base Titanium Base Abutments",
+     "quote": "Scan Body for SKY-Base Titanium Base Abutments (requires SKY-Base Titanium Base Abutment above)",
+     "extraSrc": [
+      {
+       "src": "src-g2-bsb-01",
+       "page": "section",
+       "section": "SKY-Base Titanium Base Abutments",
+       "quote": "For increased accuracy only abutment level plastic scan bodies should be used."
+      }
+     ],
+     "note": "Sits on the SKY-Base, not on the implant: scan after seating the Conus SKY-Base."
+    },
+    {
+     "sys": "sys-bsb-conus",
+     "plat": "bsb-conus-3540",
+     "src": "src-g2-bsb-01",
+     "page": "section",
+     "section": "SKY-Base Titanium Base Abutments",
+     "quote": "Scan Body for SKY-Base Titanium Base Abutments (requires SKY-Base Titanium Base Abutment above)",
+     "extraSrc": [
+      {
+       "src": "src-g2-bsb-01",
+       "page": "section",
+       "section": "SKY-Base Titanium Base Abutments",
+       "quote": "For increased accuracy only abutment level plastic scan bodies should be used."
+      }
+     ],
+     "note": "Sits on the SKY-Base, not on the implant: scan after seating the Conus SKY-Base."
+    },
+    {
+     "sys": "sys-bsb-conus",
+     "plat": "bsb-conus-4550",
+     "src": "src-g2-bsb-01",
+     "page": "section",
+     "section": "SKY-Base Titanium Base Abutments",
+     "quote": "Scan Body for SKY-Base Titanium Base Abutments (requires SKY-Base Titanium Base Abutment above)",
+     "extraSrc": [
+      {
+       "src": "src-g2-bsb-01",
+       "page": "section",
+       "section": "SKY-Base Titanium Base Abutments",
+       "quote": "For increased accuracy only abutment level plastic scan bodies should be used."
+      }
+     ],
+     "note": "Sits on the SKY-Base, not on the implant: scan after seating the Conus SKY-Base."
+    }
+   ],
+   "note": null
+  }
+ ]
+}

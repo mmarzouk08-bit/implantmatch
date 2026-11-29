@@ -45,9 +45,9 @@ def P(pid,label,claim,diams): return dict(id=pid,label=label,claim=claim,implant
 S1='Single platform for all diameters'
 systems=[
  dict(id='sys-jd-evoplus',manufacturer=M,line='JDEvolution Plus',productStatus='current',level='bone-level',connectionId='conn-jd-evo',
-   claims=[C(EP,'The JDEvolution Plus dental implants are available in the diameters and lengths shown in the following table',note='Current US catalog REV.04 (2026).')],
+   claims=[C(EP,'The JDEvolution Plus dental implants are available in the diameters and lengths shown in the following table',note='Current US catalog REV.04 (2026). Shares the internal-hex connection type and 3.4 mm interface with JDEvolution, but uses its own screws, drivers and part codes.')],
    notes='One prosthetic connection for every diameter (abutment interface 3.4 mm). Also the JDEvolution Plus T variant (Ø 4.0).',
-   platforms=[P('jd-evoplus',f'{S1} (JDEvolution hex, 3.4 mm interface)',C(EP,'Single prosthetic connection for all diameters'),[D(EP,c) for c in ['EV37080','EV40080','EV43080','EV50080','EV60080']])]),
+   platforms=[P('jd-evoplus',f'{S1} (JDEvolution Plus, 3.4 mm interface)',C(EP,'Single prosthetic connection for all diameters'),[D(EP,c) for c in ['EV37080','EV40080','EV43080','EV50080','EV60080']])]),
  dict(id='sys-jd-evo',manufacturer=M,line='JDEvolution',productStatus='current',level='bone-level',connectionId='conn-jd-evo',
    claims=[C(EV,'The JDEvolution dental implants are available in the diameters and lengths shown in the following table',note='Current EN catalog REV.41 (2026).')],
    notes='Same connection as JDEvolution Plus, but the JDEvolution Plus catalog gives its parts their own codes, so parts are listed per line.',

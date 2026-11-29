@@ -1,0 +1,37 @@
+{
+ "failures": [],
+ "concerns": [
+  {
+   "key": "conn:conn-mg-anyone-int",
+   "reason": "The connection exists and is an 11° internal hex (true). The quoted line 'single prosthetic connection for all fixture sizes' (p.4) is contradicted by the catalog's own p.7 table (Ø3.1 vs Ø3.3), which the data now splits into two platforms. Quote the '11° internal hex' wording, or add a note that the claim does not mean one platform."
+  },
+  {
+   "key": "sys:sys-mg-anyone-int:0",
+   "reason": "The assertion (current, conn-mg-anyone-int) holds, but the evidence is again the 'single prosthetic connection for all fixture sizes' line, which the p.7 table contradicts and which conflicts with the new two-platform split."
+  },
+  {
+   "key": "sys:sys-jd-evoplus:0",
+   "reason": "Asserts JDEvolution Plus uses the shared conn-jd-evo. Both catalogs do print an internal hex with a 3.4 mm abutment interface, but the quote only shows the line is available. The lines use different screws and drivers, and the shared connection plus an identical platform label merge both lines into one platform section on the parts card (parts are tagged 'Listed only for ...')."
+  },
+  {
+   "key": "plat:sys-jd-evoplus/jd-evoplus",
+   "reason": "Quote and diameters 3.7/4.0/4.3/5.0/6.0 are verified (p.2-3). The label is word-for-word the same as jd-evo's ('Single platform for all diameters (JDEvolution hex, 3.4 mm interface)'), so platKey merges the two lines on the printed parts card. Give it a label of its own (e.g. 'JDEvolution Plus')."
+  },
+  {
+   "key": "plat:sys-bh-internal/bh-30",
+   "reason": "Note's per-line body mapping matches the rendered L02008 p.39 table exactly and no body diameters are claimed; but the sys-bh-internal system note gives the colors as 3.0 yellow/3.5 green/4.5 blue/5.7 gray, while p.39 and the catalog legend (3.0 Gray, 3.5 Yellow, 4.5 Green, 5.7 Blue) say otherwise. The catalog tells users to match by color, so this note has to be fixed."
+  },
+  {
+   "key": "plat:sys-bh-internal/bh-35",
+   "reason": "Note's per-line body mapping matches the rendered L02008 p.39 table exactly and no body diameters are claimed; but the sys-bh-internal system note gives the colors as 3.0 yellow/3.5 green/4.5 blue/5.7 gray, while p.39 and the catalog legend (3.0 Gray, 3.5 Yellow, 4.5 Green, 5.7 Blue) say otherwise. The catalog tells users to match by color, so this note has to be fixed."
+  },
+  {
+   "key": "plat:sys-bh-internal/bh-45",
+   "reason": "Note's per-line body mapping matches the rendered L02008 p.39 table exactly and no body diameters are claimed; but the sys-bh-internal system note gives the colors as 3.0 yellow/3.5 green/4.5 blue/5.7 gray, while p.39 and the catalog legend (3.0 Gray, 3.5 Yellow, 4.5 Green, 5.7 Blue) say otherwise. The catalog tells users to match by color, so this note has to be fixed."
+  },
+  {
+   "key": "plat:sys-bh-internal/bh-57",
+   "reason": "Note's per-line body mapping matches the rendered L02008 p.39 table exactly and no body diameters are claimed; but the sys-bh-internal system note gives the colors as 3.0 yellow/3.5 green/4.5 blue/5.7 gray, while p.39 and the catalog legend (3.0 Gray, 3.5 Yellow, 4.5 Green, 5.7 Blue) say otherwise. The catalog tells users to match by color, so this note has to be fixed."
+  }
+ ]
+}

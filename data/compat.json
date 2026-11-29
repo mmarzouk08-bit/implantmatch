@@ -511,6 +511,7 @@
           "location": "p. 4"
         },
         "additionalEvidence": [],
+        "note": "Cited for the 11° internal hex only. Despite \"single connection\", the catalog's own p.7 table gives the Ø3.5 fixture a narrower Ø3.1 connection.",
         "reviewedDate": "2026-11-29",
         "needsInput": false,
         "humanConfirmed": false,
@@ -3133,7 +3134,7 @@
       "platforms": [
         {
           "id": "jd-evoplus",
-          "label": "Single platform for all diameters (JDEvolution hex, 3.4 mm interface)",
+          "label": "Single platform for all diameters (JDEvolution Plus, 3.4 mm interface)",
           "diameterMm": "FILL_ME",
           "implantDiametersMm": [
             "3.7",
@@ -3207,7 +3208,7 @@
             "location": "p. 2"
           },
           "additionalEvidence": [],
-          "note": "Current US catalog REV.04 (2026).",
+          "note": "Current US catalog REV.04 (2026). Shares the internal-hex connection type and 3.4 mm interface with JDEvolution, but uses its own screws, drivers and part codes.",
           "reviewedDate": "2026-11-29",
           "needsInput": false,
           "humanConfirmed": false,
@@ -4123,7 +4124,7 @@
       "productStatus": "current",
       "level": "bone-level",
       "connectionId": "conn-bh-internal",
-      "notes": "Platforms are color-coded: 3.0 (yellow), 3.5 (green), 4.5 (blue), 5.7 (gray) per BioHorizons. Pick the platform from the implant label or record, not from the body diameter: the same body diameter maps to different platforms in Tapered Internal, Tapered Internal Plus and Tapered Pro (catalog p.39 has a table for each). Tapered Tissue Level uses the same sizes but is not covered here.",
+      "notes": "Platforms are color-coded (catalog legend): 3.0 Gray, 3.5 Yellow, 4.5 Green, 5.7 Blue. Pick the platform from the implant label or record, not from the body diameter: the same body diameter maps to different platforms in Tapered Internal, Tapered Internal Plus and Tapered Pro (catalog p.39 has a table for each). Tapered Tissue Level uses the same sizes but is not covered here.",
       "platforms": [
         {
           "id": "bh-30",

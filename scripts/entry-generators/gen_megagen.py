@@ -11,7 +11,7 @@ conns=[
    claim=dict(src=BT,page=2,quote='First, with 30˚ internal conical arch-type keystone',
      note='The older international catalog describes X-FIT as "a 30° internal conical connection" with an "Arch Keystone Octa Connection". Classed under internal octagon here; it is a conical octagon, not Straumann synOcta.')),
  dict(id='conn-mg-anyone-int',name='MegaGen AnyOne Internal (11° internal hex)',type='internal-hex',
-   claim=dict(src=AO,page=4,quote='single prosthetic connection for all fixture sizes with 11° internal hex connection')),
+   claim=dict(src=AO,page=4,quote='single prosthetic connection for all fixture sizes with 11° internal hex connection',note='Cited for the 11° internal hex only. Despite "single connection", the catalog\'s own p.7 table gives the Ø3.5 fixture a narrower Ø3.1 connection.')),
  dict(id='conn-mg-anyone-ext',name='MegaGen AnyOne External (external hex)',type='external-hex',
    claim=dict(src=AX,page=3,quote='External Hex type implant',note='From the older international AnyOne External catalog (2019 upload).')),
 ]

@@ -109,14 +109,14 @@
      "src": "src-jd-evoplus-us",
      "page": 2,
      "quote": "The JDEvolution Plus dental implants are available in the diameters and lengths shown in the following table",
-     "note": "Current US catalog REV.04 (2026)."
+     "note": "Current US catalog REV.04 (2026). Shares the internal-hex connection type and 3.4 mm interface with JDEvolution, but uses its own screws, drivers and part codes."
     }
    ],
    "notes": "One prosthetic connection for every diameter (abutment interface 3.4 mm). Also the JDEvolution Plus T variant (Ø 4.0).",
    "platforms": [
     {
      "id": "jd-evoplus",
-     "label": "Single platform for all diameters (JDEvolution hex, 3.4 mm interface)",
+     "label": "Single platform for all diameters (JDEvolution Plus, 3.4 mm interface)",
      "claim": {
       "src": "src-jd-evoplus-us",
       "page": 2,

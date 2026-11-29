@@ -47,7 +47,7 @@
      "note": "Current prosthetic catalog L02008 REV O (Aug 2026), platform identification page, which also lists Tapered Pro and Tapered Tissue Level."
     }
    ],
-   "notes": "Platforms are color-coded: 3.0 (yellow), 3.5 (green), 4.5 (blue), 5.7 (gray) per BioHorizons. Pick the platform from the implant label or record, not from the body diameter: the same body diameter maps to different platforms in Tapered Internal, Tapered Internal Plus and Tapered Pro (catalog p.39 has a table for each). Tapered Tissue Level uses the same sizes but is not covered here.",
+   "notes": "Platforms are color-coded (catalog legend): 3.0 Gray, 3.5 Yellow, 4.5 Green, 5.7 Blue. Pick the platform from the implant label or record, not from the body diameter: the same body diameter maps to different platforms in Tapered Internal, Tapered Internal Plus and Tapered Pro (catalog p.39 has a table for each). Tapered Tissue Level uses the same sizes but is not covered here.",
    "platforms": [
     {
      "id": "bh-30",

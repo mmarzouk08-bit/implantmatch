@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T07:53:07.916Z",
+ "generated": "2026-11-29T07:56:49.585Z",
  "sources": {
   "src-bh-conical-l02092": {
    "title": "BioHorizons Tapered Pro Conical prosthetic catalog (L02092 REV I)",
@@ -2679,7 +2679,7 @@
   },
   {
    "key": "plat:sys-jd-evoplus/jd-evoplus",
-   "asserts": "JDentalCare (JD) JDEvolution Plus has platform \"Single platform for all diameters (JDEvolution hex, 3.4 mm interface)\" with implant diameter(s) 3.7, 4.0, 4.3, 5.0, 6.0 mm",
+   "asserts": "JDentalCare (JD) JDEvolution Plus has platform \"Single platform for all diameters (JDEvolution Plus, 3.4 mm interface)\" with implant diameter(s) 3.7, 4.0, 4.3, 5.0, 6.0 mm",
    "claim": {
     "relationship": "manufacturer-claimed",
     "confidence": "single-source-needs-review",
@@ -24025,7 +24025,7 @@
   },
   {
    "key": "fit:inst-jd-evoplus-scanbody@jd-evoplus",
-   "asserts": "scan-body \"ScanBody Engaging (JDEvolution Plus)\" (JDentalCare (JD); art. EVSBCEC:) fits JDentalCare (JD) JDEvolution Plus, platform Single platform for all diameters (JDEvolution hex, 3.4 mm interface)",
+   "asserts": "scan-body \"ScanBody Engaging (JDEvolution Plus)\" (JDentalCare (JD); art. EVSBCEC:) fits JDentalCare (JD) JDEvolution Plus, platform Single platform for all diameters (JDEvolution Plus, 3.4 mm interface)",
    "instrument": {
     "id": "inst-jd-evoplus-scanbody",
     "kind": "scan-body",
@@ -24054,7 +24054,7 @@
   },
   {
    "key": "fit:inst-jd-evoplus-scanpost@jd-evoplus",
-   "asserts": "scan-body \"ScanPost (JDEvolution Plus)\" (JDentalCare (JD); art. EVSCPC:) fits JDentalCare (JD) JDEvolution Plus, platform Single platform for all diameters (JDEvolution hex, 3.4 mm interface)",
+   "asserts": "scan-body \"ScanPost (JDEvolution Plus)\" (JDentalCare (JD); art. EVSCPC:) fits JDentalCare (JD) JDEvolution Plus, platform Single platform for all diameters (JDEvolution Plus, 3.4 mm interface)",
    "instrument": {
     "id": "inst-jd-evoplus-scanpost",
     "kind": "scan-body",
@@ -24083,7 +24083,7 @@
   },
   {
    "key": "fit:inst-jd-evoplus-replica-cadcam@jd-evoplus",
-   "asserts": "analog \"Implant Replica CAD CAM New (JDEvolution Plus, printed model)\" (JDentalCare (JD); art. EVANCN:) fits JDentalCare (JD) JDEvolution Plus, platform Single platform for all diameters (JDEvolution hex, 3.4 mm interface)",
+   "asserts": "analog \"Implant Replica CAD CAM New (JDEvolution Plus, printed model)\" (JDentalCare (JD); art. EVANCN:) fits JDentalCare (JD) JDEvolution Plus, platform Single platform for all diameters (JDEvolution Plus, 3.4 mm interface)",
    "instrument": {
     "id": "inst-jd-evoplus-replica-cadcam",
     "kind": "analog",
@@ -24112,7 +24112,7 @@
   },
   {
    "key": "fit:inst-jd-evoplus-replica@jd-evoplus",
-   "asserts": "analog \"Implant Replica (JDEvolution Plus)\" (JDentalCare (JD); art. EVAN:) fits JDentalCare (JD) JDEvolution Plus, platform Single platform for all diameters (JDEvolution hex, 3.4 mm interface)",
+   "asserts": "analog \"Implant Replica (JDEvolution Plus)\" (JDentalCare (JD); art. EVAN:) fits JDentalCare (JD) JDEvolution Plus, platform Single platform for all diameters (JDEvolution Plus, 3.4 mm interface)",
    "instrument": {
     "id": "inst-jd-evoplus-replica",
     "kind": "analog",
@@ -24141,7 +24141,7 @@
   },
   {
    "key": "fit:inst-jd-evoplus-interface@jd-evoplus",
-   "asserts": "ti-base \"Interface Engaging / Non Engaging (JDEvolution Plus)\" (JDentalCare (JD); art. EVINTEC:, EVINTNEC:) fits JDentalCare (JD) JDEvolution Plus, platform Single platform for all diameters (JDEvolution hex, 3.4 mm interface)",
+   "asserts": "ti-base \"Interface Engaging / Non Engaging (JDEvolution Plus)\" (JDentalCare (JD); art. EVINTEC:, EVINTNEC:) fits JDentalCare (JD) JDEvolution Plus, platform Single platform for all diameters (JDEvolution Plus, 3.4 mm interface)",
    "instrument": {
     "id": "inst-jd-evoplus-interface",
     "kind": "ti-base",
@@ -24418,7 +24418,7 @@
   },
   {
    "key": "fit:inst-jd-evoplus-evsdpf@jd-evoplus",
-   "asserts": "driver \"Prosthetic Driver for JDTorque (EVSDPF:, JDEvolution Plus)\" (JDentalCare (JD); art. EVSDPF15:, EVSDPF20:, EVSDPF25:, EVSDPF35:, EVSDPF60:) fits JDentalCare (JD) JDEvolution Plus, platform Single platform for all diameters (JDEvolution hex, 3.4 mm interface)",
+   "asserts": "driver \"Prosthetic Driver for JDTorque (EVSDPF:, JDEvolution Plus)\" (JDentalCare (JD); art. EVSDPF15:, EVSDPF20:, EVSDPF25:, EVSDPF35:, EVSDPF60:) fits JDentalCare (JD) JDEvolution Plus, platform Single platform for all diameters (JDEvolution Plus, 3.4 mm interface)",
    "instrument": {
     "id": "inst-jd-evoplus-evsdpf",
     "kind": "driver",

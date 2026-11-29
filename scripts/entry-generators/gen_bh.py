@@ -37,7 +37,7 @@ PL={'30':'3.0','35':'3.5','45':'4.5','57':'5.7'}
 systems=[
  dict(id='sys-bh-internal',manufacturer=M,line='Tapered Internal, Tapered Plus, Tapered Pro (Internal)',productStatus='current',level='bone-level',connectionId='conn-bh-internal',
    claims=[C(L,'Tapered Internal Plus Implant System',note='Current prosthetic catalog L02008 REV O (Aug 2026), platform identification page, which also lists Tapered Pro and Tapered Tissue Level.')],
-   notes='Platforms are color-coded: 3.0 (yellow), 3.5 (green), 4.5 (blue), 5.7 (gray) per BioHorizons. Pick the platform from the implant label or record, not from the body diameter: the same body diameter maps to different platforms in Tapered Internal, Tapered Internal Plus and Tapered Pro (catalog p.39 has a table for each). Tapered Tissue Level uses the same sizes but is not covered here.',
+   notes='Platforms are color-coded (catalog legend): 3.0 Gray, 3.5 Yellow, 4.5 Green, 5.7 Blue. Pick the platform from the implant label or record, not from the body diameter: the same body diameter maps to different platforms in Tapered Internal, Tapered Internal Plus and Tapered Pro (catalog p.39 has a table for each). Tapered Tissue Level uses the same sizes but is not covered here.',
    platforms=[dict(id=f'bh-{k}',label=f'{PL[k]} mm prosthetic platform (BioHorizons Internal)',
        claim=C(L,ROWS[LN[k][0]],extraSrc=[C(L,ROWS[x]) for x in LN[k][1:]],
          note='Platform identification table. The platform is the prosthetic connection, not the implant body: the same body diameter maps to different platforms in different lines (e.g. a Ø4.6 body is the 4.5 platform in Tapered Internal but the 3.5 platform in Tapered Internal Plus and Tapered Pro). '+MAP[k]),

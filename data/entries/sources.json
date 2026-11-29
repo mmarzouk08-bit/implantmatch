@@ -487,5 +487,537 @@
   "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf23/K230108.pdf",
   "documentVersionOrDate": "2023-09-14",
   "textFile": "sources/text/d1847e00a7d2-K230108.pdf.txt"
+ },
+ {
+  "id": "src-g2-hi-01",
+  "title": "Hiossen Implant 2026 Product Catalog, United States Edition",
+  "publisher": "Hiossen",
+  "url": "https://hiossen.com/wp-content/uploads/2026/07/Hiossen-Catalog-2026_PC26HPCLTR2.0.pdf",
+  "documentVersionOrDate": "PC26HPCLTR2.0, published 07.2026",
+  "textFile": "sources/text/3083e942e653-Hiossen-Catalog-2026_PC26HPCLTR2.0.pdf.txt"
+ },
+ {
+  "id": "src-g2-hi-02",
+  "title": "Hiossen ET Implant System brochure",
+  "publisher": "Hiossen",
+  "url": "https://hiossen.com/wp-content/uploads/2025/11/ET-Implant-System_PB26ETSLTR1.0.pdf",
+  "documentVersionOrDate": "PB26ETSLTR1.0, (c) 2025",
+  "textFile": "sources/text/462c8bf753ca-ET-Implant-System_PB26ETSLTR1.0.pdf.txt"
+ },
+ {
+  "id": "src-g2-hi-03",
+  "title": "Hiossen Implant Solutions overview",
+  "publisher": "Hiossen",
+  "url": "https://hiossen.com/wp-content/uploads/2026/02/Hiossen-Implant-Solutions_PC26HISLTR1.0.pdf",
+  "documentVersionOrDate": "PC26HISLTR1.0, (c) 2026",
+  "textFile": "sources/text/39c47128601f-Hiossen-Implant-Solutions_PC26HISLTR1.0.pdf.txt"
+ },
+ {
+  "id": "src-g2-hi-04",
+  "title": "FDA 510(k) summaries: K253372 ET/EK Scan Healing Abutments (2026), K241003 Pre-milled Abutment (2025), K233389 EK Digital Abutments (2024); Osstem K182091 (Link Abutment for CEREC), K222778 (TS/SS)",
+  "publisher": "FDA (regulator copy)",
+  "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf25/K253372.pdf",
+  "documentVersionOrDate": "2019-2026",
+  "textFile": "sources/text/0c4cbbc1a122-K253372.pdf.txt"
+ },
+ {
+  "id": "src-g2-ne-01",
+  "title": "Neodent Catalog (US), USLIT.2040",
+  "publisher": "Neodent",
+  "url": "https://www.straumann.com/content/dam/media-center/neodent/en-us/documents/catalog/product-catalog/USLIT.2040-Neodent-Catalog.pdf",
+  "documentVersionOrDate": "USLIT.2040, 4/2026, V1",
+  "textFile": "sources/text/a1adf265c633-USLIT.2040-Neodent-Catalog.pdf.txt"
+ },
+ {
+  "id": "src-g2-ne-02",
+  "title": "Neodent GM Brochure (US), USLIT.2004",
+  "publisher": "Neodent",
+  "url": "https://www.straumann.com/content/dam/media-center/neodent/en-us/documents/brochure/product-information/USLIT.2004.GM.Brochure.pdf",
+  "documentVersionOrDate": "USLIT.2004 (no print date; Last-Modified 2026-11-16)",
+  "textFile": "sources/text/0816744a0914-USLIT.2004.GM.Brochure.pdf.txt"
+ },
+ {
+  "id": "src-g2-ne-03",
+  "title": "Neodent GM Catalog (US), USLIT.2005",
+  "publisher": "Neodent",
+  "url": "https://www.straumann.com/content/dam/media-center/neodent/en-us/documents/brochure/product-information/USLIT-2005-Neodent-GM-Catalog.pdf",
+  "documentVersionOrDate": "USLIT.2005, 9/18, V2",
+  "textFile": "sources/text/856ce43207c2-USLIT-2005-Neodent-GM-Catalog.pdf.txt",
+  "staleFlag": "Older document, flagged as older (group 2 source list signed off by Max 2026-11-29)."
+ },
+ {
+  "id": "src-g2-ne-04",
+  "title": "Neodent Catalogue (UK/international)",
+  "publisher": "Neodent",
+  "url": "https://www.straumann.com/content/dam/media-center/neodent/en-gb/NeodentCatalogue.pdf",
+  "documentVersionOrDate": "(c) 2021",
+  "textFile": "sources/text/16ae00dd78a9-NeodentCatalogue.pdf.txt",
+  "staleFlag": "Older document, flagged as older (group 2 source list signed off by Max 2026-11-29)."
+ },
+ {
+  "id": "src-g2-ne-05",
+  "title": "FDA 510(k) K180536 Neodent GM Line (+ K192229 GM Titanium Base, K253922 Scannable Healing Abutment per w1)",
+  "publisher": "FDA (regulator copy)",
+  "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf18/K180536.pdf",
+  "documentVersionOrDate": "2018-2026",
+  "textFile": "sources/text/557a4420c07c-K180536.pdf.txt"
+ },
+ {
+  "id": "src-g2-id-04",
+  "title": "FDA 510(k) K223535 SMARTbase Abutment System (lists Scan Adapter, Implant Analog, Off-axis tools as Class I accessories, p10); K181359 InterActive SMARTbase; K191458 Legacy SMARTbase; K222211 portfolio MR-conditional",
+  "publisher": "FDA (regulator copy)",
+  "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf22/K223535.pdf",
+  "documentVersionOrDate": "2018-2023",
+  "textFile": "sources/text/1fee9e547f1e-K223535.pdf.txt",
+  "staleFlag": "Older document, flagged as older (group 2 source list signed off by Max 2026-11-29)."
+ },
+ {
+  "id": "src-g2-id-05",
+  "title": "Implant Direct IFU (Spectra System / InterActive), copy in Lebanon MoPH 2016 recall archive",
+  "publisher": "FDA (regulator copy)",
+  "url": "https://www.MoPH.gov.lb/userfiles/files/Medical%20Devices/Medical%20Devices%20Recalls%202016/18-10-2016/SpectraSystemScrewPlantScrewPlu.pdf",
+  "documentVersionOrDate": "2016",
+  "textFile": "sources/text/5223cd2441c5-SpectraSystemScrewPlantScrewPlu.pdf.txt",
+  "staleFlag": "Older document, flagged as older (group 2 source list signed off by Max 2026-11-29)."
+ },
+ {
+  "id": "src-g2-mis-01",
+  "title": "MIS Conical Connection Product Catalog, USA (MC-PCCSU)",
+  "publisher": "MIS",
+  "url": "https://www.mis-implants.com/upload/pdf/Products/MIS_Conical_Connection_Catalog_USA.pdf",
+  "documentVersionOrDate": "Rev. 11, 2025",
+  "textFile": "sources/text/c3137431ccf2-MIS_Conical_Connection_Catalog_USA.pdf.txt"
+ },
+ {
+  "id": "src-g2-mis-02",
+  "title": "MIS Internal Hexagon Product Catalog, USA (MC-CIU06)",
+  "publisher": "MIS",
+  "url": "https://www.mis-implants.com/upload/pdf/Products/MIS_Internal_Hexagon_Catalog_USA.pdf",
+  "documentVersionOrDate": "Rev.20, 2024",
+  "textFile": "sources/text/6c4e2551f15e-MIS_Internal_Hexagon_Catalog_USA.pdf.txt"
+ },
+ {
+  "id": "src-g2-mis-03",
+  "title": "MIS Conical Connection Product Catalog, international (MC-PCCSE)",
+  "publisher": "MIS",
+  "url": "https://www.mis-implants.com/upload/PDF/Products/MIS_Conical_Connection_Catalog.pdf",
+  "documentVersionOrDate": "Rev. 11, 2025",
+  "textFile": "sources/text/bd0b0905fc52-MIS_Conical_Connection_Catalog.pdf.txt"
+ },
+ {
+  "id": "src-g2-mis-04",
+  "title": "MIS Internal Hexagon Product Catalog, international (MC-CIH06)",
+  "publisher": "MIS",
+  "url": "https://www.mis-implants.com/upload/PDF/Products/MIS_Internal_Hexagon_Catalog.pdf",
+  "documentVersionOrDate": "Rev.21 (Last-Modified 2025-10-19)",
+  "textFile": "sources/text/fcfceb5b2bd0-MIS_Internal_Hexagon_Catalog.pdf.txt"
+ },
+ {
+  "id": "src-g2-mis-05",
+  "title": "MIS Conical Connection Prosthetic Options, USA (MC-RCCTE)",
+  "publisher": "MIS",
+  "url": "https://www.mis-implants.com/upload/pdf/Products/Prosthetics/MIS_Conical_Connection_Prosthetic_Options_USA.pdf",
+  "documentVersionOrDate": "Rev. 15 (Last-Modified 2025-07-22)",
+  "textFile": "sources/text/407c62a56423-MIS_Conical_Connection_Prosthetic_Options_USA.pdf.txt"
+ },
+ {
+  "id": "src-g2-mis-06",
+  "title": "MIS Internal Hex Prosthetic Options (MC-RIHTE)",
+  "publisher": "MIS",
+  "url": "https://www.mis-implants.com/upload/pdf/Products/Prosthetics/MIS_Internal_Hex_Prosthetic_Options.pdf",
+  "documentVersionOrDate": "Rev. 16 (Last-Modified 2025-06-25)",
+  "textFile": "sources/text/70c0adc02c1a-MIS_Internal_Hex_Prosthetic_Options.pdf.txt"
+ },
+ {
+  "id": "src-g2-mis-07",
+  "title": "MIS C1 Catalog",
+  "publisher": "MIS",
+  "url": "https://www.mis-implants.com/upload/pdf/Products/Implants/MIS_C1_Catalog.pdf",
+  "documentVersionOrDate": "Rev.17 (Last-Modified 2023-05-17)",
+  "textFile": "sources/text/d1030b6848a1-MIS_C1_Catalog.pdf.txt",
+  "staleFlag": "Older document, flagged as older (group 2 source list signed off by Max 2026-11-29)."
+ },
+ {
+  "id": "src-g2-mis-08",
+  "title": "FDA 510(k) K251647 (C1/SEVEN/M4/Lance+), K211225 MIS Ti-base",
+  "publisher": "FDA (regulator copy)",
+  "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf25/K251647.pdf",
+  "documentVersionOrDate": "2021-2025",
+  "textFile": "sources/text/8d5a0032b781-K251647.pdf.txt"
+ },
+ {
+  "id": "src-g2-at-01",
+  "title": "EV Prosthetics product catalog (Astra Tech EV + DS PrimeTaper/OmniTaper EV)",
+  "publisher": "EV",
+  "url": "https://www.dentsplysirona.com/content/dam/master/product-procedure-brand-categories/implant-dentistry/product-categories/prosthetics/documents/IMP-product-catalog-EV-Prosthetics.pdf",
+  "documentVersionOrDate": "32672075-USX-2402, (c) 2024 (Last-Modified 2025-03-17)",
+  "textFile": "sources/text/4287ba5aa55b-IMP-product-catalog-EV-Prosthetics.pdf.txt"
+ },
+ {
+  "id": "src-g2-at-02",
+  "title": "Surgical product catalog Astra Tech Implant System EV incl. price list (US)",
+  "publisher": "Surgical",
+  "url": "https://www.dentsplysirona.com/content/dam/master/product-procedure-brand-categories/implant-dentistry/collateral-marketing-product/astra-tech-implant-system-ev/document/brochure/32672393-usx-surgical-rroduct-catalog-2022-astra-tech-implant-system-ev/us/IMP-Brochure-Surgical-product-catalog-Astra-Tech-Implant-System-EV-incl-priceline-32672393-US-2410-LR.pdf",
+  "documentVersionOrDate": "32672393-US-2410, (c) 2024",
+  "textFile": "sources/text/7aa8f8c7a845-IMP-Brochure-Surgical-product-catalog-Astra-Tech-Implant-System-EV-incl-priceline-32672393-US-2410-LR.pdf.txt"
+ },
+ {
+  "id": "src-g2-at-03",
+  "title": "Prosthetic manual DS PrimeTaper and Astra Tech Implant System EV",
+  "publisher": "Prosthetic",
+  "url": "https://www.dentsplysirona.com/content/dam/master/product-procedure-brand-categories/implant-dentistry/product-categories/implants/ds-primetaper/documents/IMP-Manual-Prosthetic-manual-DS-PrimeTaper-and-ATIS-EV-32671924.pdf",
+  "documentVersionOrDate": "32671924-USX-2403, (c) 2024",
+  "textFile": "sources/text/6be1a8187961-IMP-Manual-Prosthetic-manual-DS-PrimeTaper-and-ATIS-EV-32671924.pdf.txt"
+ },
+ {
+  "id": "src-g2-at-04",
+  "title": "Quick guide MultiBase EV digital workflow",
+  "publisher": "Quick",
+  "url": "https://www.dentsplysirona.com/services/asset/download?path=%2Fcontent%2Fdam%2Fmaster%2Fproduct-procedure-brand-categories%2Fimplant-dentistry%2Fcollateral-marketing-product%2Fev-prosthetics%2Fdocument%2Fbrochure%2F32673041-usx-quick-guide-multib-ev-digital-workflowase-%2FIMP-Brochure-Quick-Guide-MultiBase-EV-digital-workflow-32673041-USX-2510_LR.pdf",
+  "documentVersionOrDate": "32673041-USX-2510, (c) 2025",
+  "textFile": "sources/text/19aa54b14e78-download.html.txt"
+ },
+ {
+  "id": "src-g2-at-05",
+  "title": "Older EV catalogs: Product catalog ATIS EV 32671941-USX-2203 (2022), 32671190-USX-1904 (2019), EV Prosthetics 32672075-USX-2109 (2021, Romania host), ANZ EV Prosthetics 32672075-USX-2209 (2022)",
+  "publisher": "Older",
+  "url": "https://assets.dentsplysirona.com/master/product-procedure-brand-categories/implant-dentistry/product-categories/implants/astra-tech-implant-system-ev-astra-tech-implant-ev/documents/IMP-Product-catalog-Astra-Tech-Implant-System-EV.pdf",
+  "documentVersionOrDate": "2019-2022",
+  "textFile": "sources/text/acdf75c7dde3-IMP-Product-catalog-Astra-Tech-Implant-System-EV.pdf.txt",
+  "staleFlag": "Older document, flagged as older (group 2 source list signed off by Max 2026-11-29)."
+ },
+ {
+  "id": "src-g2-at-06",
+  "title": "Atlantis compatibility charts (ANZ 2023; IO FLO chart 32670251-USX-2007; Atlantis compatibility brochure 32670983-US-1909)",
+  "publisher": "Atlantis",
+  "url": "https://assets.dentsplysirona.com/master/regions-countries/apac/australia-new-zealand/brochures/implants/ANZ_2023_Atlantis_abutments_implant_compatibility_chart.pdf",
+  "documentVersionOrDate": "2019-2023",
+  "textFile": "sources/text/f8b5ffd62631-ANZ_2023_Atlantis_abutments_implant_compatibility_chart.pdf.txt",
+  "staleFlag": "Older document, flagged as older (group 2 source list signed off by Max 2026-11-29)."
+ },
+ {
+  "id": "src-g2-at-07",
+  "title": "FDA 510(k) K111287 (OsseoSpeed Plus/EV connection), K250295 Dentsply Sirona Titanium Bases",
+  "publisher": "FDA (regulator copy)",
+  "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf11/K111287.pdf",
+  "documentVersionOrDate": "2011, 2025",
+  "textFile": "sources/text/0bc96c7cc41c-K111287.pdf.txt"
+ },
+ {
+  "id": "src-g2-ak-02",
+  "title": "Ankylos Product Catalogue v3 (ANZ edition of 32671089-USX-2209)",
+  "publisher": "Ankylos",
+  "url": "https://assets.dentsplysirona.com/master/regions-countries/apac/australia-new-zealand/brochures/implants/ANZ-32671089-USX-2209-Ankylos-Product-Catalogue-v3.pdf",
+  "documentVersionOrDate": "USX-2209 (Last-Modified 2023-10-27)",
+  "textFile": "sources/text/e3343becc634-ANZ-32671089-USX-2209-Ankylos-Product-Catalogue-v3.pdf.txt",
+  "staleFlag": "Older document, flagged as older (group 2 source list signed off by Max 2026-11-29)."
+ },
+ {
+  "id": "src-g2-ak-03",
+  "title": "Ankylos Quick Guide TitaniumBase digital workflow (US asset)",
+  "publisher": "Ankylos",
+  "url": "https://assets.dentsplysirona.com/master/product-procedure-brand-categories/implant-dentistry/collateral-marketing-product/ankylos/document/brochure/32672809-usx-quick-guide-titaniumbase---digital-workflow/IMP-Brochure-Ankylos-Quick-Guide-TitaniumBase-digital-workflow-32672809-USX-2309.pdf",
+  "documentVersionOrDate": "32672809-USX-2309, (c) 2023",
+  "textFile": "sources/text/5fa175ab7777-IMP-Brochure-Ankylos-Quick-Guide-TitaniumBase-digital-workflow-32672809-USX-2309.pdf.txt",
+  "staleFlag": "Older document, flagged as older (group 2 source list signed off by Max 2026-11-29)."
+ },
+ {
+  "id": "src-g2-ak-04",
+  "title": "Ankylos Quick Guide Balance Base digital workflow (US asset)",
+  "publisher": "Ankylos",
+  "url": "https://www.dentsplysirona.com/content/dam/master/product-procedure-brand-categories/implant-dentistry/collateral-marketing-product/ankylos/document/brochure/32672808-usx-ankylos-quick-guide-balance-base-digital-workflow/IMP-Brochure-Ankylos-Quick-Guide-BalanceBase-digital-workflow-32672808-USX-2309.pdf",
+  "documentVersionOrDate": "32672808-USX-2309, (c) 2023",
+  "textFile": "sources/text/bc64556a15b8-IMP-Brochure-Ankylos-Quick-Guide-BalanceBase-digital-workflow-32672808-USX-2309.pdf.txt",
+  "staleFlag": "Older document, flagged as older (group 2 source list signed off by Max 2026-11-29)."
+ },
+ {
+  "id": "src-g2-ak-06",
+  "title": "FDA 510(k) K140347 Ankylos C/X 6.6, K101004 Atlantis for Ankylos",
+  "publisher": "FDA (regulator copy)",
+  "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf14/K140347.pdf",
+  "documentVersionOrDate": "2010, 2014",
+  "textFile": "sources/text/cc0b4951a34d-K140347.pdf.txt",
+  "staleFlag": "Older document, flagged as older (group 2 source list signed off by Max 2026-11-29)."
+ },
+ {
+  "id": "src-g2-gl-01",
+  "title": "Glidewell HT Implant System Product Catalog",
+  "publisher": "Glidewell",
+  "url": "https://glidewelldirect.com/cdn/shop/files/PK-5337052-100124.pdf",
+  "documentVersionOrDate": "PK-5337052-100124, (c) 2025",
+  "textFile": "sources/text/ad2dc6051ebc-PK-5337052-100124.pdf.txt"
+ },
+ {
+  "id": "src-g2-gl-02",
+  "title": "Glidewell Direct store: Glidewell HT Prosthetics collection",
+  "publisher": "Glidewell",
+  "url": "https://glidewelldirect.com/collections/glidewell-ht-prosthetics",
+  "documentVersionOrDate": "2026-11-29 snapshot",
+  "textFile": "sources/text/4546316ebf72-glidewell-ht-prosthetics.html.txt"
+ },
+ {
+  "id": "src-g2-gl-03",
+  "title": "Glidewell HT Restorative Manual",
+  "publisher": "Glidewell",
+  "url": "https://promos.glidewelldental.com/wp-content/uploads/2025/05/PK-5271201-90124.pdf",
+  "documentVersionOrDate": "PK-5271201-90124, (c) 2025",
+  "textFile": "sources/text/bed89bb5cfed-PK-5271201-90124.pdf.txt"
+ },
+ {
+  "id": "src-g2-gl-04",
+  "title": "Older HT/Hahn catalogs: Product Catalog 2024 PK-4424303-120123; Hahn PK-244-020223",
+  "publisher": "Older",
+  "url": "https://glidewelldental.com/content/dam/digital/websites/document-library/PK-4424303.pdf.librarydownload.inline.pdf",
+  "documentVersionOrDate": "2023-2024",
+  "textFile": "sources/text/7bb286646f9f-PK-4424303.pdf.librarydownload.inline.pdf.txt",
+  "staleFlag": "Older document, flagged as older (group 2 source list signed off by Max 2026-11-29)."
+ },
+ {
+  "id": "src-g2-gl-05",
+  "title": "Inclusive Prosthetic Components Product Catalog (GD-812)",
+  "publisher": "Inclusive",
+  "url": "https://glidewelldental.com/content/dam/digital/websites/document-library/GD-812.pdf.librarydownload.inline.pdf",
+  "documentVersionOrDate": "GD-812-011922, (c) 2022",
+  "textFile": "sources/text/b5d57baff9b7-GD-812.pdf.librarydownload.inline.pdf.txt",
+  "staleFlag": "Older document, flagged as older (group 2 source list signed off by Max 2026-11-29)."
+ },
+ {
+  "id": "src-g2-gl-07",
+  "title": "FDA 510(k) K143353 Hahn Tapered Implant System",
+  "publisher": "FDA (regulator copy)",
+  "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf14/K143353.pdf",
+  "documentVersionOrDate": "2015",
+  "textFile": "sources/text/fa4df5a90fa8-K143353.pdf.txt",
+  "staleFlag": "Older document, flagged as older (group 2 source list signed off by Max 2026-11-29)."
+ },
+ {
+  "id": "src-g2-si-06",
+  "title": "FDA 510(k) K193084 TIB abutments; K230873 ASC/SI-BASE; K163060 Deep Conical; K232726 External Hex; K180465 Provata; K232418 SP1",
+  "publisher": "FDA (regulator copy)",
+  "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf19/K193084.pdf",
+  "documentVersionOrDate": "2017-2024",
+  "textFile": "sources/text/15d7d23ffa4f-K193084.pdf.txt"
+ },
+ {
+  "id": "src-g2-bsb-01",
+  "title": "Blue Sky Bio store: SKY-Base Titanium Base abutments",
+  "publisher": "Blue",
+  "url": "https://blueskybio.com/store/cad-cam-titaniumbase",
+  "documentVersionOrDate": "2026-11-29 snapshot",
+  "textFile": "sources/text/cc36c1690d9c-cad-cam-titaniumbase.html.txt"
+ },
+ {
+  "id": "src-g2-bsb-02",
+  "title": "Blue Sky Bio store: scan bodies / BIO Max CAD-CAM pages",
+  "publisher": "Blue",
+  "url": "https://blueskybio.com/store/scan-bodies_3",
+  "documentVersionOrDate": "2026-11-29 snapshot",
+  "textFile": "sources/text/0618f1d7777c-biomax-cad-cam-titaniumbase.html.txt"
+ },
+ {
+  "id": "src-g2-bsb-03",
+  "title": "Blue Sky Bio store: Analogs",
+  "publisher": "Blue",
+  "url": "https://blueskybio.com/store/analogs",
+  "documentVersionOrDate": "2026-11-29 snapshot",
+  "textFile": "sources/text/77e2573d45a5-analogs.html.txt"
+ },
+ {
+  "id": "src-g2-bsb-04",
+  "title": "Blue Sky Bio system pages (BIO Max systems, advantages/comparison charts per line, compatibility page)",
+  "publisher": "Blue",
+  "url": "https://blueskybio.com/pages/biomax-systems",
+  "documentVersionOrDate": "2026-11 snapshot",
+  "textFile": "sources/text/91174612049c-biomax-systems.html.txt"
+ },
+ {
+  "id": "src-g2-bsb-05",
+  "title": "BIO MAX System Catalog 2017; Two Stage Catalog 2018",
+  "publisher": "BIO",
+  "url": "https://blueskybio.com/caffeine/uploads/files/documents/MAX%20System%20Catalog%202017.pdf",
+  "documentVersionOrDate": "2017, 2018",
+  "textFile": "sources/text/9cfdbd25bc43-MAX_System_Catalog_2017.pdf.txt",
+  "staleFlag": "Older document, flagged as older (group 2 source list signed off by Max 2026-11-29)."
+ },
+ {
+  "id": "src-g2-bsb-07",
+  "title": "FDA 510(k) K202026 CAD-CAM abutments (six BIO connections)",
+  "publisher": "FDA (regulator copy)",
+  "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf20/K202026.pdf",
+  "documentVersionOrDate": "2020",
+  "textFile": "sources/text/e23bed3eb539-K202026.pdf.txt",
+  "staleFlag": "Older document, flagged as older (group 2 source list signed off by Max 2026-11-29)."
+ },
+ {
+  "id": "src-g2-bsb-08",
+  "title": "Blue Sky Bio 'Implant Systems' store page (compatibility per BIO line)",
+  "publisher": "Blue",
+  "url": "https://blueskybio.com/store/implant-systems",
+  "documentVersionOrDate": "2026-11-29 snapshot",
+  "textFile": "sources/text/96dbc982bc0a-implant-systems.html.txt"
+ },
+ {
+  "id": "src-g2-ace-03",
+  "title": "FDA 510(k) K102981 (iMARK/Freedom internal hex), K103790 (TriMark TriCam), K041759 (Connect); AccessGUDID records for Infinity Internal/External Hex",
+  "publisher": "FDA (regulator copy)",
+  "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf10/K102981.pdf",
+  "documentVersionOrDate": "2004-2011",
+  "textFile": "sources/text/f941a4755a7d-K102981.pdf.txt",
+  "staleFlag": "Older document, flagged as older (group 2 source list signed off by Max 2026-11-29)."
+ },
+ {
+  "id": "src-g2-tp-01",
+  "title": "Elos Accurate Product Overview 021.103 ver 29 (third-party)",
+  "publisher": "third-party",
+  "url": "https://elosmedtech.com/wp-content/uploads/2026/07/ProductOverview_row_021.103_ver-29_-1.pdf",
+  "documentVersionOrDate": "ver 29, 2026",
+  "textFile": "sources/text/9cd17c5d8848-ProductOverview_row_021.103_ver-29_-1.pdf.txt"
+ },
+ {
+  "id": "src-g2-tp-02",
+  "title": "DESS Prosthetics Catalogue 2026/2 (third-party)",
+  "publisher": "third-party",
+  "url": "https://www.dessdental.com/downloads/dess-catalogue-en.pdf",
+  "documentVersionOrDate": "2026/2",
+  "textFile": "sources/text/a2b788630a8e-dess-catalogue-en.pdf.txt"
+ },
+ {
+  "id": "src-g2-tp-03",
+  "title": "Medentika MPS brochure PM02_01_0022 (third-party)",
+  "publisher": "third-party",
+  "url": "https://www.straumann.com/content/dam/media-center/medentika/en/documents/brochure/product-information/PM02_01_0022_EN_04-23_web.pdf",
+  "documentVersionOrDate": "March 2023",
+  "textFile": "sources/text/5f7e07094e0b-PM02_01_0022_EN_04-23_web.pdf.txt",
+  "staleFlag": "Older document, flagged as older (group 2 source list signed off by Max 2026-11-29)."
+ },
+ {
+  "id": "src-g2-tp-04",
+  "title": "Medentika eShop: Neodent-compatible series page (third-party)",
+  "publisher": "third-party",
+  "url": "https://shop.straumann.com/medentika/di/en_be/MPS/Neodent%C2%AE--compatible/c/cat_med_neodent",
+  "documentVersionOrDate": "2026-11-29 snapshot",
+  "textFile": "sources/text/47157d35eba2-cat_med_neodent.html.txt"
+ },
+ {
+  "id": "src-g2-tp-05",
+  "title": "Medentika MPS Y-Series brochure for Ankylos C/X (third-party)",
+  "publisher": "third-party",
+  "url": "https://www.straumann.com/content/dam/media-center/medentika/en/documents/brochure/product-information/EN_MPS%20ANKYLOS%20Y-Serie_%2020191114.pdf",
+  "documentVersionOrDate": "2019-11-14",
+  "textFile": "sources/text/8e0c84c1e21d-EN_MPS_ANKYLOS_Y-Serie__20191114.pdf.txt",
+  "staleFlag": "Older document, flagged as older (group 2 source list signed off by Max 2026-11-29)."
+ },
+ {
+  "id": "src-g2-tp-07",
+  "title": "TruAbutment Tru Catalog Digital Rev.02 (third-party)",
+  "publisher": "third-party",
+  "url": "https://cdn.shopify.com/s/files/1/2355/9447/files/Tru_Catalog_Digital_Rev.02.pdf",
+  "documentVersionOrDate": "Rev.02 (no date)",
+  "textFile": "sources/text/8c6a5cec82d2-Tru_Catalog_Digital_Rev.02.pdf.txt"
+ },
+ {
+  "id": "src-g2-tp-08",
+  "title": "Talladium \"Prosthetic Solutions 2024\" (third-party)",
+  "publisher": "third-party",
+  "url": "https://dhb3yazwboecu.cloudfront.net/1420/DOCUMENTACION-TECNICA/PROSTHETIC-SOLUTIONS-2024.pdf",
+  "documentVersionOrDate": "2024",
+  "textFile": "sources/text/5cfd61955945-PROSTHETIC-SOLUTIONS-2024.pdf.txt"
+ },
+ {
+  "id": "src-g2-tp-09",
+  "title": "NT-Trading Product Catalogue 2019 (third-party)",
+  "publisher": "third-party",
+  "url": "https://cdn.shopify.com/s/files/1/0062/8401/7731/files/NT_Katalog2019_Web.pdf",
+  "documentVersionOrDate": "2019",
+  "textFile": "sources/text/636c487517fc-NT_Katalog2019_Web.pdf.txt",
+  "staleFlag": "Older document, flagged as older (group 2 source list signed off by Max 2026-11-29)."
+ },
+ {
+  "id": "src-g2-tp-10",
+  "title": "Dentsply Sirona CEREC TiBase combinations document (SW 5.2.4) and TiBase order form (Dentsply as part maker for other brands)",
+  "publisher": "Dentsply",
+  "url": "https://assets.dentsplysirona.com/master/product-procedure-brand-categories/cerec/product-categories/consumables/implantology/documents/tables/CER-document-combination-bases-materials-CEREC-SW-5-2-4-en.pdf",
+  "documentVersionOrDate": "Last-Modified 2026-11-25 / 2023",
+  "textFile": "sources/text/df3ce22e27fa-CER-document-combination-bases-materials-CEREC-SW-5-2-4-en.pdf.txt"
+ },
+ {
+  "id": "src-g2-si-2063",
+  "title": "Southern Implants CAT-2063 SI-DIGITAL Product Catalogue",
+  "publisher": "Southern Implants",
+  "filename": "SouthernImplants_CAT-2063-SIDIGITAL-Product-Catalogue.pdf",
+  "documentVersionOrDate": "PDF dated 2026-05-11",
+  "textFile": "sources/text/SouthernImplants_CAT-2063-SIDIGITAL-Product-Catalogue.pdf.txt"
+ },
+ {
+  "id": "src-g2-si-2042",
+  "title": "Southern Implants CAT-2042 Deep Conical Implants Product Catalogue",
+  "publisher": "Southern Implants",
+  "filename": "SouthernImplants_CAT-2042-Deep-Conical-Implants-Product-Catalogue.pdf",
+  "documentVersionOrDate": "PDF dated 2025-02-06",
+  "textFile": "sources/text/SouthernImplants_CAT-2042-Deep-Conical-Implants-Product-Catalogue.pdf.txt"
+ },
+ {
+  "id": "src-g2-si-2020",
+  "title": "Southern Implants CAT-2020 External Hex Implants Product Catalogue",
+  "publisher": "Southern Implants",
+  "filename": "SouthernImplants_CAT-2020-External-Hex-Implants-Product-Catalogue.pdf",
+  "documentVersionOrDate": "PDF dated 2025-03-18",
+  "textFile": "sources/text/SouthernImplants_CAT-2020-External-Hex-Implants-Product-Catalogue.pdf.txt"
+ },
+ {
+  "id": "src-g2-si-2043",
+  "title": "Southern Implants CAT-2043 Internal Hex Implants Catalogue",
+  "publisher": "Southern Implants",
+  "filename": "SouthernImplants_CAT-2043-Internal-Hex-Implants-Catalogue.pdf",
+  "documentVersionOrDate": "PDF dated 2024-06-14",
+  "textFile": "sources/text/SouthernImplants_CAT-2043-Internal-Hex-Implants-Catalogue.pdf.txt"
+ },
+ {
+  "id": "src-g2-si-2093",
+  "title": "Southern Implants CAT-2093 Single Platform Implants Product Catalogue",
+  "publisher": "Southern Implants",
+  "filename": "SouthernImplants_CAT-2093-Single-Platform-Implants-Product-Catalogue.pdf",
+  "documentVersionOrDate": "PDF dated 2026-02-11",
+  "textFile": "sources/text/SouthernImplants_CAT-2093-Single-Platform-Implants-Product-Catalogue.pdf.txt"
+ },
+ {
+  "id": "src-g2-ak-catalog",
+  "title": "Ankylos Product Catalog 32671089-USX-2407",
+  "publisher": "Dentsply Sirona",
+  "filename": "Ankylos_Product_Catalog_32671089-USX-2407.pdf",
+  "documentVersionOrDate": "USX-2407 (2024)",
+  "textFile": "sources/text/Ankylos_Product_Catalog_32671089-USX-2407.pdf.txt"
+ },
+ {
+  "id": "src-g2-id-legacy",
+  "title": "Implant Direct Legacy Product Catalog LIT-0041",
+  "publisher": "Implant Direct",
+  "filename": "ImplantDirect_Legacy_Product_Catalog.pdf",
+  "documentVersionOrDate": "LIT-0041 Rev 18, (c) 2023",
+  "textFile": "sources/text/ImplantDirect_Legacy_Product_Catalog.pdf.txt"
+ },
+ {
+  "id": "src-g2-id-interactive",
+  "title": "Implant Direct InterActive Catalog LIT-0070",
+  "publisher": "Implant Direct",
+  "filename": "ImplantDirect_LIT-0070_InterActive_Catalog_2022Rev17.pdf",
+  "documentVersionOrDate": "LIT-0070 Rev 17, (c) 2023",
+  "textFile": "sources/text/ImplantDirect_LIT-0070_InterActive_Catalog_2022Rev17.pdf.txt"
+ },
+ {
+  "id": "src-g2-id-simplyiconic",
+  "title": "Implant Direct Simply Iconic Catalog LIT-0053",
+  "publisher": "Implant Direct",
+  "filename": "ImplantDirect_Simply_Iconic_Catalog.pdf",
+  "documentVersionOrDate": "LIT-0053 Rev 03, (c) 2023",
+  "textFile": "sources/text/ImplantDirect_Simply_Iconic_Catalog.pdf.txt"
+ },
+ {
+  "id": "src-g2-ak-manual",
+  "title": "Ankylos Prosthetic Manual 32670024-USX-2402 (text export provided by Max)",
+  "publisher": "Dentsply Sirona",
+  "filename": "Ankylos_Prosthetic_Manual_32670024-USX-2402_text-export.txt",
+  "documentVersionOrDate": "USX-2402 (2024)",
+  "textFile": "sources/Ankylos_Prosthetic_Manual_32670024-USX-2402_text-export.txt"
  }
 ]

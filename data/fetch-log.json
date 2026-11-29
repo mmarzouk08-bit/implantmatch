@@ -18622,6 +18622,51 @@
       "contentHash": "sha256:2836f789c7fd4e90b7b3d9944d8585ac49d31feafb3f51350a6b7702288a1dd6",
       "savedAs": "sources/fetched/2836f789c7fd-index.html",
       "ok": true
+    },
+    {
+      "filename": "SouthernImplants_CAT-2020-External-Hex-Implants-Product-Catalogue.pdf",
+      "savedAs": "sources/SouthernImplants_CAT-2020-External-Hex-Implants-Product-Catalogue.pdf",
+      "timestamp": "2026-11-29T09:40:47.958Z",
+      "origin": "provided-by-user",
+      "bytes": 5427059,
+      "contentHash": "sha256:341124210819ce2fbe4816f13d9dc50dfc36eb51bc96517cd3fed963d39ba633",
+      "ok": true
+    },
+    {
+      "filename": "SouthernImplants_CAT-2042-Deep-Conical-Implants-Product-Catalogue.pdf",
+      "savedAs": "sources/SouthernImplants_CAT-2042-Deep-Conical-Implants-Product-Catalogue.pdf",
+      "timestamp": "2026-11-29T09:40:47.968Z",
+      "origin": "provided-by-user",
+      "bytes": 4301726,
+      "contentHash": "sha256:3359dac6f1802e2e7cd684ee72502f41294754635e5f1ed5de0299c8aeec1f02",
+      "ok": true
+    },
+    {
+      "filename": "SouthernImplants_CAT-2043-Internal-Hex-Implants-Catalogue.pdf",
+      "savedAs": "sources/SouthernImplants_CAT-2043-Internal-Hex-Implants-Catalogue.pdf",
+      "timestamp": "2026-11-29T09:40:47.973Z",
+      "origin": "provided-by-user",
+      "bytes": 2551770,
+      "contentHash": "sha256:9f1482c6b4a413fe542e632a6b80750a9ca9afd17247ca0606aa222d2515db11",
+      "ok": true
+    },
+    {
+      "filename": "SouthernImplants_CAT-2063-SIDIGITAL-Product-Catalogue.pdf",
+      "savedAs": "sources/SouthernImplants_CAT-2063-SIDIGITAL-Product-Catalogue.pdf",
+      "timestamp": "2026-11-29T09:40:47.983Z",
+      "origin": "provided-by-user",
+      "bytes": 9269489,
+      "contentHash": "sha256:eaa2f5afdc313848f63172e3ca6cd3a3eb4e637045e684e84bf14345a14322fd",
+      "ok": true
+    },
+    {
+      "filename": "SouthernImplants_CAT-2093-Single-Platform-Implants-Product-Catalogue.pdf",
+      "savedAs": "sources/SouthernImplants_CAT-2093-Single-Platform-Implants-Product-Catalogue.pdf",
+      "timestamp": "2026-11-29T09:40:47.991Z",
+      "origin": "provided-by-user",
+      "bytes": 7080337,
+      "contentHash": "sha256:cf5c73077cacd10e96889b74fc803f37f0da0f494f8312777126edf3ea0068f7",
+      "ok": true
     }
   ]
 }

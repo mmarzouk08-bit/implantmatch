@@ -50,7 +50,7 @@ systems=[
    platforms=[P('jd-evoplus',f'{S1} (JDEvolution hex, 3.4 mm interface)',C(EP,'Single prosthetic connection for all diameters'),[D(EP,c) for c in ['EV37080','EV40080','EV43080','EV50080','EV60080']])]),
  dict(id='sys-jd-evo',manufacturer=M,line='JDEvolution',productStatus='current',level='bone-level',connectionId='conn-jd-evo',
    claims=[C(EV,'The JDEvolution dental implants are available in the diameters and lengths shown in the following table',note='Current EN catalog REV.41 (2026).')],
-   notes='Uses the same scan body, replicas and drivers (same article codes) as JDEvolution Plus.',
+   notes='Same connection as JDEvolution Plus, but the JDEvolution Plus catalog gives its parts their own codes, so parts are listed per line.',
    platforms=[P('jd-evo',f'{S1} (JDEvolution hex, 3.4 mm interface)',C(EV,'Single prosthetic connection for',note='The sentence continues "all diameters" in the next text column.'),[])]),
  dict(id='sys-jd-evos',manufacturer=M,line='JDEvolution S (Ø 3.2 / 3.25)',productStatus='current',level='bone-level',connectionId='conn-jd-evos',
    claims=[C(ES3,'Single prosthetic connection to make the stock management easier.',note='Current US catalog REV.01 (2026) names the diameter 3.25; the EN catalog names the same codes Ø 3.2.')],
@@ -61,7 +61,7 @@ systems=[
    platforms=[P('jd-icon',f'{S1} (JDIcon)',C(IC,'Single prosthetic connection'),[D(IC,c) for c in ['IC39100','IC43100','IC50100']])]),
  dict(id='sys-jd-iconplus',manufacturer=M,line='JDIcon Plus',productStatus='current',level='bone-level',connectionId='conn-jd-iconplus',
    claims=[C(ICP,'The JDIcon Plus dental implants are available in the diameters and lengths shown in the following table',note='US catalog REV.00 (2025).')],
-   notes='The JDIcon Plus catalog lists the same scan body and implant replica codes as JDIcon (ICSBCEC), and some TiBase codes with a different printed diameter; see the part notes.',
+   notes='Different abutment interface from JDIcon; the JDIcon Plus catalog gives its parts their own codes ("." suffix), so JDIcon parts are not listed here.',
    platforms=[P('jd-iconplus',f'{S1} (JDIcon Plus)',C(ICP,'Single prosthetic connection to make the stock management easier'),[D(ICP,c) for c in ['IC37080.','IC43080.','IC50080.']])]),
  dict(id='sys-jd-iconultras',manufacturer=M,line='JDIcon Ultra S (Ø 2.75)',productStatus='current',level='bone-level',connectionId='conn-jd-iconultras',
    claims=[C(IUS,'The JDIcon Ultra S dental implants are availa',note='EN catalog REV.31 (2026).')],
@@ -92,19 +92,26 @@ def I(iid,kind,name,arts,uses,note=None,extra=None):
         fits.append(f)
     conns=sorted({CONNOF[f['sys']] for f in fits})
     instruments.append(dict(id=iid,kind=kind,name=name,manufacturer=M,articleNumbers=arts,fitsConnectionIds=conns,fits=fits,note=note))
-# JDEvolution / Plus (shared codes)
-I('inst-jd-evo-scanbody','scan-body','ScanBody Engaging (JDEvolution / JDEvolution Plus)',['EVSBCEC'],[(EP,'EVSBCEC',None),(EV,'EVSBCEC',None)])
-I('inst-jd-evo-scanpost','scan-body','ScanPost (JDEvolution / JDEvolution Plus)',['EVSCPC'],[(EP,'EVSCPC',None),(EV,'EVSCPC',None)])
-I('inst-jd-evo-replica-cadcam','analog','Implant Replica CAD CAM New (JDEvolution / JDEvolution Plus, printed model)',['EVANCN'],[(EP,'EVANCN',None),(EV,'EVANCN',None)],note='JD calls it the CAD CAM replica; the plain Implant Replica EVAN is for stone models.')
-I('inst-jd-evo-replica','analog','Implant Replica (JDEvolution / JDEvolution Plus)',['EVAN'],[(EP,'EVAN',None),(EV,'EVAN',None)])
-I('inst-jd-evoplus-interface','ti-base','Interface Engaging / Non Engaging (JDEvolution Plus)',['EVINTEC','EVINTNEC'],[(EP,'EVINTEC',None),(EP,'EVINTNEC',None)],note='JD calls its ti-base an "Interface" in this catalog.')
+# JDEvolution and JDEvolution Plus are separate lines: the Plus catalog prints its own codes with a ":" suffix
+# (audit 2026-11-29), so their parts are entered separately and never shared.
+I('inst-jd-evo-scanbody','scan-body','ScanBody Engaging (JDEvolution)',['EVSBCEC'],[(EV,'EVSBCEC',None)])
+I('inst-jd-evo-scanpost','scan-body','ScanPost (JDEvolution)',['EVSCPC'],[(EV,'EVSCPC',None)])
+I('inst-jd-evo-replica-cadcam','analog','Implant Replica CAD CAM New (JDEvolution, printed model)',['EVANCN'],[(EV,'EVANCN',None)],note='JD calls it the CAD CAM replica; the plain Implant Replica EVAN is for stone models.')
+I('inst-jd-evo-replica','analog','Implant Replica (JDEvolution)',['EVAN'],[(EV,'EVAN',None)])
+PLUS='The JDEvolution Plus catalog prints this code with a ":" suffix; JD uses the suffix to mark a different product from the JDEvolution code without it.'
+I('inst-jd-evoplus-scanbody','scan-body','ScanBody Engaging (JDEvolution Plus)',['EVSBCEC:'],[(EP,'EVSBCEC:',None)],note=PLUS)
+I('inst-jd-evoplus-scanpost','scan-body','ScanPost (JDEvolution Plus)',['EVSCPC:'],[(EP,'EVSCPC:',None)],note=PLUS)
+I('inst-jd-evoplus-replica-cadcam','analog','Implant Replica CAD CAM New (JDEvolution Plus, printed model)',['EVANCN:'],[(EP,'EVANCN:',None)],note=PLUS)
+I('inst-jd-evoplus-replica','analog','Implant Replica (JDEvolution Plus)',['EVAN:'],[(EP,'EVAN:',None)],note=PLUS)
+I('inst-jd-evoplus-interface','ti-base','Interface Engaging / Non Engaging (JDEvolution Plus)',['EVINTEC:','EVINTNEC:'],[(EP,'EVINTEC:',None),(EP,'EVINTNEC:',None)],note='JD calls its ti-base an "Interface" in this catalog. '+PLUS)
 I('inst-jd-evo-interface','ti-base','Interface Engaging / Non Engaging (JDEvolution)',['70286C','70550C'],[(EV,'70286C',None),(EV,'70550C',None)])
 evtib=['EVTIBC','EVTIBNEC','EVTIB15C','EVTIB15NEC','EVTIB30C','EVTIB30NEC']
 I('inst-jd-evo-tibase','ti-base','TiBase Engaging / Non Engaging Ø4.25 (JDEvolution)',evtib,[(EV,'EVTIBC',None),(EV,'EVTIBNEC',None)],note='Gingiva heights 0.5 / 1.5 / 3.0 mm.')
 # shared prosthetic driver EVSDPF* across lines
 drv=['EVSDPF15','EVSDPF20','EVSDPF25','EVSDPF35','EVSDPF60']
-I('inst-jd-evsdpf','driver','Prosthetic Driver for JDTorque (EVSDPF, L 15-60)',drv,[(EP,'EVSDPF20',None),(EV,'EVSDPF20',None),(ES3,'EVSDPF20',None),(IC,'EVSDPF20',None),(ICP,'EVSDPF20',None),(IUS,'EVSDPF20',None)],
-  note='The same EVSDPF driver codes are listed in each JD line catalog. JDNeX also lists its own NESDPF drivers.')
+I('inst-jd-evsdpf','driver','Prosthetic Driver for JDTorque (EVSDPF, L 15-60)',drv,[(EV,'EVSDPF20',None),(ES3,'EVSDPF20',None),(IC,'EVSDPF20',None),(ICP,'EVSDPF20',None),(IUS,'EVSDPF20',None)],
+  note='The same EVSDPF driver codes are listed in the JDEvolution, JDEvolution S, JDIcon, JDIcon Plus and JDIcon Ultra S catalogs. JDEvolution Plus has its own ":" codes and JDNeX its own NESDPF drivers.')
+I('inst-jd-evoplus-evsdpf','driver','Prosthetic Driver for JDTorque (EVSDPF:, JDEvolution Plus)',['EVSDPF15:','EVSDPF20:','EVSDPF25:','EVSDPF35:','EVSDPF60:'],[(EP,'EVSDPF20:',None)],note=PLUS)
 # JDEvolution S
 estib=['ESTIBC','ESTIBNEC','ESTIB15C','ESTIB15NEC','ESTIB30C','ESTIB30NEC']; estibl=['ESTIBNC','ESTIBNENC','ESTIB15NC','ESTIB15NENC','ESTIB30NC','ESTIB30NENC']
 I('inst-jd-evos-scanbody','scan-body','ScanBody Engaging (JDEvolution S)',['ESSBCEC'],[(ES3,'ESSBCEC',None)],extra={ES3:[dict(src=ES,page=line(ES,'ESSBCEC')[0],quote=line(ES,'ESSBCEC')[1])]})
@@ -113,18 +120,20 @@ I('inst-jd-evos-tibase-long','ti-base','TiBase Long Engaging / Non Engaging Ø3.
 I('inst-jd-evos-replica-cadcam','analog','Implant Replica CAD CAM New (JDEvolution S, printed model)',['ESANCN'],[(ES3,'ESANCN',None)])
 I('inst-jd-evos-replica','analog','Implant Replica (JDEvolution S)',['ESAN'],[(ES3,'ESAN',None)])
 # JDIcon / JDIcon Plus shared codes
-I('inst-jd-icon-scanbody','scan-body','ScanBody Engaging (JDIcon / JDIcon Plus)',['ICSBCEC'],[(IC,'ICSBCEC',None),(ICP,'ICSBCEC.',None)],
-  note='Both the JDIcon and the JDIcon Plus catalogs list ICSBCEC for their line.')
+# JDIcon and JDIcon Plus have different interfaces (3.4 vs 3.1) and the Plus catalog prints "." codes: separate parts (audit 2026-11-29).
+PLUSI='The JDIcon Plus catalog prints this code with a "." suffix; JD uses the suffix to mark a different product from the JDIcon code without it.'
+I('inst-jd-icon-scanbody','scan-body','ScanBody Engaging (JDIcon)',['ICSBCEC'],[(IC,'ICSBCEC',None)])
+I('inst-jd-iconplus-scanbody','scan-body','ScanBody Engaging (JDIcon Plus)',['ICSBCEC.'],[(ICP,'ICSBCEC.',None)],note=PLUSI)
 ictib=['ICTIBC','ICTIBNEC','ICTIB15C','ICTIB15NEC','ICTIB30C','ICTIB30NEC']
-I('inst-jd-icon-tibase','ti-base','TiBase Engaging / Non Engaging (JDIcon / JDIcon Plus)',ictib,[(IC,'ICTIBC',None),(IC,'ICTIBNEC',None),(ICP,'ICTIBC.',None),(ICP,'ICTIBNEC.',None)],
-  note='Same codes in both catalogs, but the JDIcon catalog prints Ø4.5 and the JDIcon Plus catalog prints Ø4.25. Check the size before ordering; listed for Max to review.')
+I('inst-jd-icon-tibase','ti-base','TiBase Engaging / Non Engaging Ø4.5 (JDIcon)',ictib,[(IC,'ICTIBC',None),(IC,'ICTIBNEC',None)])
+I('inst-jd-iconplus-tibase','ti-base','TiBase Engaging / Non Engaging Ø4.25 (JDIcon Plus)',[c+'.' for c in ictib],[(ICP,'ICTIBC.',None),(ICP,'ICTIBNEC.',None)],note=PLUSI)
 ictibl=['ICTIBNC','ICTIBNENC','ICTIB15NC','ICTIB15NENC','ICTIB30NC','ICTIB30NENC','ICTIB40NC','ICTIB40NENC']
-I('inst-jd-iconplus-tibase-long','ti-base','TiBase Long Engaging / Non Engaging Ø4.4 (JDIcon Plus)',ictibl,[(ICP,'ICTIBNC.',None),(ICP,'ICTIBNENC.',None)])
+I('inst-jd-iconplus-tibase-long','ti-base','TiBase Long Engaging / Non Engaging Ø4.4 (JDIcon Plus)',[c+'.' for c in ictibl],[(ICP,'ICTIBNC.',None),(ICP,'ICTIBNENC.',None)])
 icex=['ICEXTIBC','ICEXTIBNEC','ICEXTIB15C','ICEXTIB15NEC','ICEXTIB30C','ICEXTIB30NEC']
-I('inst-jd-iconplus-tibase-extra','ti-base','TiBase Extra Engaging / Non Engaging (JDIcon Plus)',icex,[(ICP,'ICEXTIBC.',None),(ICP,'ICEXTIBNEC.',None)])
+I('inst-jd-iconplus-tibase-extra','ti-base','TiBase Extra Engaging / Non Engaging (JDIcon Plus)',[c+'.' for c in icex],[(ICP,'ICEXTIBC.',None),(ICP,'ICEXTIBNEC.',None)])
 I('inst-jd-icon-interface','ti-base','Interface Engaging / Non Engaging (JDIcon)',['ICINTEC','ICINTNEC'],[(IC,'ICINTEC',None),(IC,'ICINTNEC',None)])
 I('inst-jd-icon-replica-cadcam','analog','Implant Replica CAD CAM New (JDIcon, printed model)',['ICANCN'],[(IC,'ICANCN',None)])
-I('inst-jd-iconplus-replica-cadcam','analog','Implant Replica CAD CAM (JDIcon Plus, printed model)',['ICANC'],[(ICP,'ICANC.',None)])
+I('inst-jd-iconplus-replica-cadcam','analog','Implant Replica CAD CAM (JDIcon Plus, printed model)',['ICANC.'],[(ICP,'ICANC.',None)])
 I('inst-jd-icon-replica','analog','Implant Replica (JDIcon)',['ICAN'],[(IC,'ICAN',None)])
 # JDIcon Ultra S
 I('inst-jd-ius-scanbody','scan-body','ScanBody Engaging (JDIcon Ultra S)',['ISSBCEC'],[(IUS,'ISSBCEC',None)])
@@ -138,7 +147,6 @@ I('inst-jd-nex-tibase-new','ti-base','TiBase New Engaging / Non Engaging Ø4.4 (
 I('inst-jd-nex-replica-cadcam','analog','Implant Replica CAD CAM (JDNeX, printed model)',['NEANC'],[(NX,'NEANC',None)])
 I('inst-jd-nex-replica','analog','Implant Replica (JDNeX)',['NEAN'],[(NX,'NEAN',None)])
 I('inst-jd-nex-driver','driver','Prosthetic Driver for JDTorque (NESDPF, JDNeX)',['NESDPF20','NESDPF25','NESDPF35'],[(NX,'NESDPF20',None)])
-I('inst-jd-nex-evsdpf','driver','Prosthetic Driver for JDTorque (EVSDPF L 20-35, listed for JDNeX)',['EVSDPF20','EVSDPF25','EVSDPF35'],[(NX,'EVSDPF20',None)],note='The JDNeX catalog lists both its own NESDPF drivers and these EVSDPF drivers.')
 # JDOcta
 I('inst-jd-octa-rn-tibase','ti-base','TiBase Engaging RN (JDOcta)',['OCTIBC'],[(OC,'OCTIBC',('sys-jd-octa','jd-octa-rn'))])
 I('inst-jd-octa-wn-tibase','ti-base','TiBase Engaging WN (JDOcta)',['OCTIBWC'],[(OC,'OCTIBWC',('sys-jd-octa','jd-octa-wn'))])

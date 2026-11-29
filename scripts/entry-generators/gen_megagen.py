@@ -25,8 +25,12 @@ systems=[
    platforms=[dict(id='mg-bd-nc',label='NC (BlueDiamond Ø3.3)',claim=dict(src=AR,page=68,quote='BLUE NC Ø3.3 AROLAN',note=RPQ),implantDiameters=[]),
               dict(id='mg-bd-rc',label='RC (BlueDiamond)',claim=dict(src=AR,page=68,quote='DIAMOND RC Ø4.1 AROLAR',note=RPQ),implantDiameters=[])]),
  dict(id='sys-mg-anyone-int',manufacturer=M,line='AnyOne Internal',productStatus='current',level='bone-level',connectionId='conn-mg-anyone-int',
-   claims=[dict(src=AO,page=4,quote='single prosthetic connection for all fixture sizes',note='US AnyOne catalog.')],
-   platforms=[dict(id='mg-anyone-int',label='Single platform for all diameters (AnyOne Internal)',claim=dict(src=AO,page=4,quote='single prosthetic connection for all fixture sizes with 11° internal hex connection'),implantDiameters=[])]),
+   claims=[dict(src=AO,page=4,quote='single prosthetic connection for all fixture sizes',note='US AnyOne catalog. Its own fixture table shows the Ø3.5 fixture with a narrower connection (Ø3.1), so Ø3.5 is listed separately.')],
+   notes='The Ø3.5 fixture has a narrower connection (Ø3.1) than Ø4.0-8.0 (Ø3.3) and its own analog, despite the catalog calling it a single connection, so it is listed as its own platform (audit 2026-11-29).',
+   platforms=[dict(id='mg-anyone-int-35',label='Small: Ø3.5 implant only (AnyOne Internal, connection Ø3.1)',claim=dict(src=AO,page=7,quote='Ø3.5 Ø3.9 Ø3.5 Ø2.6 Ø3.4(0.25) 7.0 / 8.0 / 9.5 / 11.0 / 12.5 / 14.5 Ø3.1',
+                  note='Fixture dimension table, last column = connection diameter.',extraSrc=[dict(src=AO,page=16,quote='Magenta analog for Ø3.5 fixture.')]),implantDiameters=[]),
+              dict(id='mg-anyone-int',label='Regular & Wide: Ø4.0-8.0 implants (AnyOne Internal, connection Ø3.3)',claim=dict(src=AO,page=7,quote='Ø4.0 Ø4.3 Ø3.9 Ø3.0 Ø3.6(0.35) 7.0 / 8.0 / 9.5 / 11.0 / 12.5 / 14.5 Ø3.3',
+                  note='Fixture dimension table, last column = connection diameter; Ø4.5-8.0 rows also end in Ø3.3.',extraSrc=[dict(src=AO,page=16,quote='Blue analog for all fixture sizes for Ø4.0~Ø8.0.')]),implantDiameters=[])]),
  dict(id='sys-mg-anyone-ext',manufacturer=M,line='AnyOne External (S / R / W)',productStatus='current',level='bone-level',connectionId='conn-mg-anyone-ext',
    claims=[dict(src=AR,page=68,quote='S Ø3.5 CEXEAS3509 AnyOne R Ø4.1 9 CEXEAR4109 External W Ø5.0 CEXEAW5009',note='Still listed in the current US AnyRidge catalog (RP analog table).')],
    platforms=[dict(id='mg-anyone-ext-s',label='S (AnyOne External)',claim=dict(src=AR,page=68,quote='S Ø3.5 CEXEAS3509',note=RPQ),implantDiameters=[]),
@@ -52,7 +56,8 @@ I('inst-mg-ar-handdriver','driver','Hand Driver 1.2 Hex (AnyRidge abutment screw
   [A+(55,'Used for all Cover Screws, all Abutment Screws',dict(note='Listed in the AnyRidge catalog; four lengths.'))])
 I('inst-mg-bd-rpanalog-nc','analog','RP Analog NC (BlueDiamond, 3D-printed model)',['AROLAN'],[('sys-mg-bd','mg-bd-nc',68,'BLUE NC Ø3.3 AROLAN',{})])
 I('inst-mg-bd-rpanalog-rc','analog','RP Analog RC (BlueDiamond, 3D-printed model)',['AROLAR'],[('sys-mg-bd','mg-bd-rc',68,'DIAMOND RC Ø4.1 AROLAR',{})])
-I('inst-mg-aoi-rpanalog','analog','RP Analog (AnyOne Internal, 3D-printed model)',['CAOIAS3509','CAOIAR4009'],[('sys-mg-anyone-int','mg-anyone-int',68,'AnyOne Only Ø3.5 CAOIAS3509 Ø4.0 9 Internal - CAOIAR4009',dict(note='CAOIAS3509 is for the Ø3.5 implant only; CAOIAR4009 for the others.'))])
+I('inst-mg-aoi-rpanalog-35','analog','RP Analog Ø3.5 (AnyOne Internal, 3D-printed model)',['CAOIAS3509'],[('sys-mg-anyone-int','mg-anyone-int-35',68,'AnyOne Only Ø3.5 CAOIAS3509',dict(note='Row "AnyOne Internal, Only Ø3.5" in the RP analog table.'))])
+I('inst-mg-aoi-rpanalog','analog','RP Analog Ø4.0+ (AnyOne Internal, 3D-printed model)',['CAOIAR4009'],[('sys-mg-anyone-int','mg-anyone-int',68,'Ø4.0 9 Internal - CAOIAR4009',dict(note='Row "AnyOne Internal Ø4.0" in the RP analog table (rendered page); the Ø3.5 implant uses CAOIAS3509.'))])
 for p,a,q in [('s','CEXEAS3509','S Ø3.5 CEXEAS3509'),('r','CEXEAR4109','R Ø4.1 9 CEXEAR4109'),('w','CEXEAW5009','W Ø5.0 CEXEAW5009')]:
     I(f'inst-mg-aoe-{p}-rpanalog','analog',f'RP Analog {p.upper()} (AnyOne External, 3D-printed model)',[a],[('sys-mg-anyone-ext',f'mg-anyone-ext-{p}',68,q,{})])
 json.dump(dict(connections=conns,systems=systems,instruments=instruments),open('data/entries/60-megagen.json','w'),indent=1,ensure_ascii=False)

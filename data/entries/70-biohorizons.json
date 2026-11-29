@@ -47,85 +47,88 @@
      "note": "Current prosthetic catalog L02008 REV O (Aug 2026), platform identification page, which also lists Tapered Pro and Tapered Tissue Level."
     }
    ],
-   "notes": "Platforms are color-coded: 3.0 (yellow), 3.5 (green), 4.5 (blue), 5.7 (gray) per BioHorizons. Implant body diameters per platform differ between Tapered Internal, Tapered Plus and Tapered Pro; the catalog has a table for each. Tapered Tissue Level uses the same sizes but is not covered here.",
+   "notes": "Platforms are color-coded: 3.0 (yellow), 3.5 (green), 4.5 (blue), 5.7 (gray) per BioHorizons. Pick the platform from the implant label or record, not from the body diameter: the same body diameter maps to different platforms in Tapered Internal, Tapered Internal Plus and Tapered Pro (catalog p.39 has a table for each). Tapered Tissue Level uses the same sizes but is not covered here.",
    "platforms": [
     {
      "id": "bh-30",
-     "label": "3.0 mm platform (BioHorizons Internal)",
+     "label": "3.0 mm prosthetic platform (BioHorizons Internal)",
      "claim": {
       "src": "src-bh-prosthetic-l02008",
       "page": 39,
       "quote": "Tapered Internal Implant System Prosthetic connection 3.0mm 3.0mm 3.5mm 4.5mm 5.7mm Body diameter 3.0mm 3.4mm 3.8mm 4.6mm 5.8mm",
-      "note": "Tapered Internal row. Tapered Plus and Tapered Pro rows on the same page map other body diameters to the same 3.0/3.5/4.5/5.7 platforms."
+      "extraSrc": [
+       {
+        "src": "src-bh-prosthetic-l02008",
+        "page": 39,
+        "quote": "Tapered Internal Plus Implant System Prosthetic connection 3.0mm 3.5mm 4.5mm Body diameter 3.8mm 4.6mm 5.8mm"
+       },
+       {
+        "src": "src-bh-prosthetic-l02008",
+        "page": 39,
+        "quote": "Tapered Pro Implant System Prosthetic connection 3.0mm 3.5mm 3.5mm 4.5mm Body diameter 3.8mm 4.2mm 4.6mm 5.2mm"
+       }
+      ],
+      "note": "Platform identification table. The platform is the prosthetic connection, not the implant body: the same body diameter maps to different platforms in different lines (e.g. a Ø4.6 body is the 4.5 platform in Tapered Internal but the 3.5 platform in Tapered Internal Plus and Tapered Pro). Read from the table: Tapered Internal Ø3.0 and Ø3.4 bodies; Tapered Internal Plus Ø3.8; Tapered Pro Ø3.8."
      },
-     "implantDiameters": [
-      {
-       "mm": "3.0",
-       "src": "src-bh-prosthetic-l02008",
-       "page": 39,
-       "quote": "Tapered Internal Implant System Prosthetic connection 3.0mm 3.0mm 3.5mm 4.5mm 5.7mm Body diameter 3.0mm 3.4mm 3.8mm 4.6mm 5.8mm"
-      },
-      {
-       "mm": "3.4",
-       "src": "src-bh-prosthetic-l02008",
-       "page": 39,
-       "quote": "Tapered Internal Implant System Prosthetic connection 3.0mm 3.0mm 3.5mm 4.5mm 5.7mm Body diameter 3.0mm 3.4mm 3.8mm 4.6mm 5.8mm"
-      }
-     ]
+     "implantDiameters": []
     },
     {
      "id": "bh-35",
-     "label": "3.5 mm platform (BioHorizons Internal)",
+     "label": "3.5 mm prosthetic platform (BioHorizons Internal)",
      "claim": {
       "src": "src-bh-prosthetic-l02008",
       "page": 39,
       "quote": "Tapered Internal Implant System Prosthetic connection 3.0mm 3.0mm 3.5mm 4.5mm 5.7mm Body diameter 3.0mm 3.4mm 3.8mm 4.6mm 5.8mm",
-      "note": "Tapered Internal row. Tapered Plus and Tapered Pro rows on the same page map other body diameters to the same 3.0/3.5/4.5/5.7 platforms."
+      "extraSrc": [
+       {
+        "src": "src-bh-prosthetic-l02008",
+        "page": 39,
+        "quote": "Tapered Internal Plus Implant System Prosthetic connection 3.0mm 3.5mm 4.5mm Body diameter 3.8mm 4.6mm 5.8mm"
+       },
+       {
+        "src": "src-bh-prosthetic-l02008",
+        "page": 39,
+        "quote": "Tapered Pro Implant System Prosthetic connection 3.0mm 3.5mm 3.5mm 4.5mm Body diameter 3.8mm 4.2mm 4.6mm 5.2mm"
+       }
+      ],
+      "note": "Platform identification table. The platform is the prosthetic connection, not the implant body: the same body diameter maps to different platforms in different lines (e.g. a Ø4.6 body is the 4.5 platform in Tapered Internal but the 3.5 platform in Tapered Internal Plus and Tapered Pro). Read from the table: Tapered Internal Ø3.8; Tapered Internal Plus Ø4.6; Tapered Pro Ø4.2 and Ø4.6."
      },
-     "implantDiameters": [
-      {
-       "mm": "3.8",
-       "src": "src-bh-prosthetic-l02008",
-       "page": 39,
-       "quote": "Tapered Internal Implant System Prosthetic connection 3.0mm 3.0mm 3.5mm 4.5mm 5.7mm Body diameter 3.0mm 3.4mm 3.8mm 4.6mm 5.8mm"
-      }
-     ]
+     "implantDiameters": []
     },
     {
      "id": "bh-45",
-     "label": "4.5 mm platform (BioHorizons Internal)",
+     "label": "4.5 mm prosthetic platform (BioHorizons Internal)",
      "claim": {
       "src": "src-bh-prosthetic-l02008",
       "page": 39,
       "quote": "Tapered Internal Implant System Prosthetic connection 3.0mm 3.0mm 3.5mm 4.5mm 5.7mm Body diameter 3.0mm 3.4mm 3.8mm 4.6mm 5.8mm",
-      "note": "Tapered Internal row. Tapered Plus and Tapered Pro rows on the same page map other body diameters to the same 3.0/3.5/4.5/5.7 platforms."
+      "extraSrc": [
+       {
+        "src": "src-bh-prosthetic-l02008",
+        "page": 39,
+        "quote": "Tapered Internal Plus Implant System Prosthetic connection 3.0mm 3.5mm 4.5mm Body diameter 3.8mm 4.6mm 5.8mm"
+       },
+       {
+        "src": "src-bh-prosthetic-l02008",
+        "page": 39,
+        "quote": "Tapered Pro Implant System Prosthetic connection 3.0mm 3.5mm 3.5mm 4.5mm Body diameter 3.8mm 4.2mm 4.6mm 5.2mm"
+       }
+      ],
+      "note": "Platform identification table. The platform is the prosthetic connection, not the implant body: the same body diameter maps to different platforms in different lines (e.g. a Ø4.6 body is the 4.5 platform in Tapered Internal but the 3.5 platform in Tapered Internal Plus and Tapered Pro). Read from the table: Tapered Internal Ø4.6; Tapered Internal Plus Ø5.8; Tapered Pro Ø5.2."
      },
-     "implantDiameters": [
-      {
-       "mm": "4.6",
-       "src": "src-bh-prosthetic-l02008",
-       "page": 39,
-       "quote": "Tapered Internal Implant System Prosthetic connection 3.0mm 3.0mm 3.5mm 4.5mm 5.7mm Body diameter 3.0mm 3.4mm 3.8mm 4.6mm 5.8mm"
-      }
-     ]
+     "implantDiameters": []
     },
     {
      "id": "bh-57",
-     "label": "5.7 mm platform (BioHorizons Internal)",
+     "label": "5.7 mm prosthetic platform (BioHorizons Internal)",
      "claim": {
       "src": "src-bh-prosthetic-l02008",
       "page": 39,
       "quote": "Tapered Internal Implant System Prosthetic connection 3.0mm 3.0mm 3.5mm 4.5mm 5.7mm Body diameter 3.0mm 3.4mm 3.8mm 4.6mm 5.8mm",
-      "note": "Tapered Internal row. Tapered Plus and Tapered Pro rows on the same page map other body diameters to the same 3.0/3.5/4.5/5.7 platforms."
+      "extraSrc": [],
+      "note": "Platform identification table. The platform is the prosthetic connection, not the implant body: the same body diameter maps to different platforms in different lines (e.g. a Ø4.6 body is the 4.5 platform in Tapered Internal but the 3.5 platform in Tapered Internal Plus and Tapered Pro). Read from the table: Tapered Internal Ø5.8 only."
      },
-     "implantDiameters": [
-      {
-       "mm": "5.8",
-       "src": "src-bh-prosthetic-l02008",
-       "page": 39,
-       "quote": "Tapered Internal Implant System Prosthetic connection 3.0mm 3.0mm 3.5mm 4.5mm 5.7mm Body diameter 3.0mm 3.4mm 3.8mm 4.6mm 5.8mm"
-      }
-     ]
+     "implantDiameters": []
     }
    ]
   },

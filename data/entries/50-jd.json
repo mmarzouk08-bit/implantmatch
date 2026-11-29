@@ -172,7 +172,7 @@
      "note": "Current EN catalog REV.41 (2026)."
     }
    ],
-   "notes": "Uses the same scan body, replicas and drivers (same article codes) as JDEvolution Plus.",
+   "notes": "Same connection as JDEvolution Plus, but the JDEvolution Plus catalog gives its parts their own codes, so parts are listed per line.",
    "platforms": [
     {
      "id": "jd-evo",
@@ -293,7 +293,7 @@
      "note": "US catalog REV.00 (2025)."
     }
    ],
-   "notes": "The JDIcon Plus catalog lists the same scan body and implant replica codes as JDIcon (ICSBCEC), and some TiBase codes with a different printed diameter; see the part notes.",
+   "notes": "Different abutment interface from JDIcon; the JDIcon Plus catalog gives its parts their own codes (\".\" suffix), so JDIcon parts are not listed here.",
    "platforms": [
     {
      "id": "jd-iconplus",
@@ -484,7 +484,7 @@
   {
    "id": "inst-jd-evo-scanbody",
    "kind": "scan-body",
-   "name": "ScanBody Engaging (JDEvolution / JDEvolution Plus)",
+   "name": "ScanBody Engaging (JDEvolution)",
    "manufacturer": "JDentalCare (JD)",
    "articleNumbers": [
     "EVSBCEC"
@@ -493,14 +493,6 @@
     "conn-jd-evo"
    ],
    "fits": [
-    {
-     "sys": "sys-jd-evoplus",
-     "plat": "jd-evoplus",
-     "src": "src-jd-evoplus-us",
-     "page": 7,
-     "section": null,
-     "quote": "EVSBCEC: ScanBody Engaging JDEvolution Plus"
-    },
     {
      "sys": "sys-jd-evo",
      "plat": "jd-evo",
@@ -515,7 +507,7 @@
   {
    "id": "inst-jd-evo-scanpost",
    "kind": "scan-body",
-   "name": "ScanPost (JDEvolution / JDEvolution Plus)",
+   "name": "ScanPost (JDEvolution)",
    "manufacturer": "JDentalCare (JD)",
    "articleNumbers": [
     "EVSCPC"
@@ -524,14 +516,6 @@
     "conn-jd-evo"
    ],
    "fits": [
-    {
-     "sys": "sys-jd-evoplus",
-     "plat": "jd-evoplus",
-     "src": "src-jd-evoplus-us",
-     "page": 7,
-     "section": null,
-     "quote": "EVSCPC: ScanPost JDEvolution Plus"
-    },
     {
      "sys": "sys-jd-evo",
      "plat": "jd-evo",
@@ -546,7 +530,7 @@
   {
    "id": "inst-jd-evo-replica-cadcam",
    "kind": "analog",
-   "name": "Implant Replica CAD CAM New (JDEvolution / JDEvolution Plus, printed model)",
+   "name": "Implant Replica CAD CAM New (JDEvolution, printed model)",
    "manufacturer": "JDentalCare (JD)",
    "articleNumbers": [
     "EVANCN"
@@ -555,14 +539,6 @@
     "conn-jd-evo"
    ],
    "fits": [
-    {
-     "sys": "sys-jd-evoplus",
-     "plat": "jd-evoplus",
-     "src": "src-jd-evoplus-us",
-     "page": 8,
-     "section": null,
-     "quote": "EVANCN: Implant Replica CAD CAM New JDEvolution Plus"
-    },
     {
      "sys": "sys-jd-evo",
      "plat": "jd-evo",
@@ -577,7 +553,7 @@
   {
    "id": "inst-jd-evo-replica",
    "kind": "analog",
-   "name": "Implant Replica (JDEvolution / JDEvolution Plus)",
+   "name": "Implant Replica (JDEvolution)",
    "manufacturer": "JDentalCare (JD)",
    "articleNumbers": [
     "EVAN"
@@ -586,14 +562,6 @@
     "conn-jd-evo"
    ],
    "fits": [
-    {
-     "sys": "sys-jd-evoplus",
-     "plat": "jd-evoplus",
-     "src": "src-jd-evoplus-us",
-     "page": 9,
-     "section": null,
-     "quote": "EVAN: Implant Replica JDEvolution Plus"
-    },
     {
      "sys": "sys-jd-evo",
      "plat": "jd-evo",
@@ -606,13 +574,105 @@
    "note": null
   },
   {
+   "id": "inst-jd-evoplus-scanbody",
+   "kind": "scan-body",
+   "name": "ScanBody Engaging (JDEvolution Plus)",
+   "manufacturer": "JDentalCare (JD)",
+   "articleNumbers": [
+    "EVSBCEC:"
+   ],
+   "fitsConnectionIds": [
+    "conn-jd-evo"
+   ],
+   "fits": [
+    {
+     "sys": "sys-jd-evoplus",
+     "plat": "jd-evoplus",
+     "src": "src-jd-evoplus-us",
+     "page": 7,
+     "section": null,
+     "quote": "EVSBCEC: ScanBody Engaging JDEvolution Plus"
+    }
+   ],
+   "note": "The JDEvolution Plus catalog prints this code with a \":\" suffix; JD uses the suffix to mark a different product from the JDEvolution code without it."
+  },
+  {
+   "id": "inst-jd-evoplus-scanpost",
+   "kind": "scan-body",
+   "name": "ScanPost (JDEvolution Plus)",
+   "manufacturer": "JDentalCare (JD)",
+   "articleNumbers": [
+    "EVSCPC:"
+   ],
+   "fitsConnectionIds": [
+    "conn-jd-evo"
+   ],
+   "fits": [
+    {
+     "sys": "sys-jd-evoplus",
+     "plat": "jd-evoplus",
+     "src": "src-jd-evoplus-us",
+     "page": 7,
+     "section": null,
+     "quote": "EVSCPC: ScanPost JDEvolution Plus"
+    }
+   ],
+   "note": "The JDEvolution Plus catalog prints this code with a \":\" suffix; JD uses the suffix to mark a different product from the JDEvolution code without it."
+  },
+  {
+   "id": "inst-jd-evoplus-replica-cadcam",
+   "kind": "analog",
+   "name": "Implant Replica CAD CAM New (JDEvolution Plus, printed model)",
+   "manufacturer": "JDentalCare (JD)",
+   "articleNumbers": [
+    "EVANCN:"
+   ],
+   "fitsConnectionIds": [
+    "conn-jd-evo"
+   ],
+   "fits": [
+    {
+     "sys": "sys-jd-evoplus",
+     "plat": "jd-evoplus",
+     "src": "src-jd-evoplus-us",
+     "page": 8,
+     "section": null,
+     "quote": "EVANCN: Implant Replica CAD CAM New JDEvolution Plus"
+    }
+   ],
+   "note": "The JDEvolution Plus catalog prints this code with a \":\" suffix; JD uses the suffix to mark a different product from the JDEvolution code without it."
+  },
+  {
+   "id": "inst-jd-evoplus-replica",
+   "kind": "analog",
+   "name": "Implant Replica (JDEvolution Plus)",
+   "manufacturer": "JDentalCare (JD)",
+   "articleNumbers": [
+    "EVAN:"
+   ],
+   "fitsConnectionIds": [
+    "conn-jd-evo"
+   ],
+   "fits": [
+    {
+     "sys": "sys-jd-evoplus",
+     "plat": "jd-evoplus",
+     "src": "src-jd-evoplus-us",
+     "page": 9,
+     "section": null,
+     "quote": "EVAN: Implant Replica JDEvolution Plus"
+    }
+   ],
+   "note": "The JDEvolution Plus catalog prints this code with a \":\" suffix; JD uses the suffix to mark a different product from the JDEvolution code without it."
+  },
+  {
    "id": "inst-jd-evoplus-interface",
    "kind": "ti-base",
    "name": "Interface Engaging / Non Engaging (JDEvolution Plus)",
    "manufacturer": "JDentalCare (JD)",
    "articleNumbers": [
-    "EVINTEC",
-    "EVINTNEC"
+    "EVINTEC:",
+    "EVINTNEC:"
    ],
    "fitsConnectionIds": [
     "conn-jd-evo"
@@ -634,7 +694,7 @@
      ]
     }
    ],
-   "note": "JD calls its ti-base an \"Interface\" in this catalog."
+   "note": "JD calls its ti-base an \"Interface\" in this catalog. The JDEvolution Plus catalog prints this code with a \":\" suffix; JD uses the suffix to mark a different product from the JDEvolution code without it."
   },
   {
    "id": "inst-jd-evo-interface",
@@ -723,14 +783,6 @@
    ],
    "fits": [
     {
-     "sys": "sys-jd-evoplus",
-     "plat": "jd-evoplus",
-     "src": "src-jd-evoplus-us",
-     "page": 9,
-     "section": null,
-     "quote": "EVSDPF20: Prosthetic Driver for JDTorque L 20 JDEvolution Plus"
-    },
-    {
      "sys": "sys-jd-evo",
      "plat": "jd-evo",
      "src": "src-jd-evo",
@@ -771,7 +823,34 @@
      "quote": "EVSDPF20 Prosthetic Driver for JDTorque L 20"
     }
    ],
-   "note": "The same EVSDPF driver codes are listed in each JD line catalog. JDNeX also lists its own NESDPF drivers."
+   "note": "The same EVSDPF driver codes are listed in the JDEvolution, JDEvolution S, JDIcon, JDIcon Plus and JDIcon Ultra S catalogs. JDEvolution Plus has its own \":\" codes and JDNeX its own NESDPF drivers."
+  },
+  {
+   "id": "inst-jd-evoplus-evsdpf",
+   "kind": "driver",
+   "name": "Prosthetic Driver for JDTorque (EVSDPF:, JDEvolution Plus)",
+   "manufacturer": "JDentalCare (JD)",
+   "articleNumbers": [
+    "EVSDPF15:",
+    "EVSDPF20:",
+    "EVSDPF25:",
+    "EVSDPF35:",
+    "EVSDPF60:"
+   ],
+   "fitsConnectionIds": [
+    "conn-jd-evo"
+   ],
+   "fits": [
+    {
+     "sys": "sys-jd-evoplus",
+     "plat": "jd-evoplus",
+     "src": "src-jd-evoplus-us",
+     "page": 9,
+     "section": null,
+     "quote": "EVSDPF20: Prosthetic Driver for JDTorque L 20 JDEvolution Plus"
+    }
+   ],
+   "note": "The JDEvolution Plus catalog prints this code with a \":\" suffix; JD uses the suffix to mark a different product from the JDEvolution code without it."
   },
   {
    "id": "inst-jd-evos-scanbody",
@@ -922,14 +1001,13 @@
   {
    "id": "inst-jd-icon-scanbody",
    "kind": "scan-body",
-   "name": "ScanBody Engaging (JDIcon / JDIcon Plus)",
+   "name": "ScanBody Engaging (JDIcon)",
    "manufacturer": "JDentalCare (JD)",
    "articleNumbers": [
     "ICSBCEC"
    ],
    "fitsConnectionIds": [
-    "conn-jd-icon",
-    "conn-jd-iconplus"
+    "conn-jd-icon"
    ],
    "fits": [
     {
@@ -939,7 +1017,22 @@
      "page": 6,
      "section": null,
      "quote": "ICSBCEC ScanBody Engaging JDIcon"
-    },
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "inst-jd-iconplus-scanbody",
+   "kind": "scan-body",
+   "name": "ScanBody Engaging (JDIcon Plus)",
+   "manufacturer": "JDentalCare (JD)",
+   "articleNumbers": [
+    "ICSBCEC."
+   ],
+   "fitsConnectionIds": [
+    "conn-jd-iconplus"
+   ],
+   "fits": [
     {
      "sys": "sys-jd-iconplus",
      "plat": "jd-iconplus",
@@ -949,12 +1042,12 @@
      "quote": "ICSBCEC. ScanBody Engaging JDIcon Plus"
     }
    ],
-   "note": "Both the JDIcon and the JDIcon Plus catalogs list ICSBCEC for their line."
+   "note": "The JDIcon Plus catalog prints this code with a \".\" suffix; JD uses the suffix to mark a different product from the JDIcon code without it."
   },
   {
    "id": "inst-jd-icon-tibase",
    "kind": "ti-base",
-   "name": "TiBase Engaging / Non Engaging (JDIcon / JDIcon Plus)",
+   "name": "TiBase Engaging / Non Engaging Ø4.5 (JDIcon)",
    "manufacturer": "JDentalCare (JD)",
    "articleNumbers": [
     "ICTIBC",
@@ -965,8 +1058,7 @@
     "ICTIB30NEC"
    ],
    "fitsConnectionIds": [
-    "conn-jd-icon",
-    "conn-jd-iconplus"
+    "conn-jd-icon"
    ],
    "fits": [
     {
@@ -983,7 +1075,27 @@
        "quote": "ICTIBNEC TiBase Non Engaging Ø4.5 H 0.5 C 4.7 JDIcon"
       }
      ]
-    },
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "inst-jd-iconplus-tibase",
+   "kind": "ti-base",
+   "name": "TiBase Engaging / Non Engaging Ø4.25 (JDIcon Plus)",
+   "manufacturer": "JDentalCare (JD)",
+   "articleNumbers": [
+    "ICTIBC.",
+    "ICTIBNEC.",
+    "ICTIB15C.",
+    "ICTIB15NEC.",
+    "ICTIB30C.",
+    "ICTIB30NEC."
+   ],
+   "fitsConnectionIds": [
+    "conn-jd-iconplus"
+   ],
+   "fits": [
     {
      "sys": "sys-jd-iconplus",
      "plat": "jd-iconplus",
@@ -1000,7 +1112,7 @@
      ]
     }
    ],
-   "note": "Same codes in both catalogs, but the JDIcon catalog prints Ø4.5 and the JDIcon Plus catalog prints Ø4.25. Check the size before ordering; listed for Max to review."
+   "note": "The JDIcon Plus catalog prints this code with a \".\" suffix; JD uses the suffix to mark a different product from the JDIcon code without it."
   },
   {
    "id": "inst-jd-iconplus-tibase-long",
@@ -1008,14 +1120,14 @@
    "name": "TiBase Long Engaging / Non Engaging Ø4.4 (JDIcon Plus)",
    "manufacturer": "JDentalCare (JD)",
    "articleNumbers": [
-    "ICTIBNC",
-    "ICTIBNENC",
-    "ICTIB15NC",
-    "ICTIB15NENC",
-    "ICTIB30NC",
-    "ICTIB30NENC",
-    "ICTIB40NC",
-    "ICTIB40NENC"
+    "ICTIBNC.",
+    "ICTIBNENC.",
+    "ICTIB15NC.",
+    "ICTIB15NENC.",
+    "ICTIB30NC.",
+    "ICTIB30NENC.",
+    "ICTIB40NC.",
+    "ICTIB40NENC."
    ],
    "fitsConnectionIds": [
     "conn-jd-iconplus"
@@ -1045,12 +1157,12 @@
    "name": "TiBase Extra Engaging / Non Engaging (JDIcon Plus)",
    "manufacturer": "JDentalCare (JD)",
    "articleNumbers": [
-    "ICEXTIBC",
-    "ICEXTIBNEC",
-    "ICEXTIB15C",
-    "ICEXTIB15NEC",
-    "ICEXTIB30C",
-    "ICEXTIB30NEC"
+    "ICEXTIBC.",
+    "ICEXTIBNEC.",
+    "ICEXTIB15C.",
+    "ICEXTIB15NEC.",
+    "ICEXTIB30C.",
+    "ICEXTIB30NEC."
    ],
    "fitsConnectionIds": [
     "conn-jd-iconplus"
@@ -1134,7 +1246,7 @@
    "name": "Implant Replica CAD CAM (JDIcon Plus, printed model)",
    "manufacturer": "JDentalCare (JD)",
    "articleNumbers": [
-    "ICANC"
+    "ICANC."
    ],
    "fitsConnectionIds": [
     "conn-jd-iconplus"
@@ -1443,31 +1555,6 @@
     }
    ],
    "note": null
-  },
-  {
-   "id": "inst-jd-nex-evsdpf",
-   "kind": "driver",
-   "name": "Prosthetic Driver for JDTorque (EVSDPF L 20-35, listed for JDNeX)",
-   "manufacturer": "JDentalCare (JD)",
-   "articleNumbers": [
-    "EVSDPF20",
-    "EVSDPF25",
-    "EVSDPF35"
-   ],
-   "fitsConnectionIds": [
-    "conn-jd-nex"
-   ],
-   "fits": [
-    {
-     "sys": "sys-jd-nex",
-     "plat": "jd-nex",
-     "src": "src-jd-nex",
-     "page": 7,
-     "section": null,
-     "quote": "EVSDPF20 Prosthetic Driver for JDTorque L 20"
-    }
-   ],
-   "note": "The JDNeX catalog lists both its own NESDPF drivers and these EVSDPF drivers."
   },
   {
    "id": "inst-jd-octa-rn-tibase",

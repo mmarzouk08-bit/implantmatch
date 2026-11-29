@@ -3223,7 +3223,7 @@
       "productStatus": "current",
       "level": "bone-level",
       "connectionId": "conn-jd-evo",
-      "notes": "Uses the same scan body, replicas and drivers (same article codes) as JDEvolution Plus.",
+      "notes": "Same connection as JDEvolution Plus, but the JDEvolution Plus catalog gives its parts their own codes, so parts are listed per line.",
       "platforms": [
         {
           "id": "jd-evo",
@@ -3434,7 +3434,7 @@
       "productStatus": "current",
       "level": "bone-level",
       "connectionId": "conn-jd-iconplus",
-      "notes": "The JDIcon Plus catalog lists the same scan body and implant replica codes as JDIcon (ICSBCEC), and some TiBase codes with a different printed diameter; see the part notes.",
+      "notes": "Different abutment interface from JDIcon; the JDIcon Plus catalog gives its parts their own codes (\".\" suffix), so JDIcon parts are not listed here.",
       "platforms": [
         {
           "id": "jd-iconplus",
@@ -3918,31 +3918,70 @@
       "productStatus": "current",
       "level": "bone-level",
       "connectionId": "conn-mg-anyone-int",
+      "notes": "The Ø3.5 fixture has a narrower connection (Ø3.1) than Ø4.0-8.0 (Ø3.3) and its own analog, despite the catalog calling it a single connection, so it is listed as its own platform (audit 2026-11-29).",
       "platforms": [
         {
-          "id": "mg-anyone-int",
-          "label": "Single platform for all diameters (AnyOne Internal)",
+          "id": "mg-anyone-int-35",
+          "label": "Small: Ø3.5 implant only (AnyOne Internal, connection Ø3.1)",
           "diameterMm": "FILL_ME",
           "implantDiametersMm": [],
           "implantDiameterEvidence": [],
           "claim": {
             "relationship": "manufacturer-claimed",
-            "confidence": "unverified",
-            "meetsVerifiedBar": false,
+            "confidence": "single-source-needs-review",
+            "meetsVerifiedBar": true,
             "sources": [
               "src-mg-anyone-us"
             ],
             "evidence": {
-              "quote": "single prosthetic connection for all fixture sizes with 11° internal hex connection",
-              "location": "p. 4"
+              "quote": "Ø3.5 Ø3.9 Ø3.5 Ø2.6 Ø3.4(0.25) 7.0 / 8.0 / 9.5 / 11.0 / 12.5 / 14.5 Ø3.1",
+              "location": "p. 7"
             },
-            "additionalEvidence": [],
+            "additionalEvidence": [
+              {
+                "source": "src-mg-anyone-us",
+                "quote": "Magenta analog for Ø3.5 fixture.",
+                "location": "p. 16"
+              }
+            ],
+            "note": "Fixture dimension table, last column = connection diameter.",
             "reviewedDate": "2026-11-29",
             "needsInput": false,
             "humanConfirmed": false,
             "confirmedBy": null,
-            "confirmedDate": null,
-            "auditFailed": "AnyOne US catalog has the 'single prosthetic connection for all fixture sizes' line (p.4), but its own fixture table (p.7) gives connection diameter Ø3.1 for the Ø3.5 fixture vs Ø3.3 for Ø4.0-Ø6.0, and the lab-analog section (p.16) has a separate Small (magenta) analog LA350H 'for Ø3.5 fixture' vs LA400H for Ø4.0-Ø8.0. A single platform for all diameters is contradicted by the document."
+            "confirmedDate": null
+          }
+        },
+        {
+          "id": "mg-anyone-int",
+          "label": "Regular & Wide: Ø4.0-8.0 implants (AnyOne Internal, connection Ø3.3)",
+          "diameterMm": "FILL_ME",
+          "implantDiametersMm": [],
+          "implantDiameterEvidence": [],
+          "claim": {
+            "relationship": "manufacturer-claimed",
+            "confidence": "single-source-needs-review",
+            "meetsVerifiedBar": true,
+            "sources": [
+              "src-mg-anyone-us"
+            ],
+            "evidence": {
+              "quote": "Ø4.0 Ø4.3 Ø3.9 Ø3.0 Ø3.6(0.35) 7.0 / 8.0 / 9.5 / 11.0 / 12.5 / 14.5 Ø3.3",
+              "location": "p. 7"
+            },
+            "additionalEvidence": [
+              {
+                "source": "src-mg-anyone-us",
+                "quote": "Blue analog for all fixture sizes for Ø4.0~Ø8.0.",
+                "location": "p. 16"
+              }
+            ],
+            "note": "Fixture dimension table, last column = connection diameter; Ø4.5-8.0 rows also end in Ø3.3.",
+            "reviewedDate": "2026-11-29",
+            "needsInput": false,
+            "humanConfirmed": false,
+            "confirmedBy": null,
+            "confirmedDate": null
           }
         }
       ],
@@ -3959,7 +3998,7 @@
             "location": "p. 4"
           },
           "additionalEvidence": [],
-          "note": "US AnyOne catalog.",
+          "note": "US AnyOne catalog. Its own fixture table shows the Ø3.5 fixture with a narrower connection (Ø3.1), so Ø3.5 is listed separately.",
           "reviewedDate": "2026-11-29",
           "needsInput": false,
           "humanConfirmed": false,
@@ -4084,30 +4123,125 @@
       "productStatus": "current",
       "level": "bone-level",
       "connectionId": "conn-bh-internal",
-      "notes": "Platforms are color-coded: 3.0 (yellow), 3.5 (green), 4.5 (blue), 5.7 (gray) per BioHorizons. Implant body diameters per platform differ between Tapered Internal, Tapered Plus and Tapered Pro; the catalog has a table for each. Tapered Tissue Level uses the same sizes but is not covered here.",
+      "notes": "Platforms are color-coded: 3.0 (yellow), 3.5 (green), 4.5 (blue), 5.7 (gray) per BioHorizons. Pick the platform from the implant label or record, not from the body diameter: the same body diameter maps to different platforms in Tapered Internal, Tapered Internal Plus and Tapered Pro (catalog p.39 has a table for each). Tapered Tissue Level uses the same sizes but is not covered here.",
       "platforms": [
         {
           "id": "bh-30",
-          "label": "3.0 mm platform (BioHorizons Internal)",
+          "label": "3.0 mm prosthetic platform (BioHorizons Internal)",
           "diameterMm": "FILL_ME",
-          "implantDiametersMm": [
-            "3.0",
-            "3.4"
-          ],
-          "implantDiameterEvidence": [
-            {
-              "mm": "3.0",
-              "source": "src-bh-prosthetic-l02008",
+          "implantDiametersMm": [],
+          "implantDiameterEvidence": [],
+          "claim": {
+            "relationship": "manufacturer-claimed",
+            "confidence": "single-source-needs-review",
+            "meetsVerifiedBar": true,
+            "sources": [
+              "src-bh-prosthetic-l02008"
+            ],
+            "evidence": {
               "quote": "Tapered Internal Implant System Prosthetic connection 3.0mm 3.0mm 3.5mm 4.5mm 5.7mm Body diameter 3.0mm 3.4mm 3.8mm 4.6mm 5.8mm",
               "location": "p. 39"
             },
-            {
-              "mm": "3.4",
-              "source": "src-bh-prosthetic-l02008",
+            "additionalEvidence": [
+              {
+                "source": "src-bh-prosthetic-l02008",
+                "quote": "Tapered Internal Plus Implant System Prosthetic connection 3.0mm 3.5mm 4.5mm Body diameter 3.8mm 4.6mm 5.8mm",
+                "location": "p. 39"
+              },
+              {
+                "source": "src-bh-prosthetic-l02008",
+                "quote": "Tapered Pro Implant System Prosthetic connection 3.0mm 3.5mm 3.5mm 4.5mm Body diameter 3.8mm 4.2mm 4.6mm 5.2mm",
+                "location": "p. 39"
+              }
+            ],
+            "note": "Platform identification table. The platform is the prosthetic connection, not the implant body: the same body diameter maps to different platforms in different lines (e.g. a Ø4.6 body is the 4.5 platform in Tapered Internal but the 3.5 platform in Tapered Internal Plus and Tapered Pro). Read from the table: Tapered Internal Ø3.0 and Ø3.4 bodies; Tapered Internal Plus Ø3.8; Tapered Pro Ø3.8.",
+            "reviewedDate": "2026-11-29",
+            "needsInput": false,
+            "humanConfirmed": false,
+            "confirmedBy": null,
+            "confirmedDate": null
+          }
+        },
+        {
+          "id": "bh-35",
+          "label": "3.5 mm prosthetic platform (BioHorizons Internal)",
+          "diameterMm": "FILL_ME",
+          "implantDiametersMm": [],
+          "implantDiameterEvidence": [],
+          "claim": {
+            "relationship": "manufacturer-claimed",
+            "confidence": "single-source-needs-review",
+            "meetsVerifiedBar": true,
+            "sources": [
+              "src-bh-prosthetic-l02008"
+            ],
+            "evidence": {
               "quote": "Tapered Internal Implant System Prosthetic connection 3.0mm 3.0mm 3.5mm 4.5mm 5.7mm Body diameter 3.0mm 3.4mm 3.8mm 4.6mm 5.8mm",
               "location": "p. 39"
-            }
-          ],
+            },
+            "additionalEvidence": [
+              {
+                "source": "src-bh-prosthetic-l02008",
+                "quote": "Tapered Internal Plus Implant System Prosthetic connection 3.0mm 3.5mm 4.5mm Body diameter 3.8mm 4.6mm 5.8mm",
+                "location": "p. 39"
+              },
+              {
+                "source": "src-bh-prosthetic-l02008",
+                "quote": "Tapered Pro Implant System Prosthetic connection 3.0mm 3.5mm 3.5mm 4.5mm Body diameter 3.8mm 4.2mm 4.6mm 5.2mm",
+                "location": "p. 39"
+              }
+            ],
+            "note": "Platform identification table. The platform is the prosthetic connection, not the implant body: the same body diameter maps to different platforms in different lines (e.g. a Ø4.6 body is the 4.5 platform in Tapered Internal but the 3.5 platform in Tapered Internal Plus and Tapered Pro). Read from the table: Tapered Internal Ø3.8; Tapered Internal Plus Ø4.6; Tapered Pro Ø4.2 and Ø4.6.",
+            "reviewedDate": "2026-11-29",
+            "needsInput": false,
+            "humanConfirmed": false,
+            "confirmedBy": null,
+            "confirmedDate": null
+          }
+        },
+        {
+          "id": "bh-45",
+          "label": "4.5 mm prosthetic platform (BioHorizons Internal)",
+          "diameterMm": "FILL_ME",
+          "implantDiametersMm": [],
+          "implantDiameterEvidence": [],
+          "claim": {
+            "relationship": "manufacturer-claimed",
+            "confidence": "single-source-needs-review",
+            "meetsVerifiedBar": true,
+            "sources": [
+              "src-bh-prosthetic-l02008"
+            ],
+            "evidence": {
+              "quote": "Tapered Internal Implant System Prosthetic connection 3.0mm 3.0mm 3.5mm 4.5mm 5.7mm Body diameter 3.0mm 3.4mm 3.8mm 4.6mm 5.8mm",
+              "location": "p. 39"
+            },
+            "additionalEvidence": [
+              {
+                "source": "src-bh-prosthetic-l02008",
+                "quote": "Tapered Internal Plus Implant System Prosthetic connection 3.0mm 3.5mm 4.5mm Body diameter 3.8mm 4.6mm 5.8mm",
+                "location": "p. 39"
+              },
+              {
+                "source": "src-bh-prosthetic-l02008",
+                "quote": "Tapered Pro Implant System Prosthetic connection 3.0mm 3.5mm 3.5mm 4.5mm Body diameter 3.8mm 4.2mm 4.6mm 5.2mm",
+                "location": "p. 39"
+              }
+            ],
+            "note": "Platform identification table. The platform is the prosthetic connection, not the implant body: the same body diameter maps to different platforms in different lines (e.g. a Ø4.6 body is the 4.5 platform in Tapered Internal but the 3.5 platform in Tapered Internal Plus and Tapered Pro). Read from the table: Tapered Internal Ø4.6; Tapered Internal Plus Ø5.8; Tapered Pro Ø5.2.",
+            "reviewedDate": "2026-11-29",
+            "needsInput": false,
+            "humanConfirmed": false,
+            "confirmedBy": null,
+            "confirmedDate": null
+          }
+        },
+        {
+          "id": "bh-57",
+          "label": "5.7 mm prosthetic platform (BioHorizons Internal)",
+          "diameterMm": "FILL_ME",
+          "implantDiametersMm": [],
+          "implantDiameterEvidence": [],
           "claim": {
             "relationship": "manufacturer-claimed",
             "confidence": "single-source-needs-review",
@@ -4120,120 +4254,12 @@
               "location": "p. 39"
             },
             "additionalEvidence": [],
-            "note": "Tapered Internal row. Tapered Plus and Tapered Pro rows on the same page map other body diameters to the same 3.0/3.5/4.5/5.7 platforms.",
+            "note": "Platform identification table. The platform is the prosthetic connection, not the implant body: the same body diameter maps to different platforms in different lines (e.g. a Ø4.6 body is the 4.5 platform in Tapered Internal but the 3.5 platform in Tapered Internal Plus and Tapered Pro). Read from the table: Tapered Internal Ø5.8 only.",
             "reviewedDate": "2026-11-29",
             "needsInput": false,
             "humanConfirmed": false,
             "confirmedBy": null,
             "confirmedDate": null
-          }
-        },
-        {
-          "id": "bh-35",
-          "label": "3.5 mm platform (BioHorizons Internal)",
-          "diameterMm": "FILL_ME",
-          "implantDiametersMm": [
-            "3.8"
-          ],
-          "implantDiameterEvidence": [
-            {
-              "mm": "3.8",
-              "source": "src-bh-prosthetic-l02008",
-              "quote": "Tapered Internal Implant System Prosthetic connection 3.0mm 3.0mm 3.5mm 4.5mm 5.7mm Body diameter 3.0mm 3.4mm 3.8mm 4.6mm 5.8mm",
-              "location": "p. 39"
-            }
-          ],
-          "claim": {
-            "relationship": "manufacturer-claimed",
-            "confidence": "unverified",
-            "meetsVerifiedBar": false,
-            "sources": [
-              "src-bh-prosthetic-l02008"
-            ],
-            "evidence": {
-              "quote": "Tapered Internal Implant System Prosthetic connection 3.0mm 3.0mm 3.5mm 4.5mm 5.7mm Body diameter 3.0mm 3.4mm 3.8mm 4.6mm 5.8mm",
-              "location": "p. 39"
-            },
-            "additionalEvidence": [],
-            "note": "Tapered Internal row. Tapered Plus and Tapered Pro rows on the same page map other body diameters to the same 3.0/3.5/4.5/5.7 platforms.",
-            "reviewedDate": "2026-11-29",
-            "needsInput": false,
-            "humanConfirmed": false,
-            "confirmedBy": null,
-            "confirmedDate": null,
-            "auditFailed": "L02008 p.39 (printed 38): 3.5mm connection = Ø3.8 body only for Tapered Internal. For Tapered Pro and Tapered Internal Plus a Ø3.8 body has the 3.0mm connection. The system covers all three lines, so diameter 3.8 -> 3.5 platform is wrong for Pro/Plus. Tapered Pro 4.2/4.6 and Plus 4.6 (3.5 platform) are missing."
-          }
-        },
-        {
-          "id": "bh-45",
-          "label": "4.5 mm platform (BioHorizons Internal)",
-          "diameterMm": "FILL_ME",
-          "implantDiametersMm": [
-            "4.6"
-          ],
-          "implantDiameterEvidence": [
-            {
-              "mm": "4.6",
-              "source": "src-bh-prosthetic-l02008",
-              "quote": "Tapered Internal Implant System Prosthetic connection 3.0mm 3.0mm 3.5mm 4.5mm 5.7mm Body diameter 3.0mm 3.4mm 3.8mm 4.6mm 5.8mm",
-              "location": "p. 39"
-            }
-          ],
-          "claim": {
-            "relationship": "manufacturer-claimed",
-            "confidence": "unverified",
-            "meetsVerifiedBar": false,
-            "sources": [
-              "src-bh-prosthetic-l02008"
-            ],
-            "evidence": {
-              "quote": "Tapered Internal Implant System Prosthetic connection 3.0mm 3.0mm 3.5mm 4.5mm 5.7mm Body diameter 3.0mm 3.4mm 3.8mm 4.6mm 5.8mm",
-              "location": "p. 39"
-            },
-            "additionalEvidence": [],
-            "note": "Tapered Internal row. Tapered Plus and Tapered Pro rows on the same page map other body diameters to the same 3.0/3.5/4.5/5.7 platforms.",
-            "reviewedDate": "2026-11-29",
-            "needsInput": false,
-            "humanConfirmed": false,
-            "confirmedBy": null,
-            "confirmedDate": null,
-            "auditFailed": "L02008 p.39: 4.5mm connection = Ø4.6 only for Tapered Internal. In Tapered Pro and Tapered Internal Plus a Ø4.6 body has the 3.5mm connection (4.5mm = Pro Ø5.2, Plus Ø5.8). Diameter 4.6 -> 4.5 platform is wrong for two of the three lines in this system."
-          }
-        },
-        {
-          "id": "bh-57",
-          "label": "5.7 mm platform (BioHorizons Internal)",
-          "diameterMm": "FILL_ME",
-          "implantDiametersMm": [
-            "5.8"
-          ],
-          "implantDiameterEvidence": [
-            {
-              "mm": "5.8",
-              "source": "src-bh-prosthetic-l02008",
-              "quote": "Tapered Internal Implant System Prosthetic connection 3.0mm 3.0mm 3.5mm 4.5mm 5.7mm Body diameter 3.0mm 3.4mm 3.8mm 4.6mm 5.8mm",
-              "location": "p. 39"
-            }
-          ],
-          "claim": {
-            "relationship": "manufacturer-claimed",
-            "confidence": "unverified",
-            "meetsVerifiedBar": false,
-            "sources": [
-              "src-bh-prosthetic-l02008"
-            ],
-            "evidence": {
-              "quote": "Tapered Internal Implant System Prosthetic connection 3.0mm 3.0mm 3.5mm 4.5mm 5.7mm Body diameter 3.0mm 3.4mm 3.8mm 4.6mm 5.8mm",
-              "location": "p. 39"
-            },
-            "additionalEvidence": [],
-            "note": "Tapered Internal row. Tapered Plus and Tapered Pro rows on the same page map other body diameters to the same 3.0/3.5/4.5/5.7 platforms.",
-            "reviewedDate": "2026-11-29",
-            "needsInput": false,
-            "humanConfirmed": false,
-            "confirmedBy": null,
-            "confirmedDate": null,
-            "auditFailed": "L02008 p.39: 5.7mm connection = Ø5.8 only for Tapered Internal (and Tissue Level). In Tapered Internal Plus a Ø5.8 body has the 4.5mm connection. Diameter 5.8 -> 5.7 platform is wrong for Tapered Plus, which this system includes."
           }
         }
       ],
@@ -24932,7 +24958,7 @@
     {
       "id": "inst-jd-evo-scanbody",
       "kind": "scan-body",
-      "name": "ScanBody Engaging (JDEvolution / JDEvolution Plus)",
+      "name": "ScanBody Engaging (JDEvolution)",
       "manufacturer": "JDentalCare (JD)",
       "articleNumbers": [
         "EVSBCEC"
@@ -24943,29 +24969,6 @@
         "conn-jd-evo"
       ],
       "fitsPlatforms": [
-        {
-          "systemId": "sys-jd-evoplus",
-          "platformId": "jd-evoplus",
-          "claim": {
-            "relationship": "manufacturer-claimed",
-            "confidence": "unverified",
-            "meetsVerifiedBar": false,
-            "sources": [
-              "src-jd-evoplus-us"
-            ],
-            "evidence": {
-              "quote": "EVSBCEC: ScanBody Engaging JDEvolution Plus",
-              "location": "p. 7"
-            },
-            "additionalEvidence": [],
-            "reviewedDate": "2026-11-29",
-            "needsInput": false,
-            "humanConfirmed": false,
-            "confirmedBy": null,
-            "confirmedDate": null,
-            "auditFailed": "JDEvolution and JDEvolution Plus are separate lines in the JD catalogs. The JDEvolution Plus US catalog prints its own codes with a ':' suffix and the line name (e.g. 'EVSBCEC: ScanBody Engaging JDEvolution Plus'), and the lines use different prosthetic screws (EVS vs 'EVS:' Prosthetic Screw JDEvolution Plus) and different named screwdrivers (JDEvolution catalog p.6-7: EVCAPSN: needs the 'JDEvolution Plus prosthetic screwdriver'). No document says the JDEvolution part EVSBCEC fits JDEvolution Plus; the claim merges two catalog entries under the JDEvolution code."
-          }
-        },
         {
           "systemId": "sys-jd-evo",
           "platformId": "jd-evo",
@@ -24993,7 +24996,7 @@
     {
       "id": "inst-jd-evo-scanpost",
       "kind": "scan-body",
-      "name": "ScanPost (JDEvolution / JDEvolution Plus)",
+      "name": "ScanPost (JDEvolution)",
       "manufacturer": "JDentalCare (JD)",
       "articleNumbers": [
         "EVSCPC"
@@ -25004,29 +25007,6 @@
         "conn-jd-evo"
       ],
       "fitsPlatforms": [
-        {
-          "systemId": "sys-jd-evoplus",
-          "platformId": "jd-evoplus",
-          "claim": {
-            "relationship": "manufacturer-claimed",
-            "confidence": "unverified",
-            "meetsVerifiedBar": false,
-            "sources": [
-              "src-jd-evoplus-us"
-            ],
-            "evidence": {
-              "quote": "EVSCPC: ScanPost JDEvolution Plus",
-              "location": "p. 7"
-            },
-            "additionalEvidence": [],
-            "reviewedDate": "2026-11-29",
-            "needsInput": false,
-            "humanConfirmed": false,
-            "confirmedBy": null,
-            "confirmedDate": null,
-            "auditFailed": "JDEvolution and JDEvolution Plus are separate lines in the JD catalogs. The JDEvolution Plus US catalog prints its own codes with a ':' suffix and the line name (e.g. 'EVSBCEC: ScanBody Engaging JDEvolution Plus'), and the lines use different prosthetic screws (EVS vs 'EVS:' Prosthetic Screw JDEvolution Plus) and different named screwdrivers (JDEvolution catalog p.6-7: EVCAPSN: needs the 'JDEvolution Plus prosthetic screwdriver'). No document says the JDEvolution part EVSCPC fits JDEvolution Plus; the claim merges two catalog entries under the JDEvolution code."
-          }
-        },
         {
           "systemId": "sys-jd-evo",
           "platformId": "jd-evo",
@@ -25054,7 +25034,7 @@
     {
       "id": "inst-jd-evo-replica-cadcam",
       "kind": "analog",
-      "name": "Implant Replica CAD CAM New (JDEvolution / JDEvolution Plus, printed model)",
+      "name": "Implant Replica CAD CAM New (JDEvolution, printed model)",
       "manufacturer": "JDentalCare (JD)",
       "articleNumbers": [
         "EVANCN"
@@ -25065,29 +25045,6 @@
         "conn-jd-evo"
       ],
       "fitsPlatforms": [
-        {
-          "systemId": "sys-jd-evoplus",
-          "platformId": "jd-evoplus",
-          "claim": {
-            "relationship": "manufacturer-claimed",
-            "confidence": "unverified",
-            "meetsVerifiedBar": false,
-            "sources": [
-              "src-jd-evoplus-us"
-            ],
-            "evidence": {
-              "quote": "EVANCN: Implant Replica CAD CAM New JDEvolution Plus",
-              "location": "p. 8"
-            },
-            "additionalEvidence": [],
-            "reviewedDate": "2026-11-29",
-            "needsInput": false,
-            "humanConfirmed": false,
-            "confirmedBy": null,
-            "confirmedDate": null,
-            "auditFailed": "JDEvolution and JDEvolution Plus are separate lines in the JD catalogs. The JDEvolution Plus US catalog prints its own codes with a ':' suffix and the line name (e.g. 'EVSBCEC: ScanBody Engaging JDEvolution Plus'), and the lines use different prosthetic screws (EVS vs 'EVS:' Prosthetic Screw JDEvolution Plus) and different named screwdrivers (JDEvolution catalog p.6-7: EVCAPSN: needs the 'JDEvolution Plus prosthetic screwdriver'). No document says the JDEvolution part EVANCN fits JDEvolution Plus; the claim merges two catalog entries under the JDEvolution code."
-          }
-        },
         {
           "systemId": "sys-jd-evo",
           "platformId": "jd-evo",
@@ -25115,7 +25072,7 @@
     {
       "id": "inst-jd-evo-replica",
       "kind": "analog",
-      "name": "Implant Replica (JDEvolution / JDEvolution Plus)",
+      "name": "Implant Replica (JDEvolution)",
       "manufacturer": "JDentalCare (JD)",
       "articleNumbers": [
         "EVAN"
@@ -25126,29 +25083,6 @@
         "conn-jd-evo"
       ],
       "fitsPlatforms": [
-        {
-          "systemId": "sys-jd-evoplus",
-          "platformId": "jd-evoplus",
-          "claim": {
-            "relationship": "manufacturer-claimed",
-            "confidence": "unverified",
-            "meetsVerifiedBar": false,
-            "sources": [
-              "src-jd-evoplus-us"
-            ],
-            "evidence": {
-              "quote": "EVAN: Implant Replica JDEvolution Plus",
-              "location": "p. 9"
-            },
-            "additionalEvidence": [],
-            "reviewedDate": "2026-11-29",
-            "needsInput": false,
-            "humanConfirmed": false,
-            "confirmedBy": null,
-            "confirmedDate": null,
-            "auditFailed": "JDEvolution and JDEvolution Plus are separate lines in the JD catalogs. The JDEvolution Plus US catalog prints its own codes with a ':' suffix and the line name (e.g. 'EVSBCEC: ScanBody Engaging JDEvolution Plus'), and the lines use different prosthetic screws (EVS vs 'EVS:' Prosthetic Screw JDEvolution Plus) and different named screwdrivers (JDEvolution catalog p.6-7: EVCAPSN: needs the 'JDEvolution Plus prosthetic screwdriver'). No document says the JDEvolution part EVAN fits JDEvolution Plus; the claim merges two catalog entries under the JDEvolution code."
-          }
-        },
         {
           "systemId": "sys-jd-evo",
           "platformId": "jd-evo",
@@ -25174,16 +25108,168 @@
       ]
     },
     {
+      "id": "inst-jd-evoplus-scanbody",
+      "kind": "scan-body",
+      "name": "ScanBody Engaging (JDEvolution Plus)",
+      "manufacturer": "JDentalCare (JD)",
+      "articleNumbers": [
+        "EVSBCEC:"
+      ],
+      "articleNumber": "EVSBCEC:",
+      "note": "The JDEvolution Plus catalog prints this code with a \":\" suffix; JD uses the suffix to mark a different product from the JDEvolution code without it.",
+      "fitsConnectionIds": [
+        "conn-jd-evo"
+      ],
+      "fitsPlatforms": [
+        {
+          "systemId": "sys-jd-evoplus",
+          "platformId": "jd-evoplus",
+          "claim": {
+            "relationship": "manufacturer-claimed",
+            "confidence": "single-source-needs-review",
+            "meetsVerifiedBar": true,
+            "sources": [
+              "src-jd-evoplus-us"
+            ],
+            "evidence": {
+              "quote": "EVSBCEC: ScanBody Engaging JDEvolution Plus",
+              "location": "p. 7"
+            },
+            "additionalEvidence": [],
+            "reviewedDate": "2026-11-29",
+            "needsInput": false,
+            "humanConfirmed": false,
+            "confirmedBy": null,
+            "confirmedDate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "inst-jd-evoplus-scanpost",
+      "kind": "scan-body",
+      "name": "ScanPost (JDEvolution Plus)",
+      "manufacturer": "JDentalCare (JD)",
+      "articleNumbers": [
+        "EVSCPC:"
+      ],
+      "articleNumber": "EVSCPC:",
+      "note": "The JDEvolution Plus catalog prints this code with a \":\" suffix; JD uses the suffix to mark a different product from the JDEvolution code without it.",
+      "fitsConnectionIds": [
+        "conn-jd-evo"
+      ],
+      "fitsPlatforms": [
+        {
+          "systemId": "sys-jd-evoplus",
+          "platformId": "jd-evoplus",
+          "claim": {
+            "relationship": "manufacturer-claimed",
+            "confidence": "single-source-needs-review",
+            "meetsVerifiedBar": true,
+            "sources": [
+              "src-jd-evoplus-us"
+            ],
+            "evidence": {
+              "quote": "EVSCPC: ScanPost JDEvolution Plus",
+              "location": "p. 7"
+            },
+            "additionalEvidence": [],
+            "reviewedDate": "2026-11-29",
+            "needsInput": false,
+            "humanConfirmed": false,
+            "confirmedBy": null,
+            "confirmedDate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "inst-jd-evoplus-replica-cadcam",
+      "kind": "analog",
+      "name": "Implant Replica CAD CAM New (JDEvolution Plus, printed model)",
+      "manufacturer": "JDentalCare (JD)",
+      "articleNumbers": [
+        "EVANCN:"
+      ],
+      "articleNumber": "EVANCN:",
+      "note": "The JDEvolution Plus catalog prints this code with a \":\" suffix; JD uses the suffix to mark a different product from the JDEvolution code without it.",
+      "fitsConnectionIds": [
+        "conn-jd-evo"
+      ],
+      "fitsPlatforms": [
+        {
+          "systemId": "sys-jd-evoplus",
+          "platformId": "jd-evoplus",
+          "claim": {
+            "relationship": "manufacturer-claimed",
+            "confidence": "single-source-needs-review",
+            "meetsVerifiedBar": true,
+            "sources": [
+              "src-jd-evoplus-us"
+            ],
+            "evidence": {
+              "quote": "EVANCN: Implant Replica CAD CAM New JDEvolution Plus",
+              "location": "p. 8"
+            },
+            "additionalEvidence": [],
+            "reviewedDate": "2026-11-29",
+            "needsInput": false,
+            "humanConfirmed": false,
+            "confirmedBy": null,
+            "confirmedDate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "inst-jd-evoplus-replica",
+      "kind": "analog",
+      "name": "Implant Replica (JDEvolution Plus)",
+      "manufacturer": "JDentalCare (JD)",
+      "articleNumbers": [
+        "EVAN:"
+      ],
+      "articleNumber": "EVAN:",
+      "note": "The JDEvolution Plus catalog prints this code with a \":\" suffix; JD uses the suffix to mark a different product from the JDEvolution code without it.",
+      "fitsConnectionIds": [
+        "conn-jd-evo"
+      ],
+      "fitsPlatforms": [
+        {
+          "systemId": "sys-jd-evoplus",
+          "platformId": "jd-evoplus",
+          "claim": {
+            "relationship": "manufacturer-claimed",
+            "confidence": "single-source-needs-review",
+            "meetsVerifiedBar": true,
+            "sources": [
+              "src-jd-evoplus-us"
+            ],
+            "evidence": {
+              "quote": "EVAN: Implant Replica JDEvolution Plus",
+              "location": "p. 9"
+            },
+            "additionalEvidence": [],
+            "reviewedDate": "2026-11-29",
+            "needsInput": false,
+            "humanConfirmed": false,
+            "confirmedBy": null,
+            "confirmedDate": null
+          }
+        }
+      ]
+    },
+    {
       "id": "inst-jd-evoplus-interface",
       "kind": "ti-base",
       "name": "Interface Engaging / Non Engaging (JDEvolution Plus)",
       "manufacturer": "JDentalCare (JD)",
       "articleNumbers": [
-        "EVINTEC",
-        "EVINTNEC"
+        "EVINTEC:",
+        "EVINTNEC:"
       ],
-      "articleNumber": "EVINTEC, EVINTNEC",
-      "note": "JD calls its ti-base an \"Interface\" in this catalog.",
+      "articleNumber": "EVINTEC:, EVINTNEC:",
+      "note": "JD calls its ti-base an \"Interface\" in this catalog. The JDEvolution Plus catalog prints this code with a \":\" suffix; JD uses the suffix to mark a different product from the JDEvolution code without it.",
       "fitsConnectionIds": [
         "conn-jd-evo"
       ],
@@ -25325,7 +25411,7 @@
         "EVSDPF60"
       ],
       "articleNumber": "EVSDPF15, EVSDPF20, EVSDPF25, EVSDPF35, EVSDPF60",
-      "note": "The same EVSDPF driver codes are listed in each JD line catalog. JDNeX also lists its own NESDPF drivers.",
+      "note": "The same EVSDPF driver codes are listed in the JDEvolution, JDEvolution S, JDIcon, JDIcon Plus and JDIcon Ultra S catalogs. JDEvolution Plus has its own \":\" codes and JDNeX its own NESDPF drivers.",
       "fitsConnectionIds": [
         "conn-jd-evo",
         "conn-jd-evos",
@@ -25334,29 +25420,6 @@
         "conn-jd-iconultras"
       ],
       "fitsPlatforms": [
-        {
-          "systemId": "sys-jd-evoplus",
-          "platformId": "jd-evoplus",
-          "claim": {
-            "relationship": "manufacturer-claimed",
-            "confidence": "unverified",
-            "meetsVerifiedBar": false,
-            "sources": [
-              "src-jd-evoplus-us"
-            ],
-            "evidence": {
-              "quote": "EVSDPF20: Prosthetic Driver for JDTorque L 20 JDEvolution Plus",
-              "location": "p. 9"
-            },
-            "additionalEvidence": [],
-            "reviewedDate": "2026-11-29",
-            "needsInput": false,
-            "humanConfirmed": false,
-            "confirmedBy": null,
-            "confirmedDate": null,
-            "auditFailed": "JDEvolution Plus US p.9 lists 'EVSDPF20: Prosthetic Driver for JDTorque L 20 JDEvolution Plus' (colon code). JD catalogs name two different drivers: the 'JDEvolution prosthetic screwdriver' and the 'JDEvolution Plus prosthetic screwdriver' (JDNeX p.5-6 footnotes; JDEvolution catalog p.6-7 EVCAPSN: note). The claim gives the JDEvolution code EVSDPF and says it fits JDEvolution Plus; the text says the Plus line uses its own driver."
-          }
-        },
         {
           "systemId": "sys-jd-evo",
           "platformId": "jd-evo",
@@ -25458,6 +25521,48 @@
             "evidence": {
               "quote": "EVSDPF20 Prosthetic Driver for JDTorque L 20",
               "location": "p. 5"
+            },
+            "additionalEvidence": [],
+            "reviewedDate": "2026-11-29",
+            "needsInput": false,
+            "humanConfirmed": false,
+            "confirmedBy": null,
+            "confirmedDate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "inst-jd-evoplus-evsdpf",
+      "kind": "driver",
+      "name": "Prosthetic Driver for JDTorque (EVSDPF:, JDEvolution Plus)",
+      "manufacturer": "JDentalCare (JD)",
+      "articleNumbers": [
+        "EVSDPF15:",
+        "EVSDPF20:",
+        "EVSDPF25:",
+        "EVSDPF35:",
+        "EVSDPF60:"
+      ],
+      "articleNumber": "EVSDPF15:, EVSDPF20:, EVSDPF25:, EVSDPF35:, EVSDPF60:",
+      "note": "The JDEvolution Plus catalog prints this code with a \":\" suffix; JD uses the suffix to mark a different product from the JDEvolution code without it.",
+      "fitsConnectionIds": [
+        "conn-jd-evo"
+      ],
+      "fitsPlatforms": [
+        {
+          "systemId": "sys-jd-evoplus",
+          "platformId": "jd-evoplus",
+          "claim": {
+            "relationship": "manufacturer-claimed",
+            "confidence": "single-source-needs-review",
+            "meetsVerifiedBar": true,
+            "sources": [
+              "src-jd-evoplus-us"
+            ],
+            "evidence": {
+              "quote": "EVSDPF20: Prosthetic Driver for JDTorque L 20 JDEvolution Plus",
+              "location": "p. 9"
             },
             "additionalEvidence": [],
             "reviewedDate": "2026-11-29",
@@ -25691,16 +25796,15 @@
     {
       "id": "inst-jd-icon-scanbody",
       "kind": "scan-body",
-      "name": "ScanBody Engaging (JDIcon / JDIcon Plus)",
+      "name": "ScanBody Engaging (JDIcon)",
       "manufacturer": "JDentalCare (JD)",
       "articleNumbers": [
         "ICSBCEC"
       ],
       "articleNumber": "ICSBCEC",
-      "note": "Both the JDIcon and the JDIcon Plus catalogs list ICSBCEC for their line.",
+      "note": null,
       "fitsConnectionIds": [
-        "conn-jd-icon",
-        "conn-jd-iconplus"
+        "conn-jd-icon"
       ],
       "fitsPlatforms": [
         {
@@ -25724,14 +25828,30 @@
             "confirmedBy": null,
             "confirmedDate": null
           }
-        },
+        }
+      ]
+    },
+    {
+      "id": "inst-jd-iconplus-scanbody",
+      "kind": "scan-body",
+      "name": "ScanBody Engaging (JDIcon Plus)",
+      "manufacturer": "JDentalCare (JD)",
+      "articleNumbers": [
+        "ICSBCEC."
+      ],
+      "articleNumber": "ICSBCEC.",
+      "note": "The JDIcon Plus catalog prints this code with a \".\" suffix; JD uses the suffix to mark a different product from the JDIcon code without it.",
+      "fitsConnectionIds": [
+        "conn-jd-iconplus"
+      ],
+      "fitsPlatforms": [
         {
           "systemId": "sys-jd-iconplus",
           "platformId": "jd-iconplus",
           "claim": {
             "relationship": "manufacturer-claimed",
-            "confidence": "unverified",
-            "meetsVerifiedBar": false,
+            "confidence": "single-source-needs-review",
+            "meetsVerifiedBar": true,
             "sources": [
               "src-jd-iconplus-us"
             ],
@@ -25744,8 +25864,7 @@
             "needsInput": false,
             "humanConfirmed": false,
             "confirmedBy": null,
-            "confirmedDate": null,
-            "auditFailed": "JDIcon and JDIcon Plus are different connections: JDIcon US p.3 abutment interface 3.4 (conical + hex), JDIcon Plus US p.3 interface 3.1 (frictional Morse taper). JDIcon Plus p.6 lists 'ICSBCEC.' (dot-suffixed Plus code, like all Plus-specific items); JDIcon p.6 lists ICSBCEC. No document says one scan body fits both; merging them under ICSBCEC is not supported."
+            "confirmedDate": null
           }
         }
       ]
@@ -25753,7 +25872,7 @@
     {
       "id": "inst-jd-icon-tibase",
       "kind": "ti-base",
-      "name": "TiBase Engaging / Non Engaging (JDIcon / JDIcon Plus)",
+      "name": "TiBase Engaging / Non Engaging Ø4.5 (JDIcon)",
       "manufacturer": "JDentalCare (JD)",
       "articleNumbers": [
         "ICTIBC",
@@ -25764,10 +25883,9 @@
         "ICTIB30NEC"
       ],
       "articleNumber": "ICTIBC, ICTIBNEC, ICTIB15C, ICTIB15NEC, ICTIB30C, ICTIB30NEC",
-      "note": "Same codes in both catalogs, but the JDIcon catalog prints Ø4.5 and the JDIcon Plus catalog prints Ø4.25. Check the size before ordering; listed for Max to review.",
+      "note": null,
       "fitsConnectionIds": [
-        "conn-jd-icon",
-        "conn-jd-iconplus"
+        "conn-jd-icon"
       ],
       "fitsPlatforms": [
         {
@@ -25797,14 +25915,35 @@
             "confirmedBy": null,
             "confirmedDate": null
           }
-        },
+        }
+      ]
+    },
+    {
+      "id": "inst-jd-iconplus-tibase",
+      "kind": "ti-base",
+      "name": "TiBase Engaging / Non Engaging Ø4.25 (JDIcon Plus)",
+      "manufacturer": "JDentalCare (JD)",
+      "articleNumbers": [
+        "ICTIBC.",
+        "ICTIBNEC.",
+        "ICTIB15C.",
+        "ICTIB15NEC.",
+        "ICTIB30C.",
+        "ICTIB30NEC."
+      ],
+      "articleNumber": "ICTIBC., ICTIBNEC., ICTIB15C., ICTIB15NEC., ICTIB30C., ICTIB30NEC.",
+      "note": "The JDIcon Plus catalog prints this code with a \".\" suffix; JD uses the suffix to mark a different product from the JDIcon code without it.",
+      "fitsConnectionIds": [
+        "conn-jd-iconplus"
+      ],
+      "fitsPlatforms": [
         {
           "systemId": "sys-jd-iconplus",
           "platformId": "jd-iconplus",
           "claim": {
             "relationship": "manufacturer-claimed",
-            "confidence": "unverified",
-            "meetsVerifiedBar": false,
+            "confidence": "single-source-needs-review",
+            "meetsVerifiedBar": true,
             "sources": [
               "src-jd-iconplus-us"
             ],
@@ -25823,8 +25962,7 @@
             "needsInput": false,
             "humanConfirmed": false,
             "confirmedBy": null,
-            "confirmedDate": null,
-            "auditFailed": "Same code root, different products: JDIcon US p.6 'ICTIBC TiBase Engaging Ø4.5 ... JDIcon' vs JDIcon Plus US p.6 'ICTIBC. TiBase Engaging Ø4.25 ... JDIcon Plus'. Different diameters and different implant interface (3.4 vs 3.1). The instrument record (JDIcon / JDIcon Plus, art. ICTIBC...) claims one part fits both; the documents describe two different parts."
+            "confirmedDate": null
           }
         }
       ]
@@ -25835,16 +25973,16 @@
       "name": "TiBase Long Engaging / Non Engaging Ø4.4 (JDIcon Plus)",
       "manufacturer": "JDentalCare (JD)",
       "articleNumbers": [
-        "ICTIBNC",
-        "ICTIBNENC",
-        "ICTIB15NC",
-        "ICTIB15NENC",
-        "ICTIB30NC",
-        "ICTIB30NENC",
-        "ICTIB40NC",
-        "ICTIB40NENC"
+        "ICTIBNC.",
+        "ICTIBNENC.",
+        "ICTIB15NC.",
+        "ICTIB15NENC.",
+        "ICTIB30NC.",
+        "ICTIB30NENC.",
+        "ICTIB40NC.",
+        "ICTIB40NENC."
       ],
-      "articleNumber": "ICTIBNC, ICTIBNENC, ICTIB15NC, ICTIB15NENC, ICTIB30NC, ICTIB30NENC, ICTIB40NC, ICTIB40NENC",
+      "articleNumber": "ICTIBNC., ICTIBNENC., ICTIB15NC., ICTIB15NENC., ICTIB30NC., ICTIB30NENC., ICTIB40NC., ICTIB40NENC.",
       "note": null,
       "fitsConnectionIds": [
         "conn-jd-iconplus"
@@ -25886,14 +26024,14 @@
       "name": "TiBase Extra Engaging / Non Engaging (JDIcon Plus)",
       "manufacturer": "JDentalCare (JD)",
       "articleNumbers": [
-        "ICEXTIBC",
-        "ICEXTIBNEC",
-        "ICEXTIB15C",
-        "ICEXTIB15NEC",
-        "ICEXTIB30C",
-        "ICEXTIB30NEC"
+        "ICEXTIBC.",
+        "ICEXTIBNEC.",
+        "ICEXTIB15C.",
+        "ICEXTIB15NEC.",
+        "ICEXTIB30C.",
+        "ICEXTIB30NEC."
       ],
-      "articleNumber": "ICEXTIBC, ICEXTIBNEC, ICEXTIB15C, ICEXTIB15NEC, ICEXTIB30C, ICEXTIB30NEC",
+      "articleNumber": "ICEXTIBC., ICEXTIBNEC., ICEXTIB15C., ICEXTIB15NEC., ICEXTIB30C., ICEXTIB30NEC.",
       "note": null,
       "fitsConnectionIds": [
         "conn-jd-iconplus"
@@ -26018,9 +26156,9 @@
       "name": "Implant Replica CAD CAM (JDIcon Plus, printed model)",
       "manufacturer": "JDentalCare (JD)",
       "articleNumbers": [
-        "ICANC"
+        "ICANC."
       ],
-      "articleNumber": "ICANC",
+      "articleNumber": "ICANC.",
       "note": null,
       "fitsConnectionIds": [
         "conn-jd-iconplus"
@@ -26501,47 +26639,6 @@
             "humanConfirmed": false,
             "confirmedBy": null,
             "confirmedDate": null
-          }
-        }
-      ]
-    },
-    {
-      "id": "inst-jd-nex-evsdpf",
-      "kind": "driver",
-      "name": "Prosthetic Driver for JDTorque (EVSDPF L 20-35, listed for JDNeX)",
-      "manufacturer": "JDentalCare (JD)",
-      "articleNumbers": [
-        "EVSDPF20",
-        "EVSDPF25",
-        "EVSDPF35"
-      ],
-      "articleNumber": "EVSDPF20, EVSDPF25, EVSDPF35",
-      "note": "The JDNeX catalog lists both its own NESDPF drivers and these EVSDPF drivers.",
-      "fitsConnectionIds": [
-        "conn-jd-nex"
-      ],
-      "fitsPlatforms": [
-        {
-          "systemId": "sys-jd-nex",
-          "platformId": "jd-nex",
-          "claim": {
-            "relationship": "manufacturer-claimed",
-            "confidence": "unverified",
-            "meetsVerifiedBar": false,
-            "sources": [
-              "src-jd-nex"
-            ],
-            "evidence": {
-              "quote": "EVSDPF20 Prosthetic Driver for JDTorque L 20",
-              "location": "p. 7"
-            },
-            "additionalEvidence": [],
-            "reviewedDate": "2026-11-29",
-            "needsInput": false,
-            "humanConfirmed": false,
-            "confirmedBy": null,
-            "confirmedDate": null,
-            "auditFailed": "JDNeX p.7 has its own implant-level drivers NESDPF20/25/35 'JDNeX'. EVSDPF20/25/35 appear at the end of the driver list with no line name, and pp.5-6 footnotes tie the 'JDEvolution prosthetic screwdriver' to Conical Abutment and JDIcon Plus Octa Abutment screws (** items), not to JDNeX implant-level screws (NES/NESL). The text does not say EVSDPF fits the JDNeX platform."
           }
         }
       ]
@@ -27083,15 +27180,53 @@
       ]
     },
     {
-      "id": "inst-mg-aoi-rpanalog",
+      "id": "inst-mg-aoi-rpanalog-35",
       "kind": "analog",
-      "name": "RP Analog (AnyOne Internal, 3D-printed model)",
+      "name": "RP Analog Ø3.5 (AnyOne Internal, 3D-printed model)",
       "manufacturer": "MegaGen",
       "articleNumbers": [
-        "CAOIAS3509",
+        "CAOIAS3509"
+      ],
+      "articleNumber": "CAOIAS3509",
+      "note": null,
+      "fitsConnectionIds": [
+        "conn-mg-anyone-int"
+      ],
+      "fitsPlatforms": [
+        {
+          "systemId": "sys-mg-anyone-int",
+          "platformId": "mg-anyone-int-35",
+          "claim": {
+            "relationship": "manufacturer-claimed",
+            "confidence": "single-source-needs-review",
+            "meetsVerifiedBar": true,
+            "sources": [
+              "src-mg-anyridge-us"
+            ],
+            "evidence": {
+              "quote": "AnyOne Only Ø3.5 CAOIAS3509",
+              "location": "p. 68"
+            },
+            "additionalEvidence": [],
+            "note": "Row \"AnyOne Internal, Only Ø3.5\" in the RP analog table.",
+            "reviewedDate": "2026-11-29",
+            "needsInput": false,
+            "humanConfirmed": false,
+            "confirmedBy": null,
+            "confirmedDate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "inst-mg-aoi-rpanalog",
+      "kind": "analog",
+      "name": "RP Analog Ø4.0+ (AnyOne Internal, 3D-printed model)",
+      "manufacturer": "MegaGen",
+      "articleNumbers": [
         "CAOIAR4009"
       ],
-      "articleNumber": "CAOIAS3509, CAOIAR4009",
+      "articleNumber": "CAOIAR4009",
       "note": null,
       "fitsConnectionIds": [
         "conn-mg-anyone-int"
@@ -27102,23 +27237,22 @@
           "platformId": "mg-anyone-int",
           "claim": {
             "relationship": "manufacturer-claimed",
-            "confidence": "unverified",
-            "meetsVerifiedBar": false,
+            "confidence": "single-source-needs-review",
+            "meetsVerifiedBar": true,
             "sources": [
               "src-mg-anyridge-us"
             ],
             "evidence": {
-              "quote": "AnyOne Only Ø3.5 CAOIAS3509 Ø4.0 9 Internal - CAOIAR4009",
+              "quote": "Ø4.0 9 Internal - CAOIAR4009",
               "location": "p. 68"
             },
             "additionalEvidence": [],
-            "note": "CAOIAS3509 is for the Ø3.5 implant only; CAOIAR4009 for the others.",
+            "note": "Row \"AnyOne Internal Ø4.0\" in the RP analog table (rendered page); the Ø3.5 implant uses CAOIAS3509.",
             "reviewedDate": "2026-11-29",
             "needsInput": false,
             "humanConfirmed": false,
             "confirmedBy": null,
-            "confirmedDate": null,
-            "auditFailed": "AnyRidge catalog p.68 RP Analog table: CAOIAS3509 is in the row marked 'Only Ø3.5' (AnyOne Internal Ø3.5 fixture only); CAOIAR4009 is the other row. The claim puts both on one 'all diameters' platform, so CAOIAS3509 would be shown as fitting Ø4.0+ fixtures. AnyOne catalog p.7 and p.16 confirm Ø3.5 has its own connection size and analog."
+            "confirmedDate": null
           }
         }
       ]

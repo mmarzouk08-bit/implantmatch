@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T07:50:26.808Z",
+ "generated": "2026-11-29T07:53:07.916Z",
  "sources": {
   "src-bh-conical-l02092": {
    "title": "BioHorizons Tapered Pro Conical prosthetic catalog (L02092 REV I)",
@@ -3227,21 +3227,52 @@
    }
   },
   {
-   "key": "plat:sys-mg-anyone-int/mg-anyone-int",
-   "asserts": "MegaGen AnyOne Internal has platform \"Single platform for all diameters (AnyOne Internal)\"",
+   "key": "plat:sys-mg-anyone-int/mg-anyone-int-35",
+   "asserts": "MegaGen AnyOne Internal has platform \"Small: Ø3.5 implant only (AnyOne Internal, connection Ø3.1)\"",
    "claim": {
     "relationship": "manufacturer-claimed",
-    "confidence": "unverified",
-    "meetsVerifiedBar": false,
+    "confidence": "single-source-needs-review",
+    "meetsVerifiedBar": true,
     "needsInput": false,
     "sources": [
      "src-mg-anyone-us"
     ],
     "evidence": {
-     "quote": "single prosthetic connection for all fixture sizes with 11° internal hex connection",
-     "location": "p. 4"
+     "quote": "Ø3.5 Ø3.9 Ø3.5 Ø2.6 Ø3.4(0.25) 7.0 / 8.0 / 9.5 / 11.0 / 12.5 / 14.5 Ø3.1",
+     "location": "p. 7"
     },
-    "additionalEvidence": []
+    "additionalEvidence": [
+     {
+      "source": "src-mg-anyone-us",
+      "quote": "Magenta analog for Ø3.5 fixture.",
+      "location": "p. 16"
+     }
+    ]
+   },
+   "implantDiameterEvidence": []
+  },
+  {
+   "key": "plat:sys-mg-anyone-int/mg-anyone-int",
+   "asserts": "MegaGen AnyOne Internal has platform \"Regular & Wide: Ø4.0-8.0 implants (AnyOne Internal, connection Ø3.3)\"",
+   "claim": {
+    "relationship": "manufacturer-claimed",
+    "confidence": "single-source-needs-review",
+    "meetsVerifiedBar": true,
+    "needsInput": false,
+    "sources": [
+     "src-mg-anyone-us"
+    ],
+    "evidence": {
+     "quote": "Ø4.0 Ø4.3 Ø3.9 Ø3.0 Ø3.6(0.35) 7.0 / 8.0 / 9.5 / 11.0 / 12.5 / 14.5 Ø3.3",
+     "location": "p. 7"
+    },
+    "additionalEvidence": [
+     {
+      "source": "src-mg-anyone-us",
+      "quote": "Blue analog for all fixture sizes for Ø4.0~Ø8.0.",
+      "location": "p. 16"
+     }
+    ]
    },
    "implantDiameterEvidence": []
   },
@@ -3340,7 +3371,97 @@
   },
   {
    "key": "plat:sys-bh-internal/bh-30",
-   "asserts": "BioHorizons Tapered Internal, Tapered Plus, Tapered Pro (Internal) has platform \"3.0 mm platform (BioHorizons Internal)\" with implant diameter(s) 3.0, 3.4 mm",
+   "asserts": "BioHorizons Tapered Internal, Tapered Plus, Tapered Pro (Internal) has platform \"3.0 mm prosthetic platform (BioHorizons Internal)\"",
+   "claim": {
+    "relationship": "manufacturer-claimed",
+    "confidence": "single-source-needs-review",
+    "meetsVerifiedBar": true,
+    "needsInput": false,
+    "sources": [
+     "src-bh-prosthetic-l02008"
+    ],
+    "evidence": {
+     "quote": "Tapered Internal Implant System Prosthetic connection 3.0mm 3.0mm 3.5mm 4.5mm 5.7mm Body diameter 3.0mm 3.4mm 3.8mm 4.6mm 5.8mm",
+     "location": "p. 39"
+    },
+    "additionalEvidence": [
+     {
+      "source": "src-bh-prosthetic-l02008",
+      "quote": "Tapered Internal Plus Implant System Prosthetic connection 3.0mm 3.5mm 4.5mm Body diameter 3.8mm 4.6mm 5.8mm",
+      "location": "p. 39"
+     },
+     {
+      "source": "src-bh-prosthetic-l02008",
+      "quote": "Tapered Pro Implant System Prosthetic connection 3.0mm 3.5mm 3.5mm 4.5mm Body diameter 3.8mm 4.2mm 4.6mm 5.2mm",
+      "location": "p. 39"
+     }
+    ]
+   },
+   "implantDiameterEvidence": []
+  },
+  {
+   "key": "plat:sys-bh-internal/bh-35",
+   "asserts": "BioHorizons Tapered Internal, Tapered Plus, Tapered Pro (Internal) has platform \"3.5 mm prosthetic platform (BioHorizons Internal)\"",
+   "claim": {
+    "relationship": "manufacturer-claimed",
+    "confidence": "single-source-needs-review",
+    "meetsVerifiedBar": true,
+    "needsInput": false,
+    "sources": [
+     "src-bh-prosthetic-l02008"
+    ],
+    "evidence": {
+     "quote": "Tapered Internal Implant System Prosthetic connection 3.0mm 3.0mm 3.5mm 4.5mm 5.7mm Body diameter 3.0mm 3.4mm 3.8mm 4.6mm 5.8mm",
+     "location": "p. 39"
+    },
+    "additionalEvidence": [
+     {
+      "source": "src-bh-prosthetic-l02008",
+      "quote": "Tapered Internal Plus Implant System Prosthetic connection 3.0mm 3.5mm 4.5mm Body diameter 3.8mm 4.6mm 5.8mm",
+      "location": "p. 39"
+     },
+     {
+      "source": "src-bh-prosthetic-l02008",
+      "quote": "Tapered Pro Implant System Prosthetic connection 3.0mm 3.5mm 3.5mm 4.5mm Body diameter 3.8mm 4.2mm 4.6mm 5.2mm",
+      "location": "p. 39"
+     }
+    ]
+   },
+   "implantDiameterEvidence": []
+  },
+  {
+   "key": "plat:sys-bh-internal/bh-45",
+   "asserts": "BioHorizons Tapered Internal, Tapered Plus, Tapered Pro (Internal) has platform \"4.5 mm prosthetic platform (BioHorizons Internal)\"",
+   "claim": {
+    "relationship": "manufacturer-claimed",
+    "confidence": "single-source-needs-review",
+    "meetsVerifiedBar": true,
+    "needsInput": false,
+    "sources": [
+     "src-bh-prosthetic-l02008"
+    ],
+    "evidence": {
+     "quote": "Tapered Internal Implant System Prosthetic connection 3.0mm 3.0mm 3.5mm 4.5mm 5.7mm Body diameter 3.0mm 3.4mm 3.8mm 4.6mm 5.8mm",
+     "location": "p. 39"
+    },
+    "additionalEvidence": [
+     {
+      "source": "src-bh-prosthetic-l02008",
+      "quote": "Tapered Internal Plus Implant System Prosthetic connection 3.0mm 3.5mm 4.5mm Body diameter 3.8mm 4.6mm 5.8mm",
+      "location": "p. 39"
+     },
+     {
+      "source": "src-bh-prosthetic-l02008",
+      "quote": "Tapered Pro Implant System Prosthetic connection 3.0mm 3.5mm 3.5mm 4.5mm Body diameter 3.8mm 4.2mm 4.6mm 5.2mm",
+      "location": "p. 39"
+     }
+    ]
+   },
+   "implantDiameterEvidence": []
+  },
+  {
+   "key": "plat:sys-bh-internal/bh-57",
+   "asserts": "BioHorizons Tapered Internal, Tapered Plus, Tapered Pro (Internal) has platform \"5.7 mm prosthetic platform (BioHorizons Internal)\"",
    "claim": {
     "relationship": "manufacturer-claimed",
     "confidence": "single-source-needs-review",
@@ -3355,98 +3476,7 @@
     },
     "additionalEvidence": []
    },
-   "implantDiameterEvidence": [
-    {
-     "mm": "3.0",
-     "source": "src-bh-prosthetic-l02008",
-     "quote": "Tapered Internal Implant System Prosthetic connection 3.0mm 3.0mm 3.5mm 4.5mm 5.7mm Body diameter 3.0mm 3.4mm 3.8mm 4.6mm 5.8mm",
-     "location": "p. 39"
-    },
-    {
-     "mm": "3.4",
-     "source": "src-bh-prosthetic-l02008",
-     "quote": "Tapered Internal Implant System Prosthetic connection 3.0mm 3.0mm 3.5mm 4.5mm 5.7mm Body diameter 3.0mm 3.4mm 3.8mm 4.6mm 5.8mm",
-     "location": "p. 39"
-    }
-   ]
-  },
-  {
-   "key": "plat:sys-bh-internal/bh-35",
-   "asserts": "BioHorizons Tapered Internal, Tapered Plus, Tapered Pro (Internal) has platform \"3.5 mm platform (BioHorizons Internal)\" with implant diameter(s) 3.8 mm",
-   "claim": {
-    "relationship": "manufacturer-claimed",
-    "confidence": "unverified",
-    "meetsVerifiedBar": false,
-    "needsInput": false,
-    "sources": [
-     "src-bh-prosthetic-l02008"
-    ],
-    "evidence": {
-     "quote": "Tapered Internal Implant System Prosthetic connection 3.0mm 3.0mm 3.5mm 4.5mm 5.7mm Body diameter 3.0mm 3.4mm 3.8mm 4.6mm 5.8mm",
-     "location": "p. 39"
-    },
-    "additionalEvidence": []
-   },
-   "implantDiameterEvidence": [
-    {
-     "mm": "3.8",
-     "source": "src-bh-prosthetic-l02008",
-     "quote": "Tapered Internal Implant System Prosthetic connection 3.0mm 3.0mm 3.5mm 4.5mm 5.7mm Body diameter 3.0mm 3.4mm 3.8mm 4.6mm 5.8mm",
-     "location": "p. 39"
-    }
-   ]
-  },
-  {
-   "key": "plat:sys-bh-internal/bh-45",
-   "asserts": "BioHorizons Tapered Internal, Tapered Plus, Tapered Pro (Internal) has platform \"4.5 mm platform (BioHorizons Internal)\" with implant diameter(s) 4.6 mm",
-   "claim": {
-    "relationship": "manufacturer-claimed",
-    "confidence": "unverified",
-    "meetsVerifiedBar": false,
-    "needsInput": false,
-    "sources": [
-     "src-bh-prosthetic-l02008"
-    ],
-    "evidence": {
-     "quote": "Tapered Internal Implant System Prosthetic connection 3.0mm 3.0mm 3.5mm 4.5mm 5.7mm Body diameter 3.0mm 3.4mm 3.8mm 4.6mm 5.8mm",
-     "location": "p. 39"
-    },
-    "additionalEvidence": []
-   },
-   "implantDiameterEvidence": [
-    {
-     "mm": "4.6",
-     "source": "src-bh-prosthetic-l02008",
-     "quote": "Tapered Internal Implant System Prosthetic connection 3.0mm 3.0mm 3.5mm 4.5mm 5.7mm Body diameter 3.0mm 3.4mm 3.8mm 4.6mm 5.8mm",
-     "location": "p. 39"
-    }
-   ]
-  },
-  {
-   "key": "plat:sys-bh-internal/bh-57",
-   "asserts": "BioHorizons Tapered Internal, Tapered Plus, Tapered Pro (Internal) has platform \"5.7 mm platform (BioHorizons Internal)\" with implant diameter(s) 5.8 mm",
-   "claim": {
-    "relationship": "manufacturer-claimed",
-    "confidence": "unverified",
-    "meetsVerifiedBar": false,
-    "needsInput": false,
-    "sources": [
-     "src-bh-prosthetic-l02008"
-    ],
-    "evidence": {
-     "quote": "Tapered Internal Implant System Prosthetic connection 3.0mm 3.0mm 3.5mm 4.5mm 5.7mm Body diameter 3.0mm 3.4mm 3.8mm 4.6mm 5.8mm",
-     "location": "p. 39"
-    },
-    "additionalEvidence": []
-   },
-   "implantDiameterEvidence": [
-    {
-     "mm": "5.8",
-     "source": "src-bh-prosthetic-l02008",
-     "quote": "Tapered Internal Implant System Prosthetic connection 3.0mm 3.0mm 3.5mm 4.5mm 5.7mm Body diameter 3.0mm 3.4mm 3.8mm 4.6mm 5.8mm",
-     "location": "p. 39"
-    }
-   ]
+   "implantDiameterEvidence": []
   },
   {
    "key": "sys:sys-bh-proconical:0",
@@ -23589,7 +23619,7 @@
   },
   {
    "key": "fit:inst-elos-bh-30-scan-body@bh-30",
-   "asserts": "scan-body \"Elos Accurate® ScanBody22™ SB-BHI30-1 (BioHorizons Internal 3.0)\" (Elos Medtech; art. SB-BHI30-1) fits BioHorizons Tapered Internal, Tapered Plus, Tapered Pro (Internal), platform 3.0 mm platform (BioHorizons Internal)",
+   "asserts": "scan-body \"Elos Accurate® ScanBody22™ SB-BHI30-1 (BioHorizons Internal 3.0)\" (Elos Medtech; art. SB-BHI30-1) fits BioHorizons Tapered Internal, Tapered Plus, Tapered Pro (Internal), platform 3.0 mm prosthetic platform (BioHorizons Internal)",
    "instrument": {
     "id": "inst-elos-bh-30-scan-body",
     "kind": "scan-body",
@@ -23618,7 +23648,7 @@
   },
   {
    "key": "fit:inst-elos-bh-30-analog@bh-30",
-   "asserts": "analog \"Elos Accurate® Print Model Analog PMA-BHI30-1 (BioHorizons Internal 3.0)\" (Elos Medtech; art. PMA-BHI30-1) fits BioHorizons Tapered Internal, Tapered Plus, Tapered Pro (Internal), platform 3.0 mm platform (BioHorizons Internal)",
+   "asserts": "analog \"Elos Accurate® Print Model Analog PMA-BHI30-1 (BioHorizons Internal 3.0)\" (Elos Medtech; art. PMA-BHI30-1) fits BioHorizons Tapered Internal, Tapered Plus, Tapered Pro (Internal), platform 3.0 mm prosthetic platform (BioHorizons Internal)",
    "instrument": {
     "id": "inst-elos-bh-30-analog",
     "kind": "analog",
@@ -23647,7 +23677,7 @@
   },
   {
    "key": "fit:inst-elos-bh-35-scan-body@bh-35",
-   "asserts": "scan-body \"Elos Accurate® ScanBody22™ SB-BHI35-1 (BioHorizons Internal 3.5)\" (Elos Medtech; art. SB-BHI35-1) fits BioHorizons Tapered Internal, Tapered Plus, Tapered Pro (Internal), platform 3.5 mm platform (BioHorizons Internal)",
+   "asserts": "scan-body \"Elos Accurate® ScanBody22™ SB-BHI35-1 (BioHorizons Internal 3.5)\" (Elos Medtech; art. SB-BHI35-1) fits BioHorizons Tapered Internal, Tapered Plus, Tapered Pro (Internal), platform 3.5 mm prosthetic platform (BioHorizons Internal)",
    "instrument": {
     "id": "inst-elos-bh-35-scan-body",
     "kind": "scan-body",
@@ -23676,7 +23706,7 @@
   },
   {
    "key": "fit:inst-elos-bh-35-analog@bh-35",
-   "asserts": "analog \"Elos Accurate® Print Model Analog PMA-BHI35-1 (BioHorizons Internal 3.5)\" (Elos Medtech; art. PMA-BHI35-1) fits BioHorizons Tapered Internal, Tapered Plus, Tapered Pro (Internal), platform 3.5 mm platform (BioHorizons Internal)",
+   "asserts": "analog \"Elos Accurate® Print Model Analog PMA-BHI35-1 (BioHorizons Internal 3.5)\" (Elos Medtech; art. PMA-BHI35-1) fits BioHorizons Tapered Internal, Tapered Plus, Tapered Pro (Internal), platform 3.5 mm prosthetic platform (BioHorizons Internal)",
    "instrument": {
     "id": "inst-elos-bh-35-analog",
     "kind": "analog",
@@ -23705,7 +23735,7 @@
   },
   {
    "key": "fit:inst-elos-bh-45-scan-body@bh-45",
-   "asserts": "scan-body \"Elos Accurate® ScanBody22™ SB-BHI45-1 (BioHorizons Internal 4.5)\" (Elos Medtech; art. SB-BHI45-1) fits BioHorizons Tapered Internal, Tapered Plus, Tapered Pro (Internal), platform 4.5 mm platform (BioHorizons Internal)",
+   "asserts": "scan-body \"Elos Accurate® ScanBody22™ SB-BHI45-1 (BioHorizons Internal 4.5)\" (Elos Medtech; art. SB-BHI45-1) fits BioHorizons Tapered Internal, Tapered Plus, Tapered Pro (Internal), platform 4.5 mm prosthetic platform (BioHorizons Internal)",
    "instrument": {
     "id": "inst-elos-bh-45-scan-body",
     "kind": "scan-body",
@@ -23734,7 +23764,7 @@
   },
   {
    "key": "fit:inst-elos-bh-45-analog@bh-45",
-   "asserts": "analog \"Elos Accurate® Print Model Analog PMA-BHI45-1 (BioHorizons Internal 4.5)\" (Elos Medtech; art. PMA-BHI45-1) fits BioHorizons Tapered Internal, Tapered Plus, Tapered Pro (Internal), platform 4.5 mm platform (BioHorizons Internal)",
+   "asserts": "analog \"Elos Accurate® Print Model Analog PMA-BHI45-1 (BioHorizons Internal 4.5)\" (Elos Medtech; art. PMA-BHI45-1) fits BioHorizons Tapered Internal, Tapered Plus, Tapered Pro (Internal), platform 4.5 mm prosthetic platform (BioHorizons Internal)",
    "instrument": {
     "id": "inst-elos-bh-45-analog",
     "kind": "analog",
@@ -23763,7 +23793,7 @@
   },
   {
    "key": "fit:inst-elos-bh-57-scan-body@bh-57",
-   "asserts": "scan-body \"Elos Accurate® ScanBody22™ SB-BHI57-1 (BioHorizons Internal 5.7)\" (Elos Medtech; art. SB-BHI57-1) fits BioHorizons Tapered Internal, Tapered Plus, Tapered Pro (Internal), platform 5.7 mm platform (BioHorizons Internal)",
+   "asserts": "scan-body \"Elos Accurate® ScanBody22™ SB-BHI57-1 (BioHorizons Internal 5.7)\" (Elos Medtech; art. SB-BHI57-1) fits BioHorizons Tapered Internal, Tapered Plus, Tapered Pro (Internal), platform 5.7 mm prosthetic platform (BioHorizons Internal)",
    "instrument": {
     "id": "inst-elos-bh-57-scan-body",
     "kind": "scan-body",
@@ -23792,7 +23822,7 @@
   },
   {
    "key": "fit:inst-elos-bh-57-analog@bh-57",
-   "asserts": "analog \"Elos Accurate® Print Model Analog PMA-BHI57-1 (BioHorizons Internal 5.7)\" (Elos Medtech; art. PMA-BHI57-1) fits BioHorizons Tapered Internal, Tapered Plus, Tapered Pro (Internal), platform 5.7 mm platform (BioHorizons Internal)",
+   "asserts": "analog \"Elos Accurate® Print Model Analog PMA-BHI57-1 (BioHorizons Internal 5.7)\" (Elos Medtech; art. PMA-BHI57-1) fits BioHorizons Tapered Internal, Tapered Plus, Tapered Pro (Internal), platform 5.7 mm prosthetic platform (BioHorizons Internal)",
    "instrument": {
     "id": "inst-elos-bh-57-analog",
     "kind": "analog",
@@ -23878,41 +23908,12 @@
    }
   },
   {
-   "key": "fit:inst-jd-evo-scanbody@jd-evoplus",
-   "asserts": "scan-body \"ScanBody Engaging (JDEvolution / JDEvolution Plus)\" (JDentalCare (JD); art. EVSBCEC) fits JDentalCare (JD) JDEvolution Plus, platform Single platform for all diameters (JDEvolution hex, 3.4 mm interface)",
-   "instrument": {
-    "id": "inst-jd-evo-scanbody",
-    "kind": "scan-body",
-    "name": "ScanBody Engaging (JDEvolution / JDEvolution Plus)",
-    "manufacturer": "JDentalCare (JD)",
-    "articleNumbers": [
-     "EVSBCEC"
-    ]
-   },
-   "systemId": "sys-jd-evoplus",
-   "platformId": "jd-evoplus",
-   "claim": {
-    "relationship": "manufacturer-claimed",
-    "confidence": "unverified",
-    "meetsVerifiedBar": false,
-    "needsInput": false,
-    "sources": [
-     "src-jd-evoplus-us"
-    ],
-    "evidence": {
-     "quote": "EVSBCEC: ScanBody Engaging JDEvolution Plus",
-     "location": "p. 7"
-    },
-    "additionalEvidence": []
-   }
-  },
-  {
    "key": "fit:inst-jd-evo-scanbody@jd-evo",
-   "asserts": "scan-body \"ScanBody Engaging (JDEvolution / JDEvolution Plus)\" (JDentalCare (JD); art. EVSBCEC) fits JDentalCare (JD) JDEvolution, platform Single platform for all diameters (JDEvolution hex, 3.4 mm interface)",
+   "asserts": "scan-body \"ScanBody Engaging (JDEvolution)\" (JDentalCare (JD); art. EVSBCEC) fits JDentalCare (JD) JDEvolution, platform Single platform for all diameters (JDEvolution hex, 3.4 mm interface)",
    "instrument": {
     "id": "inst-jd-evo-scanbody",
     "kind": "scan-body",
-    "name": "ScanBody Engaging (JDEvolution / JDEvolution Plus)",
+    "name": "ScanBody Engaging (JDEvolution)",
     "manufacturer": "JDentalCare (JD)",
     "articleNumbers": [
      "EVSBCEC"
@@ -23936,41 +23937,12 @@
    }
   },
   {
-   "key": "fit:inst-jd-evo-scanpost@jd-evoplus",
-   "asserts": "scan-body \"ScanPost (JDEvolution / JDEvolution Plus)\" (JDentalCare (JD); art. EVSCPC) fits JDentalCare (JD) JDEvolution Plus, platform Single platform for all diameters (JDEvolution hex, 3.4 mm interface)",
-   "instrument": {
-    "id": "inst-jd-evo-scanpost",
-    "kind": "scan-body",
-    "name": "ScanPost (JDEvolution / JDEvolution Plus)",
-    "manufacturer": "JDentalCare (JD)",
-    "articleNumbers": [
-     "EVSCPC"
-    ]
-   },
-   "systemId": "sys-jd-evoplus",
-   "platformId": "jd-evoplus",
-   "claim": {
-    "relationship": "manufacturer-claimed",
-    "confidence": "unverified",
-    "meetsVerifiedBar": false,
-    "needsInput": false,
-    "sources": [
-     "src-jd-evoplus-us"
-    ],
-    "evidence": {
-     "quote": "EVSCPC: ScanPost JDEvolution Plus",
-     "location": "p. 7"
-    },
-    "additionalEvidence": []
-   }
-  },
-  {
    "key": "fit:inst-jd-evo-scanpost@jd-evo",
-   "asserts": "scan-body \"ScanPost (JDEvolution / JDEvolution Plus)\" (JDentalCare (JD); art. EVSCPC) fits JDentalCare (JD) JDEvolution, platform Single platform for all diameters (JDEvolution hex, 3.4 mm interface)",
+   "asserts": "scan-body \"ScanPost (JDEvolution)\" (JDentalCare (JD); art. EVSCPC) fits JDentalCare (JD) JDEvolution, platform Single platform for all diameters (JDEvolution hex, 3.4 mm interface)",
    "instrument": {
     "id": "inst-jd-evo-scanpost",
     "kind": "scan-body",
-    "name": "ScanPost (JDEvolution / JDEvolution Plus)",
+    "name": "ScanPost (JDEvolution)",
     "manufacturer": "JDentalCare (JD)",
     "articleNumbers": [
      "EVSCPC"
@@ -23994,41 +23966,12 @@
    }
   },
   {
-   "key": "fit:inst-jd-evo-replica-cadcam@jd-evoplus",
-   "asserts": "analog \"Implant Replica CAD CAM New (JDEvolution / JDEvolution Plus, printed model)\" (JDentalCare (JD); art. EVANCN) fits JDentalCare (JD) JDEvolution Plus, platform Single platform for all diameters (JDEvolution hex, 3.4 mm interface)",
-   "instrument": {
-    "id": "inst-jd-evo-replica-cadcam",
-    "kind": "analog",
-    "name": "Implant Replica CAD CAM New (JDEvolution / JDEvolution Plus, printed model)",
-    "manufacturer": "JDentalCare (JD)",
-    "articleNumbers": [
-     "EVANCN"
-    ]
-   },
-   "systemId": "sys-jd-evoplus",
-   "platformId": "jd-evoplus",
-   "claim": {
-    "relationship": "manufacturer-claimed",
-    "confidence": "unverified",
-    "meetsVerifiedBar": false,
-    "needsInput": false,
-    "sources": [
-     "src-jd-evoplus-us"
-    ],
-    "evidence": {
-     "quote": "EVANCN: Implant Replica CAD CAM New JDEvolution Plus",
-     "location": "p. 8"
-    },
-    "additionalEvidence": []
-   }
-  },
-  {
    "key": "fit:inst-jd-evo-replica-cadcam@jd-evo",
-   "asserts": "analog \"Implant Replica CAD CAM New (JDEvolution / JDEvolution Plus, printed model)\" (JDentalCare (JD); art. EVANCN) fits JDentalCare (JD) JDEvolution, platform Single platform for all diameters (JDEvolution hex, 3.4 mm interface)",
+   "asserts": "analog \"Implant Replica CAD CAM New (JDEvolution, printed model)\" (JDentalCare (JD); art. EVANCN) fits JDentalCare (JD) JDEvolution, platform Single platform for all diameters (JDEvolution hex, 3.4 mm interface)",
    "instrument": {
     "id": "inst-jd-evo-replica-cadcam",
     "kind": "analog",
-    "name": "Implant Replica CAD CAM New (JDEvolution / JDEvolution Plus, printed model)",
+    "name": "Implant Replica CAD CAM New (JDEvolution, printed model)",
     "manufacturer": "JDentalCare (JD)",
     "articleNumbers": [
      "EVANCN"
@@ -24052,41 +23995,12 @@
    }
   },
   {
-   "key": "fit:inst-jd-evo-replica@jd-evoplus",
-   "asserts": "analog \"Implant Replica (JDEvolution / JDEvolution Plus)\" (JDentalCare (JD); art. EVAN) fits JDentalCare (JD) JDEvolution Plus, platform Single platform for all diameters (JDEvolution hex, 3.4 mm interface)",
-   "instrument": {
-    "id": "inst-jd-evo-replica",
-    "kind": "analog",
-    "name": "Implant Replica (JDEvolution / JDEvolution Plus)",
-    "manufacturer": "JDentalCare (JD)",
-    "articleNumbers": [
-     "EVAN"
-    ]
-   },
-   "systemId": "sys-jd-evoplus",
-   "platformId": "jd-evoplus",
-   "claim": {
-    "relationship": "manufacturer-claimed",
-    "confidence": "unverified",
-    "meetsVerifiedBar": false,
-    "needsInput": false,
-    "sources": [
-     "src-jd-evoplus-us"
-    ],
-    "evidence": {
-     "quote": "EVAN: Implant Replica JDEvolution Plus",
-     "location": "p. 9"
-    },
-    "additionalEvidence": []
-   }
-  },
-  {
    "key": "fit:inst-jd-evo-replica@jd-evo",
-   "asserts": "analog \"Implant Replica (JDEvolution / JDEvolution Plus)\" (JDentalCare (JD); art. EVAN) fits JDentalCare (JD) JDEvolution, platform Single platform for all diameters (JDEvolution hex, 3.4 mm interface)",
+   "asserts": "analog \"Implant Replica (JDEvolution)\" (JDentalCare (JD); art. EVAN) fits JDentalCare (JD) JDEvolution, platform Single platform for all diameters (JDEvolution hex, 3.4 mm interface)",
    "instrument": {
     "id": "inst-jd-evo-replica",
     "kind": "analog",
-    "name": "Implant Replica (JDEvolution / JDEvolution Plus)",
+    "name": "Implant Replica (JDEvolution)",
     "manufacturer": "JDentalCare (JD)",
     "articleNumbers": [
      "EVAN"
@@ -24110,16 +24024,132 @@
    }
   },
   {
+   "key": "fit:inst-jd-evoplus-scanbody@jd-evoplus",
+   "asserts": "scan-body \"ScanBody Engaging (JDEvolution Plus)\" (JDentalCare (JD); art. EVSBCEC:) fits JDentalCare (JD) JDEvolution Plus, platform Single platform for all diameters (JDEvolution hex, 3.4 mm interface)",
+   "instrument": {
+    "id": "inst-jd-evoplus-scanbody",
+    "kind": "scan-body",
+    "name": "ScanBody Engaging (JDEvolution Plus)",
+    "manufacturer": "JDentalCare (JD)",
+    "articleNumbers": [
+     "EVSBCEC:"
+    ]
+   },
+   "systemId": "sys-jd-evoplus",
+   "platformId": "jd-evoplus",
+   "claim": {
+    "relationship": "manufacturer-claimed",
+    "confidence": "single-source-needs-review",
+    "meetsVerifiedBar": true,
+    "needsInput": false,
+    "sources": [
+     "src-jd-evoplus-us"
+    ],
+    "evidence": {
+     "quote": "EVSBCEC: ScanBody Engaging JDEvolution Plus",
+     "location": "p. 7"
+    },
+    "additionalEvidence": []
+   }
+  },
+  {
+   "key": "fit:inst-jd-evoplus-scanpost@jd-evoplus",
+   "asserts": "scan-body \"ScanPost (JDEvolution Plus)\" (JDentalCare (JD); art. EVSCPC:) fits JDentalCare (JD) JDEvolution Plus, platform Single platform for all diameters (JDEvolution hex, 3.4 mm interface)",
+   "instrument": {
+    "id": "inst-jd-evoplus-scanpost",
+    "kind": "scan-body",
+    "name": "ScanPost (JDEvolution Plus)",
+    "manufacturer": "JDentalCare (JD)",
+    "articleNumbers": [
+     "EVSCPC:"
+    ]
+   },
+   "systemId": "sys-jd-evoplus",
+   "platformId": "jd-evoplus",
+   "claim": {
+    "relationship": "manufacturer-claimed",
+    "confidence": "single-source-needs-review",
+    "meetsVerifiedBar": true,
+    "needsInput": false,
+    "sources": [
+     "src-jd-evoplus-us"
+    ],
+    "evidence": {
+     "quote": "EVSCPC: ScanPost JDEvolution Plus",
+     "location": "p. 7"
+    },
+    "additionalEvidence": []
+   }
+  },
+  {
+   "key": "fit:inst-jd-evoplus-replica-cadcam@jd-evoplus",
+   "asserts": "analog \"Implant Replica CAD CAM New (JDEvolution Plus, printed model)\" (JDentalCare (JD); art. EVANCN:) fits JDentalCare (JD) JDEvolution Plus, platform Single platform for all diameters (JDEvolution hex, 3.4 mm interface)",
+   "instrument": {
+    "id": "inst-jd-evoplus-replica-cadcam",
+    "kind": "analog",
+    "name": "Implant Replica CAD CAM New (JDEvolution Plus, printed model)",
+    "manufacturer": "JDentalCare (JD)",
+    "articleNumbers": [
+     "EVANCN:"
+    ]
+   },
+   "systemId": "sys-jd-evoplus",
+   "platformId": "jd-evoplus",
+   "claim": {
+    "relationship": "manufacturer-claimed",
+    "confidence": "single-source-needs-review",
+    "meetsVerifiedBar": true,
+    "needsInput": false,
+    "sources": [
+     "src-jd-evoplus-us"
+    ],
+    "evidence": {
+     "quote": "EVANCN: Implant Replica CAD CAM New JDEvolution Plus",
+     "location": "p. 8"
+    },
+    "additionalEvidence": []
+   }
+  },
+  {
+   "key": "fit:inst-jd-evoplus-replica@jd-evoplus",
+   "asserts": "analog \"Implant Replica (JDEvolution Plus)\" (JDentalCare (JD); art. EVAN:) fits JDentalCare (JD) JDEvolution Plus, platform Single platform for all diameters (JDEvolution hex, 3.4 mm interface)",
+   "instrument": {
+    "id": "inst-jd-evoplus-replica",
+    "kind": "analog",
+    "name": "Implant Replica (JDEvolution Plus)",
+    "manufacturer": "JDentalCare (JD)",
+    "articleNumbers": [
+     "EVAN:"
+    ]
+   },
+   "systemId": "sys-jd-evoplus",
+   "platformId": "jd-evoplus",
+   "claim": {
+    "relationship": "manufacturer-claimed",
+    "confidence": "single-source-needs-review",
+    "meetsVerifiedBar": true,
+    "needsInput": false,
+    "sources": [
+     "src-jd-evoplus-us"
+    ],
+    "evidence": {
+     "quote": "EVAN: Implant Replica JDEvolution Plus",
+     "location": "p. 9"
+    },
+    "additionalEvidence": []
+   }
+  },
+  {
    "key": "fit:inst-jd-evoplus-interface@jd-evoplus",
-   "asserts": "ti-base \"Interface Engaging / Non Engaging (JDEvolution Plus)\" (JDentalCare (JD); art. EVINTEC, EVINTNEC) fits JDentalCare (JD) JDEvolution Plus, platform Single platform for all diameters (JDEvolution hex, 3.4 mm interface)",
+   "asserts": "ti-base \"Interface Engaging / Non Engaging (JDEvolution Plus)\" (JDentalCare (JD); art. EVINTEC:, EVINTNEC:) fits JDentalCare (JD) JDEvolution Plus, platform Single platform for all diameters (JDEvolution hex, 3.4 mm interface)",
    "instrument": {
     "id": "inst-jd-evoplus-interface",
     "kind": "ti-base",
     "name": "Interface Engaging / Non Engaging (JDEvolution Plus)",
     "manufacturer": "JDentalCare (JD)",
     "articleNumbers": [
-     "EVINTEC",
-     "EVINTNEC"
+     "EVINTEC:",
+     "EVINTNEC:"
     ]
    },
    "systemId": "sys-jd-evoplus",
@@ -24219,39 +24249,6 @@
       "location": "p. 7"
      }
     ]
-   }
-  },
-  {
-   "key": "fit:inst-jd-evsdpf@jd-evoplus",
-   "asserts": "driver \"Prosthetic Driver for JDTorque (EVSDPF, L 15-60)\" (JDentalCare (JD); art. EVSDPF15, EVSDPF20, EVSDPF25, EVSDPF35, EVSDPF60) fits JDentalCare (JD) JDEvolution Plus, platform Single platform for all diameters (JDEvolution hex, 3.4 mm interface)",
-   "instrument": {
-    "id": "inst-jd-evsdpf",
-    "kind": "driver",
-    "name": "Prosthetic Driver for JDTorque (EVSDPF, L 15-60)",
-    "manufacturer": "JDentalCare (JD)",
-    "articleNumbers": [
-     "EVSDPF15",
-     "EVSDPF20",
-     "EVSDPF25",
-     "EVSDPF35",
-     "EVSDPF60"
-    ]
-   },
-   "systemId": "sys-jd-evoplus",
-   "platformId": "jd-evoplus",
-   "claim": {
-    "relationship": "manufacturer-claimed",
-    "confidence": "unverified",
-    "meetsVerifiedBar": false,
-    "needsInput": false,
-    "sources": [
-     "src-jd-evoplus-us"
-    ],
-    "evidence": {
-     "quote": "EVSDPF20: Prosthetic Driver for JDTorque L 20 JDEvolution Plus",
-     "location": "p. 9"
-    },
-    "additionalEvidence": []
    }
   },
   {
@@ -24415,6 +24412,39 @@
     "evidence": {
      "quote": "EVSDPF20 Prosthetic Driver for JDTorque L 20",
      "location": "p. 5"
+    },
+    "additionalEvidence": []
+   }
+  },
+  {
+   "key": "fit:inst-jd-evoplus-evsdpf@jd-evoplus",
+   "asserts": "driver \"Prosthetic Driver for JDTorque (EVSDPF:, JDEvolution Plus)\" (JDentalCare (JD); art. EVSDPF15:, EVSDPF20:, EVSDPF25:, EVSDPF35:, EVSDPF60:) fits JDentalCare (JD) JDEvolution Plus, platform Single platform for all diameters (JDEvolution hex, 3.4 mm interface)",
+   "instrument": {
+    "id": "inst-jd-evoplus-evsdpf",
+    "kind": "driver",
+    "name": "Prosthetic Driver for JDTorque (EVSDPF:, JDEvolution Plus)",
+    "manufacturer": "JDentalCare (JD)",
+    "articleNumbers": [
+     "EVSDPF15:",
+     "EVSDPF20:",
+     "EVSDPF25:",
+     "EVSDPF35:",
+     "EVSDPF60:"
+    ]
+   },
+   "systemId": "sys-jd-evoplus",
+   "platformId": "jd-evoplus",
+   "claim": {
+    "relationship": "manufacturer-claimed",
+    "confidence": "single-source-needs-review",
+    "meetsVerifiedBar": true,
+    "needsInput": false,
+    "sources": [
+     "src-jd-evoplus-us"
+    ],
+    "evidence": {
+     "quote": "EVSDPF20: Prosthetic Driver for JDTorque L 20 JDEvolution Plus",
+     "location": "p. 9"
     },
     "additionalEvidence": []
    }
@@ -24595,11 +24625,11 @@
   },
   {
    "key": "fit:inst-jd-icon-scanbody@jd-icon",
-   "asserts": "scan-body \"ScanBody Engaging (JDIcon / JDIcon Plus)\" (JDentalCare (JD); art. ICSBCEC) fits JDentalCare (JD) JDIcon, platform Single platform for all diameters (JDIcon)",
+   "asserts": "scan-body \"ScanBody Engaging (JDIcon)\" (JDentalCare (JD); art. ICSBCEC) fits JDentalCare (JD) JDIcon, platform Single platform for all diameters (JDIcon)",
    "instrument": {
     "id": "inst-jd-icon-scanbody",
     "kind": "scan-body",
-    "name": "ScanBody Engaging (JDIcon / JDIcon Plus)",
+    "name": "ScanBody Engaging (JDIcon)",
     "manufacturer": "JDentalCare (JD)",
     "articleNumbers": [
      "ICSBCEC"
@@ -24623,23 +24653,23 @@
    }
   },
   {
-   "key": "fit:inst-jd-icon-scanbody@jd-iconplus",
-   "asserts": "scan-body \"ScanBody Engaging (JDIcon / JDIcon Plus)\" (JDentalCare (JD); art. ICSBCEC) fits JDentalCare (JD) JDIcon Plus, platform Single platform for all diameters (JDIcon Plus)",
+   "key": "fit:inst-jd-iconplus-scanbody@jd-iconplus",
+   "asserts": "scan-body \"ScanBody Engaging (JDIcon Plus)\" (JDentalCare (JD); art. ICSBCEC.) fits JDentalCare (JD) JDIcon Plus, platform Single platform for all diameters (JDIcon Plus)",
    "instrument": {
-    "id": "inst-jd-icon-scanbody",
+    "id": "inst-jd-iconplus-scanbody",
     "kind": "scan-body",
-    "name": "ScanBody Engaging (JDIcon / JDIcon Plus)",
+    "name": "ScanBody Engaging (JDIcon Plus)",
     "manufacturer": "JDentalCare (JD)",
     "articleNumbers": [
-     "ICSBCEC"
+     "ICSBCEC."
     ]
    },
    "systemId": "sys-jd-iconplus",
    "platformId": "jd-iconplus",
    "claim": {
     "relationship": "manufacturer-claimed",
-    "confidence": "unverified",
-    "meetsVerifiedBar": false,
+    "confidence": "single-source-needs-review",
+    "meetsVerifiedBar": true,
     "needsInput": false,
     "sources": [
      "src-jd-iconplus-us"
@@ -24653,11 +24683,11 @@
   },
   {
    "key": "fit:inst-jd-icon-tibase@jd-icon",
-   "asserts": "ti-base \"TiBase Engaging / Non Engaging (JDIcon / JDIcon Plus)\" (JDentalCare (JD); art. ICTIBC, ICTIBNEC, ICTIB15C, ICTIB15NEC, ICTIB30C, ICTIB30NEC) fits JDentalCare (JD) JDIcon, platform Single platform for all diameters (JDIcon)",
+   "asserts": "ti-base \"TiBase Engaging / Non Engaging Ø4.5 (JDIcon)\" (JDentalCare (JD); art. ICTIBC, ICTIBNEC, ICTIB15C, ICTIB15NEC, ICTIB30C, ICTIB30NEC) fits JDentalCare (JD) JDIcon, platform Single platform for all diameters (JDIcon)",
    "instrument": {
     "id": "inst-jd-icon-tibase",
     "kind": "ti-base",
-    "name": "TiBase Engaging / Non Engaging (JDIcon / JDIcon Plus)",
+    "name": "TiBase Engaging / Non Engaging Ø4.5 (JDIcon)",
     "manufacturer": "JDentalCare (JD)",
     "articleNumbers": [
      "ICTIBC",
@@ -24692,28 +24722,28 @@
    }
   },
   {
-   "key": "fit:inst-jd-icon-tibase@jd-iconplus",
-   "asserts": "ti-base \"TiBase Engaging / Non Engaging (JDIcon / JDIcon Plus)\" (JDentalCare (JD); art. ICTIBC, ICTIBNEC, ICTIB15C, ICTIB15NEC, ICTIB30C, ICTIB30NEC) fits JDentalCare (JD) JDIcon Plus, platform Single platform for all diameters (JDIcon Plus)",
+   "key": "fit:inst-jd-iconplus-tibase@jd-iconplus",
+   "asserts": "ti-base \"TiBase Engaging / Non Engaging Ø4.25 (JDIcon Plus)\" (JDentalCare (JD); art. ICTIBC., ICTIBNEC., ICTIB15C., ICTIB15NEC., ICTIB30C., ICTIB30NEC.) fits JDentalCare (JD) JDIcon Plus, platform Single platform for all diameters (JDIcon Plus)",
    "instrument": {
-    "id": "inst-jd-icon-tibase",
+    "id": "inst-jd-iconplus-tibase",
     "kind": "ti-base",
-    "name": "TiBase Engaging / Non Engaging (JDIcon / JDIcon Plus)",
+    "name": "TiBase Engaging / Non Engaging Ø4.25 (JDIcon Plus)",
     "manufacturer": "JDentalCare (JD)",
     "articleNumbers": [
-     "ICTIBC",
-     "ICTIBNEC",
-     "ICTIB15C",
-     "ICTIB15NEC",
-     "ICTIB30C",
-     "ICTIB30NEC"
+     "ICTIBC.",
+     "ICTIBNEC.",
+     "ICTIB15C.",
+     "ICTIB15NEC.",
+     "ICTIB30C.",
+     "ICTIB30NEC."
     ]
    },
    "systemId": "sys-jd-iconplus",
    "platformId": "jd-iconplus",
    "claim": {
     "relationship": "manufacturer-claimed",
-    "confidence": "unverified",
-    "meetsVerifiedBar": false,
+    "confidence": "single-source-needs-review",
+    "meetsVerifiedBar": true,
     "needsInput": false,
     "sources": [
      "src-jd-iconplus-us"
@@ -24733,21 +24763,21 @@
   },
   {
    "key": "fit:inst-jd-iconplus-tibase-long@jd-iconplus",
-   "asserts": "ti-base \"TiBase Long Engaging / Non Engaging Ø4.4 (JDIcon Plus)\" (JDentalCare (JD); art. ICTIBNC, ICTIBNENC, ICTIB15NC, ICTIB15NENC, ICTIB30NC, ICTIB30NENC, ICTIB40NC, ICTIB40NENC) fits JDentalCare (JD) JDIcon Plus, platform Single platform for all diameters (JDIcon Plus)",
+   "asserts": "ti-base \"TiBase Long Engaging / Non Engaging Ø4.4 (JDIcon Plus)\" (JDentalCare (JD); art. ICTIBNC., ICTIBNENC., ICTIB15NC., ICTIB15NENC., ICTIB30NC., ICTIB30NENC., ICTIB40NC., ICTIB40NENC.) fits JDentalCare (JD) JDIcon Plus, platform Single platform for all diameters (JDIcon Plus)",
    "instrument": {
     "id": "inst-jd-iconplus-tibase-long",
     "kind": "ti-base",
     "name": "TiBase Long Engaging / Non Engaging Ø4.4 (JDIcon Plus)",
     "manufacturer": "JDentalCare (JD)",
     "articleNumbers": [
-     "ICTIBNC",
-     "ICTIBNENC",
-     "ICTIB15NC",
-     "ICTIB15NENC",
-     "ICTIB30NC",
-     "ICTIB30NENC",
-     "ICTIB40NC",
-     "ICTIB40NENC"
+     "ICTIBNC.",
+     "ICTIBNENC.",
+     "ICTIB15NC.",
+     "ICTIB15NENC.",
+     "ICTIB30NC.",
+     "ICTIB30NENC.",
+     "ICTIB40NC.",
+     "ICTIB40NENC."
     ]
    },
    "systemId": "sys-jd-iconplus",
@@ -24775,19 +24805,19 @@
   },
   {
    "key": "fit:inst-jd-iconplus-tibase-extra@jd-iconplus",
-   "asserts": "ti-base \"TiBase Extra Engaging / Non Engaging (JDIcon Plus)\" (JDentalCare (JD); art. ICEXTIBC, ICEXTIBNEC, ICEXTIB15C, ICEXTIB15NEC, ICEXTIB30C, ICEXTIB30NEC) fits JDentalCare (JD) JDIcon Plus, platform Single platform for all diameters (JDIcon Plus)",
+   "asserts": "ti-base \"TiBase Extra Engaging / Non Engaging (JDIcon Plus)\" (JDentalCare (JD); art. ICEXTIBC., ICEXTIBNEC., ICEXTIB15C., ICEXTIB15NEC., ICEXTIB30C., ICEXTIB30NEC.) fits JDentalCare (JD) JDIcon Plus, platform Single platform for all diameters (JDIcon Plus)",
    "instrument": {
     "id": "inst-jd-iconplus-tibase-extra",
     "kind": "ti-base",
     "name": "TiBase Extra Engaging / Non Engaging (JDIcon Plus)",
     "manufacturer": "JDentalCare (JD)",
     "articleNumbers": [
-     "ICEXTIBC",
-     "ICEXTIBNEC",
-     "ICEXTIB15C",
-     "ICEXTIB15NEC",
-     "ICEXTIB30C",
-     "ICEXTIB30NEC"
+     "ICEXTIBC.",
+     "ICEXTIBNEC.",
+     "ICEXTIB15C.",
+     "ICEXTIB15NEC.",
+     "ICEXTIB30C.",
+     "ICEXTIB30NEC."
     ]
    },
    "systemId": "sys-jd-iconplus",
@@ -24880,14 +24910,14 @@
   },
   {
    "key": "fit:inst-jd-iconplus-replica-cadcam@jd-iconplus",
-   "asserts": "analog \"Implant Replica CAD CAM (JDIcon Plus, printed model)\" (JDentalCare (JD); art. ICANC) fits JDentalCare (JD) JDIcon Plus, platform Single platform for all diameters (JDIcon Plus)",
+   "asserts": "analog \"Implant Replica CAD CAM (JDIcon Plus, printed model)\" (JDentalCare (JD); art. ICANC.) fits JDentalCare (JD) JDIcon Plus, platform Single platform for all diameters (JDIcon Plus)",
    "instrument": {
     "id": "inst-jd-iconplus-replica-cadcam",
     "kind": "analog",
     "name": "Implant Replica CAD CAM (JDIcon Plus, printed model)",
     "manufacturer": "JDentalCare (JD)",
     "articleNumbers": [
-     "ICANC"
+     "ICANC."
     ]
    },
    "systemId": "sys-jd-iconplus",
@@ -25258,37 +25288,6 @@
     ],
     "evidence": {
      "quote": "NESDPF20 Prosthetic Driver for JDTorque L 20 JDNeX",
-     "location": "p. 7"
-    },
-    "additionalEvidence": []
-   }
-  },
-  {
-   "key": "fit:inst-jd-nex-evsdpf@jd-nex",
-   "asserts": "driver \"Prosthetic Driver for JDTorque (EVSDPF L 20-35, listed for JDNeX)\" (JDentalCare (JD); art. EVSDPF20, EVSDPF25, EVSDPF35) fits JDentalCare (JD) JDNeX, platform Single platform Ø 3.0 (JDNeX)",
-   "instrument": {
-    "id": "inst-jd-nex-evsdpf",
-    "kind": "driver",
-    "name": "Prosthetic Driver for JDTorque (EVSDPF L 20-35, listed for JDNeX)",
-    "manufacturer": "JDentalCare (JD)",
-    "articleNumbers": [
-     "EVSDPF20",
-     "EVSDPF25",
-     "EVSDPF35"
-    ]
-   },
-   "systemId": "sys-jd-nex",
-   "platformId": "jd-nex",
-   "claim": {
-    "relationship": "manufacturer-claimed",
-    "confidence": "unverified",
-    "meetsVerifiedBar": false,
-    "needsInput": false,
-    "sources": [
-     "src-jd-nex"
-    ],
-    "evidence": {
-     "quote": "EVSDPF20 Prosthetic Driver for JDTorque L 20",
      "location": "p. 7"
     },
     "additionalEvidence": []
@@ -25717,15 +25716,43 @@
    }
   },
   {
+   "key": "fit:inst-mg-aoi-rpanalog-35@mg-anyone-int-35",
+   "asserts": "analog \"RP Analog Ø3.5 (AnyOne Internal, 3D-printed model)\" (MegaGen; art. CAOIAS3509) fits MegaGen AnyOne Internal, platform Small: Ø3.5 implant only (AnyOne Internal, connection Ø3.1)",
+   "instrument": {
+    "id": "inst-mg-aoi-rpanalog-35",
+    "kind": "analog",
+    "name": "RP Analog Ø3.5 (AnyOne Internal, 3D-printed model)",
+    "manufacturer": "MegaGen",
+    "articleNumbers": [
+     "CAOIAS3509"
+    ]
+   },
+   "systemId": "sys-mg-anyone-int",
+   "platformId": "mg-anyone-int-35",
+   "claim": {
+    "relationship": "manufacturer-claimed",
+    "confidence": "single-source-needs-review",
+    "meetsVerifiedBar": true,
+    "needsInput": false,
+    "sources": [
+     "src-mg-anyridge-us"
+    ],
+    "evidence": {
+     "quote": "AnyOne Only Ø3.5 CAOIAS3509",
+     "location": "p. 68"
+    },
+    "additionalEvidence": []
+   }
+  },
+  {
    "key": "fit:inst-mg-aoi-rpanalog@mg-anyone-int",
-   "asserts": "analog \"RP Analog (AnyOne Internal, 3D-printed model)\" (MegaGen; art. CAOIAS3509, CAOIAR4009) fits MegaGen AnyOne Internal, platform Single platform for all diameters (AnyOne Internal)",
+   "asserts": "analog \"RP Analog Ø4.0+ (AnyOne Internal, 3D-printed model)\" (MegaGen; art. CAOIAR4009) fits MegaGen AnyOne Internal, platform Regular & Wide: Ø4.0-8.0 implants (AnyOne Internal, connection Ø3.3)",
    "instrument": {
     "id": "inst-mg-aoi-rpanalog",
     "kind": "analog",
-    "name": "RP Analog (AnyOne Internal, 3D-printed model)",
+    "name": "RP Analog Ø4.0+ (AnyOne Internal, 3D-printed model)",
     "manufacturer": "MegaGen",
     "articleNumbers": [
-     "CAOIAS3509",
      "CAOIAR4009"
     ]
    },
@@ -25733,14 +25760,14 @@
    "platformId": "mg-anyone-int",
    "claim": {
     "relationship": "manufacturer-claimed",
-    "confidence": "unverified",
-    "meetsVerifiedBar": false,
+    "confidence": "single-source-needs-review",
+    "meetsVerifiedBar": true,
     "needsInput": false,
     "sources": [
      "src-mg-anyridge-us"
     ],
     "evidence": {
-     "quote": "AnyOne Only Ø3.5 CAOIAS3509 Ø4.0 9 Internal - CAOIAR4009",
+     "quote": "Ø4.0 9 Internal - CAOIAR4009",
      "location": "p. 68"
     },
     "additionalEvidence": []
@@ -25835,7 +25862,7 @@
   },
   {
    "key": "fit:inst-bh-30-tsb@bh-30",
-   "asserts": "scan-body \"Titanium Scan Body 3.0\" (BioHorizons; art. TP3TSB) fits BioHorizons Tapered Internal, Tapered Plus, Tapered Pro (Internal), platform 3.0 mm platform (BioHorizons Internal)",
+   "asserts": "scan-body \"Titanium Scan Body 3.0\" (BioHorizons; art. TP3TSB) fits BioHorizons Tapered Internal, Tapered Plus, Tapered Pro (Internal), platform 3.0 mm prosthetic platform (BioHorizons Internal)",
    "instrument": {
     "id": "inst-bh-30-tsb",
     "kind": "scan-body",
@@ -25864,7 +25891,7 @@
   },
   {
    "key": "fit:inst-bh-30-psa@bh-30",
-   "asserts": "scan-body \"PEEK Scan Abutment 3.0\" (BioHorizons; art. TP3PSA) fits BioHorizons Tapered Internal, Tapered Plus, Tapered Pro (Internal), platform 3.0 mm platform (BioHorizons Internal)",
+   "asserts": "scan-body \"PEEK Scan Abutment 3.0\" (BioHorizons; art. TP3PSA) fits BioHorizons Tapered Internal, Tapered Plus, Tapered Pro (Internal), platform 3.0 mm prosthetic platform (BioHorizons Internal)",
    "instrument": {
     "id": "inst-bh-30-psa",
     "kind": "scan-body",
@@ -25893,7 +25920,7 @@
   },
   {
    "key": "fit:inst-bh-30-ia@bh-30",
-   "asserts": "analog \"Implant Analog 3.0 (cast or printed model)\" (BioHorizons; art. TP3IA, TP3IA25) fits BioHorizons Tapered Internal, Tapered Plus, Tapered Pro (Internal), platform 3.0 mm platform (BioHorizons Internal)",
+   "asserts": "analog \"Implant Analog 3.0 (cast or printed model)\" (BioHorizons; art. TP3IA, TP3IA25) fits BioHorizons Tapered Internal, Tapered Plus, Tapered Pro (Internal), platform 3.0 mm prosthetic platform (BioHorizons Internal)",
    "instrument": {
     "id": "inst-bh-30-ia",
     "kind": "analog",
@@ -25929,7 +25956,7 @@
   },
   {
    "key": "fit:inst-bh-30-tbl@bh-30",
-   "asserts": "ti-base \"Laser-Lok Titanium Base Abutment 3.0\" (BioHorizons; art. TP3TBL) fits BioHorizons Tapered Internal, Tapered Plus, Tapered Pro (Internal), platform 3.0 mm platform (BioHorizons Internal)",
+   "asserts": "ti-base \"Laser-Lok Titanium Base Abutment 3.0\" (BioHorizons; art. TP3TBL) fits BioHorizons Tapered Internal, Tapered Plus, Tapered Pro (Internal), platform 3.0 mm prosthetic platform (BioHorizons Internal)",
    "instrument": {
     "id": "inst-bh-30-tbl",
     "kind": "ti-base",
@@ -25958,7 +25985,7 @@
   },
   {
    "key": "fit:inst-bh-30-ctb@bh-30",
-   "asserts": "ti-base \"Chairside Ti-Base 3.0 (CEREC)\" (BioHorizons; art. TP3CTB1, TP3CTB2, TP3CTB3) fits BioHorizons Tapered Internal, Tapered Plus, Tapered Pro (Internal), platform 3.0 mm platform (BioHorizons Internal)",
+   "asserts": "ti-base \"Chairside Ti-Base 3.0 (CEREC)\" (BioHorizons; art. TP3CTB1, TP3CTB2, TP3CTB3) fits BioHorizons Tapered Internal, Tapered Plus, Tapered Pro (Internal), platform 3.0 mm prosthetic platform (BioHorizons Internal)",
    "instrument": {
     "id": "inst-bh-30-ctb",
     "kind": "ti-base",
@@ -25995,7 +26022,7 @@
   },
   {
    "key": "fit:inst-bh-30-csp@bh-30",
-   "asserts": "scan-body \"Chairside Scan Post 3.0 (CEREC)\" (BioHorizons; art. TP3CSP1, TP3CSP2, TP3CSP3) fits BioHorizons Tapered Internal, Tapered Plus, Tapered Pro (Internal), platform 3.0 mm platform (BioHorizons Internal)",
+   "asserts": "scan-body \"Chairside Scan Post 3.0 (CEREC)\" (BioHorizons; art. TP3CSP1, TP3CSP2, TP3CSP3) fits BioHorizons Tapered Internal, Tapered Plus, Tapered Pro (Internal), platform 3.0 mm prosthetic platform (BioHorizons Internal)",
    "instrument": {
     "id": "inst-bh-30-csp",
     "kind": "scan-body",
@@ -26026,7 +26053,7 @@
   },
   {
    "key": "fit:inst-bh-35-tsb@bh-35",
-   "asserts": "scan-body \"Titanium Scan Body 3.5\" (BioHorizons; art. PYTSB) fits BioHorizons Tapered Internal, Tapered Plus, Tapered Pro (Internal), platform 3.5 mm platform (BioHorizons Internal)",
+   "asserts": "scan-body \"Titanium Scan Body 3.5\" (BioHorizons; art. PYTSB) fits BioHorizons Tapered Internal, Tapered Plus, Tapered Pro (Internal), platform 3.5 mm prosthetic platform (BioHorizons Internal)",
    "instrument": {
     "id": "inst-bh-35-tsb",
     "kind": "scan-body",
@@ -26055,7 +26082,7 @@
   },
   {
    "key": "fit:inst-bh-35-psa@bh-35",
-   "asserts": "scan-body \"PEEK Scan Abutment 3.5\" (BioHorizons; art. PYPSA) fits BioHorizons Tapered Internal, Tapered Plus, Tapered Pro (Internal), platform 3.5 mm platform (BioHorizons Internal)",
+   "asserts": "scan-body \"PEEK Scan Abutment 3.5\" (BioHorizons; art. PYPSA) fits BioHorizons Tapered Internal, Tapered Plus, Tapered Pro (Internal), platform 3.5 mm prosthetic platform (BioHorizons Internal)",
    "instrument": {
     "id": "inst-bh-35-psa",
     "kind": "scan-body",
@@ -26084,7 +26111,7 @@
   },
   {
    "key": "fit:inst-bh-35-ia@bh-35",
-   "asserts": "analog \"Implant Analog 3.5 (cast or printed model)\" (BioHorizons; art. PYIA, PYIA25) fits BioHorizons Tapered Internal, Tapered Plus, Tapered Pro (Internal), platform 3.5 mm platform (BioHorizons Internal)",
+   "asserts": "analog \"Implant Analog 3.5 (cast or printed model)\" (BioHorizons; art. PYIA, PYIA25) fits BioHorizons Tapered Internal, Tapered Plus, Tapered Pro (Internal), platform 3.5 mm prosthetic platform (BioHorizons Internal)",
    "instrument": {
     "id": "inst-bh-35-ia",
     "kind": "analog",
@@ -26120,7 +26147,7 @@
   },
   {
    "key": "fit:inst-bh-35-tbl@bh-35",
-   "asserts": "ti-base \"Laser-Lok Titanium Base Abutment 3.5\" (BioHorizons; art. PYTBL) fits BioHorizons Tapered Internal, Tapered Plus, Tapered Pro (Internal), platform 3.5 mm platform (BioHorizons Internal)",
+   "asserts": "ti-base \"Laser-Lok Titanium Base Abutment 3.5\" (BioHorizons; art. PYTBL) fits BioHorizons Tapered Internal, Tapered Plus, Tapered Pro (Internal), platform 3.5 mm prosthetic platform (BioHorizons Internal)",
    "instrument": {
     "id": "inst-bh-35-tbl",
     "kind": "ti-base",
@@ -26149,7 +26176,7 @@
   },
   {
    "key": "fit:inst-bh-35-ctb@bh-35",
-   "asserts": "ti-base \"Chairside Ti-Base 3.5 (CEREC)\" (BioHorizons; art. PYCTB1, PYCTB2, PYCTB3) fits BioHorizons Tapered Internal, Tapered Plus, Tapered Pro (Internal), platform 3.5 mm platform (BioHorizons Internal)",
+   "asserts": "ti-base \"Chairside Ti-Base 3.5 (CEREC)\" (BioHorizons; art. PYCTB1, PYCTB2, PYCTB3) fits BioHorizons Tapered Internal, Tapered Plus, Tapered Pro (Internal), platform 3.5 mm prosthetic platform (BioHorizons Internal)",
    "instrument": {
     "id": "inst-bh-35-ctb",
     "kind": "ti-base",
@@ -26186,7 +26213,7 @@
   },
   {
    "key": "fit:inst-bh-35-csp@bh-35",
-   "asserts": "scan-body \"Chairside Scan Post 3.5 (CEREC)\" (BioHorizons; art. PYCSP1, PYCSP2, PYCSP3) fits BioHorizons Tapered Internal, Tapered Plus, Tapered Pro (Internal), platform 3.5 mm platform (BioHorizons Internal)",
+   "asserts": "scan-body \"Chairside Scan Post 3.5 (CEREC)\" (BioHorizons; art. PYCSP1, PYCSP2, PYCSP3) fits BioHorizons Tapered Internal, Tapered Plus, Tapered Pro (Internal), platform 3.5 mm prosthetic platform (BioHorizons Internal)",
    "instrument": {
     "id": "inst-bh-35-csp",
     "kind": "scan-body",
@@ -26217,7 +26244,7 @@
   },
   {
    "key": "fit:inst-bh-45-tsb@bh-45",
-   "asserts": "scan-body \"Titanium Scan Body 4.5\" (BioHorizons; art. PGTSB) fits BioHorizons Tapered Internal, Tapered Plus, Tapered Pro (Internal), platform 4.5 mm platform (BioHorizons Internal)",
+   "asserts": "scan-body \"Titanium Scan Body 4.5\" (BioHorizons; art. PGTSB) fits BioHorizons Tapered Internal, Tapered Plus, Tapered Pro (Internal), platform 4.5 mm prosthetic platform (BioHorizons Internal)",
    "instrument": {
     "id": "inst-bh-45-tsb",
     "kind": "scan-body",
@@ -26246,7 +26273,7 @@
   },
   {
    "key": "fit:inst-bh-45-psa@bh-45",
-   "asserts": "scan-body \"PEEK Scan Abutment 4.5\" (BioHorizons; art. PGPSA) fits BioHorizons Tapered Internal, Tapered Plus, Tapered Pro (Internal), platform 4.5 mm platform (BioHorizons Internal)",
+   "asserts": "scan-body \"PEEK Scan Abutment 4.5\" (BioHorizons; art. PGPSA) fits BioHorizons Tapered Internal, Tapered Plus, Tapered Pro (Internal), platform 4.5 mm prosthetic platform (BioHorizons Internal)",
    "instrument": {
     "id": "inst-bh-45-psa",
     "kind": "scan-body",
@@ -26275,7 +26302,7 @@
   },
   {
    "key": "fit:inst-bh-45-ia@bh-45",
-   "asserts": "analog \"Implant Analog 4.5 (cast or printed model)\" (BioHorizons; art. PGIA, PGIA25) fits BioHorizons Tapered Internal, Tapered Plus, Tapered Pro (Internal), platform 4.5 mm platform (BioHorizons Internal)",
+   "asserts": "analog \"Implant Analog 4.5 (cast or printed model)\" (BioHorizons; art. PGIA, PGIA25) fits BioHorizons Tapered Internal, Tapered Plus, Tapered Pro (Internal), platform 4.5 mm prosthetic platform (BioHorizons Internal)",
    "instrument": {
     "id": "inst-bh-45-ia",
     "kind": "analog",
@@ -26311,7 +26338,7 @@
   },
   {
    "key": "fit:inst-bh-45-tbl@bh-45",
-   "asserts": "ti-base \"Laser-Lok Titanium Base Abutment 4.5\" (BioHorizons; art. PGTBL) fits BioHorizons Tapered Internal, Tapered Plus, Tapered Pro (Internal), platform 4.5 mm platform (BioHorizons Internal)",
+   "asserts": "ti-base \"Laser-Lok Titanium Base Abutment 4.5\" (BioHorizons; art. PGTBL) fits BioHorizons Tapered Internal, Tapered Plus, Tapered Pro (Internal), platform 4.5 mm prosthetic platform (BioHorizons Internal)",
    "instrument": {
     "id": "inst-bh-45-tbl",
     "kind": "ti-base",
@@ -26340,7 +26367,7 @@
   },
   {
    "key": "fit:inst-bh-45-ctb@bh-45",
-   "asserts": "ti-base \"Chairside Ti-Base 4.5 (CEREC)\" (BioHorizons; art. PGCTB1, PGCTB2, PGCTB3) fits BioHorizons Tapered Internal, Tapered Plus, Tapered Pro (Internal), platform 4.5 mm platform (BioHorizons Internal)",
+   "asserts": "ti-base \"Chairside Ti-Base 4.5 (CEREC)\" (BioHorizons; art. PGCTB1, PGCTB2, PGCTB3) fits BioHorizons Tapered Internal, Tapered Plus, Tapered Pro (Internal), platform 4.5 mm prosthetic platform (BioHorizons Internal)",
    "instrument": {
     "id": "inst-bh-45-ctb",
     "kind": "ti-base",
@@ -26377,7 +26404,7 @@
   },
   {
    "key": "fit:inst-bh-45-csp@bh-45",
-   "asserts": "scan-body \"Chairside Scan Post 4.5 (CEREC)\" (BioHorizons; art. PGCSP1, PGCSP2, PGCSP3) fits BioHorizons Tapered Internal, Tapered Plus, Tapered Pro (Internal), platform 4.5 mm platform (BioHorizons Internal)",
+   "asserts": "scan-body \"Chairside Scan Post 4.5 (CEREC)\" (BioHorizons; art. PGCSP1, PGCSP2, PGCSP3) fits BioHorizons Tapered Internal, Tapered Plus, Tapered Pro (Internal), platform 4.5 mm prosthetic platform (BioHorizons Internal)",
    "instrument": {
     "id": "inst-bh-45-csp",
     "kind": "scan-body",
@@ -26408,7 +26435,7 @@
   },
   {
    "key": "fit:inst-bh-57-tsb@bh-57",
-   "asserts": "scan-body \"Titanium Scan Body 5.7\" (BioHorizons; art. PBTSB) fits BioHorizons Tapered Internal, Tapered Plus, Tapered Pro (Internal), platform 5.7 mm platform (BioHorizons Internal)",
+   "asserts": "scan-body \"Titanium Scan Body 5.7\" (BioHorizons; art. PBTSB) fits BioHorizons Tapered Internal, Tapered Plus, Tapered Pro (Internal), platform 5.7 mm prosthetic platform (BioHorizons Internal)",
    "instrument": {
     "id": "inst-bh-57-tsb",
     "kind": "scan-body",
@@ -26437,7 +26464,7 @@
   },
   {
    "key": "fit:inst-bh-57-psa@bh-57",
-   "asserts": "scan-body \"PEEK Scan Abutment 5.7\" (BioHorizons; art. PBPSA) fits BioHorizons Tapered Internal, Tapered Plus, Tapered Pro (Internal), platform 5.7 mm platform (BioHorizons Internal)",
+   "asserts": "scan-body \"PEEK Scan Abutment 5.7\" (BioHorizons; art. PBPSA) fits BioHorizons Tapered Internal, Tapered Plus, Tapered Pro (Internal), platform 5.7 mm prosthetic platform (BioHorizons Internal)",
    "instrument": {
     "id": "inst-bh-57-psa",
     "kind": "scan-body",
@@ -26466,7 +26493,7 @@
   },
   {
    "key": "fit:inst-bh-57-ia@bh-57",
-   "asserts": "analog \"Implant Analog 5.7 (cast or printed model)\" (BioHorizons; art. PBIA, PBIA25) fits BioHorizons Tapered Internal, Tapered Plus, Tapered Pro (Internal), platform 5.7 mm platform (BioHorizons Internal)",
+   "asserts": "analog \"Implant Analog 5.7 (cast or printed model)\" (BioHorizons; art. PBIA, PBIA25) fits BioHorizons Tapered Internal, Tapered Plus, Tapered Pro (Internal), platform 5.7 mm prosthetic platform (BioHorizons Internal)",
    "instrument": {
     "id": "inst-bh-57-ia",
     "kind": "analog",
@@ -26502,7 +26529,7 @@
   },
   {
    "key": "fit:inst-bh-57-tbl@bh-57",
-   "asserts": "ti-base \"Laser-Lok Titanium Base Abutment 5.7\" (BioHorizons; art. PBTBL) fits BioHorizons Tapered Internal, Tapered Plus, Tapered Pro (Internal), platform 5.7 mm platform (BioHorizons Internal)",
+   "asserts": "ti-base \"Laser-Lok Titanium Base Abutment 5.7\" (BioHorizons; art. PBTBL) fits BioHorizons Tapered Internal, Tapered Plus, Tapered Pro (Internal), platform 5.7 mm prosthetic platform (BioHorizons Internal)",
    "instrument": {
     "id": "inst-bh-57-tbl",
     "kind": "ti-base",
@@ -26531,7 +26558,7 @@
   },
   {
    "key": "fit:inst-bh-57-ctb@bh-57",
-   "asserts": "ti-base \"Chairside Ti-Base 5.7 (CEREC)\" (BioHorizons; art. PBCTB1, PBCTB2, PBCTB3) fits BioHorizons Tapered Internal, Tapered Plus, Tapered Pro (Internal), platform 5.7 mm platform (BioHorizons Internal)",
+   "asserts": "ti-base \"Chairside Ti-Base 5.7 (CEREC)\" (BioHorizons; art. PBCTB1, PBCTB2, PBCTB3) fits BioHorizons Tapered Internal, Tapered Plus, Tapered Pro (Internal), platform 5.7 mm prosthetic platform (BioHorizons Internal)",
    "instrument": {
     "id": "inst-bh-57-ctb",
     "kind": "ti-base",
@@ -26568,7 +26595,7 @@
   },
   {
    "key": "fit:inst-bh-57-csp@bh-57",
-   "asserts": "scan-body \"Chairside Scan Post 5.7 (CEREC)\" (BioHorizons; art. PBCSP1, PBCSP2, PBCSP3) fits BioHorizons Tapered Internal, Tapered Plus, Tapered Pro (Internal), platform 5.7 mm platform (BioHorizons Internal)",
+   "asserts": "scan-body \"Chairside Scan Post 5.7 (CEREC)\" (BioHorizons; art. PBCSP1, PBCSP2, PBCSP3) fits BioHorizons Tapered Internal, Tapered Plus, Tapered Pro (Internal), platform 5.7 mm prosthetic platform (BioHorizons Internal)",
    "instrument": {
     "id": "inst-bh-57-csp",
     "kind": "scan-body",
@@ -26599,7 +26626,7 @@
   },
   {
    "key": "fit:inst-bh-hexdriver@bh-30",
-   "asserts": "driver \".050\" (1.25 mm) Hex Driver (manual / handpiece)\" (BioHorizons; art. 135-251, 135-351, 135-451, 134-350, 134-450) fits BioHorizons Tapered Internal, Tapered Plus, Tapered Pro (Internal), platform 3.0 mm platform (BioHorizons Internal)",
+   "asserts": "driver \".050\" (1.25 mm) Hex Driver (manual / handpiece)\" (BioHorizons; art. 135-251, 135-351, 135-451, 134-350, 134-450) fits BioHorizons Tapered Internal, Tapered Plus, Tapered Pro (Internal), platform 3.0 mm prosthetic platform (BioHorizons Internal)",
    "instrument": {
     "id": "inst-bh-hexdriver",
     "kind": "driver",
@@ -26643,7 +26670,7 @@
   },
   {
    "key": "fit:inst-bh-hexdriver@bh-35",
-   "asserts": "driver \".050\" (1.25 mm) Hex Driver (manual / handpiece)\" (BioHorizons; art. 135-251, 135-351, 135-451, 134-350, 134-450) fits BioHorizons Tapered Internal, Tapered Plus, Tapered Pro (Internal), platform 3.5 mm platform (BioHorizons Internal)",
+   "asserts": "driver \".050\" (1.25 mm) Hex Driver (manual / handpiece)\" (BioHorizons; art. 135-251, 135-351, 135-451, 134-350, 134-450) fits BioHorizons Tapered Internal, Tapered Plus, Tapered Pro (Internal), platform 3.5 mm prosthetic platform (BioHorizons Internal)",
    "instrument": {
     "id": "inst-bh-hexdriver",
     "kind": "driver",
@@ -26687,7 +26714,7 @@
   },
   {
    "key": "fit:inst-bh-hexdriver@bh-45",
-   "asserts": "driver \".050\" (1.25 mm) Hex Driver (manual / handpiece)\" (BioHorizons; art. 135-251, 135-351, 135-451, 134-350, 134-450) fits BioHorizons Tapered Internal, Tapered Plus, Tapered Pro (Internal), platform 4.5 mm platform (BioHorizons Internal)",
+   "asserts": "driver \".050\" (1.25 mm) Hex Driver (manual / handpiece)\" (BioHorizons; art. 135-251, 135-351, 135-451, 134-350, 134-450) fits BioHorizons Tapered Internal, Tapered Plus, Tapered Pro (Internal), platform 4.5 mm prosthetic platform (BioHorizons Internal)",
    "instrument": {
     "id": "inst-bh-hexdriver",
     "kind": "driver",
@@ -26731,7 +26758,7 @@
   },
   {
    "key": "fit:inst-bh-hexdriver@bh-57",
-   "asserts": "driver \".050\" (1.25 mm) Hex Driver (manual / handpiece)\" (BioHorizons; art. 135-251, 135-351, 135-451, 134-350, 134-450) fits BioHorizons Tapered Internal, Tapered Plus, Tapered Pro (Internal), platform 5.7 mm platform (BioHorizons Internal)",
+   "asserts": "driver \".050\" (1.25 mm) Hex Driver (manual / handpiece)\" (BioHorizons; art. 135-251, 135-351, 135-451, 134-350, 134-450) fits BioHorizons Tapered Internal, Tapered Plus, Tapered Pro (Internal), platform 5.7 mm prosthetic platform (BioHorizons Internal)",
    "instrument": {
     "id": "inst-bh-hexdriver",
     "kind": "driver",

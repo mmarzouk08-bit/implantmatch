@@ -132,17 +132,44 @@
      "src": "src-mg-anyone-us",
      "page": 4,
      "quote": "single prosthetic connection for all fixture sizes",
-     "note": "US AnyOne catalog."
+     "note": "US AnyOne catalog. Its own fixture table shows the Ø3.5 fixture with a narrower connection (Ø3.1), so Ø3.5 is listed separately."
     }
    ],
+   "notes": "The Ø3.5 fixture has a narrower connection (Ø3.1) than Ø4.0-8.0 (Ø3.3) and its own analog, despite the catalog calling it a single connection, so it is listed as its own platform (audit 2026-11-29).",
    "platforms": [
     {
-     "id": "mg-anyone-int",
-     "label": "Single platform for all diameters (AnyOne Internal)",
+     "id": "mg-anyone-int-35",
+     "label": "Small: Ø3.5 implant only (AnyOne Internal, connection Ø3.1)",
      "claim": {
       "src": "src-mg-anyone-us",
-      "page": 4,
-      "quote": "single prosthetic connection for all fixture sizes with 11° internal hex connection"
+      "page": 7,
+      "quote": "Ø3.5 Ø3.9 Ø3.5 Ø2.6 Ø3.4(0.25) 7.0 / 8.0 / 9.5 / 11.0 / 12.5 / 14.5 Ø3.1",
+      "note": "Fixture dimension table, last column = connection diameter.",
+      "extraSrc": [
+       {
+        "src": "src-mg-anyone-us",
+        "page": 16,
+        "quote": "Magenta analog for Ø3.5 fixture."
+       }
+      ]
+     },
+     "implantDiameters": []
+    },
+    {
+     "id": "mg-anyone-int",
+     "label": "Regular & Wide: Ø4.0-8.0 implants (AnyOne Internal, connection Ø3.3)",
+     "claim": {
+      "src": "src-mg-anyone-us",
+      "page": 7,
+      "quote": "Ø4.0 Ø4.3 Ø3.9 Ø3.0 Ø3.6(0.35) 7.0 / 8.0 / 9.5 / 11.0 / 12.5 / 14.5 Ø3.3",
+      "note": "Fixture dimension table, last column = connection diameter; Ø4.5-8.0 rows also end in Ø3.3.",
+      "extraSrc": [
+       {
+        "src": "src-mg-anyone-us",
+        "page": 16,
+        "quote": "Blue analog for all fixture sizes for Ø4.0~Ø8.0."
+       }
+      ]
      },
      "implantDiameters": []
     }
@@ -405,12 +432,35 @@
    "note": null
   },
   {
-   "id": "inst-mg-aoi-rpanalog",
+   "id": "inst-mg-aoi-rpanalog-35",
    "kind": "analog",
-   "name": "RP Analog (AnyOne Internal, 3D-printed model)",
+   "name": "RP Analog Ø3.5 (AnyOne Internal, 3D-printed model)",
    "manufacturer": "MegaGen",
    "articleNumbers": [
-    "CAOIAS3509",
+    "CAOIAS3509"
+   ],
+   "fitsConnectionIds": [
+    "conn-mg-anyone-int"
+   ],
+   "fits": [
+    {
+     "sys": "sys-mg-anyone-int",
+     "plat": "mg-anyone-int-35",
+     "src": "src-mg-anyridge-us",
+     "page": 68,
+     "section": null,
+     "quote": "AnyOne Only Ø3.5 CAOIAS3509",
+     "note": "Row \"AnyOne Internal, Only Ø3.5\" in the RP analog table."
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "inst-mg-aoi-rpanalog",
+   "kind": "analog",
+   "name": "RP Analog Ø4.0+ (AnyOne Internal, 3D-printed model)",
+   "manufacturer": "MegaGen",
+   "articleNumbers": [
     "CAOIAR4009"
    ],
    "fitsConnectionIds": [
@@ -423,8 +473,8 @@
      "src": "src-mg-anyridge-us",
      "page": 68,
      "section": null,
-     "quote": "AnyOne Only Ø3.5 CAOIAS3509 Ø4.0 9 Internal - CAOIAR4009",
-     "note": "CAOIAS3509 is for the Ø3.5 implant only; CAOIAR4009 for the others."
+     "quote": "Ø4.0 9 Internal - CAOIAR4009",
+     "note": "Row \"AnyOne Internal Ø4.0\" in the RP analog table (rendered page); the Ø3.5 implant uses CAOIAS3509."
     }
    ],
    "note": null

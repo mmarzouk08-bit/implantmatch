@@ -428,5 +428,14 @@
   "documentVersionOrDate": "2024",
   "textFile": "sources/text/81681bc72333-K240187.pdf.txt",
   "staleFlag": null
+ },
+ {
+  "id": "src-gudid-zfx-ex34",
+  "title": "AccessGUDID device record DI 04251881769081: GenTek Scanbody, External Hex, 3.4mmD (Zfx GmbH)",
+  "publisher": "U.S. FDA / NLM AccessGUDID",
+  "url": "https://accessgudid.nlm.nih.gov/devices/04251881769081",
+  "documentVersionOrDate": "record fetched 2026-11-29",
+  "textFile": "sources/text/751a780b1e50-04251881769081.html.txt",
+  "staleFlag": null
  }
 ]

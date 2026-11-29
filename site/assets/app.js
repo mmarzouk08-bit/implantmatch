@@ -115,7 +115,7 @@
     const arts = i.articleNumbers?.length ? i.articleNumbers : (i.articleNumber ? [i.articleNumber] : []);
     const shown = arts.slice(0, 3).map((a) => `<code class="art">${esc(a)}</code>`).join(' ');
     const more = arts.length > 3 ? ` <span class="muted">+${arts.length - 3} more</span>` : '';
-    const third = i.manufacturer !== sys.manufacturer ? `<span class="tag">${esc(i.manufacturer)}</span> ` : '';
+    const third = (i.manufacturer !== sys.manufacturer ? `<span class="tag">${esc(i.manufacturer)}</span> ` : '') + (c?.relationship === 'third-party' ? '<span class="tag warnTag" title="Only the part maker says this fits; the implant maker does not.">Third-party only</span> ' : '');
     const flag = isConfirmed(c) ? '<span class="dot ok" title="Confirmed">✔</span>' : '';
     const owned = new Set(inv.load()).has(i.id) ? '<span class="tag own">You own this</span> ' : '';
     const fits = i.fitsPlatforms || [];

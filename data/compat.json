@@ -21659,10 +21659,10 @@
       "name": "GenTek IOS Scan Body, External Hex 3.4 mm",
       "manufacturer": "ZimVie (Biomet 3i)",
       "articleNumbers": [
-        "ZFX-05Z-ZB-EX-31"
+        "ZFX05Z-ZB-EX-34"
       ],
-      "articleNumber": "ZFX-05Z-ZB-EX-31",
-      "note": "Item number as printed in the External Hex ordering information (the 3.4 mm item ends in -31). Max (2026-11-28) says the correct number is ZFX-05Z-ZB-EX-34; no document found yet that prints -34. The GenTek 2025 catalogue does not list External Hex parts; see CONFLICTS.md. \"Not available in all markets.\"",
+      "articleNumber": "ZFX05Z-ZB-EX-34",
+      "note": "Max (2026-11-28) said the number is -34; the FDA device database agrees. The brochure's -31 looks like a misprint. \"Not available in all markets.\"",
       "fitsConnectionIds": [
         "conn-zv-exhex"
       ],
@@ -21675,13 +21675,21 @@
             "confidence": "single-source-needs-review",
             "meetsVerifiedBar": true,
             "sources": [
+              "src-gudid-zfx-ex34",
               "src-zv-exhex-ordering"
             ],
             "evidence": {
-              "quote": "3.4 mm IOS Scan Body ZFX-05Z-ZB-EX-31",
-              "location": "p. 6, § GenTek Scan Bodies"
+              "quote": "GenTek® Scanbody, External Hex, 3.4mmD Version or Model: ZFX05Z-ZB-EX-34",
+              "location": "§ Device Identifier (DI) Information"
             },
-            "additionalEvidence": [],
+            "additionalEvidence": [
+              {
+                "source": "src-zv-exhex-ordering",
+                "quote": "3.4 mm IOS Scan Body ZFX-05Z-ZB-EX-31",
+                "location": "p. 6"
+              }
+            ],
+            "note": "FDA device database (AccessGUDID) record filed by Zfx GmbH (a ZimVie company) lists model ZFX05Z-ZB-EX-34, in commercial distribution. ZimVie's External Hex ordering brochure prints -31 for the same item; no GUDID record exists for -31.",
             "reviewedDate": "2026-11-29",
             "needsInput": false,
             "humanConfirmed": false,
@@ -28891,6 +28899,17 @@
       "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf24/K240187.pdf",
       "documentVersionOrDate": "2024",
       "contentHash": "sha256:81681bc7233346cf54c34d9ac2806ea88997fd18a20116849b986ca6ca79ac53",
+      "accessed": "2026-11-29",
+      "origin": "fetched",
+      "staleFlag": null
+    },
+    {
+      "id": "src-gudid-zfx-ex34",
+      "title": "AccessGUDID device record DI 04251881769081: GenTek Scanbody, External Hex, 3.4mmD (Zfx GmbH)",
+      "publisher": "U.S. FDA / NLM AccessGUDID",
+      "url": "https://accessgudid.nlm.nih.gov/devices/04251881769081",
+      "documentVersionOrDate": "record fetched 2026-11-29",
+      "contentHash": "sha256:751a780b1e50e97c0a9290cf0b2b08db88561a253299482d0ac9660240251a2b",
       "accessed": "2026-11-29",
       "origin": "fetched",
       "staleFlag": null

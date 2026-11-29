@@ -65,6 +65,13 @@ for p in CP:
 ehsb={'34':'31','41':'41','50':'50','60':'60'}
 for p in CP:
     art=f'ZFX-05Z-ZB-EX-{ehsb[p]}'
+    if p=='34':  # GUDID (labeler Zfx GmbH) lists -34; the ordering brochure prints -31 (likely misprint; Max said -34)
+        I('inst-zv-exhex-34-gentek-scanbody','scan-body','GenTek IOS Scan Body, External Hex 3.4 mm',ZV,['ZFX05Z-ZB-EX-34'],['conn-zv-exhex'],
+          [F('sys-zv-exhex','exhex-34','src-gudid-zfx-ex34','section','Device Identifier (DI) Information','GenTek® Scanbody, External Hex, 3.4mmD Version or Model: ZFX05Z-ZB-EX-34',
+             extraSrc=[dict(src=EO,page=6,quote='3.4 mm IOS Scan Body ZFX-05Z-ZB-EX-31')],
+             note='FDA device database (AccessGUDID) record filed by Zfx GmbH (a ZimVie company) lists model ZFX05Z-ZB-EX-34, in commercial distribution. ZimVie\'s External Hex ordering brochure prints -31 for the same item; no GUDID record exists for -31.')],
+          note='Max (2026-11-28) said the number is -34; the FDA device database agrees. The brochure\'s -31 looks like a misprint. "Not available in all markets."')
+        continue
     I(f'inst-zv-exhex-{p}-gentek-scanbody','scan-body',f'GenTek IOS Scan Body, External Hex {CL[p]}',ZV,[art],['conn-zv-exhex'],
       [F('sys-zv-exhex',f'exhex-{p}',EO,6,'GenTek Scan Bodies',f'{CL[p]} IOS Scan Body {art}')],
       note='Item number as printed in the External Hex ordering information (the 3.4 mm item ends in -31). Max (2026-11-28) says the correct number is ZFX-05Z-ZB-EX-34; no document found yet that prints -34. The GenTek 2025 catalogue does not list External Hex parts; see CONFLICTS.md. "Not available in all markets."' if p=='34' else 'The GenTek 2025 catalogue does not list External Hex parts; see CONFLICTS.md. "Not available in all markets."')

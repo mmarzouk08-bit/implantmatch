@@ -356,5 +356,41 @@
   "documentVersionOrDate": "REV.06, 2026-04-20",
   "textFile": "sources/text/5edfb9f54019-JDOcta_Product-Catalogue.pdf.txt",
   "staleFlag": null
+ },
+ {
+  "id": "src-mg-anyridge-us",
+  "title": "MegaGen AnyRidge Catalog (MegaGen America, US)",
+  "publisher": "MegaGen America / MegaGen Implant Co.",
+  "url": "https://megagenamerica.com/pdf/anyridge/catalog/AR_Catalog.pdf",
+  "documentVersionOrDate": "Rev.00, 2026 printing (\"Award 2017-2026\" on cover)",
+  "textFile": "sources/text/cffa9db50c77-AR_Catalog.pdf.txt",
+  "staleFlag": null
+ },
+ {
+  "id": "src-mg-bd-tabloid-us",
+  "title": "MegaGen BlueDiamond Implant tabloid (MegaGen America, US)",
+  "publisher": "MegaGen America / MegaGen Implant Co.",
+  "url": "https://megagenamerica.com/pdf/bluediamond/tabloid/BD_Tabloid.pdf",
+  "documentVersionOrDate": "undated (cites 2023 award)",
+  "textFile": "sources/text/75cbe1272b55-BD_Tabloid.pdf.txt",
+  "staleFlag": null
+ },
+ {
+  "id": "src-mg-anyone-us",
+  "title": "MegaGen AnyOne Catalog (MegaGen America, US)",
+  "publisher": "MegaGen America / MegaGen Implant Co.",
+  "url": "https://megagenamerica.com/pdf/anyone/catalog/AO_Catalog.pdf",
+  "documentVersionOrDate": "undated",
+  "textFile": "sources/text/6585f55726c3-AO_Catalog.pdf.txt",
+  "staleFlag": null
+ },
+ {
+  "id": "src-mg-anyone-ext-en",
+  "title": "MegaGen AnyOne External Catalog (EN, international)",
+  "publisher": "MegaGen Implant Co.",
+  "url": "https://imegagen.com/wp-content/uploads/2019/09/Anyone-External_engweb.pdf",
+  "documentVersionOrDate": "Rev.00 (2019 upload)",
+  "textFile": "sources/text/84d7dd2164b2-Anyone-External_engweb.pdf.txt",
+  "staleFlag": "Older international catalog (2019 upload), flagged as older (Max, 2026-11-29)."
  }
 ]

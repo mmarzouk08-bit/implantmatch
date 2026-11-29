@@ -1,0 +1,502 @@
+{
+ "connections": [
+  {
+   "id": "conn-mg-anyridge",
+   "name": "MegaGen AnyRidge (5° Morse taper with internal hex)",
+   "type": "conical-hex",
+   "claim": {
+    "src": "src-mg-anyridge-us",
+    "page": 9,
+    "quote": "Connection : 5° Morse taper",
+    "extraSrc": [
+     {
+      "src": "src-mg-anyridge-us",
+      "page": 11,
+      "quote": "Internal Hex : 2.3mm Platform"
+     }
+    ],
+    "note": "MegaGen calls it the \"Magic Five\" connection: 5° Morse taper with a 2.3 mm internal hex, the same in all AnyRidge fixtures."
+   }
+  },
+  {
+   "id": "conn-mg-bd",
+   "name": "MegaGen BlueDiamond X-FIT (30° conical with octagon)",
+   "type": "octagon",
+   "claim": {
+    "src": "src-mg-bd-tabloid-us",
+    "page": 2,
+    "quote": "First, with 30˚ internal conical arch-type keystone",
+    "note": "The older international catalog describes X-FIT as \"a 30° internal conical connection\" with an \"Arch Keystone Octa Connection\". Classed under internal octagon here; it is a conical octagon, not Straumann synOcta."
+   }
+  },
+  {
+   "id": "conn-mg-anyone-int",
+   "name": "MegaGen AnyOne Internal (11° internal hex)",
+   "type": "internal-hex",
+   "claim": {
+    "src": "src-mg-anyone-us",
+    "page": 4,
+    "quote": "single prosthetic connection for all fixture sizes with 11° internal hex connection"
+   }
+  },
+  {
+   "id": "conn-mg-anyone-ext",
+   "name": "MegaGen AnyOne External (external hex)",
+   "type": "external-hex",
+   "claim": {
+    "src": "src-mg-anyone-ext-en",
+    "page": 3,
+    "quote": "External Hex type implant",
+    "note": "From the older international AnyOne External catalog (2019 upload)."
+   }
+  }
+ ],
+ "systems": [
+  {
+   "id": "sys-mg-anyridge",
+   "manufacturer": "MegaGen",
+   "line": "AnyRidge",
+   "productStatus": "current",
+   "level": "bone-level",
+   "connectionId": "conn-mg-anyridge",
+   "claims": [
+    {
+     "src": "src-mg-anyridge-us",
+     "page": 11,
+     "quote": "(Same in all fixtures)",
+     "note": "Current US catalog (2026 printing). One connection for all AnyRidge fixture diameters."
+    }
+   ],
+   "platforms": [
+    {
+     "id": "mg-anyridge",
+     "label": "Single platform for all diameters (AnyRidge)",
+     "claim": {
+      "src": "src-mg-anyridge-us",
+      "page": 11,
+      "quote": "Internal Hex : 2.3mm Platform Diameter (Same in all fixtures)"
+     },
+     "implantDiameters": []
+    }
+   ]
+  },
+  {
+   "id": "sys-mg-bd",
+   "manufacturer": "MegaGen",
+   "line": "BlueDiamond (NC / RC)",
+   "productStatus": "current",
+   "level": "bone-level",
+   "connectionId": "conn-mg-bd",
+   "claims": [
+    {
+     "src": "src-mg-bd-tabloid-us",
+     "page": 1,
+     "quote": "A cut above the rest: Masterpiece of Implant Technology BLUEDIAMOND IMPLANT",
+     "note": "Current US product sheet. No current US BlueDiamond catalog was found; the full catalog is the older international one."
+    }
+   ],
+   "platforms": [
+    {
+     "id": "mg-bd-nc",
+     "label": "NC (BlueDiamond Ø3.3)",
+     "claim": {
+      "src": "src-mg-anyridge-us",
+      "page": 68,
+      "quote": "BLUE NC Ø3.3 AROLAN",
+      "note": "Analogs in this table are listed as \"RP Analog\" for 3D-printed models. Row read on the rendered page."
+     },
+     "implantDiameters": []
+    },
+    {
+     "id": "mg-bd-rc",
+     "label": "RC (BlueDiamond)",
+     "claim": {
+      "src": "src-mg-anyridge-us",
+      "page": 68,
+      "quote": "DIAMOND RC Ø4.1 AROLAR",
+      "note": "Analogs in this table are listed as \"RP Analog\" for 3D-printed models. Row read on the rendered page."
+     },
+     "implantDiameters": []
+    }
+   ]
+  },
+  {
+   "id": "sys-mg-anyone-int",
+   "manufacturer": "MegaGen",
+   "line": "AnyOne Internal",
+   "productStatus": "current",
+   "level": "bone-level",
+   "connectionId": "conn-mg-anyone-int",
+   "claims": [
+    {
+     "src": "src-mg-anyone-us",
+     "page": 4,
+     "quote": "single prosthetic connection for all fixture sizes",
+     "note": "US AnyOne catalog."
+    }
+   ],
+   "platforms": [
+    {
+     "id": "mg-anyone-int",
+     "label": "Single platform for all diameters (AnyOne Internal)",
+     "claim": {
+      "src": "src-mg-anyone-us",
+      "page": 4,
+      "quote": "single prosthetic connection for all fixture sizes with 11° internal hex connection"
+     },
+     "implantDiameters": []
+    }
+   ]
+  },
+  {
+   "id": "sys-mg-anyone-ext",
+   "manufacturer": "MegaGen",
+   "line": "AnyOne External (S / R / W)",
+   "productStatus": "current",
+   "level": "bone-level",
+   "connectionId": "conn-mg-anyone-ext",
+   "claims": [
+    {
+     "src": "src-mg-anyridge-us",
+     "page": 68,
+     "quote": "S Ø3.5 CEXEAS3509 AnyOne R Ø4.1 9 CEXEAR4109 External W Ø5.0 CEXEAW5009",
+     "note": "Still listed in the current US AnyRidge catalog (RP analog table)."
+    }
+   ],
+   "platforms": [
+    {
+     "id": "mg-anyone-ext-s",
+     "label": "S (AnyOne External)",
+     "claim": {
+      "src": "src-mg-anyridge-us",
+      "page": 68,
+      "quote": "S Ø3.5 CEXEAS3509",
+      "note": "Analogs in this table are listed as \"RP Analog\" for 3D-printed models. Row read on the rendered page."
+     },
+     "implantDiameters": []
+    },
+    {
+     "id": "mg-anyone-ext-r",
+     "label": "R (AnyOne External)",
+     "claim": {
+      "src": "src-mg-anyridge-us",
+      "page": 68,
+      "quote": "R Ø4.1 9 CEXEAR4109",
+      "note": "Analogs in this table are listed as \"RP Analog\" for 3D-printed models. Row read on the rendered page."
+     },
+     "implantDiameters": []
+    },
+    {
+     "id": "mg-anyone-ext-w",
+     "label": "W (AnyOne External)",
+     "claim": {
+      "src": "src-mg-anyridge-us",
+      "page": 68,
+      "quote": "W Ø5.0 CEXEAW5009",
+      "note": "Analogs in this table are listed as \"RP Analog\" for 3D-printed models. Row read on the rendered page."
+     },
+     "implantDiameters": []
+    }
+   ]
+  }
+ ],
+ "instruments": [
+  {
+   "id": "inst-mg-ar-scanabutment",
+   "kind": "scan-body",
+   "name": "Scan Abutment (AnyRidge, L 9 / 13)",
+   "manufacturer": "MegaGen",
+   "articleNumbers": [
+    "AANISR4009T",
+    "AANISR4013T"
+   ],
+   "fitsConnectionIds": [
+    "conn-mg-anyridge"
+   ],
+   "fits": [
+    {
+     "sys": "sys-mg-anyridge",
+     "plat": "mg-anyridge",
+     "src": "src-mg-anyridge-us",
+     "page": 68,
+     "section": null,
+     "quote": "9 - AANISR4009T",
+     "note": "Row \"AnyRidge Ø4.0\" in the Scan Abutment table (rendered page). Supports 3Shape, Exocad, Dental Wings."
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "inst-mg-ar-scanhealing",
+   "kind": "scan-body",
+   "name": "Scan Healing Abutment + Scan Post (AnyRidge)",
+   "manufacturer": "MegaGen",
+   "articleNumbers": [
+    "ARISH4004T",
+    "ARISH4005T",
+    "SP4007.MTN",
+    "SP5007.MTN",
+    "SP6007.MTN",
+    "SP7007.MTN"
+   ],
+   "fitsConnectionIds": [
+    "conn-mg-anyridge"
+   ],
+   "fits": [
+    {
+     "sys": "sys-mg-anyridge",
+     "plat": "mg-anyridge",
+     "src": "src-mg-anyridge-us",
+     "page": 68,
+     "section": null,
+     "quote": "Abutment Ø4.0 SP4007.MTN 4 5 ARISH4004T ARISH4005T",
+     "note": "A healing abutment that stays in and is scanned with a Scan Post on top. Profiles Ø4.0-7.0, heights 4/5/7 (ARISH…); Extra type ARNSH…."
+    }
+   ],
+   "note": "Scan Post is disposable and sold in packs of 10. Pick the Scan Post that matches the healing abutment diameter."
+  },
+  {
+   "id": "inst-mg-ar-scanabutment-c",
+   "kind": "scan-body",
+   "name": "Scan Abutment C-type (AnyRidge, for CEREC)",
+   "manufacturer": "MegaGen",
+   "articleNumbers": [
+    "ARICSS3405T",
+    "ARICSS3410T",
+    "ARICSS3420T"
+   ],
+   "fitsConnectionIds": [
+    "conn-mg-anyridge"
+   ],
+   "fits": [
+    {
+     "sys": "sys-mg-anyridge",
+     "plat": "mg-anyridge",
+     "src": "src-mg-anyridge-us",
+     "page": 68,
+     "section": null,
+     "quote": "Scan Abutmet Diameter Height Size 0.5 ARICSS3405T",
+     "note": "Catalog: \"Scan Post for Sirona Cerec users\" and \"In in Lab CAD Software, compatible with Xive Library\". Row read on the rendered page."
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "inst-mg-ar-rpanalog",
+   "kind": "analog",
+   "name": "RP Analog (AnyRidge, 3D-printed model)",
+   "manufacturer": "MegaGen",
+   "articleNumbers": [
+    "CANIAR4009"
+   ],
+   "fitsConnectionIds": [
+    "conn-mg-anyridge"
+   ],
+   "fits": [
+    {
+     "sys": "sys-mg-anyridge",
+     "plat": "mg-anyridge",
+     "src": "src-mg-anyridge-us",
+     "page": 68,
+     "section": null,
+     "quote": "AnyRidge Ø4.0 9 CANIAR4009"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "inst-mg-ar-zrgen",
+   "kind": "ti-base",
+   "name": "ZrGEN Abutment (titanium base), Hex / Non-Hex (AnyRidge)",
+   "manufacturer": "MegaGen",
+   "articleNumbers": [
+    "AANIPR4016T",
+    "AANIPR4018T",
+    "AANIPR4016NT",
+    "AANIPR4018NT"
+   ],
+   "fitsConnectionIds": [
+    "conn-mg-anyridge"
+   ],
+   "fits": [
+    {
+     "sys": "sys-mg-anyridge",
+     "plat": "mg-anyridge",
+     "src": "src-mg-anyridge-us",
+     "page": 69,
+     "section": null,
+     "quote": "0.6 6 AANIPR4016.MTN AANIPR4016T",
+     "note": "ZrGEN is MegaGen's titanium base (\"ZrGEN is the brand name of MegaGen Titanium Base\", p.67). Standard Ø4.0 and Ø4.5, several cuff and post heights; Extra type ARZX… also listed."
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "inst-mg-ar-handdriver",
+   "kind": "driver",
+   "name": "Hand Driver 1.2 Hex (AnyRidge abutment screws)",
+   "manufacturer": "MegaGen",
+   "articleNumbers": [
+    "TCMHDU1200",
+    "TCMHDS1200",
+    "TCMHDL1200",
+    "TCMHDE1200"
+   ],
+   "fitsConnectionIds": [
+    "conn-mg-anyridge"
+   ],
+   "fits": [
+    {
+     "sys": "sys-mg-anyridge",
+     "plat": "mg-anyridge",
+     "src": "src-mg-anyridge-us",
+     "page": 55,
+     "section": null,
+     "quote": "Used for all Cover Screws, all Abutment Screws",
+     "note": "Listed in the AnyRidge catalog; four lengths."
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "inst-mg-bd-rpanalog-nc",
+   "kind": "analog",
+   "name": "RP Analog NC (BlueDiamond, 3D-printed model)",
+   "manufacturer": "MegaGen",
+   "articleNumbers": [
+    "AROLAN"
+   ],
+   "fitsConnectionIds": [
+    "conn-mg-bd"
+   ],
+   "fits": [
+    {
+     "sys": "sys-mg-bd",
+     "plat": "mg-bd-nc",
+     "src": "src-mg-anyridge-us",
+     "page": 68,
+     "section": null,
+     "quote": "BLUE NC Ø3.3 AROLAN"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "inst-mg-bd-rpanalog-rc",
+   "kind": "analog",
+   "name": "RP Analog RC (BlueDiamond, 3D-printed model)",
+   "manufacturer": "MegaGen",
+   "articleNumbers": [
+    "AROLAR"
+   ],
+   "fitsConnectionIds": [
+    "conn-mg-bd"
+   ],
+   "fits": [
+    {
+     "sys": "sys-mg-bd",
+     "plat": "mg-bd-rc",
+     "src": "src-mg-anyridge-us",
+     "page": 68,
+     "section": null,
+     "quote": "DIAMOND RC Ø4.1 AROLAR"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "inst-mg-aoi-rpanalog",
+   "kind": "analog",
+   "name": "RP Analog (AnyOne Internal, 3D-printed model)",
+   "manufacturer": "MegaGen",
+   "articleNumbers": [
+    "CAOIAS3509",
+    "CAOIAR4009"
+   ],
+   "fitsConnectionIds": [
+    "conn-mg-anyone-int"
+   ],
+   "fits": [
+    {
+     "sys": "sys-mg-anyone-int",
+     "plat": "mg-anyone-int",
+     "src": "src-mg-anyridge-us",
+     "page": 68,
+     "section": null,
+     "quote": "AnyOne Only Ø3.5 CAOIAS3509 Ø4.0 9 Internal - CAOIAR4009",
+     "note": "CAOIAS3509 is for the Ø3.5 implant only; CAOIAR4009 for the others."
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "inst-mg-aoe-s-rpanalog",
+   "kind": "analog",
+   "name": "RP Analog S (AnyOne External, 3D-printed model)",
+   "manufacturer": "MegaGen",
+   "articleNumbers": [
+    "CEXEAS3509"
+   ],
+   "fitsConnectionIds": [
+    "conn-mg-anyone-ext"
+   ],
+   "fits": [
+    {
+     "sys": "sys-mg-anyone-ext",
+     "plat": "mg-anyone-ext-s",
+     "src": "src-mg-anyridge-us",
+     "page": 68,
+     "section": null,
+     "quote": "S Ø3.5 CEXEAS3509"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "inst-mg-aoe-r-rpanalog",
+   "kind": "analog",
+   "name": "RP Analog R (AnyOne External, 3D-printed model)",
+   "manufacturer": "MegaGen",
+   "articleNumbers": [
+    "CEXEAR4109"
+   ],
+   "fitsConnectionIds": [
+    "conn-mg-anyone-ext"
+   ],
+   "fits": [
+    {
+     "sys": "sys-mg-anyone-ext",
+     "plat": "mg-anyone-ext-r",
+     "src": "src-mg-anyridge-us",
+     "page": 68,
+     "section": null,
+     "quote": "R Ø4.1 9 CEXEAR4109"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "inst-mg-aoe-w-rpanalog",
+   "kind": "analog",
+   "name": "RP Analog W (AnyOne External, 3D-printed model)",
+   "manufacturer": "MegaGen",
+   "articleNumbers": [
+    "CEXEAW5009"
+   ],
+   "fitsConnectionIds": [
+    "conn-mg-anyone-ext"
+   ],
+   "fits": [
+    {
+     "sys": "sys-mg-anyone-ext",
+     "plat": "mg-anyone-ext-w",
+     "src": "src-mg-anyridge-us",
+     "page": 68,
+     "section": null,
+     "quote": "W Ø5.0 CEXEAW5009"
+    }
+   ],
+   "note": null
+  }
+ ]
+}

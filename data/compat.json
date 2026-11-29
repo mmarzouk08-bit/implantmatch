@@ -852,7 +852,7 @@
       "type": "internal-hex",
       "claim": {
         "relationship": "manufacturer-claimed",
-        "confidence": "single-source-needs-review",
+        "confidence": "verified",
         "meetsVerifiedBar": true,
         "sources": [
           "src-g2-mis-02"
@@ -871,9 +871,9 @@
         "note": "US Internal Hexagon catalog, implant pages.",
         "reviewedDate": "2026-11-29",
         "needsInput": false,
-        "humanConfirmed": false,
-        "confirmedBy": null,
-        "confirmedDate": null
+        "humanConfirmed": true,
+        "confirmedBy": "Max",
+        "confirmedDate": "2026-11-29"
       }
     },
     {
@@ -1576,7 +1576,7 @@
           ],
           "claim": {
             "relationship": "manufacturer-claimed",
-            "confidence": "single-source-needs-review",
+            "confidence": "verified",
             "meetsVerifiedBar": true,
             "sources": [
               "src-stmn-variobase-ifu-intl"
@@ -1588,9 +1588,9 @@
             "additionalEvidence": [],
             "reviewedDate": "2026-11-29",
             "needsInput": false,
-            "humanConfirmed": false,
-            "confirmedBy": null,
-            "confirmedDate": null
+            "humanConfirmed": true,
+            "confirmedBy": "Max",
+            "confirmedDate": "2026-11-29"
           }
         },
         {
@@ -15014,7 +15014,7 @@
           "platformId": "parallel-cc-np",
           "claim": {
             "relationship": "manufacturer-claimed",
-            "confidence": "single-source-needs-review",
+            "confidence": "verified",
             "meetsVerifiedBar": true,
             "sources": [
               "src-nobel-catalog-2425"
@@ -15032,9 +15032,9 @@
             ],
             "reviewedDate": "2026-11-29",
             "needsInput": false,
-            "humanConfirmed": false,
-            "confirmedBy": null,
-            "confirmedDate": null
+            "humanConfirmed": true,
+            "confirmedBy": "Max",
+            "confirmedDate": "2026-11-29"
           }
         },
         {
@@ -25640,7 +25640,7 @@
           "platformId": "exhex-41",
           "claim": {
             "relationship": "manufacturer-claimed",
-            "confidence": "single-source-needs-review",
+            "confidence": "verified",
             "meetsVerifiedBar": true,
             "sources": [
               "src-zv-digital-analogs",
@@ -25664,9 +25664,9 @@
             ],
             "reviewedDate": "2026-11-29",
             "needsInput": false,
-            "humanConfirmed": false,
-            "confirmedBy": null,
-            "confirmedDate": null
+            "humanConfirmed": true,
+            "confirmedBy": "Max",
+            "confirmedDate": "2026-11-29"
           }
         }
       ]
@@ -30647,7 +30647,7 @@
           "platformId": "jd-iconplus",
           "claim": {
             "relationship": "manufacturer-claimed",
-            "confidence": "single-source-needs-review",
+            "confidence": "verified",
             "meetsVerifiedBar": true,
             "sources": [
               "src-jd-iconplus-us"
@@ -30659,9 +30659,9 @@
             "additionalEvidence": [],
             "reviewedDate": "2026-11-29",
             "needsInput": false,
-            "humanConfirmed": false,
-            "confirmedBy": null,
-            "confirmedDate": null
+            "humanConfirmed": true,
+            "confirmedBy": "Max",
+            "confirmedDate": "2026-11-29"
           }
         }
       ]
@@ -32634,8 +32634,8 @@
           "platformId": "mg-anyone-ext-s",
           "claim": {
             "relationship": "manufacturer-claimed",
-            "confidence": "single-source-needs-review",
-            "meetsVerifiedBar": true,
+            "confidence": "unverified",
+            "meetsVerifiedBar": false,
             "sources": [
               "src-mg-anyone-ext-en",
               "src-mg-anyone-int-en"
@@ -32656,7 +32656,12 @@
             "needsInput": false,
             "humanConfirmed": false,
             "confirmedBy": null,
-            "confirmedDate": null
+            "confirmedDate": null,
+            "humanRejected": {
+              "by": "Max",
+              "date": "2026-11-29",
+              "note": null
+            }
           }
         }
       ]
@@ -32770,7 +32775,7 @@
           "platformId": "bh-30",
           "claim": {
             "relationship": "manufacturer-claimed",
-            "confidence": "single-source-needs-review",
+            "confidence": "verified",
             "meetsVerifiedBar": true,
             "sources": [
               "src-bh-prosthetic-l02008"
@@ -32782,9 +32787,9 @@
             "additionalEvidence": [],
             "reviewedDate": "2026-11-29",
             "needsInput": false,
-            "humanConfirmed": false,
-            "confirmedBy": null,
-            "confirmedDate": null
+            "humanConfirmed": true,
+            "confirmedBy": "Max",
+            "confirmedDate": "2026-11-29"
           }
         }
       ]

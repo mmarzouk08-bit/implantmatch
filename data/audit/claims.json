@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T23:49:00.727Z",
+ "generated": "2026-11-29T23:55:30.507Z",
  "sources": {
   "src-bh-conical-l02092": {
    "title": "BioHorizons Tapered Pro Conical prosthetic catalog (L02092 REV I)",
@@ -1418,7 +1418,7 @@
    "asserts": "Connection \"MIS Internal Hex (SEVEN, M4)\" exists (type recorded as \"internal-hex\")",
    "claim": {
     "relationship": "manufacturer-claimed",
-    "confidence": "single-source-needs-review",
+    "confidence": "verified",
     "meetsVerifiedBar": true,
     "needsInput": false,
     "sources": [
@@ -2001,7 +2001,7 @@
    "asserts": "Straumann Bone Level (BL) and Bone Level Tapered (BLT) has platform \"SC (Small CrossFit, BLT 2.9 mm only)\" with implant diameter(s) 2.9 mm",
    "claim": {
     "relationship": "manufacturer-claimed",
-    "confidence": "single-source-needs-review",
+    "confidence": "verified",
     "meetsVerifiedBar": true,
     "needsInput": false,
     "sources": [
@@ -12725,7 +12725,7 @@
    "platformId": "parallel-cc-np",
    "claim": {
     "relationship": "manufacturer-claimed",
-    "confidence": "single-source-needs-review",
+    "confidence": "verified",
     "meetsVerifiedBar": true,
     "needsInput": false,
     "sources": [
@@ -24326,7 +24326,7 @@
    "platformId": "exhex-41",
    "claim": {
     "relationship": "manufacturer-claimed",
-    "confidence": "single-source-needs-review",
+    "confidence": "verified",
     "meetsVerifiedBar": true,
     "needsInput": false,
     "sources": [
@@ -28712,7 +28712,7 @@
    "platformId": "jd-iconplus",
    "claim": {
     "relationship": "manufacturer-claimed",
-    "confidence": "single-source-needs-review",
+    "confidence": "verified",
     "meetsVerifiedBar": true,
     "needsInput": false,
     "sources": [
@@ -30277,8 +30277,8 @@
    "platformId": "mg-anyone-ext-s",
    "claim": {
     "relationship": "manufacturer-claimed",
-    "confidence": "single-source-needs-review",
-    "meetsVerifiedBar": true,
+    "confidence": "unverified",
+    "meetsVerifiedBar": false,
     "needsInput": false,
     "sources": [
      "src-mg-anyone-ext-en",
@@ -30379,7 +30379,7 @@
    "platformId": "bh-30",
    "claim": {
     "relationship": "manufacturer-claimed",
-    "confidence": "single-source-needs-review",
+    "confidence": "verified",
     "meetsVerifiedBar": true,
     "needsInput": false,
     "sources": [

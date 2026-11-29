@@ -1,6 +1,6 @@
 {
  "format": "implantmatch-confirmations-v1",
- "exported": "2026-11-29T23:42:17.062Z",
+ "exported": "2026-11-29T23:54:54.029Z",
  "by": "Max",
  "confirmations": [
   {
@@ -200,6 +200,48 @@
    "decision": "confirmed",
    "date": "2026-11-29",
    "quote": "platforms, 3.0mm and 3.4mm, as Implant Direct’s InterActive implant."
+  },
+  {
+   "key": "conn:conn-mis-ihex",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "SEVEN Implant Internal Hex. Ø3.30 NP"
+  },
+  {
+   "key": "plat:sys-stmn-bl/sc",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "SC (Small CrossFit®) Parts labeled SC"
+  },
+  {
+   "key": "fit:inst-nobel-cc-np-desktop-locator@parallel-cc-np",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "NP 300457 300470"
+  },
+  {
+   "key": "fit:inst-zv-exhex-41-digital-analog@exhex-41",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "4.1 MM (D) ILA20"
+  },
+  {
+   "key": "fit:inst-jd-iconplus-scanbody@jd-iconplus",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "ICSBCEC. ScanBody Engaging JDIcon Plus"
+  },
+  {
+   "key": "fit:inst-bh-30-psa@bh-30",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "TP3PSA 3.0mm platform"
+  },
+  {
+   "key": "fit:inst-mg-aoe-s-scanabutment@mg-anyone-ext-s",
+   "decision": "rejected",
+   "date": "2026-11-29",
+   "quote": "9 AEXESS4009T"
   }
  ]
 }

@@ -455,5 +455,29 @@
   "documentVersionOrDate": "Rev.00 (2019 upload)",
   "textFile": "sources/text/0938d9129dce-Anyone-Internal_engweb.pdf.txt",
   "staleFlag": "Older international catalog (2019 upload), flagged as older (Max, 2026-11-29)."
+ },
+ {
+  "id": "src-jd-nasal",
+  "title": "JDNasal Product Catalogue (EN)",
+  "publisher": "JDentalCare",
+  "url": "https://jdentalcare.com/wp-content/uploads/2025/05/JDNasal_Product-Catalogue.pdf",
+  "documentVersionOrDate": "REV.22 of 2025-04-02",
+  "textFile": "sources/text/e4262538f5a1-JDNasal_Product-Catalogue.pdf.txt"
+ },
+ {
+  "id": "src-jd-pterygo",
+  "title": "JDPterygo Product Catalogue (EN)",
+  "publisher": "JDentalCare",
+  "url": "https://jdentalcare.com/public/Cataloghi/EN/JDPterygo_Product-Catalogue.pdf",
+  "documentVersionOrDate": "REV.17 of 2026-07-21",
+  "textFile": "sources/text/837344783a8d-JDPterygo_Product-Catalogue.pdf.txt"
+ },
+ {
+  "id": "src-jd-iconplust",
+  "title": "JDIcon Plus T Product Catalogue (EN)",
+  "publisher": "JDentalCare",
+  "url": "https://jdentalcare.com/public/Cataloghi/EN/JDIcon-Plus-T_Product-Catalogue.pdf",
+  "documentVersionOrDate": "REV.11 of 2026-07-21",
+  "textFile": "sources/text/7d9fa287c1b6-JDIcon-Plus-T_Product-Catalogue.pdf.txt"
  }
 ]

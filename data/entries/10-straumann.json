@@ -2220,6 +2220,101 @@
      "ready": false,
      "checkArticles": false,
      "note": "IFU statement is general to Variobase ASC components, not BLX-platform specific."
+    },
+    {
+     "sys": "sys-stmn-bl",
+     "plat": "nc",
+     "src": "src-stmn-702087",
+     "page": 39,
+     "section": "3.2.1 Final insertion of single-unit restorations on Variobase® for Crown and Variobase® for Crown AS",
+     "quote": "Tighten the screw to 35 Ncm using either the SCS or AS Screwdriver",
+     "ready": false,
+     "checkArticles": false,
+     "note": "The guide says this for Variobase for Crown and Crown AS generally, not per platform; listed because a NC Variobase for Crown AS exists (same guide). Use the AS driver for the angled screw, the SCS driver for straight screws.",
+     "extraSrc": [
+      {
+       "src": "src-stmn-702087",
+       "page": 50,
+       "section": "4.2 AUXILIARIES AND INSTRUMENTS",
+       "quote": "046.787 Screwdriver AS for Ratchet, short"
+      }
+     ]
+    },
+    {
+     "sys": "sys-stmn-bl",
+     "plat": "rc",
+     "src": "src-stmn-702087",
+     "page": 39,
+     "section": "3.2.1 Final insertion of single-unit restorations on Variobase® for Crown and Variobase® for Crown AS",
+     "quote": "Tighten the screw to 35 Ncm using either the SCS or AS Screwdriver",
+     "ready": false,
+     "checkArticles": false,
+     "note": "The guide says this for Variobase for Crown and Crown AS generally, not per platform; listed because a RC Variobase for Crown AS exists (same guide). Use the AS driver for the angled screw, the SCS driver for straight screws.",
+     "extraSrc": [
+      {
+       "src": "src-stmn-702087",
+       "page": 50,
+       "section": "4.2 AUXILIARIES AND INSTRUMENTS",
+       "quote": "046.787 Screwdriver AS for Ratchet, short"
+      }
+     ]
+    },
+    {
+     "sys": "sys-stmn-tl-nnc",
+     "plat": "nnc",
+     "src": "src-stmn-702087",
+     "page": 39,
+     "section": "3.2.1 Final insertion of single-unit restorations on Variobase® for Crown and Variobase® for Crown AS",
+     "quote": "Tighten the screw to 35 Ncm using either the SCS or AS Screwdriver",
+     "ready": false,
+     "checkArticles": false,
+     "note": "The guide says this for Variobase for Crown and Crown AS generally, not per platform; listed because a NNC Variobase for Crown AS exists (same guide). Use the AS driver for the angled screw, the SCS driver for straight screws.",
+     "extraSrc": [
+      {
+       "src": "src-stmn-702087",
+       "page": 50,
+       "section": "4.2 AUXILIARIES AND INSTRUMENTS",
+       "quote": "046.787 Screwdriver AS for Ratchet, short"
+      }
+     ]
+    },
+    {
+     "sys": "sys-stmn-tl",
+     "plat": "rn",
+     "src": "src-stmn-702087",
+     "page": 39,
+     "section": "3.2.1 Final insertion of single-unit restorations on Variobase® for Crown and Variobase® for Crown AS",
+     "quote": "Tighten the screw to 35 Ncm using either the SCS or AS Screwdriver",
+     "ready": false,
+     "checkArticles": false,
+     "note": "The guide says this for Variobase for Crown and Crown AS generally, not per platform; listed because a RN Variobase for Crown AS exists (same guide). Use the AS driver for the angled screw, the SCS driver for straight screws.",
+     "extraSrc": [
+      {
+       "src": "src-stmn-702087",
+       "page": 50,
+       "section": "4.2 AUXILIARIES AND INSTRUMENTS",
+       "quote": "046.787 Screwdriver AS for Ratchet, short"
+      }
+     ]
+    },
+    {
+     "sys": "sys-stmn-tl",
+     "plat": "wn",
+     "src": "src-stmn-702087",
+     "page": 39,
+     "section": "3.2.1 Final insertion of single-unit restorations on Variobase® for Crown and Variobase® for Crown AS",
+     "quote": "Tighten the screw to 35 Ncm using either the SCS or AS Screwdriver",
+     "ready": false,
+     "checkArticles": false,
+     "note": "The guide says this for Variobase for Crown and Crown AS generally, not per platform; listed because a WN Variobase for Crown AS exists (same guide). Use the AS driver for the angled screw, the SCS driver for straight screws.",
+     "extraSrc": [
+      {
+       "src": "src-stmn-702087",
+       "page": 50,
+       "section": "4.2 AUXILIARIES AND INSTRUMENTS",
+       "quote": "046.787 Screwdriver AS for Ratchet, short"
+      }
+     ]
     }
    ]
   }

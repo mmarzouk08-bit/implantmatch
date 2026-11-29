@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T07:56:49.585Z",
+ "generated": "2026-11-29T08:36:51.349Z",
  "sources": {
   "src-bh-conical-l02092": {
    "title": "BioHorizons Tapered Pro Conical prosthetic catalog (L02092 REV I)",
@@ -127,6 +127,15 @@
    "textFile": "sources/text/e737af828cff-JDIcon-Plus_US_Product-Catalogue.pdf.txt",
    "rawTextFile": "sources/text/e737af828cff-JDIcon-Plus_US_Product-Catalogue.pdf.raw.txt"
   },
+  "src-jd-iconplust": {
+   "title": "JDIcon Plus T Product Catalogue (EN)",
+   "url": "https://jdentalcare.com/public/Cataloghi/EN/JDIcon-Plus-T_Product-Catalogue.pdf",
+   "filename": null,
+   "contentHash": "sha256:7d9fa287c1b66c947cf167c2afaf4394ff81b236f05716c0cb5f2c7eca9c2f5a",
+   "localFile": "sources/fetched/7d9fa287c1b6-JDIcon-Plus-T_Product-Catalogue.pdf",
+   "textFile": "sources/text/7d9fa287c1b6-JDIcon-Plus-T_Product-Catalogue.pdf.txt",
+   "rawTextFile": "sources/text/7d9fa287c1b6-JDIcon-Plus-T_Product-Catalogue.pdf.raw.txt"
+  },
   "src-jd-iconultras": {
    "title": "JDIcon Ultra S Product Catalogue (EN)",
    "url": "https://jdentalcare.com/public/Cataloghi/EN/JDIcon-Ultra-S_Product-Catalogue.pdf",
@@ -135,6 +144,15 @@
    "localFile": "sources/fetched/4493261f5d19-JDIcon-Ultra-S_Product-Catalogue.pdf",
    "textFile": "sources/text/4493261f5d19-JDIcon-Ultra-S_Product-Catalogue.pdf.txt",
    "rawTextFile": "sources/text/4493261f5d19-JDIcon-Ultra-S_Product-Catalogue.pdf.raw.txt"
+  },
+  "src-jd-nasal": {
+   "title": "JDNasal Product Catalogue (EN)",
+   "url": "https://jdentalcare.com/wp-content/uploads/2025/05/JDNasal_Product-Catalogue.pdf",
+   "filename": null,
+   "contentHash": "sha256:e4262538f5a1919d5cfeb0317b891b7fcd515070e687ee7fbf0cf1102ba73426",
+   "localFile": "sources/fetched/e4262538f5a1-JDNasal_Product-Catalogue.pdf",
+   "textFile": "sources/text/e4262538f5a1-JDNasal_Product-Catalogue.pdf.txt",
+   "rawTextFile": "sources/text/e4262538f5a1-JDNasal_Product-Catalogue.pdf.raw.txt"
   },
   "src-jd-nex": {
    "title": "JDNeX Product Catalogue (EN)",
@@ -154,6 +172,15 @@
    "textFile": "sources/text/5edfb9f54019-JDOcta_Product-Catalogue.pdf.txt",
    "rawTextFile": "sources/text/5edfb9f54019-JDOcta_Product-Catalogue.pdf.raw.txt"
   },
+  "src-jd-pterygo": {
+   "title": "JDPterygo Product Catalogue (EN)",
+   "url": "https://jdentalcare.com/public/Cataloghi/EN/JDPterygo_Product-Catalogue.pdf",
+   "filename": null,
+   "contentHash": "sha256:837344783a8d87f3fd1869a838f85704cf9997629602797f854c1ba4ec4a3f94",
+   "localFile": "sources/fetched/837344783a8d-JDPterygo_Product-Catalogue.pdf",
+   "textFile": "sources/text/837344783a8d-JDPterygo_Product-Catalogue.pdf.txt",
+   "rawTextFile": "sources/text/837344783a8d-JDPterygo_Product-Catalogue.pdf.raw.txt"
+  },
   "src-mg-anyone-ext-en": {
    "title": "MegaGen AnyOne External Catalog (EN, international)",
    "url": "https://imegagen.com/wp-content/uploads/2019/09/Anyone-External_engweb.pdf",
@@ -162,6 +189,15 @@
    "localFile": "sources/fetched/84d7dd2164b2-Anyone-External_engweb.pdf",
    "textFile": "sources/text/84d7dd2164b2-Anyone-External_engweb.pdf.txt",
    "rawTextFile": "sources/text/84d7dd2164b2-Anyone-External_engweb.pdf.raw.txt"
+  },
+  "src-mg-anyone-int-en": {
+   "title": "MegaGen AnyOne Internal Catalog (EN, international)",
+   "url": "https://imegagen.com/wp-content/uploads/2019/08/Anyone-Internal_engweb.pdf",
+   "filename": null,
+   "contentHash": "sha256:0938d9129dce3d3b9624945b984adf45cbfbca8875f1d987b6fe1b433be569d4",
+   "localFile": "sources/fetched/0938d9129dce-Anyone-Internal_engweb.pdf",
+   "textFile": "sources/text/0938d9129dce-Anyone-Internal_engweb.pdf.txt",
+   "rawTextFile": "sources/text/0938d9129dce-Anyone-Internal_engweb.pdf.raw.txt"
   },
   "src-mg-anyone-us": {
    "title": "MegaGen AnyOne Catalog (MegaGen America, US)",
@@ -180,6 +216,15 @@
    "localFile": "sources/fetched/cffa9db50c77-AR_Catalog.pdf",
    "textFile": "sources/text/cffa9db50c77-AR_Catalog.pdf.txt",
    "rawTextFile": "sources/text/cffa9db50c77-AR_Catalog.pdf.raw.txt"
+  },
+  "src-mg-bd-en": {
+   "title": "MegaGen BlueDiamond Implant Catalog (EN, international)",
+   "url": "https://imegagen.com/mx/wp-content/uploads/sites/28/2019/09/BD-Implant_EN_rev.01_0514_compressed.pdf",
+   "filename": null,
+   "contentHash": "sha256:42cba0add9baafc3f56fee347867a5b78df9aebd3a388ca3c3897c1f84b59e5c",
+   "localFile": "sources/fetched/42cba0add9ba-BD-Implant_EN_rev.01_0514_compressed.pdf",
+   "textFile": "sources/text/42cba0add9ba-BD-Implant_EN_rev.01_0514_compressed.pdf.txt",
+   "rawTextFile": "sources/text/42cba0add9ba-BD-Implant_EN_rev.01_0514_compressed.pdf.raw.txt"
   },
   "src-mg-bd-tabloid-us": {
    "title": "MegaGen BlueDiamond Implant tabloid (MegaGen America, US)",
@@ -2661,7 +2706,43 @@
   },
   {
    "key": "sys:sys-jd-evoplus:0",
-   "asserts": "JDentalCare (JD) JDEvolution Plus has product status \"current\" and uses connection conn-jd-evo",
+   "asserts": "JDentalCare (JD) JDEvolution Plus (also JDNasal, JDPterygo Ø4.0) has product status \"current\" and uses connection conn-jd-evo",
+   "claim": {
+    "relationship": "manufacturer-claimed",
+    "confidence": "single-source-needs-review",
+    "meetsVerifiedBar": true,
+    "needsInput": false,
+    "sources": [
+     "src-jd-nasal"
+    ],
+    "evidence": {
+     "quote": "JDNasal connection is compatible with JDEvolution Plus implant line, so please refer to JDEvolution Plus catalogue",
+     "location": "p. 3"
+    },
+    "additionalEvidence": []
+   }
+  },
+  {
+   "key": "sys:sys-jd-evoplus:1",
+   "asserts": "JDentalCare (JD) JDEvolution Plus (also JDNasal, JDPterygo Ø4.0) has product status \"current\" and uses connection conn-jd-evo",
+   "claim": {
+    "relationship": "manufacturer-claimed",
+    "confidence": "single-source-needs-review",
+    "meetsVerifiedBar": true,
+    "needsInput": false,
+    "sources": [
+     "src-jd-pterygo"
+    ],
+    "evidence": {
+     "quote": "JDPterygo Ø 4mm connection is compatible with JDEvolution Plus, so please refer to JDEvolution Plus catalogue",
+     "location": "p. 4"
+    },
+    "additionalEvidence": []
+   }
+  },
+  {
+   "key": "sys:sys-jd-evoplus:2",
+   "asserts": "JDentalCare (JD) JDEvolution Plus (also JDNasal, JDPterygo Ø4.0) has product status \"current\" and uses connection conn-jd-evo",
    "claim": {
     "relationship": "manufacturer-claimed",
     "confidence": "single-source-needs-review",
@@ -2679,7 +2760,7 @@
   },
   {
    "key": "plat:sys-jd-evoplus/jd-evoplus",
-   "asserts": "JDentalCare (JD) JDEvolution Plus has platform \"Single platform for all diameters (JDEvolution Plus, 3.4 mm interface)\" with implant diameter(s) 3.7, 4.0, 4.3, 5.0, 6.0 mm",
+   "asserts": "JDentalCare (JD) JDEvolution Plus (also JDNasal, JDPterygo Ø4.0) has platform \"Single platform for all diameters (JDEvolution Plus, 3.4 mm interface)\" with implant diameter(s) 3.7, 4.0, 4.3, 5.0, 6.0 mm",
    "claim": {
     "relationship": "manufacturer-claimed",
     "confidence": "single-source-needs-review",
@@ -2766,7 +2847,25 @@
   },
   {
    "key": "sys:sys-jd-evos:0",
-   "asserts": "JDentalCare (JD) JDEvolution S (Ø 3.2 / 3.25) has product status \"current\" and uses connection conn-jd-evos",
+   "asserts": "JDentalCare (JD) JDEvolution S (Ø 3.2 / 3.25; also JDPterygo Ø3.3) has product status \"current\" and uses connection conn-jd-evos",
+   "claim": {
+    "relationship": "manufacturer-claimed",
+    "confidence": "single-source-needs-review",
+    "meetsVerifiedBar": true,
+    "needsInput": false,
+    "sources": [
+     "src-jd-pterygo"
+    ],
+    "evidence": {
+     "quote": "3mm connection is compatible with JDEvolution S, so please refer to JDEvolution S catalogue",
+     "location": "p. 4"
+    },
+    "additionalEvidence": []
+   }
+  },
+  {
+   "key": "sys:sys-jd-evos:1",
+   "asserts": "JDentalCare (JD) JDEvolution S (Ø 3.2 / 3.25; also JDPterygo Ø3.3) has product status \"current\" and uses connection conn-jd-evos",
    "claim": {
     "relationship": "manufacturer-claimed",
     "confidence": "single-source-needs-review",
@@ -2784,7 +2883,7 @@
   },
   {
    "key": "plat:sys-jd-evos/jd-evos",
-   "asserts": "JDentalCare (JD) JDEvolution S (Ø 3.2 / 3.25) has platform \"Narrow platform (JDEvolution S, 3.0 mm interface)\" with implant diameter(s) 3.25 mm",
+   "asserts": "JDentalCare (JD) JDEvolution S (Ø 3.2 / 3.25; also JDPterygo Ø3.3) has platform \"Narrow platform (JDEvolution S, 3.0 mm interface)\" with implant diameter(s) 3.25 mm",
    "claim": {
     "relationship": "manufacturer-claimed",
     "confidence": "single-source-needs-review",
@@ -2873,7 +2972,25 @@
   },
   {
    "key": "sys:sys-jd-iconplus:0",
-   "asserts": "JDentalCare (JD) JDIcon Plus has product status \"current\" and uses connection conn-jd-iconplus",
+   "asserts": "JDentalCare (JD) JDIcon Plus (also JDIcon Plus T) has product status \"current\" and uses connection conn-jd-iconplus",
+   "claim": {
+    "relationship": "manufacturer-claimed",
+    "confidence": "single-source-needs-review",
+    "meetsVerifiedBar": true,
+    "needsInput": false,
+    "sources": [
+     "src-jd-iconplust"
+    ],
+    "evidence": {
+     "quote": "Note: All the prosthetic components are the same as JDIcon Plus implant line",
+     "location": "p. 3"
+    },
+    "additionalEvidence": []
+   }
+  },
+  {
+   "key": "sys:sys-jd-iconplus:1",
+   "asserts": "JDentalCare (JD) JDIcon Plus (also JDIcon Plus T) has product status \"current\" and uses connection conn-jd-iconplus",
    "claim": {
     "relationship": "manufacturer-claimed",
     "confidence": "single-source-needs-review",
@@ -2891,7 +3008,7 @@
   },
   {
    "key": "plat:sys-jd-iconplus/jd-iconplus",
-   "asserts": "JDentalCare (JD) JDIcon Plus has platform \"Single platform for all diameters (JDIcon Plus)\" with implant diameter(s) 3.7, 4.3, 5.0 mm",
+   "asserts": "JDentalCare (JD) JDIcon Plus (also JDIcon Plus T) has platform \"Single platform for all diameters (JDIcon Plus)\" with implant diameter(s) 3.7, 4.3, 5.0 mm",
    "claim": {
     "relationship": "manufacturer-claimed",
     "confidence": "single-source-needs-review",
@@ -6361,6 +6478,206 @@
      "location": "p. 6"
     },
     "additionalEvidence": []
+   }
+  },
+  {
+   "key": "fit:inst-stmn-as-driver@nc",
+   "asserts": "driver \"AS Screwdriver (for Variobase AS / angled screw channel)\" (Straumann; art. 046.786, 046.787, 046.788, 046.789, 046.790, 046.791) fits Straumann Bone Level (BL) and Bone Level Tapered (BLT), platform NC (Narrow CrossFit)",
+   "instrument": {
+    "id": "inst-stmn-as-driver",
+    "kind": "driver",
+    "name": "AS Screwdriver (for Variobase AS / angled screw channel)",
+    "manufacturer": "Straumann",
+    "articleNumbers": [
+     "046.786",
+     "046.787",
+     "046.788",
+     "046.789",
+     "046.790",
+     "046.791"
+    ]
+   },
+   "systemId": "sys-stmn-bl",
+   "platformId": "nc",
+   "claim": {
+    "relationship": "manufacturer-claimed",
+    "confidence": "single-source-needs-review",
+    "meetsVerifiedBar": false,
+    "needsInput": false,
+    "sources": [
+     "src-stmn-702087"
+    ],
+    "evidence": {
+     "quote": "Tighten the screw to 35 Ncm using either the SCS or AS Screwdriver",
+     "location": "p. 39, § 3.2.1 Final insertion of single-unit restorations on Variobase® for Crown and Variobase® for Crown AS"
+    },
+    "additionalEvidence": [
+     {
+      "source": "src-stmn-702087",
+      "quote": "046.787 Screwdriver AS for Ratchet, short",
+      "location": "p. 50, § 4.2 AUXILIARIES AND INSTRUMENTS"
+     }
+    ]
+   }
+  },
+  {
+   "key": "fit:inst-stmn-as-driver@rc",
+   "asserts": "driver \"AS Screwdriver (for Variobase AS / angled screw channel)\" (Straumann; art. 046.786, 046.787, 046.788, 046.789, 046.790, 046.791) fits Straumann Bone Level (BL) and Bone Level Tapered (BLT), platform RC (Regular CrossFit)",
+   "instrument": {
+    "id": "inst-stmn-as-driver",
+    "kind": "driver",
+    "name": "AS Screwdriver (for Variobase AS / angled screw channel)",
+    "manufacturer": "Straumann",
+    "articleNumbers": [
+     "046.786",
+     "046.787",
+     "046.788",
+     "046.789",
+     "046.790",
+     "046.791"
+    ]
+   },
+   "systemId": "sys-stmn-bl",
+   "platformId": "rc",
+   "claim": {
+    "relationship": "manufacturer-claimed",
+    "confidence": "single-source-needs-review",
+    "meetsVerifiedBar": false,
+    "needsInput": false,
+    "sources": [
+     "src-stmn-702087"
+    ],
+    "evidence": {
+     "quote": "Tighten the screw to 35 Ncm using either the SCS or AS Screwdriver",
+     "location": "p. 39, § 3.2.1 Final insertion of single-unit restorations on Variobase® for Crown and Variobase® for Crown AS"
+    },
+    "additionalEvidence": [
+     {
+      "source": "src-stmn-702087",
+      "quote": "046.787 Screwdriver AS for Ratchet, short",
+      "location": "p. 50, § 4.2 AUXILIARIES AND INSTRUMENTS"
+     }
+    ]
+   }
+  },
+  {
+   "key": "fit:inst-stmn-as-driver@nnc",
+   "asserts": "driver \"AS Screwdriver (for Variobase AS / angled screw channel)\" (Straumann; art. 046.786, 046.787, 046.788, 046.789, 046.790, 046.791) fits Straumann Tissue Level Standard Plus NNC (Narrow Neck CrossFit), platform NNC (Narrow Neck CrossFit, shoulder Ø 3.5 mm)",
+   "instrument": {
+    "id": "inst-stmn-as-driver",
+    "kind": "driver",
+    "name": "AS Screwdriver (for Variobase AS / angled screw channel)",
+    "manufacturer": "Straumann",
+    "articleNumbers": [
+     "046.786",
+     "046.787",
+     "046.788",
+     "046.789",
+     "046.790",
+     "046.791"
+    ]
+   },
+   "systemId": "sys-stmn-tl-nnc",
+   "platformId": "nnc",
+   "claim": {
+    "relationship": "manufacturer-claimed",
+    "confidence": "single-source-needs-review",
+    "meetsVerifiedBar": false,
+    "needsInput": false,
+    "sources": [
+     "src-stmn-702087"
+    ],
+    "evidence": {
+     "quote": "Tighten the screw to 35 Ncm using either the SCS or AS Screwdriver",
+     "location": "p. 39, § 3.2.1 Final insertion of single-unit restorations on Variobase® for Crown and Variobase® for Crown AS"
+    },
+    "additionalEvidence": [
+     {
+      "source": "src-stmn-702087",
+      "quote": "046.787 Screwdriver AS for Ratchet, short",
+      "location": "p. 50, § 4.2 AUXILIARIES AND INSTRUMENTS"
+     }
+    ]
+   }
+  },
+  {
+   "key": "fit:inst-stmn-as-driver@rn",
+   "asserts": "driver \"AS Screwdriver (for Variobase AS / angled screw channel)\" (Straumann; art. 046.786, 046.787, 046.788, 046.789, 046.790, 046.791) fits Straumann Tissue Level Standard and Standard Plus (RN, WN), platform RN (Regular Neck, shoulder Ø 4.8 mm)",
+   "instrument": {
+    "id": "inst-stmn-as-driver",
+    "kind": "driver",
+    "name": "AS Screwdriver (for Variobase AS / angled screw channel)",
+    "manufacturer": "Straumann",
+    "articleNumbers": [
+     "046.786",
+     "046.787",
+     "046.788",
+     "046.789",
+     "046.790",
+     "046.791"
+    ]
+   },
+   "systemId": "sys-stmn-tl",
+   "platformId": "rn",
+   "claim": {
+    "relationship": "manufacturer-claimed",
+    "confidence": "single-source-needs-review",
+    "meetsVerifiedBar": false,
+    "needsInput": false,
+    "sources": [
+     "src-stmn-702087"
+    ],
+    "evidence": {
+     "quote": "Tighten the screw to 35 Ncm using either the SCS or AS Screwdriver",
+     "location": "p. 39, § 3.2.1 Final insertion of single-unit restorations on Variobase® for Crown and Variobase® for Crown AS"
+    },
+    "additionalEvidence": [
+     {
+      "source": "src-stmn-702087",
+      "quote": "046.787 Screwdriver AS for Ratchet, short",
+      "location": "p. 50, § 4.2 AUXILIARIES AND INSTRUMENTS"
+     }
+    ]
+   }
+  },
+  {
+   "key": "fit:inst-stmn-as-driver@wn",
+   "asserts": "driver \"AS Screwdriver (for Variobase AS / angled screw channel)\" (Straumann; art. 046.786, 046.787, 046.788, 046.789, 046.790, 046.791) fits Straumann Tissue Level Standard and Standard Plus (RN, WN), platform WN (Wide Neck, shoulder Ø 6.5 mm)",
+   "instrument": {
+    "id": "inst-stmn-as-driver",
+    "kind": "driver",
+    "name": "AS Screwdriver (for Variobase AS / angled screw channel)",
+    "manufacturer": "Straumann",
+    "articleNumbers": [
+     "046.786",
+     "046.787",
+     "046.788",
+     "046.789",
+     "046.790",
+     "046.791"
+    ]
+   },
+   "systemId": "sys-stmn-tl",
+   "platformId": "wn",
+   "claim": {
+    "relationship": "manufacturer-claimed",
+    "confidence": "single-source-needs-review",
+    "meetsVerifiedBar": false,
+    "needsInput": false,
+    "sources": [
+     "src-stmn-702087"
+    ],
+    "evidence": {
+     "quote": "Tighten the screw to 35 Ncm using either the SCS or AS Screwdriver",
+     "location": "p. 39, § 3.2.1 Final insertion of single-unit restorations on Variobase® for Crown and Variobase® for Crown AS"
+    },
+    "additionalEvidence": [
+     {
+      "source": "src-stmn-702087",
+      "quote": "046.787 Screwdriver AS for Ratchet, short",
+      "location": "p. 50, § 4.2 AUXILIARIES AND INSTRUMENTS"
+     }
+    ]
    }
   },
   {
@@ -24025,7 +24342,7 @@
   },
   {
    "key": "fit:inst-jd-evoplus-scanbody@jd-evoplus",
-   "asserts": "scan-body \"ScanBody Engaging (JDEvolution Plus)\" (JDentalCare (JD); art. EVSBCEC:) fits JDentalCare (JD) JDEvolution Plus, platform Single platform for all diameters (JDEvolution Plus, 3.4 mm interface)",
+   "asserts": "scan-body \"ScanBody Engaging (JDEvolution Plus)\" (JDentalCare (JD); art. EVSBCEC:) fits JDentalCare (JD) JDEvolution Plus (also JDNasal, JDPterygo Ø4.0), platform Single platform for all diameters (JDEvolution Plus, 3.4 mm interface)",
    "instrument": {
     "id": "inst-jd-evoplus-scanbody",
     "kind": "scan-body",
@@ -24054,7 +24371,7 @@
   },
   {
    "key": "fit:inst-jd-evoplus-scanpost@jd-evoplus",
-   "asserts": "scan-body \"ScanPost (JDEvolution Plus)\" (JDentalCare (JD); art. EVSCPC:) fits JDentalCare (JD) JDEvolution Plus, platform Single platform for all diameters (JDEvolution Plus, 3.4 mm interface)",
+   "asserts": "scan-body \"ScanPost (JDEvolution Plus)\" (JDentalCare (JD); art. EVSCPC:) fits JDentalCare (JD) JDEvolution Plus (also JDNasal, JDPterygo Ø4.0), platform Single platform for all diameters (JDEvolution Plus, 3.4 mm interface)",
    "instrument": {
     "id": "inst-jd-evoplus-scanpost",
     "kind": "scan-body",
@@ -24083,7 +24400,7 @@
   },
   {
    "key": "fit:inst-jd-evoplus-replica-cadcam@jd-evoplus",
-   "asserts": "analog \"Implant Replica CAD CAM New (JDEvolution Plus, printed model)\" (JDentalCare (JD); art. EVANCN:) fits JDentalCare (JD) JDEvolution Plus, platform Single platform for all diameters (JDEvolution Plus, 3.4 mm interface)",
+   "asserts": "analog \"Implant Replica CAD CAM New (JDEvolution Plus, printed model)\" (JDentalCare (JD); art. EVANCN:) fits JDentalCare (JD) JDEvolution Plus (also JDNasal, JDPterygo Ø4.0), platform Single platform for all diameters (JDEvolution Plus, 3.4 mm interface)",
    "instrument": {
     "id": "inst-jd-evoplus-replica-cadcam",
     "kind": "analog",
@@ -24112,7 +24429,7 @@
   },
   {
    "key": "fit:inst-jd-evoplus-replica@jd-evoplus",
-   "asserts": "analog \"Implant Replica (JDEvolution Plus)\" (JDentalCare (JD); art. EVAN:) fits JDentalCare (JD) JDEvolution Plus, platform Single platform for all diameters (JDEvolution Plus, 3.4 mm interface)",
+   "asserts": "analog \"Implant Replica (JDEvolution Plus)\" (JDentalCare (JD); art. EVAN:) fits JDentalCare (JD) JDEvolution Plus (also JDNasal, JDPterygo Ø4.0), platform Single platform for all diameters (JDEvolution Plus, 3.4 mm interface)",
    "instrument": {
     "id": "inst-jd-evoplus-replica",
     "kind": "analog",
@@ -24141,7 +24458,7 @@
   },
   {
    "key": "fit:inst-jd-evoplus-interface@jd-evoplus",
-   "asserts": "ti-base \"Interface Engaging / Non Engaging (JDEvolution Plus)\" (JDentalCare (JD); art. EVINTEC:, EVINTNEC:) fits JDentalCare (JD) JDEvolution Plus, platform Single platform for all diameters (JDEvolution Plus, 3.4 mm interface)",
+   "asserts": "ti-base \"Interface Engaging / Non Engaging (JDEvolution Plus)\" (JDentalCare (JD); art. EVINTEC:, EVINTNEC:) fits JDentalCare (JD) JDEvolution Plus (also JDNasal, JDPterygo Ø4.0), platform Single platform for all diameters (JDEvolution Plus, 3.4 mm interface)",
    "instrument": {
     "id": "inst-jd-evoplus-interface",
     "kind": "ti-base",
@@ -24286,7 +24603,7 @@
   },
   {
    "key": "fit:inst-jd-evsdpf@jd-evos",
-   "asserts": "driver \"Prosthetic Driver for JDTorque (EVSDPF, L 15-60)\" (JDentalCare (JD); art. EVSDPF15, EVSDPF20, EVSDPF25, EVSDPF35, EVSDPF60) fits JDentalCare (JD) JDEvolution S (Ø 3.2 / 3.25), platform Narrow platform (JDEvolution S, 3.0 mm interface)",
+   "asserts": "driver \"Prosthetic Driver for JDTorque (EVSDPF, L 15-60)\" (JDentalCare (JD); art. EVSDPF15, EVSDPF20, EVSDPF25, EVSDPF35, EVSDPF60) fits JDentalCare (JD) JDEvolution S (Ø 3.2 / 3.25; also JDPterygo Ø3.3), platform Narrow platform (JDEvolution S, 3.0 mm interface)",
    "instrument": {
     "id": "inst-jd-evsdpf",
     "kind": "driver",
@@ -24352,7 +24669,7 @@
   },
   {
    "key": "fit:inst-jd-evsdpf@jd-iconplus",
-   "asserts": "driver \"Prosthetic Driver for JDTorque (EVSDPF, L 15-60)\" (JDentalCare (JD); art. EVSDPF15, EVSDPF20, EVSDPF25, EVSDPF35, EVSDPF60) fits JDentalCare (JD) JDIcon Plus, platform Single platform for all diameters (JDIcon Plus)",
+   "asserts": "driver \"Prosthetic Driver for JDTorque (EVSDPF, L 15-60)\" (JDentalCare (JD); art. EVSDPF15, EVSDPF20, EVSDPF25, EVSDPF35, EVSDPF60) fits JDentalCare (JD) JDIcon Plus (also JDIcon Plus T), platform Single platform for all diameters (JDIcon Plus)",
    "instrument": {
     "id": "inst-jd-evsdpf",
     "kind": "driver",
@@ -24418,7 +24735,7 @@
   },
   {
    "key": "fit:inst-jd-evoplus-evsdpf@jd-evoplus",
-   "asserts": "driver \"Prosthetic Driver for JDTorque (EVSDPF:, JDEvolution Plus)\" (JDentalCare (JD); art. EVSDPF15:, EVSDPF20:, EVSDPF25:, EVSDPF35:, EVSDPF60:) fits JDentalCare (JD) JDEvolution Plus, platform Single platform for all diameters (JDEvolution Plus, 3.4 mm interface)",
+   "asserts": "driver \"Prosthetic Driver for JDTorque (EVSDPF:, JDEvolution Plus)\" (JDentalCare (JD); art. EVSDPF15:, EVSDPF20:, EVSDPF25:, EVSDPF35:, EVSDPF60:) fits JDentalCare (JD) JDEvolution Plus (also JDNasal, JDPterygo Ø4.0), platform Single platform for all diameters (JDEvolution Plus, 3.4 mm interface)",
    "instrument": {
     "id": "inst-jd-evoplus-evsdpf",
     "kind": "driver",
@@ -24451,7 +24768,7 @@
   },
   {
    "key": "fit:inst-jd-evos-scanbody@jd-evos",
-   "asserts": "scan-body \"ScanBody Engaging (JDEvolution S)\" (JDentalCare (JD); art. ESSBCEC) fits JDentalCare (JD) JDEvolution S (Ø 3.2 / 3.25), platform Narrow platform (JDEvolution S, 3.0 mm interface)",
+   "asserts": "scan-body \"ScanBody Engaging (JDEvolution S)\" (JDentalCare (JD); art. ESSBCEC) fits JDentalCare (JD) JDEvolution S (Ø 3.2 / 3.25; also JDPterygo Ø3.3), platform Narrow platform (JDEvolution S, 3.0 mm interface)",
    "instrument": {
     "id": "inst-jd-evos-scanbody",
     "kind": "scan-body",
@@ -24487,7 +24804,7 @@
   },
   {
    "key": "fit:inst-jd-evos-tibase@jd-evos",
-   "asserts": "ti-base \"TiBase Engaging / Non Engaging Ø4.25 (JDEvolution S)\" (JDentalCare (JD); art. ESTIBC, ESTIBNEC, ESTIB15C, ESTIB15NEC, ESTIB30C, ESTIB30NEC) fits JDentalCare (JD) JDEvolution S (Ø 3.2 / 3.25), platform Narrow platform (JDEvolution S, 3.0 mm interface)",
+   "asserts": "ti-base \"TiBase Engaging / Non Engaging Ø4.25 (JDEvolution S)\" (JDentalCare (JD); art. ESTIBC, ESTIBNEC, ESTIB15C, ESTIB15NEC, ESTIB30C, ESTIB30NEC) fits JDentalCare (JD) JDEvolution S (Ø 3.2 / 3.25; also JDPterygo Ø3.3), platform Narrow platform (JDEvolution S, 3.0 mm interface)",
    "instrument": {
     "id": "inst-jd-evos-tibase",
     "kind": "ti-base",
@@ -24527,7 +24844,7 @@
   },
   {
    "key": "fit:inst-jd-evos-tibase-long@jd-evos",
-   "asserts": "ti-base \"TiBase Long Engaging / Non Engaging Ø3.5 (JDEvolution S)\" (JDentalCare (JD); art. ESTIBNC, ESTIBNENC, ESTIB15NC, ESTIB15NENC, ESTIB30NC, ESTIB30NENC) fits JDentalCare (JD) JDEvolution S (Ø 3.2 / 3.25), platform Narrow platform (JDEvolution S, 3.0 mm interface)",
+   "asserts": "ti-base \"TiBase Long Engaging / Non Engaging Ø3.5 (JDEvolution S)\" (JDentalCare (JD); art. ESTIBNC, ESTIBNENC, ESTIB15NC, ESTIB15NENC, ESTIB30NC, ESTIB30NENC) fits JDentalCare (JD) JDEvolution S (Ø 3.2 / 3.25; also JDPterygo Ø3.3), platform Narrow platform (JDEvolution S, 3.0 mm interface)",
    "instrument": {
     "id": "inst-jd-evos-tibase-long",
     "kind": "ti-base",
@@ -24567,7 +24884,7 @@
   },
   {
    "key": "fit:inst-jd-evos-replica-cadcam@jd-evos",
-   "asserts": "analog \"Implant Replica CAD CAM New (JDEvolution S, printed model)\" (JDentalCare (JD); art. ESANCN) fits JDentalCare (JD) JDEvolution S (Ø 3.2 / 3.25), platform Narrow platform (JDEvolution S, 3.0 mm interface)",
+   "asserts": "analog \"Implant Replica CAD CAM New (JDEvolution S, printed model)\" (JDentalCare (JD); art. ESANCN) fits JDentalCare (JD) JDEvolution S (Ø 3.2 / 3.25; also JDPterygo Ø3.3), platform Narrow platform (JDEvolution S, 3.0 mm interface)",
    "instrument": {
     "id": "inst-jd-evos-replica-cadcam",
     "kind": "analog",
@@ -24596,7 +24913,7 @@
   },
   {
    "key": "fit:inst-jd-evos-replica@jd-evos",
-   "asserts": "analog \"Implant Replica (JDEvolution S)\" (JDentalCare (JD); art. ESAN) fits JDentalCare (JD) JDEvolution S (Ø 3.2 / 3.25), platform Narrow platform (JDEvolution S, 3.0 mm interface)",
+   "asserts": "analog \"Implant Replica (JDEvolution S)\" (JDentalCare (JD); art. ESAN) fits JDentalCare (JD) JDEvolution S (Ø 3.2 / 3.25; also JDPterygo Ø3.3), platform Narrow platform (JDEvolution S, 3.0 mm interface)",
    "instrument": {
     "id": "inst-jd-evos-replica",
     "kind": "analog",
@@ -24654,7 +24971,7 @@
   },
   {
    "key": "fit:inst-jd-iconplus-scanbody@jd-iconplus",
-   "asserts": "scan-body \"ScanBody Engaging (JDIcon Plus)\" (JDentalCare (JD); art. ICSBCEC.) fits JDentalCare (JD) JDIcon Plus, platform Single platform for all diameters (JDIcon Plus)",
+   "asserts": "scan-body \"ScanBody Engaging (JDIcon Plus)\" (JDentalCare (JD); art. ICSBCEC.) fits JDentalCare (JD) JDIcon Plus (also JDIcon Plus T), platform Single platform for all diameters (JDIcon Plus)",
    "instrument": {
     "id": "inst-jd-iconplus-scanbody",
     "kind": "scan-body",
@@ -24723,7 +25040,7 @@
   },
   {
    "key": "fit:inst-jd-iconplus-tibase@jd-iconplus",
-   "asserts": "ti-base \"TiBase Engaging / Non Engaging Ø4.25 (JDIcon Plus)\" (JDentalCare (JD); art. ICTIBC., ICTIBNEC., ICTIB15C., ICTIB15NEC., ICTIB30C., ICTIB30NEC.) fits JDentalCare (JD) JDIcon Plus, platform Single platform for all diameters (JDIcon Plus)",
+   "asserts": "ti-base \"TiBase Engaging / Non Engaging Ø4.25 (JDIcon Plus)\" (JDentalCare (JD); art. ICTIBC., ICTIBNEC., ICTIB15C., ICTIB15NEC., ICTIB30C., ICTIB30NEC.) fits JDentalCare (JD) JDIcon Plus (also JDIcon Plus T), platform Single platform for all diameters (JDIcon Plus)",
    "instrument": {
     "id": "inst-jd-iconplus-tibase",
     "kind": "ti-base",
@@ -24763,7 +25080,7 @@
   },
   {
    "key": "fit:inst-jd-iconplus-tibase-long@jd-iconplus",
-   "asserts": "ti-base \"TiBase Long Engaging / Non Engaging Ø4.4 (JDIcon Plus)\" (JDentalCare (JD); art. ICTIBNC., ICTIBNENC., ICTIB15NC., ICTIB15NENC., ICTIB30NC., ICTIB30NENC., ICTIB40NC., ICTIB40NENC.) fits JDentalCare (JD) JDIcon Plus, platform Single platform for all diameters (JDIcon Plus)",
+   "asserts": "ti-base \"TiBase Long Engaging / Non Engaging Ø4.4 (JDIcon Plus)\" (JDentalCare (JD); art. ICTIBNC., ICTIBNENC., ICTIB15NC., ICTIB15NENC., ICTIB30NC., ICTIB30NENC., ICTIB40NC., ICTIB40NENC.) fits JDentalCare (JD) JDIcon Plus (also JDIcon Plus T), platform Single platform for all diameters (JDIcon Plus)",
    "instrument": {
     "id": "inst-jd-iconplus-tibase-long",
     "kind": "ti-base",
@@ -24805,7 +25122,7 @@
   },
   {
    "key": "fit:inst-jd-iconplus-tibase-extra@jd-iconplus",
-   "asserts": "ti-base \"TiBase Extra Engaging / Non Engaging (JDIcon Plus)\" (JDentalCare (JD); art. ICEXTIBC., ICEXTIBNEC., ICEXTIB15C., ICEXTIB15NEC., ICEXTIB30C., ICEXTIB30NEC.) fits JDentalCare (JD) JDIcon Plus, platform Single platform for all diameters (JDIcon Plus)",
+   "asserts": "ti-base \"TiBase Extra Engaging / Non Engaging (JDIcon Plus)\" (JDentalCare (JD); art. ICEXTIBC., ICEXTIBNEC., ICEXTIB15C., ICEXTIB15NEC., ICEXTIB30C., ICEXTIB30NEC.) fits JDentalCare (JD) JDIcon Plus (also JDIcon Plus T), platform Single platform for all diameters (JDIcon Plus)",
    "instrument": {
     "id": "inst-jd-iconplus-tibase-extra",
     "kind": "ti-base",
@@ -24910,7 +25227,7 @@
   },
   {
    "key": "fit:inst-jd-iconplus-replica-cadcam@jd-iconplus",
-   "asserts": "analog \"Implant Replica CAD CAM (JDIcon Plus, printed model)\" (JDentalCare (JD); art. ICANC.) fits JDentalCare (JD) JDIcon Plus, platform Single platform for all diameters (JDIcon Plus)",
+   "asserts": "analog \"Implant Replica CAD CAM (JDIcon Plus, printed model)\" (JDentalCare (JD); art. ICANC.) fits JDentalCare (JD) JDIcon Plus (also JDIcon Plus T), platform Single platform for all diameters (JDIcon Plus)",
    "instrument": {
     "id": "inst-jd-iconplus-replica-cadcam",
     "kind": "analog",
@@ -25858,6 +26175,450 @@
      "location": "p. 68"
     },
     "additionalEvidence": []
+   }
+  },
+  {
+   "key": "fit:inst-mg-bd-scanabutment-nc@mg-bd-nc",
+   "asserts": "scan-body \"Scan Abutment NC (BlueDiamond)\" (MegaGen; art. AROSAN) fits MegaGen BlueDiamond (NC / RC), platform NC (BlueDiamond Ø3.3)",
+   "instrument": {
+    "id": "inst-mg-bd-scanabutment-nc",
+    "kind": "scan-body",
+    "name": "Scan Abutment NC (BlueDiamond)",
+    "manufacturer": "MegaGen",
+    "articleNumbers": [
+     "AROSAN"
+    ]
+   },
+   "systemId": "sys-mg-bd",
+   "platformId": "mg-bd-nc",
+   "claim": {
+    "relationship": "manufacturer-claimed",
+    "confidence": "single-source-needs-review",
+    "meetsVerifiedBar": false,
+    "needsInput": false,
+    "sources": [
+     "src-mg-bd-en",
+     "src-mg-anyone-int-en"
+    ],
+    "evidence": {
+     "quote": "AROSAN Ø4.0 13 10 included AROSAR",
+     "location": "p. 98"
+    },
+    "additionalEvidence": [
+     {
+      "source": "src-mg-anyone-int-en",
+      "quote": "AnyRidge NC AROSANT",
+      "location": "p. 90"
+     }
+    ]
+   }
+  },
+  {
+   "key": "fit:inst-mg-bd-scanabutment-rc@mg-bd-rc",
+   "asserts": "scan-body \"Scan Abutment RC (BlueDiamond)\" (MegaGen; art. AROSAR) fits MegaGen BlueDiamond (NC / RC), platform RC (BlueDiamond)",
+   "instrument": {
+    "id": "inst-mg-bd-scanabutment-rc",
+    "kind": "scan-body",
+    "name": "Scan Abutment RC (BlueDiamond)",
+    "manufacturer": "MegaGen",
+    "articleNumbers": [
+     "AROSAR"
+    ]
+   },
+   "systemId": "sys-mg-bd",
+   "platformId": "mg-bd-rc",
+   "claim": {
+    "relationship": "manufacturer-claimed",
+    "confidence": "single-source-needs-review",
+    "meetsVerifiedBar": false,
+    "needsInput": false,
+    "sources": [
+     "src-mg-bd-en",
+     "src-mg-anyone-int-en"
+    ],
+    "evidence": {
+     "quote": "AROSAN Ø4.0 13 10 included AROSAR",
+     "location": "p. 98"
+    },
+    "additionalEvidence": [
+     {
+      "source": "src-mg-anyone-int-en",
+      "quote": "Octa 1 RC AROSART",
+      "location": "p. 90"
+     }
+    ]
+   }
+  },
+  {
+   "key": "fit:inst-mg-bd-cscan-nc@mg-bd-nc",
+   "asserts": "scan-body \"Scan Abutment C-type NC (BlueDiamond, for CEREC)\" (MegaGen; art. AROCSS3405NT, AROCSS3410NT, AROCSS3420NT, AROCSS3805NT, AROCSS3810NT, AROCSS3820NT) fits MegaGen BlueDiamond (NC / RC), platform NC (BlueDiamond Ø3.3)",
+   "instrument": {
+    "id": "inst-mg-bd-cscan-nc",
+    "kind": "scan-body",
+    "name": "Scan Abutment C-type NC (BlueDiamond, for CEREC)",
+    "manufacturer": "MegaGen",
+    "articleNumbers": [
+     "AROCSS3405NT",
+     "AROCSS3410NT",
+     "AROCSS3420NT",
+     "AROCSS3805NT",
+     "AROCSS3810NT",
+     "AROCSS3820NT"
+    ]
+   },
+   "systemId": "sys-mg-bd",
+   "platformId": "mg-bd-nc",
+   "claim": {
+    "relationship": "manufacturer-claimed",
+    "confidence": "single-source-needs-review",
+    "meetsVerifiedBar": true,
+    "needsInput": false,
+    "sources": [
+     "src-mg-bd-en"
+    ],
+    "evidence": {
+     "quote": "0.5 AROCSS3405NT",
+     "location": "p. 98"
+    },
+    "additionalEvidence": [
+     {
+      "source": "src-mg-bd-en",
+      "quote": "Scan Post for Sirona Cerec Users",
+      "location": "p. 98"
+     }
+    ]
+   }
+  },
+  {
+   "key": "fit:inst-mg-bd-cscan-rc@mg-bd-rc",
+   "asserts": "scan-body \"Scan Abutment C-type RC (BlueDiamond, for CEREC)\" (MegaGen; art. AROCSS3405RT, AROCSS3410RT, AROCSS3420RT, AROCSS3805RT, AROCSS3810RT, AROCSS3820RT, AROCSL4505RT, AROCSL4510RT, AROCSL4520RT) fits MegaGen BlueDiamond (NC / RC), platform RC (BlueDiamond)",
+   "instrument": {
+    "id": "inst-mg-bd-cscan-rc",
+    "kind": "scan-body",
+    "name": "Scan Abutment C-type RC (BlueDiamond, for CEREC)",
+    "manufacturer": "MegaGen",
+    "articleNumbers": [
+     "AROCSS3405RT",
+     "AROCSS3410RT",
+     "AROCSS3420RT",
+     "AROCSS3805RT",
+     "AROCSS3810RT",
+     "AROCSS3820RT",
+     "AROCSL4505RT",
+     "AROCSL4510RT",
+     "AROCSL4520RT"
+    ]
+   },
+   "systemId": "sys-mg-bd",
+   "platformId": "mg-bd-rc",
+   "claim": {
+    "relationship": "manufacturer-claimed",
+    "confidence": "single-source-needs-review",
+    "meetsVerifiedBar": true,
+    "needsInput": false,
+    "sources": [
+     "src-mg-bd-en"
+    ],
+    "evidence": {
+     "quote": "0.5 AROCSS3405RT",
+     "location": "p. 98"
+    },
+    "additionalEvidence": [
+     {
+      "source": "src-mg-bd-en",
+      "quote": "Scan Post for Sirona Cerec Users",
+      "location": "p. 98"
+     }
+    ]
+   }
+  },
+  {
+   "key": "fit:inst-mg-bd-scanhealing-nc@mg-bd-nc",
+   "asserts": "scan-body \"Scan Healing Abutment NC + Scan Post (BlueDiamond)\" (MegaGen; art. AROISHN4004T, AROISHN4005T, AROISHN4007T, AROISHN5004T, AROISHN5005T, AROISHN5007T, SP4007.MTN, SP5007.MTN) fits MegaGen BlueDiamond (NC / RC), platform NC (BlueDiamond Ø3.3)",
+   "instrument": {
+    "id": "inst-mg-bd-scanhealing-nc",
+    "kind": "scan-body",
+    "name": "Scan Healing Abutment NC + Scan Post (BlueDiamond)",
+    "manufacturer": "MegaGen",
+    "articleNumbers": [
+     "AROISHN4004T",
+     "AROISHN4005T",
+     "AROISHN4007T",
+     "AROISHN5004T",
+     "AROISHN5005T",
+     "AROISHN5007T",
+     "SP4007.MTN",
+     "SP5007.MTN"
+    ]
+   },
+   "systemId": "sys-mg-bd",
+   "platformId": "mg-bd-nc",
+   "claim": {
+    "relationship": "manufacturer-claimed",
+    "confidence": "single-source-needs-review",
+    "meetsVerifiedBar": true,
+    "needsInput": false,
+    "sources": [
+     "src-mg-bd-en"
+    ],
+    "evidence": {
+     "quote": "Ø4.0 SP4007.MTN 5 AROISHN4005T",
+     "location": "p. 99"
+    },
+    "additionalEvidence": [
+     {
+      "source": "src-mg-bd-en",
+      "quote": "Secure scan data without removing Scan Level",
+      "location": "p. 99"
+     }
+    ]
+   }
+  },
+  {
+   "key": "fit:inst-mg-bd-scanhealing-rc@mg-bd-rc",
+   "asserts": "scan-body \"Scan Healing Abutment RC + Scan Post (BlueDiamond)\" (MegaGen; art. AROISHR4004T, AROISHR4005T, AROISHR4007T, AROISHR5004T, AROISHR5005T, AROISHR5007T, AROISHR6004T, AROISHR6005T, AROISHR6007T, AROISHR7004T, AROISHR7005T, AROISHR7007T, SP4007.MTN, SP5007.MTN, SP6007.MTN, SP7007.MTN) fits MegaGen BlueDiamond (NC / RC), platform RC (BlueDiamond)",
+   "instrument": {
+    "id": "inst-mg-bd-scanhealing-rc",
+    "kind": "scan-body",
+    "name": "Scan Healing Abutment RC + Scan Post (BlueDiamond)",
+    "manufacturer": "MegaGen",
+    "articleNumbers": [
+     "AROISHR4004T",
+     "AROISHR4005T",
+     "AROISHR4007T",
+     "AROISHR5004T",
+     "AROISHR5005T",
+     "AROISHR5007T",
+     "AROISHR6004T",
+     "AROISHR6005T",
+     "AROISHR6007T",
+     "AROISHR7004T",
+     "AROISHR7005T",
+     "AROISHR7007T",
+     "SP4007.MTN",
+     "SP5007.MTN",
+     "SP6007.MTN",
+     "SP7007.MTN"
+    ]
+   },
+   "systemId": "sys-mg-bd",
+   "platformId": "mg-bd-rc",
+   "claim": {
+    "relationship": "manufacturer-claimed",
+    "confidence": "single-source-needs-review",
+    "meetsVerifiedBar": true,
+    "needsInput": false,
+    "sources": [
+     "src-mg-bd-en"
+    ],
+    "evidence": {
+     "quote": "Ø4.0 SP4007.MTN 5 AROISHR4005T",
+     "location": "p. 99"
+    },
+    "additionalEvidence": [
+     {
+      "source": "src-mg-bd-en",
+      "quote": "Secure scan data without removing Scan Level",
+      "location": "p. 99"
+     }
+    ]
+   }
+  },
+  {
+   "key": "fit:inst-mg-aoi-scanabutment@mg-anyone-int",
+   "asserts": "scan-body \"Scan Abutment (AnyOne Internal, L 9 / 13)\" (MegaGen; art. AAOISR4009T, AAOISR4013T) fits MegaGen AnyOne Internal, platform Regular & Wide: Ø4.0-8.0 implants (AnyOne Internal, connection Ø3.3)",
+   "instrument": {
+    "id": "inst-mg-aoi-scanabutment",
+    "kind": "scan-body",
+    "name": "Scan Abutment (AnyOne Internal, L 9 / 13)",
+    "manufacturer": "MegaGen",
+    "articleNumbers": [
+     "AAOISR4009T",
+     "AAOISR4013T"
+    ]
+   },
+   "systemId": "sys-mg-anyone-int",
+   "platformId": "mg-anyone-int",
+   "claim": {
+    "relationship": "manufacturer-claimed",
+    "confidence": "single-source-needs-review",
+    "meetsVerifiedBar": false,
+    "needsInput": false,
+    "sources": [
+     "src-mg-anyone-int-en"
+    ],
+    "evidence": {
+     "quote": "AnyOne 9 - AAOISR4009T",
+     "location": "p. 90"
+    },
+    "additionalEvidence": []
+   }
+  },
+  {
+   "key": "fit:inst-mg-aoi-cscan@mg-anyone-int",
+   "asserts": "scan-body \"Scan Abutment C-type (AnyOne Internal, for CEREC)\" (MegaGen; art. AOICSS3405T, AOICSS3410T, AOICSS3420T, AOICSS3805T, AOICSS3810T, AOICSS3820T, AOICSL4505T, AOICSL4510T, AOICSL4520T) fits MegaGen AnyOne Internal, platform Regular & Wide: Ø4.0-8.0 implants (AnyOne Internal, connection Ø3.3)",
+   "instrument": {
+    "id": "inst-mg-aoi-cscan",
+    "kind": "scan-body",
+    "name": "Scan Abutment C-type (AnyOne Internal, for CEREC)",
+    "manufacturer": "MegaGen",
+    "articleNumbers": [
+     "AOICSS3405T",
+     "AOICSS3410T",
+     "AOICSS3420T",
+     "AOICSS3805T",
+     "AOICSS3810T",
+     "AOICSS3820T",
+     "AOICSL4505T",
+     "AOICSL4510T",
+     "AOICSL4520T"
+    ]
+   },
+   "systemId": "sys-mg-anyone-int",
+   "platformId": "mg-anyone-int",
+   "claim": {
+    "relationship": "manufacturer-claimed",
+    "confidence": "single-source-needs-review",
+    "meetsVerifiedBar": false,
+    "needsInput": false,
+    "sources": [
+     "src-mg-anyone-int-en"
+    ],
+    "evidence": {
+     "quote": "0.5 AOICSS3405T",
+     "location": "p. 90"
+    },
+    "additionalEvidence": [
+     {
+      "source": "src-mg-anyone-int-en",
+      "quote": ". AnyOne (AS20)",
+      "location": "p. 90"
+     }
+    ]
+   }
+  },
+  {
+   "key": "fit:inst-mg-aoi-scanhealing@mg-anyone-int",
+   "asserts": "scan-body \"Scan Healing Abutment + Scan Post (AnyOne Internal)\" (MegaGen; art. AOISH4004T, AOISH4005T, AOISH4007T, AOISH4504T, AOISH4505T, AOISH4507T, AOISH5504T, AOISH5505T, AOISH5507T, AOISH6504T, AOISH6505T, AOISH6507T, SP4007.MTN, SP5007.MTN, SP6007.MTN, SP7007.MTN) fits MegaGen AnyOne Internal, platform Regular & Wide: Ø4.0-8.0 implants (AnyOne Internal, connection Ø3.3)",
+   "instrument": {
+    "id": "inst-mg-aoi-scanhealing",
+    "kind": "scan-body",
+    "name": "Scan Healing Abutment + Scan Post (AnyOne Internal)",
+    "manufacturer": "MegaGen",
+    "articleNumbers": [
+     "AOISH4004T",
+     "AOISH4005T",
+     "AOISH4007T",
+     "AOISH4504T",
+     "AOISH4505T",
+     "AOISH4507T",
+     "AOISH5504T",
+     "AOISH5505T",
+     "AOISH5507T",
+     "AOISH6504T",
+     "AOISH6505T",
+     "AOISH6507T",
+     "SP4007.MTN",
+     "SP5007.MTN",
+     "SP6007.MTN",
+     "SP7007.MTN"
+    ]
+   },
+   "systemId": "sys-mg-anyone-int",
+   "platformId": "mg-anyone-int",
+   "claim": {
+    "relationship": "manufacturer-claimed",
+    "confidence": "single-source-needs-review",
+    "meetsVerifiedBar": false,
+    "needsInput": false,
+    "sources": [
+     "src-mg-anyone-int-en"
+    ],
+    "evidence": {
+     "quote": "Ø4.0 SP4007.MTN 5 AOISH4005T",
+     "location": "p. 91"
+    },
+    "additionalEvidence": [
+     {
+      "source": "src-mg-anyone-int-en",
+      "quote": "AnyOne (AOIHS2004/AOIHS2005/",
+      "location": "p. 91"
+     }
+    ]
+   }
+  },
+  {
+   "key": "fit:inst-mg-aoe-s-scanabutment@mg-anyone-ext-s",
+   "asserts": "scan-body \"Scan Abutment Small (AnyOne External S)\" (MegaGen; art. AEXESS4009T, AEXESS4013T) fits MegaGen AnyOne External (S / R / W), platform S (AnyOne External)",
+   "instrument": {
+    "id": "inst-mg-aoe-s-scanabutment",
+    "kind": "scan-body",
+    "name": "Scan Abutment Small (AnyOne External S)",
+    "manufacturer": "MegaGen",
+    "articleNumbers": [
+     "AEXESS4009T",
+     "AEXESS4013T"
+    ]
+   },
+   "systemId": "sys-mg-anyone-ext",
+   "platformId": "mg-anyone-ext-s",
+   "claim": {
+    "relationship": "manufacturer-claimed",
+    "confidence": "single-source-needs-review",
+    "meetsVerifiedBar": true,
+    "needsInput": false,
+    "sources": [
+     "src-mg-anyone-ext-en",
+     "src-mg-anyone-int-en"
+    ],
+    "evidence": {
+     "quote": "9 AEXESS4009T",
+     "location": "p. 64"
+    },
+    "additionalEvidence": [
+     {
+      "source": "src-mg-anyone-int-en",
+      "quote": "Ø3.5 Small CEXEAS3509",
+      "location": "p. 92"
+     }
+    ]
+   }
+  },
+  {
+   "key": "fit:inst-mg-aoe-r-scanabutment@mg-anyone-ext-r",
+   "asserts": "scan-body \"Scan Abutment Regular (AnyOne External R)\" (MegaGen; art. AEXESR4009T, AEXESR4013T) fits MegaGen AnyOne External (S / R / W), platform R (AnyOne External)",
+   "instrument": {
+    "id": "inst-mg-aoe-r-scanabutment",
+    "kind": "scan-body",
+    "name": "Scan Abutment Regular (AnyOne External R)",
+    "manufacturer": "MegaGen",
+    "articleNumbers": [
+     "AEXESR4009T",
+     "AEXESR4013T"
+    ]
+   },
+   "systemId": "sys-mg-anyone-ext",
+   "platformId": "mg-anyone-ext-r",
+   "claim": {
+    "relationship": "manufacturer-claimed",
+    "confidence": "single-source-needs-review",
+    "meetsVerifiedBar": true,
+    "needsInput": false,
+    "sources": [
+     "src-mg-anyone-ext-en",
+     "src-mg-anyone-int-en"
+    ],
+    "evidence": {
+     "quote": "9 AEXESR4009T",
+     "location": "p. 64"
+    },
+    "additionalEvidence": [
+     {
+      "source": "src-mg-anyone-int-en",
+      "quote": "Ø4.1 9 Regular CEXEAR4109",
+      "location": "p. 92"
+     }
+    ]
    }
   },
   {

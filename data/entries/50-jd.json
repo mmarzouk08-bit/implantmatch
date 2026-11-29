@@ -100,11 +100,23 @@
   {
    "id": "sys-jd-evoplus",
    "manufacturer": "JDentalCare (JD)",
-   "line": "JDEvolution Plus",
+   "line": "JDEvolution Plus (also JDNasal, JDPterygo Ø4.0)",
    "productStatus": "current",
    "level": "bone-level",
    "connectionId": "conn-jd-evo",
    "claims": [
+    {
+     "src": "src-jd-nasal",
+     "page": 3,
+     "quote": "JDNasal connection is compatible with JDEvolution Plus implant line, so please refer to JDEvolution Plus catalogue",
+     "note": "JD says JDNasal uses the JDEvolution Plus parts."
+    },
+    {
+     "src": "src-jd-pterygo",
+     "page": 4,
+     "quote": "JDPterygo Ø 4mm connection is compatible with JDEvolution Plus, so please refer to JDEvolution Plus catalogue",
+     "note": "JD says JDPterygo Ø4.0 uses the JDEvolution Plus parts."
+    },
     {
      "src": "src-jd-evoplus-us",
      "page": 2,
@@ -190,11 +202,17 @@
   {
    "id": "sys-jd-evos",
    "manufacturer": "JDentalCare (JD)",
-   "line": "JDEvolution S (Ø 3.2 / 3.25)",
+   "line": "JDEvolution S (Ø 3.2 / 3.25; also JDPterygo Ø3.3)",
    "productStatus": "current",
    "level": "bone-level",
    "connectionId": "conn-jd-evos",
    "claims": [
+    {
+     "src": "src-jd-pterygo",
+     "page": 4,
+     "quote": "3mm connection is compatible with JDEvolution S, so please refer to JDEvolution S catalogue",
+     "note": "The sentence starts \"JDPterygo Ø 3,3mm\": JD says JDPterygo Ø3.3 uses the JDEvolution S parts."
+    },
     {
      "src": "src-jd-evos325-us",
      "page": 2,
@@ -281,11 +299,17 @@
   {
    "id": "sys-jd-iconplus",
    "manufacturer": "JDentalCare (JD)",
-   "line": "JDIcon Plus",
+   "line": "JDIcon Plus (also JDIcon Plus T)",
    "productStatus": "current",
    "level": "bone-level",
    "connectionId": "conn-jd-iconplus",
    "claims": [
+    {
+     "src": "src-jd-iconplust",
+     "page": 3,
+     "quote": "Note: All the prosthetic components are the same as JDIcon Plus implant line",
+     "note": "JDIcon Plus T catalogue: JDIcon Plus T uses the JDIcon Plus parts."
+    },
     {
      "src": "src-jd-iconplus-us",
      "page": 3,

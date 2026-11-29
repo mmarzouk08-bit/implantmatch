@@ -3126,7 +3126,7 @@
     {
       "id": "sys-jd-evoplus",
       "manufacturer": "JDentalCare (JD)",
-      "line": "JDEvolution Plus",
+      "line": "JDEvolution Plus (also JDNasal, JDPterygo Ø4.0)",
       "productStatus": "current",
       "level": "bone-level",
       "connectionId": "conn-jd-evo",
@@ -3196,6 +3196,44 @@
         }
       ],
       "claims": [
+        {
+          "relationship": "manufacturer-claimed",
+          "confidence": "single-source-needs-review",
+          "meetsVerifiedBar": true,
+          "sources": [
+            "src-jd-nasal"
+          ],
+          "evidence": {
+            "quote": "JDNasal connection is compatible with JDEvolution Plus implant line, so please refer to JDEvolution Plus catalogue",
+            "location": "p. 3"
+          },
+          "additionalEvidence": [],
+          "note": "JD says JDNasal uses the JDEvolution Plus parts.",
+          "reviewedDate": "2026-11-29",
+          "needsInput": false,
+          "humanConfirmed": false,
+          "confirmedBy": null,
+          "confirmedDate": null
+        },
+        {
+          "relationship": "manufacturer-claimed",
+          "confidence": "single-source-needs-review",
+          "meetsVerifiedBar": true,
+          "sources": [
+            "src-jd-pterygo"
+          ],
+          "evidence": {
+            "quote": "JDPterygo Ø 4mm connection is compatible with JDEvolution Plus, so please refer to JDEvolution Plus catalogue",
+            "location": "p. 4"
+          },
+          "additionalEvidence": [],
+          "note": "JD says JDPterygo Ø4.0 uses the JDEvolution Plus parts.",
+          "reviewedDate": "2026-11-29",
+          "needsInput": false,
+          "humanConfirmed": false,
+          "confirmedBy": null,
+          "confirmedDate": null
+        },
         {
           "relationship": "manufacturer-claimed",
           "confidence": "single-source-needs-review",
@@ -3278,7 +3316,7 @@
     {
       "id": "sys-jd-evos",
       "manufacturer": "JDentalCare (JD)",
-      "line": "JDEvolution S (Ø 3.2 / 3.25)",
+      "line": "JDEvolution S (Ø 3.2 / 3.25; also JDPterygo Ø3.3)",
       "productStatus": "current",
       "level": "bone-level",
       "connectionId": "conn-jd-evos",
@@ -3328,6 +3366,25 @@
         }
       ],
       "claims": [
+        {
+          "relationship": "manufacturer-claimed",
+          "confidence": "single-source-needs-review",
+          "meetsVerifiedBar": true,
+          "sources": [
+            "src-jd-pterygo"
+          ],
+          "evidence": {
+            "quote": "3mm connection is compatible with JDEvolution S, so please refer to JDEvolution S catalogue",
+            "location": "p. 4"
+          },
+          "additionalEvidence": [],
+          "note": "The sentence starts \"JDPterygo Ø 3,3mm\": JD says JDPterygo Ø3.3 uses the JDEvolution S parts.",
+          "reviewedDate": "2026-11-29",
+          "needsInput": false,
+          "humanConfirmed": false,
+          "confirmedBy": null,
+          "confirmedDate": null
+        },
         {
           "relationship": "manufacturer-claimed",
           "confidence": "single-source-needs-review",
@@ -3431,7 +3488,7 @@
     {
       "id": "sys-jd-iconplus",
       "manufacturer": "JDentalCare (JD)",
-      "line": "JDIcon Plus",
+      "line": "JDIcon Plus (also JDIcon Plus T)",
       "productStatus": "current",
       "level": "bone-level",
       "connectionId": "conn-jd-iconplus",
@@ -3487,6 +3544,25 @@
         }
       ],
       "claims": [
+        {
+          "relationship": "manufacturer-claimed",
+          "confidence": "single-source-needs-review",
+          "meetsVerifiedBar": true,
+          "sources": [
+            "src-jd-iconplust"
+          ],
+          "evidence": {
+            "quote": "Note: All the prosthetic components are the same as JDIcon Plus implant line",
+            "location": "p. 3"
+          },
+          "additionalEvidence": [],
+          "note": "JDIcon Plus T catalogue: JDIcon Plus T uses the JDIcon Plus parts.",
+          "reviewedDate": "2026-11-29",
+          "needsInput": false,
+          "humanConfirmed": false,
+          "confirmedBy": null,
+          "confirmedDate": null
+        },
         {
           "relationship": "manufacturer-claimed",
           "confidence": "single-source-needs-review",
@@ -7451,6 +7527,151 @@
             },
             "additionalEvidence": [],
             "note": "IFU statement is general to Variobase ASC components, not BLX-platform specific.",
+            "reviewedDate": "2026-11-29",
+            "needsInput": false,
+            "humanConfirmed": false,
+            "confirmedBy": null,
+            "confirmedDate": null
+          }
+        },
+        {
+          "systemId": "sys-stmn-bl",
+          "platformId": "nc",
+          "claim": {
+            "relationship": "manufacturer-claimed",
+            "confidence": "single-source-needs-review",
+            "meetsVerifiedBar": false,
+            "sources": [
+              "src-stmn-702087"
+            ],
+            "evidence": {
+              "quote": "Tighten the screw to 35 Ncm using either the SCS or AS Screwdriver",
+              "location": "p. 39, § 3.2.1 Final insertion of single-unit restorations on Variobase® for Crown and Variobase® for Crown AS"
+            },
+            "additionalEvidence": [
+              {
+                "source": "src-stmn-702087",
+                "quote": "046.787 Screwdriver AS for Ratchet, short",
+                "location": "p. 50, § 4.2 AUXILIARIES AND INSTRUMENTS"
+              }
+            ],
+            "note": "The guide says this for Variobase for Crown and Crown AS generally, not per platform; listed because a NC Variobase for Crown AS exists (same guide). Use the AS driver for the angled screw, the SCS driver for straight screws.",
+            "reviewedDate": "2026-11-29",
+            "needsInput": false,
+            "humanConfirmed": false,
+            "confirmedBy": null,
+            "confirmedDate": null
+          }
+        },
+        {
+          "systemId": "sys-stmn-bl",
+          "platformId": "rc",
+          "claim": {
+            "relationship": "manufacturer-claimed",
+            "confidence": "single-source-needs-review",
+            "meetsVerifiedBar": false,
+            "sources": [
+              "src-stmn-702087"
+            ],
+            "evidence": {
+              "quote": "Tighten the screw to 35 Ncm using either the SCS or AS Screwdriver",
+              "location": "p. 39, § 3.2.1 Final insertion of single-unit restorations on Variobase® for Crown and Variobase® for Crown AS"
+            },
+            "additionalEvidence": [
+              {
+                "source": "src-stmn-702087",
+                "quote": "046.787 Screwdriver AS for Ratchet, short",
+                "location": "p. 50, § 4.2 AUXILIARIES AND INSTRUMENTS"
+              }
+            ],
+            "note": "The guide says this for Variobase for Crown and Crown AS generally, not per platform; listed because a RC Variobase for Crown AS exists (same guide). Use the AS driver for the angled screw, the SCS driver for straight screws.",
+            "reviewedDate": "2026-11-29",
+            "needsInput": false,
+            "humanConfirmed": false,
+            "confirmedBy": null,
+            "confirmedDate": null
+          }
+        },
+        {
+          "systemId": "sys-stmn-tl-nnc",
+          "platformId": "nnc",
+          "claim": {
+            "relationship": "manufacturer-claimed",
+            "confidence": "single-source-needs-review",
+            "meetsVerifiedBar": false,
+            "sources": [
+              "src-stmn-702087"
+            ],
+            "evidence": {
+              "quote": "Tighten the screw to 35 Ncm using either the SCS or AS Screwdriver",
+              "location": "p. 39, § 3.2.1 Final insertion of single-unit restorations on Variobase® for Crown and Variobase® for Crown AS"
+            },
+            "additionalEvidence": [
+              {
+                "source": "src-stmn-702087",
+                "quote": "046.787 Screwdriver AS for Ratchet, short",
+                "location": "p. 50, § 4.2 AUXILIARIES AND INSTRUMENTS"
+              }
+            ],
+            "note": "The guide says this for Variobase for Crown and Crown AS generally, not per platform; listed because a NNC Variobase for Crown AS exists (same guide). Use the AS driver for the angled screw, the SCS driver for straight screws.",
+            "reviewedDate": "2026-11-29",
+            "needsInput": false,
+            "humanConfirmed": false,
+            "confirmedBy": null,
+            "confirmedDate": null
+          }
+        },
+        {
+          "systemId": "sys-stmn-tl",
+          "platformId": "rn",
+          "claim": {
+            "relationship": "manufacturer-claimed",
+            "confidence": "single-source-needs-review",
+            "meetsVerifiedBar": false,
+            "sources": [
+              "src-stmn-702087"
+            ],
+            "evidence": {
+              "quote": "Tighten the screw to 35 Ncm using either the SCS or AS Screwdriver",
+              "location": "p. 39, § 3.2.1 Final insertion of single-unit restorations on Variobase® for Crown and Variobase® for Crown AS"
+            },
+            "additionalEvidence": [
+              {
+                "source": "src-stmn-702087",
+                "quote": "046.787 Screwdriver AS for Ratchet, short",
+                "location": "p. 50, § 4.2 AUXILIARIES AND INSTRUMENTS"
+              }
+            ],
+            "note": "The guide says this for Variobase for Crown and Crown AS generally, not per platform; listed because a RN Variobase for Crown AS exists (same guide). Use the AS driver for the angled screw, the SCS driver for straight screws.",
+            "reviewedDate": "2026-11-29",
+            "needsInput": false,
+            "humanConfirmed": false,
+            "confirmedBy": null,
+            "confirmedDate": null
+          }
+        },
+        {
+          "systemId": "sys-stmn-tl",
+          "platformId": "wn",
+          "claim": {
+            "relationship": "manufacturer-claimed",
+            "confidence": "single-source-needs-review",
+            "meetsVerifiedBar": false,
+            "sources": [
+              "src-stmn-702087"
+            ],
+            "evidence": {
+              "quote": "Tighten the screw to 35 Ncm using either the SCS or AS Screwdriver",
+              "location": "p. 39, § 3.2.1 Final insertion of single-unit restorations on Variobase® for Crown and Variobase® for Crown AS"
+            },
+            "additionalEvidence": [
+              {
+                "source": "src-stmn-702087",
+                "quote": "046.787 Screwdriver AS for Ratchet, short",
+                "location": "p. 50, § 4.2 AUXILIARIES AND INSTRUMENTS"
+              }
+            ],
+            "note": "The guide says this for Variobase for Crown and Crown AS generally, not per platform; listed because a WN Variobase for Crown AS exists (same guide). Use the AS driver for the angled screw, the SCS driver for straight screws.",
             "reviewedDate": "2026-11-29",
             "needsInput": false,
             "humanConfirmed": false,
@@ -29683,6 +29904,16 @@
       "staleFlag": null
     },
     {
+      "id": "src-jd-iconplust",
+      "title": "JDIcon Plus T Product Catalogue (EN)",
+      "publisher": "JDentalCare",
+      "url": "https://jdentalcare.com/public/Cataloghi/EN/JDIcon-Plus-T_Product-Catalogue.pdf",
+      "documentVersionOrDate": "REV.11 of 2026-07-21",
+      "contentHash": "sha256:7d9fa287c1b66c947cf167c2afaf4394ff81b236f05716c0cb5f2c7eca9c2f5a",
+      "accessed": "2026-11-29",
+      "origin": "fetched"
+    },
+    {
       "id": "src-jd-iconultras",
       "title": "JDIcon Ultra S Product Catalogue (EN)",
       "publisher": "JDentalCare S.r.l.",
@@ -29692,6 +29923,16 @@
       "accessed": "2026-11-29",
       "origin": "fetched",
       "staleFlag": null
+    },
+    {
+      "id": "src-jd-nasal",
+      "title": "JDNasal Product Catalogue (EN)",
+      "publisher": "JDentalCare",
+      "url": "https://jdentalcare.com/wp-content/uploads/2025/05/JDNasal_Product-Catalogue.pdf",
+      "documentVersionOrDate": "REV.22 of 2025-04-02",
+      "contentHash": "sha256:e4262538f5a1919d5cfeb0317b891b7fcd515070e687ee7fbf0cf1102ba73426",
+      "accessed": "2026-11-29",
+      "origin": "fetched"
     },
     {
       "id": "src-jd-nex",
@@ -29714,6 +29955,16 @@
       "accessed": "2026-11-29",
       "origin": "fetched",
       "staleFlag": null
+    },
+    {
+      "id": "src-jd-pterygo",
+      "title": "JDPterygo Product Catalogue (EN)",
+      "publisher": "JDentalCare",
+      "url": "https://jdentalcare.com/public/Cataloghi/EN/JDPterygo_Product-Catalogue.pdf",
+      "documentVersionOrDate": "REV.17 of 2026-07-21",
+      "contentHash": "sha256:837344783a8d87f3fd1869a838f85704cf9997629602797f854c1ba4ec4a3f94",
+      "accessed": "2026-11-29",
+      "origin": "fetched"
     },
     {
       "id": "src-mg-anyone-ext-en",

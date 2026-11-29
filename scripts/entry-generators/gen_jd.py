@@ -21,6 +21,7 @@ def find(src,s):
         if s in re.sub(r'\s+',' ',tx): return pg
     raise SystemExit(f'"{s}" not found in {src}')
 M='JDentalCare (JD)'
+NA,PT,ICT='src-jd-nasal','src-jd-pterygo','src-jd-iconplust'
 EP,EV,ES,ES3,IC,ICP,IUS,NX,OC='src-jd-evoplus-us','src-jd-evo','src-jd-evos','src-jd-evos325-us','src-jd-icon-us','src-jd-iconplus-us','src-jd-iconultras','src-jd-nex','src-jd-octa'
 def C(src,q,**kw): return dict(src=src,page=find(src,q),quote=q,**kw)
 conns=[
@@ -44,23 +45,27 @@ def D(src,code):
 def P(pid,label,claim,diams): return dict(id=pid,label=label,claim=claim,implantDiameters=diams)
 S1='Single platform for all diameters'
 systems=[
- dict(id='sys-jd-evoplus',manufacturer=M,line='JDEvolution Plus',productStatus='current',level='bone-level',connectionId='conn-jd-evo',
-   claims=[C(EP,'The JDEvolution Plus dental implants are available in the diameters and lengths shown in the following table',note='Current US catalog REV.04 (2026). Shares the internal-hex connection type and 3.4 mm interface with JDEvolution, but uses its own screws, drivers and part codes.')],
+ dict(id='sys-jd-evoplus',manufacturer=M,line='JDEvolution Plus (also JDNasal, JDPterygo Ø4.0)',productStatus='current',level='bone-level',connectionId='conn-jd-evo',
+   claims=[C(NA,'JDNasal connection is compatible with JDEvolution Plus implant line, so please refer to JDEvolution Plus catalogue',note='JD says JDNasal uses the JDEvolution Plus parts.'),
+           C(PT,'JDPterygo Ø 4mm connection is compatible with JDEvolution Plus, so please refer to JDEvolution Plus catalogue',note='JD says JDPterygo Ø4.0 uses the JDEvolution Plus parts.'),
+           C(EP,'The JDEvolution Plus dental implants are available in the diameters and lengths shown in the following table',note='Current US catalog REV.04 (2026). Shares the internal-hex connection type and 3.4 mm interface with JDEvolution, but uses its own screws, drivers and part codes.')],
    notes='One prosthetic connection for every diameter (abutment interface 3.4 mm). Also the JDEvolution Plus T variant (Ø 4.0).',
    platforms=[P('jd-evoplus',f'{S1} (JDEvolution Plus, 3.4 mm interface)',C(EP,'Single prosthetic connection for all diameters'),[D(EP,c) for c in ['EV37080','EV40080','EV43080','EV50080','EV60080']])]),
  dict(id='sys-jd-evo',manufacturer=M,line='JDEvolution',productStatus='current',level='bone-level',connectionId='conn-jd-evo',
    claims=[C(EV,'The JDEvolution dental implants are available in the diameters and lengths shown in the following table',note='Current EN catalog REV.41 (2026).')],
    notes='Same connection as JDEvolution Plus, but the JDEvolution Plus catalog gives its parts their own codes, so parts are listed per line.',
    platforms=[P('jd-evo',f'{S1} (JDEvolution hex, 3.4 mm interface)',C(EV,'Single prosthetic connection for',note='The sentence continues "all diameters" in the next text column.'),[])]),
- dict(id='sys-jd-evos',manufacturer=M,line='JDEvolution S (Ø 3.2 / 3.25)',productStatus='current',level='bone-level',connectionId='conn-jd-evos',
-   claims=[C(ES3,'Single prosthetic connection to make the stock management easier.',note='Current US catalog REV.01 (2026) names the diameter 3.25; the EN catalog names the same codes Ø 3.2.')],
+ dict(id='sys-jd-evos',manufacturer=M,line='JDEvolution S (Ø 3.2 / 3.25; also JDPterygo Ø3.3)',productStatus='current',level='bone-level',connectionId='conn-jd-evos',
+   claims=[C(PT,'3mm connection is compatible with JDEvolution S, so please refer to JDEvolution S catalogue',note='The sentence starts "JDPterygo Ø 3,3mm": JD says JDPterygo Ø3.3 uses the JDEvolution S parts.'),
+           C(ES3,'Single prosthetic connection to make the stock management easier.',note='Current US catalog REV.01 (2026) names the diameter 3.25; the EN catalog names the same codes Ø 3.2.')],
    notes='Narrow implant with its own connection (abutment interface 3.0 mm); its parts are not the JDEvolution / Plus parts.',
    platforms=[P('jd-evos','Narrow platform (JDEvolution S, 3.0 mm interface)',C(ES3,'Ø 3.25 3.2 3.0',note='Spec row: implant Ø 3.25, platform Ø 3.2, abutment interface 3.0.',extraSrc=[C(ES,'Ø 3,2 8, 10, 11.5, 13, 15 2.8 3.2 3.0')]),[D(ES3,'EV32080')])]),
  dict(id='sys-jd-icon',manufacturer=M,line='JDIcon',productStatus='current',level='bone-level',connectionId='conn-jd-icon',
    claims=[C(IC,'The JDIcon dental implants are available in the diameters and lengths shown in the following table',note='Current US catalog REV.01 (2026).')],
    platforms=[P('jd-icon',f'{S1} (JDIcon)',C(IC,'Single prosthetic connection'),[D(IC,c) for c in ['IC39100','IC43100','IC50100']])]),
- dict(id='sys-jd-iconplus',manufacturer=M,line='JDIcon Plus',productStatus='current',level='bone-level',connectionId='conn-jd-iconplus',
-   claims=[C(ICP,'The JDIcon Plus dental implants are available in the diameters and lengths shown in the following table',note='US catalog REV.00 (2025).')],
+ dict(id='sys-jd-iconplus',manufacturer=M,line='JDIcon Plus (also JDIcon Plus T)',productStatus='current',level='bone-level',connectionId='conn-jd-iconplus',
+   claims=[C(ICT,'Note: All the prosthetic components are the same as JDIcon Plus implant line',note='JDIcon Plus T catalogue: JDIcon Plus T uses the JDIcon Plus parts.'),
+           C(ICP,'The JDIcon Plus dental implants are available in the diameters and lengths shown in the following table',note='US catalog REV.00 (2025).')],
    notes='Different abutment interface from JDIcon; the JDIcon Plus catalog gives its parts their own codes ("." suffix), so JDIcon parts are not listed here.',
    platforms=[P('jd-iconplus',f'{S1} (JDIcon Plus)',C(ICP,'Single prosthetic connection to make the stock management easier'),[D(ICP,c) for c in ['IC37080.','IC43080.','IC50080.']])]),
  dict(id='sys-jd-iconultras',manufacturer=M,line='JDIcon Ultra S (Ø 2.75)',productStatus='current',level='bone-level',connectionId='conn-jd-iconultras',

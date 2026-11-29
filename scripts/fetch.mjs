@@ -10,7 +10,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
-const LOG = path.join(ROOT, 'data', 'fetch-log.json');
+const LOG = process.env.IMPLANTMATCH_FETCH_LOG || path.join(ROOT, 'data', 'fetch-log.json'); // per-worker log during parallel research, merged afterwards
 const FETCHED = path.join(ROOT, 'sources', 'fetched');
 const PROVIDED = path.join(ROOT, 'sources');
 const UA = 'Mozilla/5.0 (Macintosh; Intel Mac OS X 14_0) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0 Safari/537.36';
@@ -29,8 +29,8 @@ function safeName(url) {
 
 function fetchUrl(url, note) {
   fs.mkdirSync(FETCHED, { recursive: true });
-  const tmp = path.join(FETCHED, '.tmp-download');
-  const hdr = path.join(FETCHED, '.tmp-headers');
+  const tmp = path.join(FETCHED, '.tmp-download-' + process.pid);
+  const hdr = path.join(FETCHED, '.tmp-headers-' + process.pid);
   const entry = { url, timestamp: new Date().toISOString(), origin: 'fetched', note: note || undefined };
   try {
     const out = execFileSync('curl', ['-sS', '-L', '--max-time', '120', '-A', UA, '-D', hdr, '-o', tmp,

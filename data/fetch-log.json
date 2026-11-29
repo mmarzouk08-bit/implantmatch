@@ -18699,6 +18699,20 @@
       "contentHash": "sha256:d58f729e85cf83f60e32b913996ec40755832033e45977b887f8f33aca794e77",
       "ok": false,
       "error": "HTTP 403"
+    },
+    {
+      "url": "https://blueskybio.com/store/implant-systems",
+      "timestamp": "2026-11-29T09:51:10.918Z",
+      "origin": "fetched",
+      "note": "Blue Sky Bio implant systems page (Max link)",
+      "httpStatus": 200,
+      "finalUrl": "https://blueskybio.com/store/implant-systems",
+      "contentType": "text/html;",
+      "lastModifiedHeader": null,
+      "bytes": 55903,
+      "contentHash": "sha256:96dbc982bc0abb0d075774a0b4a8b26becb7ae9808ddf6ca8501e31a1206e1af",
+      "savedAs": "sources/fetched/96dbc982bc0a-implant-systems.html",
+      "ok": true
     }
   ]
 }

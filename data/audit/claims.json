@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T23:44:09.979Z",
+ "generated": "2026-11-29T23:49:00.727Z",
  "sources": {
   "src-bh-conical-l02092": {
    "title": "BioHorizons Tapered Pro Conical prosthetic catalog (L02092 REV I)",
@@ -4118,7 +4118,7 @@
   },
   {
    "key": "sys:sys-mg-bd:0",
-   "asserts": "MegaGen BlueDiamond (NC / RC) has product status \"current\" and uses connection conn-mg-bd",
+   "asserts": "MegaGen BlueDiamond has product status \"current\" and uses connection conn-mg-bd",
    "claim": {
     "relationship": "manufacturer-claimed",
     "confidence": "single-source-needs-review",
@@ -4136,7 +4136,7 @@
   },
   {
    "key": "plat:sys-mg-bd/mg-bd-nc",
-   "asserts": "MegaGen BlueDiamond (NC / RC) has platform \"NC (BlueDiamond Ø3.3)\"",
+   "asserts": "MegaGen BlueDiamond has platform \"NC (BlueDiamond Ø3.3)\"",
    "claim": {
     "relationship": "manufacturer-claimed",
     "confidence": "single-source-needs-review",
@@ -4155,7 +4155,7 @@
   },
   {
    "key": "plat:sys-mg-bd/mg-bd-rc",
-   "asserts": "MegaGen BlueDiamond (NC / RC) has platform \"RC (BlueDiamond)\"",
+   "asserts": "MegaGen BlueDiamond has platform \"RC (BlueDiamond)\"",
    "claim": {
     "relationship": "manufacturer-claimed",
     "confidence": "single-source-needs-review",
@@ -4242,7 +4242,7 @@
   },
   {
    "key": "sys:sys-mg-anyone-ext:0",
-   "asserts": "MegaGen AnyOne External (S / R / W) has product status \"current\" and uses connection conn-mg-anyone-ext",
+   "asserts": "MegaGen AnyOne External has product status \"current\" and uses connection conn-mg-anyone-ext",
    "claim": {
     "relationship": "manufacturer-claimed",
     "confidence": "single-source-needs-review",
@@ -4260,7 +4260,7 @@
   },
   {
    "key": "plat:sys-mg-anyone-ext/mg-anyone-ext-s",
-   "asserts": "MegaGen AnyOne External (S / R / W) has platform \"S (AnyOne External)\"",
+   "asserts": "MegaGen AnyOne External has platform \"S (AnyOne External)\"",
    "claim": {
     "relationship": "manufacturer-claimed",
     "confidence": "single-source-needs-review",
@@ -4279,7 +4279,7 @@
   },
   {
    "key": "plat:sys-mg-anyone-ext/mg-anyone-ext-r",
-   "asserts": "MegaGen AnyOne External (S / R / W) has platform \"R (AnyOne External)\"",
+   "asserts": "MegaGen AnyOne External has platform \"R (AnyOne External)\"",
    "claim": {
     "relationship": "manufacturer-claimed",
     "confidence": "single-source-needs-review",
@@ -4298,7 +4298,7 @@
   },
   {
    "key": "plat:sys-mg-anyone-ext/mg-anyone-ext-w",
-   "asserts": "MegaGen AnyOne External (S / R / W) has platform \"W (AnyOne External)\"",
+   "asserts": "MegaGen AnyOne External has platform \"W (AnyOne External)\"",
    "claim": {
     "relationship": "manufacturer-claimed",
     "confidence": "single-source-needs-review",
@@ -29703,7 +29703,7 @@
   },
   {
    "key": "fit:inst-mg-bd-rpanalog-nc@mg-bd-nc",
-   "asserts": "analog \"RP Analog NC (BlueDiamond, 3D-printed model)\" (MegaGen; art. AROLAN) fits MegaGen BlueDiamond (NC / RC), platform NC (BlueDiamond Ø3.3)",
+   "asserts": "analog \"RP Analog NC (BlueDiamond, 3D-printed model)\" (MegaGen; art. AROLAN) fits MegaGen BlueDiamond, platform NC (BlueDiamond Ø3.3)",
    "instrument": {
     "id": "inst-mg-bd-rpanalog-nc",
     "kind": "analog",
@@ -29732,7 +29732,7 @@
   },
   {
    "key": "fit:inst-mg-bd-rpanalog-rc@mg-bd-rc",
-   "asserts": "analog \"RP Analog RC (BlueDiamond, 3D-printed model)\" (MegaGen; art. AROLAR) fits MegaGen BlueDiamond (NC / RC), platform RC (BlueDiamond)",
+   "asserts": "analog \"RP Analog RC (BlueDiamond, 3D-printed model)\" (MegaGen; art. AROLAR) fits MegaGen BlueDiamond, platform RC (BlueDiamond)",
    "instrument": {
     "id": "inst-mg-bd-rpanalog-rc",
     "kind": "analog",
@@ -29819,7 +29819,7 @@
   },
   {
    "key": "fit:inst-mg-aoe-s-rpanalog@mg-anyone-ext-s",
-   "asserts": "analog \"RP Analog S (AnyOne External, 3D-printed model)\" (MegaGen; art. CEXEAS3509) fits MegaGen AnyOne External (S / R / W), platform S (AnyOne External)",
+   "asserts": "analog \"RP Analog S (AnyOne External, 3D-printed model)\" (MegaGen; art. CEXEAS3509) fits MegaGen AnyOne External, platform S (AnyOne External)",
    "instrument": {
     "id": "inst-mg-aoe-s-rpanalog",
     "kind": "analog",
@@ -29848,7 +29848,7 @@
   },
   {
    "key": "fit:inst-mg-aoe-r-rpanalog@mg-anyone-ext-r",
-   "asserts": "analog \"RP Analog R (AnyOne External, 3D-printed model)\" (MegaGen; art. CEXEAR4109) fits MegaGen AnyOne External (S / R / W), platform R (AnyOne External)",
+   "asserts": "analog \"RP Analog R (AnyOne External, 3D-printed model)\" (MegaGen; art. CEXEAR4109) fits MegaGen AnyOne External, platform R (AnyOne External)",
    "instrument": {
     "id": "inst-mg-aoe-r-rpanalog",
     "kind": "analog",
@@ -29877,7 +29877,7 @@
   },
   {
    "key": "fit:inst-mg-aoe-w-rpanalog@mg-anyone-ext-w",
-   "asserts": "analog \"RP Analog W (AnyOne External, 3D-printed model)\" (MegaGen; art. CEXEAW5009) fits MegaGen AnyOne External (S / R / W), platform W (AnyOne External)",
+   "asserts": "analog \"RP Analog W (AnyOne External, 3D-printed model)\" (MegaGen; art. CEXEAW5009) fits MegaGen AnyOne External, platform W (AnyOne External)",
    "instrument": {
     "id": "inst-mg-aoe-w-rpanalog",
     "kind": "analog",
@@ -29906,7 +29906,7 @@
   },
   {
    "key": "fit:inst-mg-bd-scanabutment-nc@mg-bd-nc",
-   "asserts": "scan-body \"Scan Abutment NC (BlueDiamond)\" (MegaGen; art. AROSAN) fits MegaGen BlueDiamond (NC / RC), platform NC (BlueDiamond Ø3.3)",
+   "asserts": "scan-body \"Scan Abutment NC (BlueDiamond)\" (MegaGen; art. AROSAN) fits MegaGen BlueDiamond, platform NC (BlueDiamond Ø3.3)",
    "instrument": {
     "id": "inst-mg-bd-scanabutment-nc",
     "kind": "scan-body",
@@ -29935,7 +29935,7 @@
   },
   {
    "key": "fit:inst-mg-bd-scanabutment-rc@mg-bd-rc",
-   "asserts": "scan-body \"Scan Abutment RC (BlueDiamond)\" (MegaGen; art. AROSAR) fits MegaGen BlueDiamond (NC / RC), platform RC (BlueDiamond)",
+   "asserts": "scan-body \"Scan Abutment RC (BlueDiamond)\" (MegaGen; art. AROSAR) fits MegaGen BlueDiamond, platform RC (BlueDiamond)",
    "instrument": {
     "id": "inst-mg-bd-scanabutment-rc",
     "kind": "scan-body",
@@ -29964,7 +29964,7 @@
   },
   {
    "key": "fit:inst-mg-bd-cscan-nc@mg-bd-nc",
-   "asserts": "scan-body \"Scan Abutment C-type NC (BlueDiamond, for CEREC)\" (MegaGen; art. AROCSS3405NT, AROCSS3410NT, AROCSS3420NT, AROCSS3805NT, AROCSS3810NT, AROCSS3820NT) fits MegaGen BlueDiamond (NC / RC), platform NC (BlueDiamond Ø3.3)",
+   "asserts": "scan-body \"Scan Abutment C-type NC (BlueDiamond, for CEREC)\" (MegaGen; art. AROCSS3405NT, AROCSS3410NT, AROCSS3420NT, AROCSS3805NT, AROCSS3810NT, AROCSS3820NT) fits MegaGen BlueDiamond, platform NC (BlueDiamond Ø3.3)",
    "instrument": {
     "id": "inst-mg-bd-cscan-nc",
     "kind": "scan-body",
@@ -30004,7 +30004,7 @@
   },
   {
    "key": "fit:inst-mg-bd-cscan-rc@mg-bd-rc",
-   "asserts": "scan-body \"Scan Abutment C-type RC (BlueDiamond, for CEREC)\" (MegaGen; art. AROCSS3405RT, AROCSS3410RT, AROCSS3420RT, AROCSS3805RT, AROCSS3810RT, AROCSS3820RT, AROCSL4505RT, AROCSL4510RT, AROCSL4520RT) fits MegaGen BlueDiamond (NC / RC), platform RC (BlueDiamond)",
+   "asserts": "scan-body \"Scan Abutment C-type RC (BlueDiamond, for CEREC)\" (MegaGen; art. AROCSS3405RT, AROCSS3410RT, AROCSS3420RT, AROCSS3805RT, AROCSS3810RT, AROCSS3820RT, AROCSL4505RT, AROCSL4510RT, AROCSL4520RT) fits MegaGen BlueDiamond, platform RC (BlueDiamond)",
    "instrument": {
     "id": "inst-mg-bd-cscan-rc",
     "kind": "scan-body",
@@ -30047,7 +30047,7 @@
   },
   {
    "key": "fit:inst-mg-bd-scanhealing-nc@mg-bd-nc",
-   "asserts": "scan-body \"Scan Healing Abutment NC + Scan Post (BlueDiamond)\" (MegaGen; art. AROISHN4004T, AROISHN4005T, AROISHN4007T, AROISHN5004T, AROISHN5005T, AROISHN5007T, SP4007.MTN, SP5007.MTN) fits MegaGen BlueDiamond (NC / RC), platform NC (BlueDiamond Ø3.3)",
+   "asserts": "scan-body \"Scan Healing Abutment NC + Scan Post (BlueDiamond)\" (MegaGen; art. AROISHN4004T, AROISHN4005T, AROISHN4007T, AROISHN5004T, AROISHN5005T, AROISHN5007T, SP4007.MTN, SP5007.MTN) fits MegaGen BlueDiamond, platform NC (BlueDiamond Ø3.3)",
    "instrument": {
     "id": "inst-mg-bd-scanhealing-nc",
     "kind": "scan-body",
@@ -30089,7 +30089,7 @@
   },
   {
    "key": "fit:inst-mg-bd-scanhealing-rc@mg-bd-rc",
-   "asserts": "scan-body \"Scan Healing Abutment RC + Scan Post (BlueDiamond)\" (MegaGen; art. AROISHR4004T, AROISHR4005T, AROISHR4007T, AROISHR5004T, AROISHR5005T, AROISHR5007T, AROISHR6004T, AROISHR6005T, AROISHR6007T, AROISHR7004T, AROISHR7005T, AROISHR7007T, SP4007.MTN, SP5007.MTN, SP6007.MTN, SP7007.MTN) fits MegaGen BlueDiamond (NC / RC), platform RC (BlueDiamond)",
+   "asserts": "scan-body \"Scan Healing Abutment RC + Scan Post (BlueDiamond)\" (MegaGen; art. AROISHR4004T, AROISHR4005T, AROISHR4007T, AROISHR5004T, AROISHR5005T, AROISHR5007T, AROISHR6004T, AROISHR6005T, AROISHR6007T, AROISHR7004T, AROISHR7005T, AROISHR7007T, SP4007.MTN, SP5007.MTN, SP6007.MTN, SP7007.MTN) fits MegaGen BlueDiamond, platform RC (BlueDiamond)",
    "instrument": {
     "id": "inst-mg-bd-scanhealing-rc",
     "kind": "scan-body",
@@ -30262,7 +30262,7 @@
   },
   {
    "key": "fit:inst-mg-aoe-s-scanabutment@mg-anyone-ext-s",
-   "asserts": "scan-body \"Scan Abutment Small (AnyOne External S)\" (MegaGen; art. AEXESS4009T, AEXESS4013T) fits MegaGen AnyOne External (S / R / W), platform S (AnyOne External)",
+   "asserts": "scan-body \"Scan Abutment Small (AnyOne External S)\" (MegaGen; art. AEXESS4009T, AEXESS4013T) fits MegaGen AnyOne External, platform S (AnyOne External)",
    "instrument": {
     "id": "inst-mg-aoe-s-scanabutment",
     "kind": "scan-body",
@@ -30299,7 +30299,7 @@
   },
   {
    "key": "fit:inst-mg-aoe-r-scanabutment@mg-anyone-ext-r",
-   "asserts": "scan-body \"Scan Abutment Regular (AnyOne External R)\" (MegaGen; art. AEXESR4009T, AEXESR4013T) fits MegaGen AnyOne External (S / R / W), platform R (AnyOne External)",
+   "asserts": "scan-body \"Scan Abutment Regular (AnyOne External R)\" (MegaGen; art. AEXESR4009T, AEXESR4013T) fits MegaGen AnyOne External, platform R (AnyOne External)",
    "instrument": {
     "id": "inst-mg-aoe-r-scanabutment",
     "kind": "scan-body",

@@ -84,7 +84,7 @@
   {
    "id": "sys-mg-bd",
    "manufacturer": "MegaGen",
-   "line": "BlueDiamond (NC / RC)",
+   "line": "BlueDiamond",
    "productStatus": "current",
    "level": "bone-level",
    "connectionId": "conn-mg-bd",
@@ -179,7 +179,7 @@
   {
    "id": "sys-mg-anyone-ext",
    "manufacturer": "MegaGen",
-   "line": "AnyOne External (S / R / W)",
+   "line": "AnyOne External",
    "productStatus": "current",
    "level": "bone-level",
    "connectionId": "conn-mg-anyone-ext",

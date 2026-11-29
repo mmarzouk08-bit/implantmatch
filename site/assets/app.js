@@ -331,7 +331,7 @@
     for (const i of data.instruments) for (const f of i.fitsPlatforms || []) {
       const s = sysById.get(f.systemId), p = s?.platforms.find((x) => x.id === f.platformId);
       const arts = (i.articleNumbers || []).join(', ');
-      out.push({ key: `fit:${i.id}@${f.platformId}`, group: `${s?.manufacturer} ${s?.line}`, sysId: f.systemId, kind: kindLabel[i.kind] || i.kind, asserts: `${i.name}${arts ? ` (art. ${arts})` : ''} fits ${s?.line} ${p?.label || f.platformId}`, maker: i.manufacturer, c: f.claim });
+      out.push({ key: `fit:${i.id}@${f.platformId}`, group: `${s?.manufacturer} ${s?.line}`, sysId: f.systemId, kind: kindLabel[i.kind] || i.kind, asserts: `${i.name}${arts ? ` (art. ${arts})` : ''} fits the ${p?.label || f.platformId} platform of ${s?.line}`, maker: i.manufacturer, c: f.claim });
     }
     return out.filter((x) => x.c);
   }

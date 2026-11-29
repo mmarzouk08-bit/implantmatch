@@ -18685,6 +18685,20 @@
       "bytes": 146837,
       "contentHash": "sha256:19d48929a84fa6d0b60d951cdb6ab9f60a044c583633ecb755a750eafd458c5a",
       "ok": true
+    },
+    {
+      "url": "https://www.henryschein.com/us-en/dental/supplies/ace-southern-20240614-01.aspx",
+      "timestamp": "2026-11-29T09:48:52.480Z",
+      "origin": "fetched",
+      "note": "ACE Southern page (Max link)",
+      "httpStatus": 403,
+      "finalUrl": "https://www.henryschein.com/us-en/dental/supplies/ace-southern-20240614-01.aspx",
+      "contentType": "text/html",
+      "lastModifiedHeader": null,
+      "bytes": 454,
+      "contentHash": "sha256:d58f729e85cf83f60e32b913996ec40755832033e45977b887f8f33aca794e77",
+      "ok": false,
+      "error": "HTTP 403"
     }
   ]
 }

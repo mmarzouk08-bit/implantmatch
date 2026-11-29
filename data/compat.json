@@ -26,7 +26,7 @@
       "type": "conical-torx",
       "claim": {
         "relationship": "manufacturer-claimed",
-        "confidence": "single-source-needs-review",
+        "confidence": "verified",
         "meetsVerifiedBar": true,
         "sources": [
           "src-stmn-blx-brochure",
@@ -52,9 +52,9 @@
         "note": "Straumann calls TorcFit a hybrid internal conical connection; the FDA 510(k) summary for BLX describes a conical fitting with a Torx-style (star) engaging feature. Chart icon is an original schematic.",
         "reviewedDate": "2026-11-29",
         "needsInput": false,
-        "humanConfirmed": false,
-        "confirmedBy": null,
-        "confirmedDate": null
+        "humanConfirmed": true,
+        "confirmedBy": "Max",
+        "confirmedDate": "2026-11-29"
       }
     },
     {
@@ -63,7 +63,7 @@
       "type": "conical",
       "claim": {
         "relationship": "manufacturer-claimed",
-        "confidence": "single-source-needs-review",
+        "confidence": "verified",
         "meetsVerifiedBar": true,
         "sources": [
           "src-stmn-702084"
@@ -82,9 +82,9 @@
         "note": "Bone Level (SC/NC/RC) and the Tissue Level Narrow Neck CrossFit (NNC) implant use CrossFit connections, but each platform has its own parts (labels SC, NC, RC, NNC). Four internal grooves, not a hex. Icon is an original schematic.",
         "reviewedDate": "2026-11-29",
         "needsInput": false,
-        "humanConfirmed": false,
-        "confirmedBy": null,
-        "confirmedDate": null
+        "humanConfirmed": true,
+        "confirmedBy": "Max",
+        "confirmedDate": "2026-11-29"
       }
     },
     {
@@ -501,7 +501,7 @@
       "type": "internal-hex",
       "claim": {
         "relationship": "manufacturer-claimed",
-        "confidence": "single-source-needs-review",
+        "confidence": "verified",
         "meetsVerifiedBar": true,
         "sources": [
           "src-mg-anyone-us"
@@ -514,9 +514,9 @@
         "note": "Cited for the 11° internal hex only. Despite \"single connection\", the catalog's own p.7 table gives the Ø3.5 fixture a narrower Ø3.1 connection.",
         "reviewedDate": "2026-11-29",
         "needsInput": false,
-        "humanConfirmed": false,
-        "confirmedBy": null,
-        "confirmedDate": null
+        "humanConfirmed": true,
+        "confirmedBy": "Max",
+        "confirmedDate": "2026-11-29"
       }
     },
     {
@@ -761,7 +761,7 @@
       "type": "internal-hex",
       "claim": {
         "relationship": "manufacturer-claimed",
-        "confidence": "single-source-needs-review",
+        "confidence": "verified",
         "meetsVerifiedBar": true,
         "sources": [
           "src-g2-id-legacy"
@@ -774,9 +774,9 @@
         "note": "Four platforms 3.0 / 3.5 / 4.5 / 5.7 mm. \"Industry-standard\" is the catalog's wording; it names no other brand, so no cross-brand compatibility is recorded from it.",
         "reviewedDate": "2026-11-29",
         "needsInput": false,
-        "humanConfirmed": false,
-        "confirmedBy": null,
-        "confirmedDate": null
+        "humanConfirmed": true,
+        "confirmedBy": "Max",
+        "confirmedDate": "2026-11-29"
       }
     },
     {
@@ -961,7 +961,7 @@
       "type": "conical-hex",
       "claim": {
         "relationship": "manufacturer-claimed",
-        "confidence": "single-source-needs-review",
+        "confidence": "verified",
         "meetsVerifiedBar": true,
         "sources": [
           "src-g2-gl-01"
@@ -973,9 +973,9 @@
         "additionalEvidence": [],
         "reviewedDate": "2026-11-29",
         "needsInput": false,
-        "humanConfirmed": false,
-        "confirmedBy": null,
-        "confirmedDate": null
+        "humanConfirmed": true,
+        "confirmedBy": "Max",
+        "confirmedDate": "2026-11-29"
       }
     },
     {
@@ -3166,7 +3166,7 @@
       "claims": [
         {
           "relationship": "manufacturer-claimed",
-          "confidence": "single-source-needs-review",
+          "confidence": "verified",
           "meetsVerifiedBar": true,
           "sources": [
             "src-nobel-ifu6002"
@@ -3179,9 +3179,9 @@
           "note": "Not in the 2024/2025 product catalog; listed as Internal Tri-Channel in the 2026 compatibility IFU (basis for \"discontinued, still restored\").",
           "reviewedDate": "2026-11-29",
           "needsInput": false,
-          "humanConfirmed": false,
-          "confirmedBy": null,
-          "confirmedDate": null
+          "humanConfirmed": true,
+          "confirmedBy": "Max",
+          "confirmedDate": "2026-11-29"
         }
       ]
     },
@@ -6041,7 +6041,7 @@
       "claims": [
         {
           "relationship": "manufacturer-claimed",
-          "confidence": "single-source-needs-review",
+          "confidence": "verified",
           "meetsVerifiedBar": true,
           "sources": [
             "src-g2-id-simplyiconic"
@@ -6054,9 +6054,9 @@
           "note": "Simply Iconic catalog LIT-0053 Rev 03 (©2023), provided by Max. Same two conical platforms as InterActive (Implant Direct's own statement).",
           "reviewedDate": "2026-11-29",
           "needsInput": false,
-          "humanConfirmed": false,
-          "confirmedBy": null,
-          "confirmedDate": null
+          "humanConfirmed": true,
+          "confirmedBy": "Max",
+          "confirmedDate": "2026-11-29"
         }
       ]
     },
@@ -7736,7 +7736,7 @@
           ],
           "claim": {
             "relationship": "manufacturer-claimed",
-            "confidence": "single-source-needs-review",
+            "confidence": "verified",
             "meetsVerifiedBar": true,
             "sources": [
               "src-g2-gl-01"
@@ -7755,9 +7755,9 @@
             "note": "Shared for the scan body, temporary, esthetic and multi-unit abutments (one code for Ø3.5/4.3). But the implant analogs (PRC0036 vs PRC0037), healing abutments, impression copings and direction indicators have separate Ø3.5 and Ø4.3 codes in the same catalog.",
             "reviewedDate": "2026-11-29",
             "needsInput": false,
-            "humanConfirmed": false,
-            "confirmedBy": null,
-            "confirmedDate": null
+            "humanConfirmed": true,
+            "confirmedBy": "Max",
+            "confirmedDate": "2026-11-29"
           }
         },
         {
@@ -9572,7 +9572,7 @@
           "platformId": "rb",
           "claim": {
             "relationship": "manufacturer-claimed",
-            "confidence": "single-source-needs-review",
+            "confidence": "verified",
             "meetsVerifiedBar": true,
             "sources": [
               "src-stmn-iexcel-2026",
@@ -9591,9 +9591,9 @@
             ],
             "reviewedDate": "2026-11-29",
             "needsInput": false,
-            "humanConfirmed": false,
-            "confirmedBy": null,
-            "confirmedDate": null
+            "humanConfirmed": true,
+            "confirmedBy": "Max",
+            "confirmedDate": "2026-11-29"
           }
         },
         {
@@ -10063,7 +10063,7 @@
           "platformId": "wb",
           "claim": {
             "relationship": "manufacturer-claimed",
-            "confidence": "single-source-needs-review",
+            "confidence": "verified",
             "meetsVerifiedBar": true,
             "sources": [
               "src-stmn-iexcel-2026",
@@ -10082,9 +10082,9 @@
             ],
             "reviewedDate": "2026-11-29",
             "needsInput": false,
-            "humanConfirmed": false,
-            "confirmedBy": null,
-            "confirmedDate": null
+            "humanConfirmed": true,
+            "confirmedBy": "Max",
+            "confirmedDate": "2026-11-29"
           }
         }
       ]
@@ -10571,7 +10571,7 @@
           "platformId": "nt",
           "claim": {
             "relationship": "manufacturer-claimed",
-            "confidence": "single-source-needs-review",
+            "confidence": "verified",
             "meetsVerifiedBar": true,
             "sources": [
               "src-stmn-iexcel-2026",
@@ -10590,9 +10590,9 @@
             ],
             "reviewedDate": "2026-11-29",
             "needsInput": false,
-            "humanConfirmed": false,
-            "confirmedBy": null,
-            "confirmedDate": null
+            "humanConfirmed": true,
+            "confirmedBy": "Max",
+            "confirmedDate": "2026-11-29"
           }
         }
       ]
@@ -17063,7 +17063,7 @@
           "platformId": "n1-rp",
           "claim": {
             "relationship": "manufacturer-claimed",
-            "confidence": "single-source-needs-review",
+            "confidence": "verified",
             "meetsVerifiedBar": true,
             "sources": [
               "src-nobel-catalog-2425"
@@ -17081,9 +17081,9 @@
             ],
             "reviewedDate": "2026-11-29",
             "needsInput": false,
-            "humanConfirmed": false,
-            "confirmedBy": null,
-            "confirmedDate": null
+            "humanConfirmed": true,
+            "confirmedBy": "Max",
+            "confirmedDate": "2026-11-29"
           }
         }
       ]
@@ -18041,7 +18041,7 @@
           "platformId": "branemark-wp",
           "claim": {
             "relationship": "manufacturer-claimed",
-            "confidence": "single-source-needs-review",
+            "confidence": "verified",
             "meetsVerifiedBar": true,
             "sources": [
               "src-nobel-catalog-2425"
@@ -18059,9 +18059,9 @@
             ],
             "reviewedDate": "2026-11-29",
             "needsInput": false,
-            "humanConfirmed": false,
-            "confirmedBy": null,
-            "confirmedDate": null
+            "humanConfirmed": true,
+            "confirmedBy": "Max",
+            "confirmedDate": "2026-11-29"
           }
         },
         {
@@ -25963,7 +25963,7 @@
           "platformId": "certain-41",
           "claim": {
             "relationship": "manufacturer-claimed",
-            "confidence": "single-source-needs-review",
+            "confidence": "verified",
             "meetsVerifiedBar": true,
             "sources": [
               "src-zv-certain-catalog"
@@ -25986,9 +25986,9 @@
             ],
             "reviewedDate": "2026-11-29",
             "needsInput": false,
-            "humanConfirmed": false,
-            "confirmedBy": null,
-            "confirmedDate": null
+            "humanConfirmed": true,
+            "confirmedBy": "Max",
+            "confirmedDate": "2026-11-29"
           }
         }
       ]
@@ -26301,7 +26301,7 @@
           "platformId": "exhex-60",
           "claim": {
             "relationship": "manufacturer-claimed",
-            "confidence": "single-source-needs-review",
+            "confidence": "verified",
             "meetsVerifiedBar": true,
             "sources": [
               "src-zv-exhex-ordering",
@@ -26321,9 +26321,9 @@
             "note": "Quote is the first row of the table printed under the \"6.0 mmP Restorative Platform\" heading; the quote itself does not name the platform. Auditor to confirm row grouping on the PDF.",
             "reviewedDate": "2026-11-29",
             "needsInput": false,
-            "humanConfirmed": false,
-            "confirmedBy": null,
-            "confirmedDate": null
+            "humanConfirmed": true,
+            "confirmedBy": "Max",
+            "confirmedDate": "2026-11-29"
           }
         }
       ]
@@ -27224,7 +27224,7 @@
           "platformId": "exhex-50",
           "claim": {
             "relationship": "manufacturer-claimed",
-            "confidence": "single-source-needs-review",
+            "confidence": "verified",
             "meetsVerifiedBar": true,
             "sources": [
               "src-zv-exhex-ordering"
@@ -27236,9 +27236,9 @@
             "additionalEvidence": [],
             "reviewedDate": "2026-11-29",
             "needsInput": false,
-            "humanConfirmed": false,
-            "confirmedBy": null,
-            "confirmedDate": null
+            "humanConfirmed": true,
+            "confirmedBy": "Max",
+            "confirmedDate": "2026-11-29"
           }
         }
       ]
@@ -30839,7 +30839,7 @@
           "platformId": "jd-iconplus",
           "claim": {
             "relationship": "manufacturer-claimed",
-            "confidence": "single-source-needs-review",
+            "confidence": "verified",
             "meetsVerifiedBar": true,
             "sources": [
               "src-jd-iconplus-us"
@@ -30857,9 +30857,9 @@
             ],
             "reviewedDate": "2026-11-29",
             "needsInput": false,
-            "humanConfirmed": false,
-            "confirmedBy": null,
-            "confirmedDate": null
+            "humanConfirmed": true,
+            "confirmedBy": "Max",
+            "confirmedDate": "2026-11-29"
           }
         }
       ]
@@ -31717,7 +31717,7 @@
           "platformId": "mg-anyridge",
           "claim": {
             "relationship": "manufacturer-claimed",
-            "confidence": "single-source-needs-review",
+            "confidence": "verified",
             "meetsVerifiedBar": true,
             "sources": [
               "src-mg-anyridge-us"
@@ -31730,9 +31730,9 @@
             "note": "A healing abutment that stays in and is scanned with a Scan Post on top. Profiles Ø4.0-7.0, heights 4/5/7 (ARISH…); Extra type ARNSH….",
             "reviewedDate": "2026-11-29",
             "needsInput": false,
-            "humanConfirmed": false,
-            "confirmedBy": null,
-            "confirmedDate": null
+            "humanConfirmed": true,
+            "confirmedBy": "Max",
+            "confirmedDate": "2026-11-29"
           }
         }
       ]
@@ -31880,7 +31880,7 @@
           "platformId": "mg-anyridge",
           "claim": {
             "relationship": "manufacturer-claimed",
-            "confidence": "single-source-needs-review",
+            "confidence": "verified",
             "meetsVerifiedBar": true,
             "sources": [
               "src-mg-anyridge-us"
@@ -31893,9 +31893,9 @@
             "note": "Listed in the AnyRidge catalog; four lengths.",
             "reviewedDate": "2026-11-29",
             "needsInput": false,
-            "humanConfirmed": false,
-            "confirmedBy": null,
-            "confirmedDate": null
+            "humanConfirmed": true,
+            "confirmedBy": "Max",
+            "confirmedDate": "2026-11-29"
           }
         }
       ]
@@ -32681,8 +32681,8 @@
           "platformId": "mg-anyone-ext-r",
           "claim": {
             "relationship": "manufacturer-claimed",
-            "confidence": "single-source-needs-review",
-            "meetsVerifiedBar": true,
+            "confidence": "unverified",
+            "meetsVerifiedBar": false,
             "sources": [
               "src-mg-anyone-ext-en",
               "src-mg-anyone-int-en"
@@ -32703,7 +32703,12 @@
             "needsInput": false,
             "humanConfirmed": false,
             "confirmedBy": null,
-            "confirmedDate": null
+            "confirmedDate": null,
+            "humanRejected": {
+              "by": "Max",
+              "date": "2026-11-29",
+              "note": null
+            }
           }
         }
       ]
@@ -33746,7 +33751,7 @@
           "platformId": "bh-35",
           "claim": {
             "relationship": "manufacturer-claimed",
-            "confidence": "single-source-needs-review",
+            "confidence": "verified",
             "meetsVerifiedBar": true,
             "sources": [
               "src-bh-prosthetic-l02008"
@@ -33770,9 +33775,9 @@
             "note": "The abutment screw PXAS \"Fits all implant prosthetic platforms\" and \"Utilizes the .050” (1.25mm) Hex Driver\".",
             "reviewedDate": "2026-11-29",
             "needsInput": false,
-            "humanConfirmed": false,
-            "confirmedBy": null,
-            "confirmedDate": null
+            "humanConfirmed": true,
+            "confirmedBy": "Max",
+            "confirmedDate": "2026-11-29"
           }
         },
         {
@@ -34373,7 +34378,7 @@
           "platformId": "hi-et-m",
           "claim": {
             "relationship": "manufacturer-claimed",
-            "confidence": "single-source-needs-review",
+            "confidence": "verified",
             "meetsVerifiedBar": true,
             "sources": [
               "src-g2-hi-01"
@@ -34392,9 +34397,9 @@
             "note": "Row \"ET System Mini, Screw Coloring: Yellow\" (rendered page).",
             "reviewedDate": "2026-11-29",
             "needsInput": false,
-            "humanConfirmed": false,
-            "confirmedBy": null,
-            "confirmedDate": null
+            "humanConfirmed": true,
+            "confirmedBy": "Max",
+            "confirmedDate": "2026-11-29"
           }
         }
       ]
@@ -35391,7 +35396,7 @@
           "platformId": "ne-gm",
           "claim": {
             "relationship": "manufacturer-claimed",
-            "confidence": "single-source-needs-review",
+            "confidence": "verified",
             "meetsVerifiedBar": true,
             "sources": [
               "src-g2-ne-01"
@@ -35404,9 +35409,9 @@
             "note": "Rendered page: engaging (\"Exact\") single-unit titanium base; scan with 108.207 and print the model with the GM Hybrid Repositionable analog. 20 Ncm.",
             "reviewedDate": "2026-11-29",
             "needsInput": false,
-            "humanConfirmed": false,
-            "confirmedBy": null,
-            "confirmedDate": null
+            "humanConfirmed": true,
+            "confirmedBy": "Max",
+            "confirmedDate": "2026-11-29"
           }
         }
       ]
@@ -35444,7 +35449,7 @@
           "platformId": "ne-gm",
           "claim": {
             "relationship": "manufacturer-claimed",
-            "confidence": "single-source-needs-review",
+            "confidence": "verified",
             "meetsVerifiedBar": true,
             "sources": [
               "src-g2-ne-01"
@@ -35457,9 +35462,9 @@
             "note": "Multiple-unit screw-retained base; 20 Ncm.",
             "reviewedDate": "2026-11-29",
             "needsInput": false,
-            "humanConfirmed": false,
-            "confirmedBy": null,
-            "confirmedDate": null
+            "humanConfirmed": true,
+            "confirmedBy": "Max",
+            "confirmedDate": "2026-11-29"
           }
         }
       ]
@@ -35500,7 +35505,7 @@
           "platformId": "ne-gm",
           "claim": {
             "relationship": "manufacturer-claimed",
-            "confidence": "single-source-needs-review",
+            "confidence": "verified",
             "meetsVerifiedBar": true,
             "sources": [
               "src-g2-ne-01"
@@ -35513,9 +35518,9 @@
             "note": "Tighten with the Angled Solution Screwdriver (105.150-105.152 torque wrench, 105.147-105.149 contra-angle), not the Neo Screwdriver.",
             "reviewedDate": "2026-11-29",
             "needsInput": false,
-            "humanConfirmed": false,
-            "confirmedBy": null,
-            "confirmedDate": null
+            "humanConfirmed": true,
+            "confirmedBy": "Max",
+            "confirmedDate": "2026-11-29"
           }
         }
       ]
@@ -37361,7 +37366,7 @@
           "platformId": "mis-v3-sp",
           "claim": {
             "relationship": "manufacturer-claimed",
-            "confidence": "single-source-needs-review",
+            "confidence": "verified",
             "meetsVerifiedBar": true,
             "sources": [
               "src-g2-mis-01"
@@ -37373,9 +37378,9 @@
             "additionalEvidence": [],
             "reviewedDate": "2026-11-29",
             "needsInput": false,
-            "humanConfirmed": false,
-            "confirmedBy": null,
-            "confirmedDate": null
+            "humanConfirmed": true,
+            "confirmedBy": "Max",
+            "confirmedDate": "2026-11-29"
           }
         }
       ]
@@ -37987,7 +37992,7 @@
           "platformId": "mis-lynx-np",
           "claim": {
             "relationship": "manufacturer-claimed",
-            "confidence": "single-source-needs-review",
+            "confidence": "verified",
             "meetsVerifiedBar": true,
             "sources": [
               "src-g2-mis-01"
@@ -37999,9 +38004,9 @@
             "additionalEvidence": [],
             "reviewedDate": "2026-11-29",
             "needsInput": false,
-            "humanConfirmed": false,
-            "confirmedBy": null,
-            "confirmedDate": null
+            "humanConfirmed": true,
+            "confirmedBy": "Max",
+            "confirmedDate": "2026-11-29"
           }
         }
       ]
@@ -40634,7 +40639,7 @@
           "platformId": "at-pt-m",
           "claim": {
             "relationship": "manufacturer-claimed",
-            "confidence": "single-source-needs-review",
+            "confidence": "verified",
             "meetsVerifiedBar": true,
             "sources": [
               "src-g2-at-01"
@@ -40653,9 +40658,9 @@
             "note": "Catalog index line (the product table on the cited page lists the five sizes as image badges; columns read on the rendered page).",
             "reviewedDate": "2026-11-29",
             "needsInput": false,
-            "humanConfirmed": false,
-            "confirmedBy": null,
-            "confirmedDate": null
+            "humanConfirmed": true,
+            "confirmedBy": "Max",
+            "confirmedDate": "2026-11-29"
           }
         },
         {
@@ -42547,7 +42552,7 @@
           "platformId": "ak-cx",
           "claim": {
             "relationship": "manufacturer-claimed",
-            "confidence": "single-source-needs-review",
+            "confidence": "verified",
             "meetsVerifiedBar": true,
             "sources": [
               "src-g2-ak-catalog",
@@ -42572,9 +42577,9 @@
             "note": "Prosthetic instruments page (read on the rendered page): 3103 3400 Hexagon Screwdriver 1 mm; 3103 3455 / 3103 3456 Screwdriver Insert 1.0 mm hexagon. The manual tightens the TitaniumBase screw with the Hex Driver 1.0 mm at 15 Ncm.",
             "reviewedDate": "2026-11-29",
             "needsInput": false,
-            "humanConfirmed": false,
-            "confirmedBy": null,
-            "confirmedDate": null
+            "humanConfirmed": true,
+            "confirmedBy": "Max",
+            "confirmedDate": "2026-11-29"
           }
         },
         {
@@ -42950,7 +42955,7 @@
           "platformId": "gl-60",
           "claim": {
             "relationship": "manufacturer-claimed",
-            "confidence": "single-source-needs-review",
+            "confidence": "verified",
             "meetsVerifiedBar": true,
             "sources": [
               "src-g2-gl-01",
@@ -42969,9 +42974,9 @@
             ],
             "reviewedDate": "2026-11-29",
             "needsInput": false,
-            "humanConfirmed": false,
-            "confirmedBy": null,
-            "confirmedDate": null
+            "humanConfirmed": true,
+            "confirmedBy": "Max",
+            "confirmedDate": "2026-11-29"
           }
         }
       ]
@@ -43956,7 +43961,7 @@
           "platformId": "si-ex-ba",
           "claim": {
             "relationship": "manufacturer-claimed",
-            "confidence": "single-source-needs-review",
+            "confidence": "verified",
             "meetsVerifiedBar": true,
             "sources": [
               "src-g2-si-2063",
@@ -43976,9 +43981,9 @@
             "note": "Workflow table, \"Digital lab analogue\" column; row read on the rendered page.",
             "reviewedDate": "2026-11-29",
             "needsInput": false,
-            "humanConfirmed": false,
-            "confirmedBy": null,
-            "confirmedDate": null
+            "humanConfirmed": true,
+            "confirmedBy": "Max",
+            "confirmedDate": "2026-11-29"
           }
         }
       ]
@@ -45806,7 +45811,7 @@
           "platformId": "si-pro-w",
           "claim": {
             "relationship": "manufacturer-claimed",
-            "confidence": "single-source-needs-review",
+            "confidence": "verified",
             "meetsVerifiedBar": true,
             "sources": [
               "src-g2-si-2063"
@@ -45819,9 +45824,9 @@
             "note": "Workflow table, TIB row; row read on the rendered page. Sirona software selection \"BO 5.0L\" is a CEREC library choice, not a statement that other brands' parts fit.",
             "reviewedDate": "2026-11-29",
             "needsInput": false,
-            "humanConfirmed": false,
-            "confirmedBy": null,
-            "confirmedDate": null
+            "humanConfirmed": true,
+            "confirmedBy": "Max",
+            "confirmedDate": "2026-11-29"
           }
         }
       ]
@@ -48012,7 +48017,7 @@
           "platformId": "bsb-conus-4550",
           "claim": {
             "relationship": "manufacturer-claimed",
-            "confidence": "single-source-needs-review",
+            "confidence": "verified",
             "meetsVerifiedBar": true,
             "sources": [
               "src-g2-bsb-01"
@@ -48031,9 +48036,9 @@
             "note": "Sits on the SKY-Base, not on the implant: scan after seating the Conus SKY-Base.",
             "reviewedDate": "2026-11-29",
             "needsInput": false,
-            "humanConfirmed": false,
-            "confirmedBy": null,
-            "confirmedDate": null
+            "humanConfirmed": true,
+            "confirmedBy": "Max",
+            "confirmedDate": "2026-11-29"
           }
         }
       ]

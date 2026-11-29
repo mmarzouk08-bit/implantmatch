@@ -353,14 +353,17 @@
     const kinds = [...new Set(claims.map((x) => x.kind))];
     // Spot check (Max 2026-11-29): a fixed random sample of 40 audited catalog claims, spread across brands.
     // If all 40 hold, one button confirms the whole pool; each bulk entry records that it came from the spot check.
-    const pool = claims.filter((x) => x.c.relationship !== 'third-party' && x.c.meetsVerifiedBar === true && !x.c.auditFailed && !x.c.humanRejected && x.c.evidence?.quote);
+    const pool = claims.filter((x) => x.c.relationship !== 'third-party' && (x.c.meetsVerifiedBar === true || x.c.humanRejected) && !x.c.auditFailed && x.c.evidence?.quote);
     const SPOT_N = 40;
+    // Stable sample: items already answered stay in it (they were drawn at random earlier); the rest is filled by a
+    // per-key hash order, round-robin across brands, so adding or removing other claims never reshuffles it.
     const sample = (() => {
-      let h = 2166136261; const rnd = () => { h ^= h << 13; h ^= h >>> 17; h ^= h << 5; return ((h >>> 0) % 1e9) / 1e9; };
+      const hash = (s) => { let h = 2166136261; for (let i = 0; i < s.length; i++) { h ^= s.charCodeAt(i); h = Math.imul(h, 16777619); } return h >>> 0; };
+      const out = pool.filter((x) => already(x) || dec[x.key]).slice(0, SPOT_N), have = new Set(out.map((x) => x.key));
       const byMaker = new Map();
-      for (const x of pool) { const mk = x.group.split(' ')[0]; if (!byMaker.has(mk)) byMaker.set(mk, []); byMaker.get(mk).push(x); }
-      const lists = [...byMaker.values()].map((l) => { const a = l.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(rnd() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; });
-      const out = []; for (let r = 0; out.length < SPOT_N && lists.some((l) => l.length > r); r++) for (const l of lists) if (l[r] && out.length < SPOT_N) out.push(l[r]);
+      for (const x of pool) { if (have.has(x.key)) continue; const mk = x.group.split(' ')[0]; if (!byMaker.has(mk)) byMaker.set(mk, []); byMaker.get(mk).push(x); }
+      const lists = [...byMaker.values()].map((l) => l.slice().sort((a, b) => hash(a.key) - hash(b.key)));
+      for (let r = 0; out.length < SPOT_N && lists.some((l) => l.length > r); r++) for (const l of lists) if (l[r] && out.length < SPOT_N) out.push(l[r]);
       return out;
     })();
     const sampleKeys = new Set(sample.map((x) => x.key));

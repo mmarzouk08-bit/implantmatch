@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T23:14:10.233Z",
+ "generated": "2026-11-29T23:44:09.979Z",
  "sources": {
   "src-bh-conical-l02092": {
    "title": "BioHorizons Tapered Pro Conical prosthetic catalog (L02092 REV I)",
@@ -764,7 +764,7 @@
    "asserts": "Connection \"Straumann TorcFit™\" exists (type recorded as \"conical-torx\")",
    "claim": {
     "relationship": "manufacturer-claimed",
-    "confidence": "single-source-needs-review",
+    "confidence": "verified",
     "meetsVerifiedBar": true,
     "needsInput": false,
     "sources": [
@@ -795,7 +795,7 @@
    "asserts": "Connection \"Straumann CrossFit®\" exists (type recorded as \"conical\")",
    "claim": {
     "relationship": "manufacturer-claimed",
-    "confidence": "single-source-needs-review",
+    "confidence": "verified",
     "meetsVerifiedBar": true,
     "needsInput": false,
     "sources": [
@@ -1139,7 +1139,7 @@
    "asserts": "Connection \"MegaGen AnyOne Internal (11° internal hex)\" exists (type recorded as \"internal-hex\")",
    "claim": {
     "relationship": "manufacturer-claimed",
-    "confidence": "single-source-needs-review",
+    "confidence": "verified",
     "meetsVerifiedBar": true,
     "needsInput": false,
     "sources": [
@@ -1345,7 +1345,7 @@
    "asserts": "Connection \"Implant Direct Legacy (internal hex)\" exists (type recorded as \"internal-hex\")",
    "claim": {
     "relationship": "manufacturer-claimed",
-    "confidence": "single-source-needs-review",
+    "confidence": "verified",
     "meetsVerifiedBar": true,
     "needsInput": false,
     "sources": [
@@ -1503,7 +1503,7 @@
    "asserts": "Connection \"Glidewell HT conical internal hex\" exists (type recorded as \"conical-hex\")",
    "claim": {
     "relationship": "manufacturer-claimed",
-    "confidence": "single-source-needs-review",
+    "confidence": "verified",
     "meetsVerifiedBar": true,
     "needsInput": false,
     "sources": [
@@ -3063,7 +3063,7 @@
    "asserts": "Nobel Biocare NobelSpeedy Replace has product status \"discontinued-still-restored\" and uses connection conn-nobel-tri",
    "claim": {
     "relationship": "manufacturer-claimed",
-    "confidence": "single-source-needs-review",
+    "confidence": "verified",
     "meetsVerifiedBar": true,
     "needsInput": false,
     "sources": [
@@ -5114,7 +5114,7 @@
    "asserts": "Implant Direct Simply Iconic has product status \"current\" and uses connection conn-id-interactive",
    "claim": {
     "relationship": "manufacturer-claimed",
-    "confidence": "single-source-needs-review",
+    "confidence": "verified",
     "meetsVerifiedBar": true,
     "needsInput": false,
     "sources": [
@@ -6446,7 +6446,7 @@
    "asserts": "Glidewell (Prismatik Dentalcraft) Glidewell HT (formerly Hahn Tapered) has platform \"Ø3.5/4.3 implant platform (Glidewell HT)\" with implant diameter(s) 3.5, 4.3 mm",
    "claim": {
     "relationship": "manufacturer-claimed",
-    "confidence": "single-source-needs-review",
+    "confidence": "verified",
     "meetsVerifiedBar": true,
     "needsInput": false,
     "sources": [
@@ -7862,7 +7862,7 @@
    "platformId": "rb",
    "claim": {
     "relationship": "manufacturer-claimed",
-    "confidence": "single-source-needs-review",
+    "confidence": "verified",
     "meetsVerifiedBar": true,
     "needsInput": false,
     "sources": [
@@ -8306,7 +8306,7 @@
    "platformId": "wb",
    "claim": {
     "relationship": "manufacturer-claimed",
-    "confidence": "single-source-needs-review",
+    "confidence": "verified",
     "meetsVerifiedBar": true,
     "needsInput": false,
     "sources": [
@@ -8742,7 +8742,7 @@
    "platformId": "nt",
    "claim": {
     "relationship": "manufacturer-claimed",
-    "confidence": "single-source-needs-review",
+    "confidence": "verified",
     "meetsVerifiedBar": true,
     "needsInput": false,
     "sources": [
@@ -14878,7 +14878,7 @@
    "platformId": "n1-rp",
    "claim": {
     "relationship": "manufacturer-claimed",
-    "confidence": "single-source-needs-review",
+    "confidence": "verified",
     "meetsVerifiedBar": true,
     "needsInput": false,
     "sources": [
@@ -15818,7 +15818,7 @@
    "platformId": "branemark-wp",
    "claim": {
     "relationship": "manufacturer-claimed",
-    "confidence": "single-source-needs-review",
+    "confidence": "verified",
     "meetsVerifiedBar": true,
     "needsInput": false,
     "sources": [
@@ -24595,7 +24595,7 @@
    "platformId": "certain-41",
    "claim": {
     "relationship": "manufacturer-claimed",
-    "confidence": "single-source-needs-review",
+    "confidence": "verified",
     "meetsVerifiedBar": true,
     "needsInput": false,
     "sources": [
@@ -24876,7 +24876,7 @@
    "platformId": "exhex-60",
    "claim": {
     "relationship": "manufacturer-claimed",
-    "confidence": "single-source-needs-review",
+    "confidence": "verified",
     "meetsVerifiedBar": true,
     "needsInput": false,
     "sources": [
@@ -25590,7 +25590,7 @@
    "platformId": "exhex-50",
    "claim": {
     "relationship": "manufacturer-claimed",
-    "confidence": "single-source-needs-review",
+    "confidence": "verified",
     "meetsVerifiedBar": true,
     "needsInput": false,
     "sources": [
@@ -28868,7 +28868,7 @@
    "platformId": "jd-iconplus",
    "claim": {
     "relationship": "manufacturer-claimed",
-    "confidence": "single-source-needs-review",
+    "confidence": "verified",
     "meetsVerifiedBar": true,
     "needsInput": false,
     "sources": [
@@ -29564,7 +29564,7 @@
    "platformId": "mg-anyridge",
    "claim": {
     "relationship": "manufacturer-claimed",
-    "confidence": "single-source-needs-review",
+    "confidence": "verified",
     "meetsVerifiedBar": true,
     "needsInput": false,
     "sources": [
@@ -29688,7 +29688,7 @@
    "platformId": "mg-anyridge",
    "claim": {
     "relationship": "manufacturer-claimed",
-    "confidence": "single-source-needs-review",
+    "confidence": "verified",
     "meetsVerifiedBar": true,
     "needsInput": false,
     "sources": [
@@ -30314,8 +30314,8 @@
    "platformId": "mg-anyone-ext-r",
    "claim": {
     "relationship": "manufacturer-claimed",
-    "confidence": "single-source-needs-review",
-    "meetsVerifiedBar": true,
+    "confidence": "unverified",
+    "meetsVerifiedBar": false,
     "needsInput": false,
     "sources": [
      "src-mg-anyone-ext-en",
@@ -31162,7 +31162,7 @@
    "platformId": "bh-35",
    "claim": {
     "relationship": "manufacturer-claimed",
-    "confidence": "single-source-needs-review",
+    "confidence": "verified",
     "meetsVerifiedBar": true,
     "needsInput": false,
     "sources": [
@@ -31719,7 +31719,7 @@
    "platformId": "hi-et-m",
    "claim": {
     "relationship": "manufacturer-claimed",
-    "confidence": "single-source-needs-review",
+    "confidence": "verified",
     "meetsVerifiedBar": true,
     "needsInput": false,
     "sources": [
@@ -32577,7 +32577,7 @@
    "platformId": "ne-gm",
    "claim": {
     "relationship": "manufacturer-claimed",
-    "confidence": "single-source-needs-review",
+    "confidence": "verified",
     "meetsVerifiedBar": true,
     "needsInput": false,
     "sources": [
@@ -32620,7 +32620,7 @@
    "platformId": "ne-gm",
    "claim": {
     "relationship": "manufacturer-claimed",
-    "confidence": "single-source-needs-review",
+    "confidence": "verified",
     "meetsVerifiedBar": true,
     "needsInput": false,
     "sources": [
@@ -32666,7 +32666,7 @@
    "platformId": "ne-gm",
    "claim": {
     "relationship": "manufacturer-claimed",
-    "confidence": "single-source-needs-review",
+    "confidence": "verified",
     "meetsVerifiedBar": true,
     "needsInput": false,
     "sources": [
@@ -34390,7 +34390,7 @@
    "platformId": "mis-v3-sp",
    "claim": {
     "relationship": "manufacturer-claimed",
-    "confidence": "single-source-needs-review",
+    "confidence": "verified",
     "meetsVerifiedBar": true,
     "needsInput": false,
     "sources": [
@@ -35017,7 +35017,7 @@
    "platformId": "mis-lynx-np",
    "claim": {
     "relationship": "manufacturer-claimed",
-    "confidence": "single-source-needs-review",
+    "confidence": "verified",
     "meetsVerifiedBar": true,
     "needsInput": false,
     "sources": [
@@ -37781,7 +37781,7 @@
    "platformId": "at-pt-m",
    "claim": {
     "relationship": "manufacturer-claimed",
-    "confidence": "single-source-needs-review",
+    "confidence": "verified",
     "meetsVerifiedBar": true,
     "needsInput": false,
     "sources": [
@@ -39739,7 +39739,7 @@
    "platformId": "ak-cx",
    "claim": {
     "relationship": "manufacturer-claimed",
-    "confidence": "single-source-needs-review",
+    "confidence": "verified",
     "meetsVerifiedBar": true,
     "needsInput": false,
     "sources": [
@@ -40075,7 +40075,7 @@
    "platformId": "gl-60",
    "claim": {
     "relationship": "manufacturer-claimed",
-    "confidence": "single-source-needs-review",
+    "confidence": "verified",
     "meetsVerifiedBar": true,
     "needsInput": false,
     "sources": [
@@ -40932,7 +40932,7 @@
    "platformId": "si-ex-ba",
    "claim": {
     "relationship": "manufacturer-claimed",
-    "confidence": "single-source-needs-review",
+    "confidence": "verified",
     "meetsVerifiedBar": true,
     "needsInput": false,
     "sources": [
@@ -42506,7 +42506,7 @@
    "platformId": "si-pro-w",
    "claim": {
     "relationship": "manufacturer-claimed",
-    "confidence": "single-source-needs-review",
+    "confidence": "verified",
     "meetsVerifiedBar": true,
     "needsInput": false,
     "sources": [
@@ -44779,7 +44779,7 @@
    "platformId": "bsb-conus-4550",
    "claim": {
     "relationship": "manufacturer-claimed",
-    "confidence": "single-source-needs-review",
+    "confidence": "verified",
     "meetsVerifiedBar": true,
     "needsInput": false,
     "sources": [

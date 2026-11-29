@@ -1,0 +1,205 @@
+{
+ "format": "implantmatch-confirmations-v1",
+ "exported": "2026-11-29T23:42:17.062Z",
+ "by": "Max",
+ "confirmations": [
+  {
+   "key": "conn:conn-stmn-torcfit",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "Hybrid internal conical connection"
+  },
+  {
+   "key": "conn:conn-stmn-crossfit",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "the mechanically locking friction fit of the 15° conical-cylindrical CrossFit® connection with four internal grooves"
+  },
+  {
+   "key": "conn:conn-mg-anyone-int",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "single prosthetic connection for all fixture sizes with 11° internal hex connection"
+  },
+  {
+   "key": "fit:inst-stmn-vbxc-bridgeas-wb@wb",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "062.5076 WB Variobase® XC for Bridge/Bar AS"
+  },
+  {
+   "key": "sys:sys-nobel-speedy-replace:0",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "Internal Tri-Channel NP Replace Select™ TC Replace Select™ Straight NobelSpeedy® Replace NobelReplace® Straight Replace Select™ Tapered"
+  },
+  {
+   "key": "fit:inst-zv-certain-41-encode@certain-41",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "4.1 mmD 5 mmP IEHA453"
+  },
+  {
+   "key": "fit:inst-jd-iconplus-tibase-extra@jd-iconplus",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "ICEXTIBC. TiBase Extra Engaging Ø4.25 H 0.5 C 4.7 JDIcon Plus"
+  },
+  {
+   "key": "fit:inst-mg-aoe-r-scanabutment@mg-anyone-ext-r",
+   "decision": "rejected",
+   "date": "2026-11-29",
+   "quote": "9 AEXESR4009T"
+  },
+  {
+   "key": "fit:inst-ne-gm-tibase-bridge@ne-gm",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "GM Titanium Base for Bridge"
+  },
+  {
+   "key": "fit:inst-mis-cn-sp@mis-lynx-np",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "CN-SP102 NP MIS LYNX*/C1"
+  },
+  {
+   "key": "fit:inst-ak-hex10@ak-cx",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "Order no. 3103 3455 3103 3456"
+  },
+  {
+   "key": "plat:sys-gl-ht/gl-3543",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "3.5 mm and 4.3 mm diameter implants share the same restorative platform."
+  },
+  {
+   "key": "fit:inst-lad-ba@si-ex-ba",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "SFT-EX-50 LAD-BA"
+  },
+  {
+   "key": "conn:conn-id-legacy",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "Legacy implants feature an industry-standard internal hex connection"
+  },
+  {
+   "key": "fit:inst-stmn-vb-crown-nt@nt",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "NT Variobase® for Crown"
+  },
+  {
+   "key": "fit:inst-nobel-n1-rp-replica-3dp@n1-rp",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "RP 300963 300965"
+  },
+  {
+   "key": "fit:inst-zv-exhex-60-encode@exhex-60",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "6.8 mmEP x 3.0 mmH EHA663"
+  },
+  {
+   "key": "fit:inst-mg-ar-scanhealing@mg-anyridge",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "Abutment Ø4.0 SP4007.MTN 4 5 ARISH4004T ARISH4005T"
+  },
+  {
+   "key": "fit:inst-ne-gm-tibase-exact@ne-gm",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "GM Exact Titanium Base with Removable Screw 4mm"
+  },
+  {
+   "key": "fit:inst-mis-cs-tb-ar@mis-v3-sp",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "CS-TB001 SP MIS LYNX*/C1/V3* Ø4.3, H=0.5, C=4"
+  },
+  {
+   "key": "fit:inst-at-ioflo-m@at-pt-m",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "35245 Atlantis IO FLO IO P-03 (M)"
+  },
+  {
+   "key": "fit:inst-gl-60-tsb@gl-60",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "Ø6.0 Implant 70-1190-PRA0064"
+  },
+  {
+   "key": "fit:inst-si-tib-z@si-pro-w",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "SI Z Ti-Base (TIB) “SFT-Z”"
+  },
+  {
+   "key": "fit:inst-bsb-conus-opticstb@bsb-conus-4550",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "Scan Body for SKY-Base Titanium Base Abutments (requires SKY-Base Titanium Base Abutment above)"
+  },
+  {
+   "key": "conn:conn-gl-ht",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "All Glidewell HT Implants feature a conical internal hex connection for a secure prosthetic seal."
+  },
+  {
+   "key": "fit:inst-stmn-vb-bridge-rbwb@rb",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "RB/WB Variobase® for Bridge/Bar"
+  },
+  {
+   "key": "fit:inst-nobel-eh-wp-replica@branemark-wp",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "WP 31160"
+  },
+  {
+   "key": "fit:inst-zv-exhex-50-gentek-tibase@exhex-50",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "5.0 mm ZFX11-ZB-EX-5047-EL ZFX11-ZB-EX-5047-NEL"
+  },
+  {
+   "key": "fit:inst-mg-ar-handdriver@mg-anyridge",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "Used for all Cover Screws, all Abutment Screws"
+  },
+  {
+   "key": "fit:inst-bh-hexdriver@bh-35",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "Fits all implant prosthetic platforms. Low-profile screw head."
+  },
+  {
+   "key": "fit:inst-hi-et-m-scanbody@hi-et-m",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "ETNSBMSTH ETNSBMLTH"
+  },
+  {
+   "key": "fit:inst-ne-gm-tibase-as@ne-gm",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "GM Titanium Base Angled Solution (AS)"
+  },
+  {
+   "key": "sys:sys-id-simplyiconic:0",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "platforms, 3.0mm and 3.4mm, as Implant Direct’s InterActive implant."
+  }
+ ]
+}

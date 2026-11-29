@@ -107,6 +107,31 @@ if (fs.existsSync(failFile)) {
   for (const k of fails.keys()) if (!hit.has(k)) errors.push(`audit failure key matches no claim: ${k}`);
   console.log(`audit: ${hit.size} claim(s) downgraded to unverified`);
 }
+// Max's confirmations (exported from /admin/gaps/ "Download my answers", saved as data/confirmations.json).
+// Only Max sets these. A confirmation is tied to the exact quote it was given for: if the quote changed since, it is not applied.
+const confFile = path.join(ROOT, 'data/confirmations.json');
+if (fs.existsSync(confFile)) {
+  const conf = JSON.parse(fs.readFileSync(confFile, 'utf8')).confirmations || [];
+  const byKey = new Map();
+  for (const c of out.connections) if (c.claim) byKey.set(`conn:${c.id}`, c.claim);
+  for (const s of out.systems) { s.claims.forEach((c, i) => byKey.set(`sys:${s.id}:${i}`, c)); s.platforms.forEach((p) => byKey.set(`plat:${s.id}/${p.id}`, p.claim)); }
+  for (const i of out.instruments) i.fitsPlatforms.forEach((f) => byKey.set(`fit:${i.id}@${f.platformId}`, f.claim));
+  let ok = 0, rej = 0, stale = 0;
+  for (const x of conf) {
+    const c = byKey.get(x.key);
+    if (!c) { errors.push(`confirmation key matches no claim: ${x.key}`); continue; }
+    if ((x.quote || null) !== (c.evidence?.quote || null)) { stale++; console.warn(`confirmation not applied (quote changed since Max checked it): ${x.key}`); continue; }
+    if (x.decision === 'confirmed') {
+      Object.assign(c, { humanConfirmed: true, confirmedBy: x.by || 'Max', confirmedDate: x.date });
+      if (c.meetsVerifiedBar && !c.auditFailed) c.confidence = 'verified';
+      ok++;
+    } else if (x.decision === 'rejected') {
+      Object.assign(c, { humanConfirmed: false, confidence: 'unverified', meetsVerifiedBar: false, humanRejected: { by: x.by || 'Max', date: x.date, note: x.note || null } });
+      rej++;
+    }
+  }
+  console.log(`confirmations: ${ok} confirmed, ${rej} rejected, ${stale} stale (not applied)`);
+}
 if (errors.length) { console.error(errors.map((e) => 'BUILD-DATA FAIL ' + e).join('\n')); console.error(`\n${errors.length} error(s); compat.json NOT written`); process.exit(1); }
 fs.writeFileSync(path.join(ROOT, 'data/compat.json'), JSON.stringify(out, null, 2) + '\n');
 console.log(`compat.json written: ${out.systems.length} systems, ${out.instruments.length} instruments, ${out.links.length} links, ${out.sources.length} sources`);

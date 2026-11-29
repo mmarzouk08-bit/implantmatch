@@ -103,7 +103,7 @@
     for (const [k] of KINDS) out[k] = [];
     for (const i of data.instruments) {
       const f = (i.fitsPlatforms || []).find((x) => x.systemId === sysId && x.platformId === platId);
-      if (f && out[i.kind]) out[i.kind].push({ i, f });
+      if (f && out[i.kind] && !f.claim?.humanRejected) out[i.kind].push({ i, f }); // parts Max rejected are not shown
     }
     const sys = data.systems.find((x) => x.id === sysId);
     const own = new Set(inv.load());
@@ -318,31 +318,96 @@
       ${cards}<p class="muted">The drawings are simplified schematics to show the idea, not to scale.</p>`;
   }
 
-  // ---------- claims list ----------
+  // ---------- claims list (keys match scripts/audit-prepare.mjs and data/confirmations.json) ----------
   function allClaims(data) {
-    const out = [];
-    for (const s of data.systems) { for (const p of s.platforms) out.push({ where: `platform ${s.id}/${p.id}`, path: `systems[id=${s.id}].platforms[id=${p.id}].claim`, c: p.claim }); (s.claims || []).forEach((c, i) => out.push({ where: `system ${s.id} claim ${i}`, path: `systems[id=${s.id}].claims[${i}]`, c })); }
-    for (const i of data.instruments) (i.fitsPlatforms || []).forEach((f, k) => out.push({ where: `${i.id} on ${f.systemId}/${f.platformId}`, path: `instruments[id=${i.id}].fitsPlatforms[${k}].claim`, c: f.claim }));
-    for (const l of data.links) out.push({ where: `link ${l.id}`, path: `links[id=${l.id}].claim`, c: l.claim });
-    return out;
+    const out = [], sysById = new Map(data.systems.map((s) => [s.id, s]));
+    const kindLabel = { 'scan-body': 'Scan body', 'ti-base': 'Ti-base', analog: 'Analog', driver: 'Driver', other: 'Other part' };
+    for (const c of data.connections) if (c.claim) out.push({ key: `conn:${c.id}`, group: 'Connections', kind: 'Connection', asserts: `${c.name} connection exists (shown as "${c.type}")`, c: c.claim });
+    for (const s of data.systems) {
+      const g = `${s.manufacturer} ${s.line}`;
+      (s.claims || []).forEach((c, i) => out.push({ key: `sys:${s.id}:${i}`, group: g, sysId: s.id, kind: 'System', asserts: `${g}: ${s.productStatus === 'current' ? 'current line' : 'older line, still restored'}`, c }));
+      for (const p of s.platforms) out.push({ key: `plat:${s.id}/${p.id}`, group: g, sysId: s.id, kind: 'Platform', asserts: `${g} has platform ${p.label}${(p.implantDiametersMm || []).filter((x) => x !== 'FILL_ME').length ? ` (implant Ø ${p.implantDiametersMm.filter((x) => x !== 'FILL_ME').join(', ')} mm)` : ''}`, c: p.claim });
+    }
+    for (const i of data.instruments) for (const f of i.fitsPlatforms || []) {
+      const s = sysById.get(f.systemId), p = s?.platforms.find((x) => x.id === f.platformId);
+      const arts = (i.articleNumbers || []).join(', ');
+      out.push({ key: `fit:${i.id}@${f.platformId}`, group: `${s?.manufacturer} ${s?.line}`, sysId: f.systemId, kind: kindLabel[i.kind] || i.kind, asserts: `${i.name}${arts ? ` (art. ${arts})` : ''} fits ${s?.line} ${p?.label || f.platformId}`, maker: i.manufacturer, c: f.claim });
+    }
+    return out.filter((x) => x.c);
+  }
+  function srcLink(data, c) {
+    const s = data.sources.find((x) => x.id === c.sources?.[0]);
+    if (!s) return '';
+    const pg = ((c.evidence?.location || '').match(/p(?:age|\.)?\s*(\d+)/i) || [])[1];
+    return s.url ? `<a href="${esc(s.url)}${pg && /\.pdf($|\?)/i.test(s.url) ? '#page=' + pg : ''}" target="_blank" rel="noopener noreferrer">Open source${pg ? `, p. ${pg}` : ''}</a> <span class="muted">${esc(s.title)}</span>` : `<span class="muted">${esc(s.title)} (file provided by you)</span>`;
   }
   function pageAdmin(data) {
     const m = $('#main');
-    const claims = allClaims(data), gaps = claims.filter((x) => x.c?.needsInput);
-    const template = (x) => JSON.stringify({ ...x.c, sources: x.c.sources?.length ? x.c.sources : ['FILL_ME'], evidence: { quote: x.c.evidence?.quote || 'FILL_ME', location: x.c.evidence?.location || 'FILL_ME' }, needsInput: false, confidence: 'single-source-needs-review' }, null, 2);
-    m.innerHTML = `<h1>Admin: gaps and review (dev only)</h1><p>Not linked from public navigation. Nothing here writes to the data file: copy the JSON into <code>data/compat.json</code>, then run <code>npm run validate</code>.</p>
-      <h2>Needs input (${gaps.length})</h2>${gaps.length ? gaps.map((x) => `<details><summary>${esc(x.where)}</summary><p class="muted">${esc(x.path)}</p><pre>${esc(template(x))}</pre></details>`).join('') : '<p class="muted">None.</p>'}
-      <h2>Evidence review (${claims.length} claims)</h2><p>Tick a claim once you've checked its quote against the source. Your ticks are saved in this browser only. "Generate patch" outputs the humanConfirmed fields for ticked claims.</p>
-      <div class="row"><div><label for="who">Confirmed by</label><input id="who" type="text" value="Max"></div><button id="gen" type="button">Generate patch</button></div>
-      <div id="rev"></div><pre id="patch" hidden></pre>`;
-    const KEY = 'implantmatch.review.v1'; let ticks = {}; try { ticks = JSON.parse(localStorage.getItem(KEY) || '{}'); } catch {}
-    $('#rev').innerHTML = claims.map((x, n) => `<div class="result ${statusOf(x.c).cls}"><label style="font-weight:400"><input type="checkbox" data-n="${n}" ${ticks[x.path] ? 'checked' : ''}> <strong>${esc(x.where)}</strong></label> ${badge(x.c)}${evidenceBlock(data, x.c)}</div>`).join('') || '<p class="muted">No claims yet.</p>';
-    $('#rev').querySelectorAll('input').forEach((cb) => cb.addEventListener('change', () => { ticks[claims[cb.dataset.n].path] = cb.checked; try { localStorage.setItem(KEY, JSON.stringify(ticks)); } catch {} }));
-    $('#gen').addEventListener('click', () => {
-      const today = new Date().toISOString().slice(0, 10), who = $('#who').value.trim() || 'FILL_ME';
-      const patch = claims.filter((x) => ticks[x.path]).map((x) => ({ path: x.path, set: { humanConfirmed: true, confirmedBy: who, confirmedDate: today, ...(x.c.confidence === 'single-source-needs-review' && x.c.relationship === 'manufacturer-claimed' ? { confidence: 'verified' } : {}) } }));
-      const pre = $('#patch'); pre.hidden = false; pre.textContent = JSON.stringify(patch, null, 2);
+    const claims = allClaims(data);
+    const KEY = 'implantmatch.review.v2';
+    let dec = {}; try { dec = JSON.parse(localStorage.getItem(KEY) || '{}'); } catch { /* memory only */ }
+    const save = () => { try { localStorage.setItem(KEY, JSON.stringify(dec)); } catch { /* memory only */ } draw(); };
+    const already = (x) => x.c.humanConfirmed ? 'confirmed' : x.c.humanRejected ? 'rejected' : null;
+    const state = (x) => dec[x.key]?.decision || already(x);
+    const groups = [...new Set(claims.map((x) => x.group))];
+    const kinds = [...new Set(claims.map((x) => x.kind))];
+    m.innerHTML = `<h1>Confirm parts</h1>
+      <p class="lead">For each item, open the source, check the quote says exactly this (right part, right platform), then tap <strong>Confirm</strong> or <strong>Reject</strong>. Your answers save on this device as you go.</p>
+      <div class="panel adm-howto"><strong>When you're done (or want to stop):</strong> tap <em>Download my answers</em> at the bottom and attach that file in our thread. I'll apply it to the site. Nothing changes on the public site until then. To continue on another device, load that file here: <label class="adm-load">Load answers<input id="ld" type="file" accept=".json,application/json" hidden></label></div>
+      <div class="adm-filters no-print">
+        <div><label for="fg">Implant</label><select id="fg"><option value="">All (${claims.length})</option>${groups.map((g) => `<option>${esc(g)}</option>`).join('')}</select></div>
+        <div><label for="fk">Type</label><select id="fk"><option value="">All types</option>${kinds.map((k) => `<option>${esc(k)}</option>`).join('')}</select></div>
+        <div><label for="fs">Show</label><select id="fs"><option value="todo">Still to check</option><option value="confirmed">Confirmed</option><option value="rejected">Rejected</option><option value="">Everything</option></select></div>
+      </div>
+      <p id="prog" class="adm-prog" aria-live="polite"></p>
+      <div id="rev"></div>
+      <div class="adm-bar"><button id="dl" type="button">Download my answers</button><button id="cp" type="button" class="secondary">Copy</button><span id="msg" class="muted" aria-live="polite"></span></div>`;
+    let limit = 30;
+    const draw = () => {
+      const g = $('#fg').value, k = $('#fk').value, sh = $('#fs').value;
+      const list = claims.filter((x) => (!g || x.group === g) && (!k || x.kind === k) && (sh === '' || (sh === 'todo' ? !state(x) : state(x) === sh)));
+      const done = claims.filter(state).length, conf = claims.filter((x) => state(x) === 'confirmed').length, rej = claims.filter((x) => state(x) === 'rejected').length;
+      $('#prog').innerHTML = `<strong>${done} of ${claims.length} checked</strong> · ${conf} confirmed · ${rej} rejected<span class="adm-meter"><span style="width:${(100 * done / claims.length).toFixed(1)}%"></span></span>`;
+      $('#rev').innerHTML = list.slice(0, limit).map((x) => {
+        const st = state(x), d = dec[x.key] || {};
+        const flags = [x.c.relationship === 'third-party' ? '<span class="tag">Third-party part</span>' : '', x.c.meetsVerifiedBar === false ? '<span class="tag warnTag">Below your verified bar</span>' : '', x.c.auditFailed ? '<span class="tag warnTag">Failed audit</span>' : ''].join(' ');
+        return `<article class="adm-card ${st || ''}" data-key="${esc(x.key)}">
+          <p class="muted adm-meta">${esc(x.group)} · ${esc(x.kind)} ${flags}</p>
+          <p class="adm-claim">${esc(x.asserts)}</p>
+          ${x.c.evidence?.quote ? `<blockquote>“${esc(x.c.evidence.quote)}” <span class="muted">(${esc(x.c.evidence.location)})</span></blockquote>` : '<p class="muted">No quote.</p>'}
+          <p class="adm-src">${srcLink(data, x.c)}</p>
+          ${x.c.note ? `<p class="muted adm-note">Note: ${esc(x.c.note)}</p>` : ''}
+          <div class="adm-actions"><button type="button" data-d="confirmed" class="${st === 'confirmed' ? '' : 'secondary'}">✓ Confirm</button><button type="button" data-d="rejected" class="${st === 'rejected' ? 'bad' : 'secondary'}">✗ Reject</button>${dec[x.key] ? '<button type="button" data-d="undo" class="secondary">Undo</button>' : ''}</div>
+          ${st === 'rejected' || d.note ? `<label class="adm-notelabel">Why? (optional)<input type="text" data-note value="${esc(d.note || '')}" placeholder="e.g. wrong platform"></label>` : ''}
+        </article>`;
+      }).join('') + (list.length > limit ? `<button type="button" id="more" class="secondary adm-more">Show more (${list.length - limit} left)</button>` : '') || '<p class="muted">Nothing here. Change the filters above.</p>';
+      $('#rev').querySelectorAll('.adm-card').forEach((card) => {
+        const key = card.dataset.key;
+        card.querySelectorAll('[data-d]').forEach((b) => b.addEventListener('click', () => {
+          if (b.dataset.d === 'undo') delete dec[key];
+          else dec[key] = { ...(dec[key] || {}), decision: b.dataset.d, date: new Date().toISOString().slice(0, 10), quote: claims.find((x) => x.key === key).c.evidence?.quote || null };
+          save();
+        }));
+        const n = card.querySelector('[data-note]');
+        if (n) n.addEventListener('change', () => { if (!dec[key]) return; dec[key].note = n.value.trim(); save(); });
+      });
+      const more = $('#more'); if (more) more.addEventListener('click', () => { limit += 30; draw(); });
+    };
+    ['#fg', '#fk', '#fs'].forEach((s) => $(s).addEventListener('change', () => { limit = 30; draw(); }));
+    const exportJson = () => JSON.stringify({ format: 'implantmatch-confirmations-v1', exported: new Date().toISOString(), by: 'Max', confirmations: Object.entries(dec).map(([key, v]) => ({ key, ...v })) }, null, 1);
+    const say = (t) => { $('#msg').textContent = t; };
+    $('#dl').addEventListener('click', () => {
+      const a = document.createElement('a');
+      a.href = URL.createObjectURL(new Blob([exportJson()], { type: 'application/json' }));
+      a.download = `implantmatch-answers-${new Date().toISOString().slice(0, 10)}.json`;
+      document.body.appendChild(a); a.click(); a.remove();
+      say(`Saved ${Object.keys(dec).length} answers. Attach the file in our thread.`);
     });
+    $('#cp').addEventListener('click', async () => { try { await navigator.clipboard.writeText(exportJson()); say('Copied. Paste it in our thread.'); } catch { say('Copy is blocked here. Use Download instead.'); } });
+    $('#ld').addEventListener('change', async (e) => {
+      try { const j = JSON.parse(await e.target.files[0].text()); for (const x of j.confirmations || []) { const { key, ...v } = x; dec[key] = v; } save(); say(`Loaded ${(j.confirmations || []).length} answers.`); } catch { say('That file could not be read.'); }
+    });
+    draw();
   }
 
   // ---------- boot ----------

@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T08:40:10.764Z",
+ "generated": "2026-11-29T09:53:01.227Z",
  "sources": {
   "src-bh-conical-l02092": {
    "title": "BioHorizons Tapered Pro Conical prosthetic catalog (L02092 REV I)",
@@ -54,6 +54,15 @@
    "localFile": "sources/fetched/4f148a0d4b90-K182070.pdf",
    "textFile": "sources/text/4f148a0d4b90-K182070.pdf.txt",
    "rawTextFile": "sources/text/4f148a0d4b90-K182070.pdf.raw.txt"
+  },
+  "src-fda-k230108": {
+   "title": "FDA 510(k) K230108 Straumann BLC and TLC Implants (510(k) summary)",
+   "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf23/K230108.pdf",
+   "filename": null,
+   "contentHash": "sha256:d1847e00a7d29763df42da5944351274487320810e63b080b81f8b8a37b389f6",
+   "localFile": "sources/fetched/d1847e00a7d2-K230108.pdf",
+   "textFile": "sources/text/d1847e00a7d2-K230108.pdf.txt",
+   "rawTextFile": "sources/text/d1847e00a7d2-K230108.pdf.raw.txt"
   },
   "src-fda-k240187": {
    "title": "FDA 510(k) K240187, BioHorizons Tapered Pro Conical Implants (summary)",
@@ -882,7 +891,7 @@
   },
   {
    "key": "sys:sys-stmn-blx:0",
-   "asserts": "Straumann BLX has product status \"current\" and uses connection conn-stmn-torcfit",
+   "asserts": "Straumann BLX / BLC has product status \"current\" and uses connection conn-stmn-torcfit",
    "claim": {
     "relationship": "manufacturer-claimed",
     "confidence": "single-source-needs-review",
@@ -899,8 +908,32 @@
    }
   },
   {
+   "key": "sys:sys-stmn-blx:1",
+   "asserts": "Straumann BLX / BLC has product status \"current\" and uses connection conn-stmn-torcfit",
+   "claim": {
+    "relationship": "manufacturer-claimed",
+    "confidence": "single-source-needs-review",
+    "meetsVerifiedBar": true,
+    "needsInput": false,
+    "sources": [
+     "src-fda-k230108"
+    ],
+    "evidence": {
+     "quote": "The subject BLC implants are presented with RB (Regular Base) and WB (Wide Base) prosthetic platform.",
+     "location": "p. 5"
+    },
+    "additionalEvidence": [
+     {
+      "source": "src-fda-k230108",
+      "quote": "The BLC and TLC implants features the TorcFit connection",
+      "location": "p. 5"
+     }
+    ]
+   }
+  },
+  {
    "key": "plat:sys-stmn-blx/rb",
-   "asserts": "Straumann BLX has platform \"RB (Regular Base)\" with implant diameter(s) 3.5, 3.75, 4.0, 4.5 mm",
+   "asserts": "Straumann BLX / BLC has platform \"RB (Regular Base)\" with implant diameter(s) 3.5, 3.75, 4.0, 4.5 mm",
    "claim": {
     "relationship": "manufacturer-claimed",
     "confidence": "single-source-needs-review",
@@ -944,7 +977,7 @@
   },
   {
    "key": "plat:sys-stmn-blx/wb",
-   "asserts": "Straumann BLX has platform \"WB (Wide Base)\" with implant diameter(s) 5.0, 5.5, 6.5 mm",
+   "asserts": "Straumann BLX / BLC has platform \"WB (Wide Base)\" with implant diameter(s) 5.0, 5.5, 6.5 mm",
    "claim": {
     "relationship": "manufacturer-claimed",
     "confidence": "single-source-needs-review",
@@ -982,7 +1015,7 @@
   },
   {
    "key": "sys:sys-stmn-tlx:0",
-   "asserts": "Straumann TLX has product status \"current\" and uses connection conn-stmn-torcfit",
+   "asserts": "Straumann TLX / TLC has product status \"current\" and uses connection conn-stmn-torcfit",
    "claim": {
     "relationship": "manufacturer-claimed",
     "confidence": "single-source-needs-review",
@@ -999,8 +1032,32 @@
    }
   },
   {
+   "key": "sys:sys-stmn-tlx:1",
+   "asserts": "Straumann TLX / TLC has product status \"current\" and uses connection conn-stmn-torcfit",
+   "claim": {
+    "relationship": "manufacturer-claimed",
+    "confidence": "single-source-needs-review",
+    "meetsVerifiedBar": true,
+    "needsInput": false,
+    "sources": [
+     "src-fda-k230108"
+    ],
+    "evidence": {
+     "quote": "The subject TLC implants are presented with the NT (Narrow TorcFit) RT (Regular TorcFit) WT (Wide TorcFit) prosthetic platform.",
+     "location": "p. 6"
+    },
+    "additionalEvidence": [
+     {
+      "source": "src-fda-k230108",
+      "quote": "The BLC and TLC implants features the TorcFit connection",
+      "location": "p. 5"
+     }
+    ]
+   }
+  },
+  {
    "key": "plat:sys-stmn-tlx/nt",
-   "asserts": "Straumann TLX has platform \"NT (Narrow TorcFit)\" with implant diameter(s) 3.75, 4.5 mm",
+   "asserts": "Straumann TLX / TLC has platform \"NT (Narrow TorcFit)\" with implant diameter(s) 3.75, 4.5 mm",
    "claim": {
     "relationship": "manufacturer-claimed",
     "confidence": "single-source-needs-review",
@@ -1032,7 +1089,7 @@
   },
   {
    "key": "plat:sys-stmn-tlx/rt",
-   "asserts": "Straumann TLX has platform \"RT (Regular TorcFit)\" with implant diameter(s) 3.75, 4.0, 4.5, 5.0 mm",
+   "asserts": "Straumann TLX / TLC has platform \"RT (Regular TorcFit)\" with implant diameter(s) 3.75, 4.0, 4.5, 5.0 mm",
    "claim": {
     "relationship": "manufacturer-claimed",
     "confidence": "single-source-needs-review",
@@ -1076,7 +1133,7 @@
   },
   {
    "key": "plat:sys-stmn-tlx/wt",
-   "asserts": "Straumann TLX has platform \"WT (Wide TorcFit)\" with implant diameter(s) 5.5, 6.5 mm",
+   "asserts": "Straumann TLX / TLC has platform \"WT (Wide TorcFit)\" with implant diameter(s) 5.5, 6.5 mm",
    "claim": {
     "relationship": "manufacturer-claimed",
     "confidence": "single-source-needs-review",
@@ -3635,7 +3692,7 @@
   },
   {
    "key": "fit:inst-stmn-rb-analog@rb",
-   "asserts": "analog \"RB Implant Analog (plaster model)\" (Straumann; art. 065.0021) fits Straumann BLX, platform RB (Regular Base)",
+   "asserts": "analog \"RB Implant Analog (plaster model)\" (Straumann; art. 065.0021) fits Straumann BLX / BLC, platform RB (Regular Base)",
    "instrument": {
     "id": "inst-stmn-rb-analog",
     "kind": "analog",
@@ -3664,7 +3721,7 @@
   },
   {
    "key": "fit:inst-stmn-wb-analog@wb",
-   "asserts": "analog \"WB Implant Analog (plaster model)\" (Straumann; art. 065.0022) fits Straumann BLX, platform WB (Wide Base)",
+   "asserts": "analog \"WB Implant Analog (plaster model)\" (Straumann; art. 065.0022) fits Straumann BLX / BLC, platform WB (Wide Base)",
    "instrument": {
     "id": "inst-stmn-wb-analog",
     "kind": "analog",
@@ -3693,7 +3750,7 @@
   },
   {
    "key": "fit:inst-stmn-rb-repo-analog@rb",
-   "asserts": "analog \"RB Repositionable Implant Analog (printed model)\" (Straumann; art. 065.0023) fits Straumann BLX, platform RB (Regular Base)",
+   "asserts": "analog \"RB Repositionable Implant Analog (printed model)\" (Straumann; art. 065.0023) fits Straumann BLX / BLC, platform RB (Regular Base)",
    "instrument": {
     "id": "inst-stmn-rb-repo-analog",
     "kind": "analog",
@@ -3722,7 +3779,7 @@
   },
   {
    "key": "fit:inst-stmn-wb-repo-analog@wb",
-   "asserts": "analog \"WB Repositionable Implant Analog (printed model)\" (Straumann; art. 065.0024) fits Straumann BLX, platform WB (Wide Base)",
+   "asserts": "analog \"WB Repositionable Implant Analog (printed model)\" (Straumann; art. 065.0024) fits Straumann BLX / BLC, platform WB (Wide Base)",
    "instrument": {
     "id": "inst-stmn-wb-repo-analog",
     "kind": "analog",
@@ -3751,7 +3808,7 @@
   },
   {
    "key": "fit:inst-stmn-scanbody-rbwb@rb",
-   "asserts": "scan-body \"Scanbody RB/WB\" (Straumann; art. 065.0103) fits Straumann BLX, platform RB (Regular Base)",
+   "asserts": "scan-body \"Scanbody RB/WB\" (Straumann; art. 065.0103) fits Straumann BLX / BLC, platform RB (Regular Base)",
    "instrument": {
     "id": "inst-stmn-scanbody-rbwb",
     "kind": "scan-body",
@@ -3787,7 +3844,7 @@
   },
   {
    "key": "fit:inst-stmn-scanbody-rbwb@wb",
-   "asserts": "scan-body \"Scanbody RB/WB\" (Straumann; art. 065.0103) fits Straumann BLX, platform WB (Wide Base)",
+   "asserts": "scan-body \"Scanbody RB/WB\" (Straumann; art. 065.0103) fits Straumann BLX / BLC, platform WB (Wide Base)",
    "instrument": {
     "id": "inst-stmn-scanbody-rbwb",
     "kind": "scan-body",
@@ -3823,7 +3880,7 @@
   },
   {
    "key": "fit:inst-stmn-scanpost-s-rbwb-l@rb",
-   "asserts": "scan-body \"ScanPost S RB/WB L (for Dentsply Sirona/CEREC)\" (Straumann; art. 065.0038) fits Straumann BLX, platform RB (Regular Base)",
+   "asserts": "scan-body \"ScanPost S RB/WB L (for Dentsply Sirona/CEREC)\" (Straumann; art. 065.0038) fits Straumann BLX / BLC, platform RB (Regular Base)",
    "instrument": {
     "id": "inst-stmn-scanpost-s-rbwb-l",
     "kind": "scan-body",
@@ -3859,7 +3916,7 @@
   },
   {
    "key": "fit:inst-stmn-scanpost-s-rbwb-l@wb",
-   "asserts": "scan-body \"ScanPost S RB/WB L (for Dentsply Sirona/CEREC)\" (Straumann; art. 065.0038) fits Straumann BLX, platform WB (Wide Base)",
+   "asserts": "scan-body \"ScanPost S RB/WB L (for Dentsply Sirona/CEREC)\" (Straumann; art. 065.0038) fits Straumann BLX / BLC, platform WB (Wide Base)",
    "instrument": {
     "id": "inst-stmn-scanpost-s-rbwb-l",
     "kind": "scan-body",
@@ -3895,7 +3952,7 @@
   },
   {
    "key": "fit:inst-stmn-vb-crown-rbwb@rb",
-   "asserts": "ti-base \"RB/WB Variobase® for Crown\" (Straumann; art. n/a) fits Straumann BLX, platform RB (Regular Base)",
+   "asserts": "ti-base \"RB/WB Variobase® for Crown\" (Straumann; art. n/a) fits Straumann BLX / BLC, platform RB (Regular Base)",
    "instrument": {
     "id": "inst-stmn-vb-crown-rbwb",
     "kind": "ti-base",
@@ -3929,7 +3986,7 @@
   },
   {
    "key": "fit:inst-stmn-vb-crown-rbwb@wb",
-   "asserts": "ti-base \"RB/WB Variobase® for Crown\" (Straumann; art. n/a) fits Straumann BLX, platform WB (Wide Base)",
+   "asserts": "ti-base \"RB/WB Variobase® for Crown\" (Straumann; art. n/a) fits Straumann BLX / BLC, platform WB (Wide Base)",
    "instrument": {
     "id": "inst-stmn-vb-crown-rbwb",
     "kind": "ti-base",
@@ -3963,7 +4020,7 @@
   },
   {
    "key": "fit:inst-stmn-vb-crown-wb@wb",
-   "asserts": "ti-base \"WB Variobase® for Crown\" (Straumann; art. n/a) fits Straumann BLX, platform WB (Wide Base)",
+   "asserts": "ti-base \"WB Variobase® for Crown\" (Straumann; art. n/a) fits Straumann BLX / BLC, platform WB (Wide Base)",
    "instrument": {
     "id": "inst-stmn-vb-crown-wb",
     "kind": "ti-base",
@@ -3997,7 +4054,7 @@
   },
   {
    "key": "fit:inst-stmn-vb-crownas-rbwb@rb",
-   "asserts": "ti-base \"RB/WB Variobase® for Crown AS\" (Straumann; art. 062.4972) fits Straumann BLX, platform RB (Regular Base)",
+   "asserts": "ti-base \"RB/WB Variobase® for Crown AS\" (Straumann; art. 062.4972) fits Straumann BLX / BLC, platform RB (Regular Base)",
    "instrument": {
     "id": "inst-stmn-vb-crownas-rbwb",
     "kind": "ti-base",
@@ -4033,7 +4090,7 @@
   },
   {
    "key": "fit:inst-stmn-vb-crownas-rbwb@wb",
-   "asserts": "ti-base \"RB/WB Variobase® for Crown AS\" (Straumann; art. 062.4972) fits Straumann BLX, platform WB (Wide Base)",
+   "asserts": "ti-base \"RB/WB Variobase® for Crown AS\" (Straumann; art. 062.4972) fits Straumann BLX / BLC, platform WB (Wide Base)",
    "instrument": {
     "id": "inst-stmn-vb-crownas-rbwb",
     "kind": "ti-base",
@@ -4069,7 +4126,7 @@
   },
   {
    "key": "fit:inst-stmn-vb-crownas-wb@wb",
-   "asserts": "ti-base \"WB Variobase® for Crown AS\" (Straumann; art. 062.4971) fits Straumann BLX, platform WB (Wide Base)",
+   "asserts": "ti-base \"WB Variobase® for Crown AS\" (Straumann; art. 062.4971) fits Straumann BLX / BLC, platform WB (Wide Base)",
    "instrument": {
     "id": "inst-stmn-vb-crownas-wb",
     "kind": "ti-base",
@@ -4105,7 +4162,7 @@
   },
   {
    "key": "fit:inst-stmn-vb-bridge-rbwb@rb",
-   "asserts": "ti-base \"RB/WB Variobase® for Bridge/Bar Cylindrical\" (Straumann; art. n/a) fits Straumann BLX, platform RB (Regular Base)",
+   "asserts": "ti-base \"RB/WB Variobase® for Bridge/Bar Cylindrical\" (Straumann; art. n/a) fits Straumann BLX / BLC, platform RB (Regular Base)",
    "instrument": {
     "id": "inst-stmn-vb-bridge-rbwb",
     "kind": "ti-base",
@@ -4139,7 +4196,7 @@
   },
   {
    "key": "fit:inst-stmn-vb-bridge-rbwb@wb",
-   "asserts": "ti-base \"RB/WB Variobase® for Bridge/Bar Cylindrical\" (Straumann; art. n/a) fits Straumann BLX, platform WB (Wide Base)",
+   "asserts": "ti-base \"RB/WB Variobase® for Bridge/Bar Cylindrical\" (Straumann; art. n/a) fits Straumann BLX / BLC, platform WB (Wide Base)",
    "instrument": {
     "id": "inst-stmn-vb-bridge-rbwb",
     "kind": "ti-base",
@@ -4173,7 +4230,7 @@
   },
   {
    "key": "fit:inst-stmn-vbxc-crown-rbwb@rb",
-   "asserts": "ti-base \"RB/WB Variobase® XC for Crown\" (Straumann; art. n/a) fits Straumann BLX, platform RB (Regular Base)",
+   "asserts": "ti-base \"RB/WB Variobase® XC for Crown\" (Straumann; art. n/a) fits Straumann BLX / BLC, platform RB (Regular Base)",
    "instrument": {
     "id": "inst-stmn-vbxc-crown-rbwb",
     "kind": "ti-base",
@@ -4207,7 +4264,7 @@
   },
   {
    "key": "fit:inst-stmn-vbxc-crown-rbwb@wb",
-   "asserts": "ti-base \"RB/WB Variobase® XC for Crown\" (Straumann; art. n/a) fits Straumann BLX, platform WB (Wide Base)",
+   "asserts": "ti-base \"RB/WB Variobase® XC for Crown\" (Straumann; art. n/a) fits Straumann BLX / BLC, platform WB (Wide Base)",
    "instrument": {
     "id": "inst-stmn-vbxc-crown-rbwb",
     "kind": "ti-base",
@@ -4241,7 +4298,7 @@
   },
   {
    "key": "fit:inst-stmn-vbxc-crown-wb@wb",
-   "asserts": "ti-base \"WB Variobase® XC for Crown\" (Straumann; art. n/a) fits Straumann BLX, platform WB (Wide Base)",
+   "asserts": "ti-base \"WB Variobase® XC for Crown\" (Straumann; art. n/a) fits Straumann BLX / BLC, platform WB (Wide Base)",
    "instrument": {
     "id": "inst-stmn-vbxc-crown-wb",
     "kind": "ti-base",
@@ -4275,7 +4332,7 @@
   },
   {
    "key": "fit:inst-stmn-vbxc-crownas-rbwb@rb",
-   "asserts": "ti-base \"RB/WB Variobase® XC for Crown AS\" (Straumann; art. n/a) fits Straumann BLX, platform RB (Regular Base)",
+   "asserts": "ti-base \"RB/WB Variobase® XC for Crown AS\" (Straumann; art. n/a) fits Straumann BLX / BLC, platform RB (Regular Base)",
    "instrument": {
     "id": "inst-stmn-vbxc-crownas-rbwb",
     "kind": "ti-base",
@@ -4309,7 +4366,7 @@
   },
   {
    "key": "fit:inst-stmn-vbxc-crownas-rbwb@wb",
-   "asserts": "ti-base \"RB/WB Variobase® XC for Crown AS\" (Straumann; art. n/a) fits Straumann BLX, platform WB (Wide Base)",
+   "asserts": "ti-base \"RB/WB Variobase® XC for Crown AS\" (Straumann; art. n/a) fits Straumann BLX / BLC, platform WB (Wide Base)",
    "instrument": {
     "id": "inst-stmn-vbxc-crownas-rbwb",
     "kind": "ti-base",
@@ -4343,7 +4400,7 @@
   },
   {
    "key": "fit:inst-stmn-vbxc-crownas-wb@wb",
-   "asserts": "ti-base \"WB Variobase® XC for Crown AS\" (Straumann; art. n/a) fits Straumann BLX, platform WB (Wide Base)",
+   "asserts": "ti-base \"WB Variobase® XC for Crown AS\" (Straumann; art. n/a) fits Straumann BLX / BLC, platform WB (Wide Base)",
    "instrument": {
     "id": "inst-stmn-vbxc-crownas-wb",
     "kind": "ti-base",
@@ -4377,7 +4434,7 @@
   },
   {
    "key": "fit:inst-stmn-vbxc-bridge-rbwb@rb",
-   "asserts": "ti-base \"RB/WB Variobase® XC for Bridge/Bar\" (Straumann; art. n/a) fits Straumann BLX, platform RB (Regular Base)",
+   "asserts": "ti-base \"RB/WB Variobase® XC for Bridge/Bar\" (Straumann; art. n/a) fits Straumann BLX / BLC, platform RB (Regular Base)",
    "instrument": {
     "id": "inst-stmn-vbxc-bridge-rbwb",
     "kind": "ti-base",
@@ -4411,7 +4468,7 @@
   },
   {
    "key": "fit:inst-stmn-vbxc-bridge-rbwb@wb",
-   "asserts": "ti-base \"RB/WB Variobase® XC for Bridge/Bar\" (Straumann; art. n/a) fits Straumann BLX, platform WB (Wide Base)",
+   "asserts": "ti-base \"RB/WB Variobase® XC for Bridge/Bar\" (Straumann; art. n/a) fits Straumann BLX / BLC, platform WB (Wide Base)",
    "instrument": {
     "id": "inst-stmn-vbxc-bridge-rbwb",
     "kind": "ti-base",
@@ -4445,7 +4502,7 @@
   },
   {
    "key": "fit:inst-stmn-vbxc-bridge-wb@wb",
-   "asserts": "ti-base \"WB Variobase® XC for Bridge/Bar\" (Straumann; art. n/a) fits Straumann BLX, platform WB (Wide Base)",
+   "asserts": "ti-base \"WB Variobase® XC for Bridge/Bar\" (Straumann; art. n/a) fits Straumann BLX / BLC, platform WB (Wide Base)",
    "instrument": {
     "id": "inst-stmn-vbxc-bridge-wb",
     "kind": "ti-base",
@@ -4479,7 +4536,7 @@
   },
   {
    "key": "fit:inst-stmn-vbxc-bridgeas-rbwb@rb",
-   "asserts": "ti-base \"RB/WB Variobase® XC for Bridge/Bar AS\" (Straumann; art. n/a) fits Straumann BLX, platform RB (Regular Base)",
+   "asserts": "ti-base \"RB/WB Variobase® XC for Bridge/Bar AS\" (Straumann; art. n/a) fits Straumann BLX / BLC, platform RB (Regular Base)",
    "instrument": {
     "id": "inst-stmn-vbxc-bridgeas-rbwb",
     "kind": "ti-base",
@@ -4513,7 +4570,7 @@
   },
   {
    "key": "fit:inst-stmn-vbxc-bridgeas-rbwb@wb",
-   "asserts": "ti-base \"RB/WB Variobase® XC for Bridge/Bar AS\" (Straumann; art. n/a) fits Straumann BLX, platform WB (Wide Base)",
+   "asserts": "ti-base \"RB/WB Variobase® XC for Bridge/Bar AS\" (Straumann; art. n/a) fits Straumann BLX / BLC, platform WB (Wide Base)",
    "instrument": {
     "id": "inst-stmn-vbxc-bridgeas-rbwb",
     "kind": "ti-base",
@@ -4547,7 +4604,7 @@
   },
   {
    "key": "fit:inst-stmn-vbxc-bridgeas-wb@wb",
-   "asserts": "ti-base \"WB Variobase® XC for Bridge/Bar AS\" (Straumann; art. 062.5076) fits Straumann BLX, platform WB (Wide Base)",
+   "asserts": "ti-base \"WB Variobase® XC for Bridge/Bar AS\" (Straumann; art. 062.5076) fits Straumann BLX / BLC, platform WB (Wide Base)",
    "instrument": {
     "id": "inst-stmn-vbxc-bridgeas-wb",
     "kind": "ti-base",
@@ -4583,7 +4640,7 @@
   },
   {
    "key": "fit:inst-stmn-vbc-rbwb@rb",
-   "asserts": "ti-base \"RB/WB Variobase® C (for Dentsply Sirona/CEREC)\" (Straumann; art. n/a) fits Straumann BLX, platform RB (Regular Base)",
+   "asserts": "ti-base \"RB/WB Variobase® C (for Dentsply Sirona/CEREC)\" (Straumann; art. n/a) fits Straumann BLX / BLC, platform RB (Regular Base)",
    "instrument": {
     "id": "inst-stmn-vbc-rbwb",
     "kind": "ti-base",
@@ -4617,7 +4674,7 @@
   },
   {
    "key": "fit:inst-stmn-vbc-rbwb@wb",
-   "asserts": "ti-base \"RB/WB Variobase® C (for Dentsply Sirona/CEREC)\" (Straumann; art. n/a) fits Straumann BLX, platform WB (Wide Base)",
+   "asserts": "ti-base \"RB/WB Variobase® C (for Dentsply Sirona/CEREC)\" (Straumann; art. n/a) fits Straumann BLX / BLC, platform WB (Wide Base)",
    "instrument": {
     "id": "inst-stmn-vbc-rbwb",
     "kind": "ti-base",
@@ -4651,7 +4708,7 @@
   },
   {
    "key": "fit:inst-stmn-vbc-wb@wb",
-   "asserts": "ti-base \"WB Variobase® C (for Dentsply Sirona/CEREC)\" (Straumann; art. n/a) fits Straumann BLX, platform WB (Wide Base)",
+   "asserts": "ti-base \"WB Variobase® C (for Dentsply Sirona/CEREC)\" (Straumann; art. n/a) fits Straumann BLX / BLC, platform WB (Wide Base)",
    "instrument": {
     "id": "inst-stmn-vbc-wb",
     "kind": "ti-base",
@@ -4685,7 +4742,7 @@
   },
   {
    "key": "fit:inst-stmn-nt-analog@nt",
-   "asserts": "analog \"NT Implant Analog (plaster model)\" (Straumann; art. 036.0100) fits Straumann TLX, platform NT (Narrow TorcFit)",
+   "asserts": "analog \"NT Implant Analog (plaster model)\" (Straumann; art. 036.0100) fits Straumann TLX / TLC, platform NT (Narrow TorcFit)",
    "instrument": {
     "id": "inst-stmn-nt-analog",
     "kind": "analog",
@@ -4714,7 +4771,7 @@
   },
   {
    "key": "fit:inst-stmn-rt-analog@rt",
-   "asserts": "analog \"RT Implant Analog (plaster model)\" (Straumann; art. 036.0102) fits Straumann TLX, platform RT (Regular TorcFit)",
+   "asserts": "analog \"RT Implant Analog (plaster model)\" (Straumann; art. 036.0102) fits Straumann TLX / TLC, platform RT (Regular TorcFit)",
    "instrument": {
     "id": "inst-stmn-rt-analog",
     "kind": "analog",
@@ -4743,7 +4800,7 @@
   },
   {
    "key": "fit:inst-stmn-wt-analog@wt",
-   "asserts": "analog \"WT Implant Analog (plaster model)\" (Straumann; art. 036.1100) fits Straumann TLX, platform WT (Wide TorcFit)",
+   "asserts": "analog \"WT Implant Analog (plaster model)\" (Straumann; art. 036.1100) fits Straumann TLX / TLC, platform WT (Wide TorcFit)",
    "instrument": {
     "id": "inst-stmn-wt-analog",
     "kind": "analog",
@@ -4772,7 +4829,7 @@
   },
   {
    "key": "fit:inst-stmn-nt-repo-analog@nt",
-   "asserts": "analog \"NT Repositionable Implant Analog (printed model)\" (Straumann; art. 036.1102) fits Straumann TLX, platform NT (Narrow TorcFit)",
+   "asserts": "analog \"NT Repositionable Implant Analog (printed model)\" (Straumann; art. 036.1102) fits Straumann TLX / TLC, platform NT (Narrow TorcFit)",
    "instrument": {
     "id": "inst-stmn-nt-repo-analog",
     "kind": "analog",
@@ -4801,7 +4858,7 @@
   },
   {
    "key": "fit:inst-stmn-rt-repo-analog@rt",
-   "asserts": "analog \"RT Repositionable Implant Analog (printed model)\" (Straumann; art. 036.2100) fits Straumann TLX, platform RT (Regular TorcFit)",
+   "asserts": "analog \"RT Repositionable Implant Analog (printed model)\" (Straumann; art. 036.2100) fits Straumann TLX / TLC, platform RT (Regular TorcFit)",
    "instrument": {
     "id": "inst-stmn-rt-repo-analog",
     "kind": "analog",
@@ -4830,7 +4887,7 @@
   },
   {
    "key": "fit:inst-stmn-wt-repo-analog@wt",
-   "asserts": "analog \"WT Repositionable Implant Analog (printed model)\" (Straumann; art. 036.2102) fits Straumann TLX, platform WT (Wide TorcFit)",
+   "asserts": "analog \"WT Repositionable Implant Analog (printed model)\" (Straumann; art. 036.2102) fits Straumann TLX / TLC, platform WT (Wide TorcFit)",
    "instrument": {
     "id": "inst-stmn-wt-repo-analog",
     "kind": "analog",
@@ -4859,7 +4916,7 @@
   },
   {
    "key": "fit:inst-stmn-scanbody-tl@rt",
-   "asserts": "scan-body \"Metal Scanbody NT/RT/WT (TLX)\" (Straumann; art. 036.3230) fits Straumann TLX, platform RT (Regular TorcFit)",
+   "asserts": "scan-body \"Metal Scanbody NT/RT/WT (TLX)\" (Straumann; art. 036.3230) fits Straumann TLX / TLC, platform RT (Regular TorcFit)",
    "instrument": {
     "id": "inst-stmn-scanbody-tl",
     "kind": "scan-body",
@@ -4901,7 +4958,7 @@
   },
   {
    "key": "fit:inst-stmn-scanbody-tl@wt",
-   "asserts": "scan-body \"Metal Scanbody NT/RT/WT (TLX)\" (Straumann; art. 036.3230) fits Straumann TLX, platform WT (Wide TorcFit)",
+   "asserts": "scan-body \"Metal Scanbody NT/RT/WT (TLX)\" (Straumann; art. 036.3230) fits Straumann TLX / TLC, platform WT (Wide TorcFit)",
    "instrument": {
     "id": "inst-stmn-scanbody-tl",
     "kind": "scan-body",
@@ -4943,7 +5000,7 @@
   },
   {
    "key": "fit:inst-stmn-scanbody-tl@nt",
-   "asserts": "scan-body \"Metal Scanbody NT/RT/WT (TLX)\" (Straumann; art. 036.3230) fits Straumann TLX, platform NT (Narrow TorcFit)",
+   "asserts": "scan-body \"Metal Scanbody NT/RT/WT (TLX)\" (Straumann; art. 036.3230) fits Straumann TLX / TLC, platform NT (Narrow TorcFit)",
    "instrument": {
     "id": "inst-stmn-scanbody-tl",
     "kind": "scan-body",
@@ -4985,7 +5042,7 @@
   },
   {
    "key": "fit:inst-stmn-vb-crown-nt@nt",
-   "asserts": "ti-base \"NT Variobase® for Crown\" (Straumann; art. n/a) fits Straumann TLX, platform NT (Narrow TorcFit)",
+   "asserts": "ti-base \"NT Variobase® for Crown\" (Straumann; art. n/a) fits Straumann TLX / TLC, platform NT (Narrow TorcFit)",
    "instrument": {
     "id": "inst-stmn-vb-crown-nt",
     "kind": "ti-base",
@@ -5019,7 +5076,7 @@
   },
   {
    "key": "fit:inst-stmn-vb-crown-rt@rt",
-   "asserts": "ti-base \"RT Variobase® for Crown\" (Straumann; art. n/a) fits Straumann TLX, platform RT (Regular TorcFit)",
+   "asserts": "ti-base \"RT Variobase® for Crown\" (Straumann; art. n/a) fits Straumann TLX / TLC, platform RT (Regular TorcFit)",
    "instrument": {
     "id": "inst-stmn-vb-crown-rt",
     "kind": "ti-base",
@@ -5053,7 +5110,7 @@
   },
   {
    "key": "fit:inst-stmn-vb-crown-wt@wt",
-   "asserts": "ti-base \"WT Variobase® for Crown\" (Straumann; art. n/a) fits Straumann TLX, platform WT (Wide TorcFit)",
+   "asserts": "ti-base \"WT Variobase® for Crown\" (Straumann; art. n/a) fits Straumann TLX / TLC, platform WT (Wide TorcFit)",
    "instrument": {
     "id": "inst-stmn-vb-crown-wt",
     "kind": "ti-base",
@@ -5087,7 +5144,7 @@
   },
   {
    "key": "fit:inst-stmn-vb-crownas-nt@nt",
-   "asserts": "ti-base \"NT Variobase® for Crown AS\" (Straumann; art. 037.0203) fits Straumann TLX, platform NT (Narrow TorcFit)",
+   "asserts": "ti-base \"NT Variobase® for Crown AS\" (Straumann; art. 037.0203) fits Straumann TLX / TLC, platform NT (Narrow TorcFit)",
    "instrument": {
     "id": "inst-stmn-vb-crownas-nt",
     "kind": "ti-base",
@@ -5123,7 +5180,7 @@
   },
   {
    "key": "fit:inst-stmn-vb-crownas-rt@rt",
-   "asserts": "ti-base \"RT Variobase® for Crown AS\" (Straumann; art. 037.1203) fits Straumann TLX, platform RT (Regular TorcFit)",
+   "asserts": "ti-base \"RT Variobase® for Crown AS\" (Straumann; art. 037.1203) fits Straumann TLX / TLC, platform RT (Regular TorcFit)",
    "instrument": {
     "id": "inst-stmn-vb-crownas-rt",
     "kind": "ti-base",
@@ -5159,7 +5216,7 @@
   },
   {
    "key": "fit:inst-stmn-vb-crownas-wt@wt",
-   "asserts": "ti-base \"WT Variobase® for Crown AS\" (Straumann; art. 037.2203) fits Straumann TLX, platform WT (Wide TorcFit)",
+   "asserts": "ti-base \"WT Variobase® for Crown AS\" (Straumann; art. 037.2203) fits Straumann TLX / TLC, platform WT (Wide TorcFit)",
    "instrument": {
     "id": "inst-stmn-vb-crownas-wt",
     "kind": "ti-base",
@@ -5195,7 +5252,7 @@
   },
   {
    "key": "fit:inst-stmn-vb-bridge-nt@nt",
-   "asserts": "ti-base \"NT Variobase® for Bridge/Bar Cylindrical\" (Straumann; art. 037.0204) fits Straumann TLX, platform NT (Narrow TorcFit)",
+   "asserts": "ti-base \"NT Variobase® for Bridge/Bar Cylindrical\" (Straumann; art. 037.0204) fits Straumann TLX / TLC, platform NT (Narrow TorcFit)",
    "instrument": {
     "id": "inst-stmn-vb-bridge-nt",
     "kind": "ti-base",
@@ -5231,7 +5288,7 @@
   },
   {
    "key": "fit:inst-stmn-vb-bridge-rt@rt",
-   "asserts": "ti-base \"RT Variobase® for Bridge/Bar Cylindrical\" (Straumann; art. 037.1204) fits Straumann TLX, platform RT (Regular TorcFit)",
+   "asserts": "ti-base \"RT Variobase® for Bridge/Bar Cylindrical\" (Straumann; art. 037.1204) fits Straumann TLX / TLC, platform RT (Regular TorcFit)",
    "instrument": {
     "id": "inst-stmn-vb-bridge-rt",
     "kind": "ti-base",
@@ -5267,7 +5324,7 @@
   },
   {
    "key": "fit:inst-stmn-vb-bridge-wt@wt",
-   "asserts": "ti-base \"WT Variobase® for Bridge/Bar Cylindrical\" (Straumann; art. 037.2204) fits Straumann TLX, platform WT (Wide TorcFit)",
+   "asserts": "ti-base \"WT Variobase® for Bridge/Bar Cylindrical\" (Straumann; art. 037.2204) fits Straumann TLX / TLC, platform WT (Wide TorcFit)",
    "instrument": {
     "id": "inst-stmn-vb-bridge-wt",
     "kind": "ti-base",
@@ -5303,7 +5360,7 @@
   },
   {
    "key": "fit:inst-stmn-vbxc-crown-nt@nt",
-   "asserts": "ti-base \"NT Variobase® XC for Crown\" (Straumann; art. 062.5025) fits Straumann TLX, platform NT (Narrow TorcFit)",
+   "asserts": "ti-base \"NT Variobase® XC for Crown\" (Straumann; art. 062.5025) fits Straumann TLX / TLC, platform NT (Narrow TorcFit)",
    "instrument": {
     "id": "inst-stmn-vbxc-crown-nt",
     "kind": "ti-base",
@@ -5339,7 +5396,7 @@
   },
   {
    "key": "fit:inst-stmn-vbxc-crown-rt@rt",
-   "asserts": "ti-base \"RT Variobase® XC for Crown\" (Straumann; art. 062.5026) fits Straumann TLX, platform RT (Regular TorcFit)",
+   "asserts": "ti-base \"RT Variobase® XC for Crown\" (Straumann; art. 062.5026) fits Straumann TLX / TLC, platform RT (Regular TorcFit)",
    "instrument": {
     "id": "inst-stmn-vbxc-crown-rt",
     "kind": "ti-base",
@@ -5375,7 +5432,7 @@
   },
   {
    "key": "fit:inst-stmn-vbxc-crown-wt@wt",
-   "asserts": "ti-base \"WT Variobase® XC for Crown\" (Straumann; art. 062.5027) fits Straumann TLX, platform WT (Wide TorcFit)",
+   "asserts": "ti-base \"WT Variobase® XC for Crown\" (Straumann; art. 062.5027) fits Straumann TLX / TLC, platform WT (Wide TorcFit)",
    "instrument": {
     "id": "inst-stmn-vbxc-crown-wt",
     "kind": "ti-base",
@@ -5411,7 +5468,7 @@
   },
   {
    "key": "fit:inst-stmn-vbxc-crownas-nt@nt",
-   "asserts": "ti-base \"NT Variobase® XC for Crown AS\" (Straumann; art. 062.5014) fits Straumann TLX, platform NT (Narrow TorcFit)",
+   "asserts": "ti-base \"NT Variobase® XC for Crown AS\" (Straumann; art. 062.5014) fits Straumann TLX / TLC, platform NT (Narrow TorcFit)",
    "instrument": {
     "id": "inst-stmn-vbxc-crownas-nt",
     "kind": "ti-base",
@@ -5447,7 +5504,7 @@
   },
   {
    "key": "fit:inst-stmn-vbxc-crownas-rt@rt",
-   "asserts": "ti-base \"RT Variobase® XC for Crown AS\" (Straumann; art. 062.5015) fits Straumann TLX, platform RT (Regular TorcFit)",
+   "asserts": "ti-base \"RT Variobase® XC for Crown AS\" (Straumann; art. 062.5015) fits Straumann TLX / TLC, platform RT (Regular TorcFit)",
    "instrument": {
     "id": "inst-stmn-vbxc-crownas-rt",
     "kind": "ti-base",
@@ -5483,7 +5540,7 @@
   },
   {
    "key": "fit:inst-stmn-vbxc-crownas-wt@wt",
-   "asserts": "ti-base \"WT Variobase® XC for Crown AS\" (Straumann; art. 062.5016) fits Straumann TLX, platform WT (Wide TorcFit)",
+   "asserts": "ti-base \"WT Variobase® XC for Crown AS\" (Straumann; art. 062.5016) fits Straumann TLX / TLC, platform WT (Wide TorcFit)",
    "instrument": {
     "id": "inst-stmn-vbxc-crownas-wt",
     "kind": "ti-base",
@@ -5519,7 +5576,7 @@
   },
   {
    "key": "fit:inst-stmn-vbxc-bridge-nt@nt",
-   "asserts": "ti-base \"NT Variobase® XC for Bridge/Bar\" (Straumann; art. 062.5003) fits Straumann TLX, platform NT (Narrow TorcFit)",
+   "asserts": "ti-base \"NT Variobase® XC for Bridge/Bar\" (Straumann; art. 062.5003) fits Straumann TLX / TLC, platform NT (Narrow TorcFit)",
    "instrument": {
     "id": "inst-stmn-vbxc-bridge-nt",
     "kind": "ti-base",
@@ -5555,7 +5612,7 @@
   },
   {
    "key": "fit:inst-stmn-vbxc-bridge-rt@rt",
-   "asserts": "ti-base \"RT Variobase® XC for Bridge/Bar\" (Straumann; art. 062.5004) fits Straumann TLX, platform RT (Regular TorcFit)",
+   "asserts": "ti-base \"RT Variobase® XC for Bridge/Bar\" (Straumann; art. 062.5004) fits Straumann TLX / TLC, platform RT (Regular TorcFit)",
    "instrument": {
     "id": "inst-stmn-vbxc-bridge-rt",
     "kind": "ti-base",
@@ -5591,7 +5648,7 @@
   },
   {
    "key": "fit:inst-stmn-vbxc-bridge-wt@wt",
-   "asserts": "ti-base \"WT Variobase® XC for Bridge/Bar\" (Straumann; art. 062.5005) fits Straumann TLX, platform WT (Wide TorcFit)",
+   "asserts": "ti-base \"WT Variobase® XC for Bridge/Bar\" (Straumann; art. 062.5005) fits Straumann TLX / TLC, platform WT (Wide TorcFit)",
    "instrument": {
     "id": "inst-stmn-vbxc-bridge-wt",
     "kind": "ti-base",
@@ -5627,7 +5684,7 @@
   },
   {
    "key": "fit:inst-stmn-vbxc-bridgeas-nt@nt",
-   "asserts": "ti-base \"NT Variobase® XC for Bridge/Bar AS\" (Straumann; art. 062.4992) fits Straumann TLX, platform NT (Narrow TorcFit)",
+   "asserts": "ti-base \"NT Variobase® XC for Bridge/Bar AS\" (Straumann; art. 062.4992) fits Straumann TLX / TLC, platform NT (Narrow TorcFit)",
    "instrument": {
     "id": "inst-stmn-vbxc-bridgeas-nt",
     "kind": "ti-base",
@@ -5663,7 +5720,7 @@
   },
   {
    "key": "fit:inst-stmn-vbxc-bridgeas-rt@rt",
-   "asserts": "ti-base \"RT Variobase® XC for Bridge/Bar AS\" (Straumann; art. 062.4993) fits Straumann TLX, platform RT (Regular TorcFit)",
+   "asserts": "ti-base \"RT Variobase® XC for Bridge/Bar AS\" (Straumann; art. 062.4993) fits Straumann TLX / TLC, platform RT (Regular TorcFit)",
    "instrument": {
     "id": "inst-stmn-vbxc-bridgeas-rt",
     "kind": "ti-base",
@@ -5699,7 +5756,7 @@
   },
   {
    "key": "fit:inst-stmn-vbxc-bridgeas-wt@wt",
-   "asserts": "ti-base \"WT Variobase® XC for Bridge/Bar AS\" (Straumann; art. 062.4994) fits Straumann TLX, platform WT (Wide TorcFit)",
+   "asserts": "ti-base \"WT Variobase® XC for Bridge/Bar AS\" (Straumann; art. 062.4994) fits Straumann TLX / TLC, platform WT (Wide TorcFit)",
    "instrument": {
     "id": "inst-stmn-vbxc-bridgeas-wt",
     "kind": "ti-base",
@@ -5735,7 +5792,7 @@
   },
   {
    "key": "fit:inst-stmn-vbc-nt@nt",
-   "asserts": "ti-base \"NT Variobase® C (for Dentsply Sirona/CEREC)\" (Straumann; art. 037.0205) fits Straumann TLX, platform NT (Narrow TorcFit)",
+   "asserts": "ti-base \"NT Variobase® C (for Dentsply Sirona/CEREC)\" (Straumann; art. 037.0205) fits Straumann TLX / TLC, platform NT (Narrow TorcFit)",
    "instrument": {
     "id": "inst-stmn-vbc-nt",
     "kind": "ti-base",
@@ -5771,7 +5828,7 @@
   },
   {
    "key": "fit:inst-stmn-vbc-rt@rt",
-   "asserts": "ti-base \"RT Variobase® C (for Dentsply Sirona/CEREC)\" (Straumann; art. 037.1205) fits Straumann TLX, platform RT (Regular TorcFit)",
+   "asserts": "ti-base \"RT Variobase® C (for Dentsply Sirona/CEREC)\" (Straumann; art. 037.1205) fits Straumann TLX / TLC, platform RT (Regular TorcFit)",
    "instrument": {
     "id": "inst-stmn-vbc-rt",
     "kind": "ti-base",
@@ -5807,7 +5864,7 @@
   },
   {
    "key": "fit:inst-stmn-vbc-wt@wt",
-   "asserts": "ti-base \"WT Variobase® C (for Dentsply Sirona/CEREC)\" (Straumann; art. 037.2205) fits Straumann TLX, platform WT (Wide TorcFit)",
+   "asserts": "ti-base \"WT Variobase® C (for Dentsply Sirona/CEREC)\" (Straumann; art. 037.2205) fits Straumann TLX / TLC, platform WT (Wide TorcFit)",
    "instrument": {
     "id": "inst-stmn-vbc-wt",
     "kind": "ti-base",
@@ -5843,7 +5900,7 @@
   },
   {
    "key": "fit:inst-stmn-scs-driver@rb",
-   "asserts": "driver \"SCS Screwdriver (ratchet or handpiece; extra-short/short/long)\" (Straumann; art. 046.400, 046.401, 046.402, 046.410, 046.411, 046.412) fits Straumann BLX, platform RB (Regular Base)",
+   "asserts": "driver \"SCS Screwdriver (ratchet or handpiece; extra-short/short/long)\" (Straumann; art. 046.400, 046.401, 046.402, 046.410, 046.411, 046.412) fits Straumann BLX / BLC, platform RB (Regular Base)",
    "instrument": {
     "id": "inst-stmn-scs-driver",
     "kind": "driver",
@@ -5884,7 +5941,7 @@
   },
   {
    "key": "fit:inst-stmn-scs-driver@wb",
-   "asserts": "driver \"SCS Screwdriver (ratchet or handpiece; extra-short/short/long)\" (Straumann; art. 046.400, 046.401, 046.402, 046.410, 046.411, 046.412) fits Straumann BLX, platform WB (Wide Base)",
+   "asserts": "driver \"SCS Screwdriver (ratchet or handpiece; extra-short/short/long)\" (Straumann; art. 046.400, 046.401, 046.402, 046.410, 046.411, 046.412) fits Straumann BLX / BLC, platform WB (Wide Base)",
    "instrument": {
     "id": "inst-stmn-scs-driver",
     "kind": "driver",
@@ -5925,7 +5982,7 @@
   },
   {
    "key": "fit:inst-stmn-scs-driver@nt",
-   "asserts": "driver \"SCS Screwdriver (ratchet or handpiece; extra-short/short/long)\" (Straumann; art. 046.400, 046.401, 046.402, 046.410, 046.411, 046.412) fits Straumann TLX, platform NT (Narrow TorcFit)",
+   "asserts": "driver \"SCS Screwdriver (ratchet or handpiece; extra-short/short/long)\" (Straumann; art. 046.400, 046.401, 046.402, 046.410, 046.411, 046.412) fits Straumann TLX / TLC, platform NT (Narrow TorcFit)",
    "instrument": {
     "id": "inst-stmn-scs-driver",
     "kind": "driver",
@@ -5966,7 +6023,7 @@
   },
   {
    "key": "fit:inst-stmn-scs-driver@rt",
-   "asserts": "driver \"SCS Screwdriver (ratchet or handpiece; extra-short/short/long)\" (Straumann; art. 046.400, 046.401, 046.402, 046.410, 046.411, 046.412) fits Straumann TLX, platform RT (Regular TorcFit)",
+   "asserts": "driver \"SCS Screwdriver (ratchet or handpiece; extra-short/short/long)\" (Straumann; art. 046.400, 046.401, 046.402, 046.410, 046.411, 046.412) fits Straumann TLX / TLC, platform RT (Regular TorcFit)",
    "instrument": {
     "id": "inst-stmn-scs-driver",
     "kind": "driver",
@@ -6007,7 +6064,7 @@
   },
   {
    "key": "fit:inst-stmn-scs-driver@wt",
-   "asserts": "driver \"SCS Screwdriver (ratchet or handpiece; extra-short/short/long)\" (Straumann; art. 046.400, 046.401, 046.402, 046.410, 046.411, 046.412) fits Straumann TLX, platform WT (Wide TorcFit)",
+   "asserts": "driver \"SCS Screwdriver (ratchet or handpiece; extra-short/short/long)\" (Straumann; art. 046.400, 046.401, 046.402, 046.410, 046.411, 046.412) fits Straumann TLX / TLC, platform WT (Wide TorcFit)",
    "instrument": {
     "id": "inst-stmn-scs-driver",
     "kind": "driver",
@@ -6294,7 +6351,7 @@
   },
   {
    "key": "fit:inst-stmn-as-driver@nt",
-   "asserts": "driver \"AS Screwdriver (for Variobase AS / angled screw channel)\" (Straumann; art. 046.786, 046.787, 046.788, 046.789, 046.790, 046.791) fits Straumann TLX, platform NT (Narrow TorcFit)",
+   "asserts": "driver \"AS Screwdriver (for Variobase AS / angled screw channel)\" (Straumann; art. 046.786, 046.787, 046.788, 046.789, 046.790, 046.791) fits Straumann TLX / TLC, platform NT (Narrow TorcFit)",
    "instrument": {
     "id": "inst-stmn-as-driver",
     "kind": "driver",
@@ -6328,7 +6385,7 @@
   },
   {
    "key": "fit:inst-stmn-as-driver@rt",
-   "asserts": "driver \"AS Screwdriver (for Variobase AS / angled screw channel)\" (Straumann; art. 046.786, 046.787, 046.788, 046.789, 046.790, 046.791) fits Straumann TLX, platform RT (Regular TorcFit)",
+   "asserts": "driver \"AS Screwdriver (for Variobase AS / angled screw channel)\" (Straumann; art. 046.786, 046.787, 046.788, 046.789, 046.790, 046.791) fits Straumann TLX / TLC, platform RT (Regular TorcFit)",
    "instrument": {
     "id": "inst-stmn-as-driver",
     "kind": "driver",
@@ -6362,7 +6419,7 @@
   },
   {
    "key": "fit:inst-stmn-as-driver@wt",
-   "asserts": "driver \"AS Screwdriver (for Variobase AS / angled screw channel)\" (Straumann; art. 046.786, 046.787, 046.788, 046.789, 046.790, 046.791) fits Straumann TLX, platform WT (Wide TorcFit)",
+   "asserts": "driver \"AS Screwdriver (for Variobase AS / angled screw channel)\" (Straumann; art. 046.786, 046.787, 046.788, 046.789, 046.790, 046.791) fits Straumann TLX / TLC, platform WT (Wide TorcFit)",
    "instrument": {
     "id": "inst-stmn-as-driver",
     "kind": "driver",
@@ -6396,7 +6453,7 @@
   },
   {
    "key": "fit:inst-stmn-as-driver@rb",
-   "asserts": "driver \"AS Screwdriver (for Variobase AS / angled screw channel)\" (Straumann; art. 046.786, 046.787, 046.788, 046.789, 046.790, 046.791) fits Straumann BLX, platform RB (Regular Base)",
+   "asserts": "driver \"AS Screwdriver (for Variobase AS / angled screw channel)\" (Straumann; art. 046.786, 046.787, 046.788, 046.789, 046.790, 046.791) fits Straumann BLX / BLC, platform RB (Regular Base)",
    "instrument": {
     "id": "inst-stmn-as-driver",
     "kind": "driver",
@@ -6430,7 +6487,7 @@
   },
   {
    "key": "fit:inst-stmn-as-driver@wb",
-   "asserts": "driver \"AS Screwdriver (for Variobase AS / angled screw channel)\" (Straumann; art. 046.786, 046.787, 046.788, 046.789, 046.790, 046.791) fits Straumann BLX, platform WB (Wide Base)",
+   "asserts": "driver \"AS Screwdriver (for Variobase AS / angled screw channel)\" (Straumann; art. 046.786, 046.787, 046.788, 046.789, 046.790, 046.791) fits Straumann BLX / BLC, platform WB (Wide Base)",
    "instrument": {
     "id": "inst-stmn-as-driver",
     "kind": "driver",
@@ -22642,7 +22699,7 @@
   },
   {
    "key": "fit:inst-elos-stmn-rb-analog@rb",
-   "asserts": "analog \"Elos Accurate® Print Model Analog PMA-SBX45-1 (Straumann BLX RB)\" (Elos Medtech; art. PMA-SBX45-1) fits Straumann BLX, platform RB (Regular Base)",
+   "asserts": "analog \"Elos Accurate® Print Model Analog PMA-SBX45-1 (Straumann BLX RB)\" (Elos Medtech; art. PMA-SBX45-1) fits Straumann BLX / BLC, platform RB (Regular Base)",
    "instrument": {
     "id": "inst-elos-stmn-rb-analog",
     "kind": "analog",
@@ -22671,7 +22728,7 @@
   },
   {
    "key": "fit:inst-elos-stmn-wb-analog@wb",
-   "asserts": "analog \"Elos Accurate® Print Model Analog PMA-SBX65-1 (Straumann BLX WB)\" (Elos Medtech; art. PMA-SBX65-1) fits Straumann BLX, platform WB (Wide Base)",
+   "asserts": "analog \"Elos Accurate® Print Model Analog PMA-SBX65-1 (Straumann BLX WB)\" (Elos Medtech; art. PMA-SBX65-1) fits Straumann BLX / BLC, platform WB (Wide Base)",
    "instrument": {
     "id": "inst-elos-stmn-wb-analog",
     "kind": "analog",
@@ -22700,7 +22757,7 @@
   },
   {
    "key": "fit:inst-elos-stmn-nt-analog@nt",
-   "asserts": "analog \"Elos Accurate® Print Model Analog PMA-STX35-1 (Straumann TLX NT)\" (Elos Medtech; art. PMA-STX35-1) fits Straumann TLX, platform NT (Narrow TorcFit)",
+   "asserts": "analog \"Elos Accurate® Print Model Analog PMA-STX35-1 (Straumann TLX NT)\" (Elos Medtech; art. PMA-STX35-1) fits Straumann TLX / TLC, platform NT (Narrow TorcFit)",
    "instrument": {
     "id": "inst-elos-stmn-nt-analog",
     "kind": "analog",
@@ -22729,7 +22786,7 @@
   },
   {
    "key": "fit:inst-elos-stmn-rt-analog@rt",
-   "asserts": "analog \"Elos Accurate® Print Model Analog PMA-STX48-1 (Straumann TLX RT)\" (Elos Medtech; art. PMA-STX48-1) fits Straumann TLX, platform RT (Regular TorcFit)",
+   "asserts": "analog \"Elos Accurate® Print Model Analog PMA-STX48-1 (Straumann TLX RT)\" (Elos Medtech; art. PMA-STX48-1) fits Straumann TLX / TLC, platform RT (Regular TorcFit)",
    "instrument": {
     "id": "inst-elos-stmn-rt-analog",
     "kind": "analog",
@@ -22758,7 +22815,7 @@
   },
   {
    "key": "fit:inst-elos-stmn-wt-analog@wt",
-   "asserts": "analog \"Elos Accurate® Print Model Analog PMA-STX65-1 (Straumann TLX WT)\" (Elos Medtech; art. PMA-STX65-1) fits Straumann TLX, platform WT (Wide TorcFit)",
+   "asserts": "analog \"Elos Accurate® Print Model Analog PMA-STX65-1 (Straumann TLX WT)\" (Elos Medtech; art. PMA-STX65-1) fits Straumann TLX / TLC, platform WT (Wide TorcFit)",
    "instrument": {
     "id": "inst-elos-stmn-wt-analog",
     "kind": "analog",
@@ -23048,7 +23105,7 @@
   },
   {
    "key": "fit:inst-elos-blx-scanbody22@rb",
-   "asserts": "scan-body \"Elos ScanBody22™ SB-SBX45-1 (Straumann BLX RB and WB)\" (Elos Medtech; art. SB-SBX45-1) fits Straumann BLX, platform RB (Regular Base)",
+   "asserts": "scan-body \"Elos ScanBody22™ SB-SBX45-1 (Straumann BLX RB and WB)\" (Elos Medtech; art. SB-SBX45-1) fits Straumann BLX / BLC, platform RB (Regular Base)",
    "instrument": {
     "id": "inst-elos-blx-scanbody22",
     "kind": "scan-body",
@@ -23077,7 +23134,7 @@
   },
   {
    "key": "fit:inst-elos-blx-scanbody22@wb",
-   "asserts": "scan-body \"Elos ScanBody22™ SB-SBX45-1 (Straumann BLX RB and WB)\" (Elos Medtech; art. SB-SBX45-1) fits Straumann BLX, platform WB (Wide Base)",
+   "asserts": "scan-body \"Elos ScanBody22™ SB-SBX45-1 (Straumann BLX RB and WB)\" (Elos Medtech; art. SB-SBX45-1) fits Straumann BLX / BLC, platform WB (Wide Base)",
    "instrument": {
     "id": "inst-elos-blx-scanbody22",
     "kind": "scan-body",
@@ -23106,7 +23163,7 @@
   },
   {
    "key": "fit:inst-elos-tlx-scanbody22@nt",
-   "asserts": "scan-body \"Elos ScanBody22™ SB-STX35-1 (Straumann TLX NT, RT, WT)\" (Elos Medtech; art. SB-STX35-1) fits Straumann TLX, platform NT (Narrow TorcFit)",
+   "asserts": "scan-body \"Elos ScanBody22™ SB-STX35-1 (Straumann TLX NT, RT, WT)\" (Elos Medtech; art. SB-STX35-1) fits Straumann TLX / TLC, platform NT (Narrow TorcFit)",
    "instrument": {
     "id": "inst-elos-tlx-scanbody22",
     "kind": "scan-body",
@@ -23135,7 +23192,7 @@
   },
   {
    "key": "fit:inst-elos-tlx-scanbody22@rt",
-   "asserts": "scan-body \"Elos ScanBody22™ SB-STX35-1 (Straumann TLX NT, RT, WT)\" (Elos Medtech; art. SB-STX35-1) fits Straumann TLX, platform RT (Regular TorcFit)",
+   "asserts": "scan-body \"Elos ScanBody22™ SB-STX35-1 (Straumann TLX NT, RT, WT)\" (Elos Medtech; art. SB-STX35-1) fits Straumann TLX / TLC, platform RT (Regular TorcFit)",
    "instrument": {
     "id": "inst-elos-tlx-scanbody22",
     "kind": "scan-body",
@@ -23164,7 +23221,7 @@
   },
   {
    "key": "fit:inst-elos-tlx-scanbody22@wt",
-   "asserts": "scan-body \"Elos ScanBody22™ SB-STX35-1 (Straumann TLX NT, RT, WT)\" (Elos Medtech; art. SB-STX35-1) fits Straumann TLX, platform WT (Wide TorcFit)",
+   "asserts": "scan-body \"Elos ScanBody22™ SB-STX35-1 (Straumann TLX NT, RT, WT)\" (Elos Medtech; art. SB-STX35-1) fits Straumann TLX / TLC, platform WT (Wide TorcFit)",
    "instrument": {
     "id": "inst-elos-tlx-scanbody22",
     "kind": "scan-body",
@@ -23396,7 +23453,7 @@
   },
   {
    "key": "fit:inst-elos-blx-hybridbase@rb",
-   "asserts": "ti-base \"Elos Hybrid Base Engaging HBE-SBX45-1 (Straumann BLX RB and WB)\" (Elos Medtech; art. HBE-SBX45-1) fits Straumann BLX, platform RB (Regular Base)",
+   "asserts": "ti-base \"Elos Hybrid Base Engaging HBE-SBX45-1 (Straumann BLX RB and WB)\" (Elos Medtech; art. HBE-SBX45-1) fits Straumann BLX / BLC, platform RB (Regular Base)",
    "instrument": {
     "id": "inst-elos-blx-hybridbase",
     "kind": "ti-base",
@@ -23425,7 +23482,7 @@
   },
   {
    "key": "fit:inst-elos-blx-hybridbase@wb",
-   "asserts": "ti-base \"Elos Hybrid Base Engaging HBE-SBX45-1 (Straumann BLX RB and WB)\" (Elos Medtech; art. HBE-SBX45-1) fits Straumann BLX, platform WB (Wide Base)",
+   "asserts": "ti-base \"Elos Hybrid Base Engaging HBE-SBX45-1 (Straumann BLX RB and WB)\" (Elos Medtech; art. HBE-SBX45-1) fits Straumann BLX / BLC, platform WB (Wide Base)",
    "instrument": {
     "id": "inst-elos-blx-hybridbase",
     "kind": "ti-base",

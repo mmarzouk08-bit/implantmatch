@@ -479,5 +479,13 @@
   "url": "https://jdentalcare.com/public/Cataloghi/EN/JDIcon-Plus-T_Product-Catalogue.pdf",
   "documentVersionOrDate": "REV.11 of 2026-07-21",
   "textFile": "sources/text/7d9fa287c1b6-JDIcon-Plus-T_Product-Catalogue.pdf.txt"
+ },
+ {
+  "id": "src-fda-k230108",
+  "title": "FDA 510(k) K230108 Straumann BLC and TLC Implants (510(k) summary)",
+  "publisher": "Straumann USA (FDA regulator copy)",
+  "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf23/K230108.pdf",
+  "documentVersionOrDate": "2023-09-14",
+  "textFile": "sources/text/d1847e00a7d2-K230108.pdf.txt"
  }
 ]

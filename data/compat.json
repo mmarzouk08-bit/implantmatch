@@ -603,10 +603,11 @@
     {
       "id": "sys-stmn-blx",
       "manufacturer": "Straumann",
-      "line": "BLX",
+      "line": "BLX / BLC",
       "productStatus": "current",
       "level": "bone-level",
       "connectionId": "conn-stmn-torcfit",
+      "notes": " BLC (Bone Level Conical body) uses the same TorcFit connection and RB/WB platforms as BLX, so the BLX parts apply.",
       "platforms": [
         {
           "id": "rb",
@@ -731,16 +732,42 @@
           "humanConfirmed": false,
           "confirmedBy": null,
           "confirmedDate": null
+        },
+        {
+          "relationship": "manufacturer-claimed",
+          "confidence": "single-source-needs-review",
+          "meetsVerifiedBar": true,
+          "sources": [
+            "src-fda-k230108"
+          ],
+          "evidence": {
+            "quote": "The subject BLC implants are presented with RB (Regular Base) and WB (Wide Base) prosthetic platform.",
+            "location": "p. 5"
+          },
+          "additionalEvidence": [
+            {
+              "source": "src-fda-k230108",
+              "quote": "The BLC and TLC implants features the TorcFit connection",
+              "location": "p. 5"
+            }
+          ],
+          "note": "Straumann's own 510(k) summary (FDA copy).",
+          "reviewedDate": "2026-11-29",
+          "needsInput": false,
+          "humanConfirmed": false,
+          "confirmedBy": null,
+          "confirmedDate": null
         }
       ]
     },
     {
       "id": "sys-stmn-tlx",
       "manufacturer": "Straumann",
-      "line": "TLX",
+      "line": "TLX / TLC",
       "productStatus": "current",
       "level": "tissue-level",
       "connectionId": "conn-stmn-torcfit",
+      "notes": " TLC uses the same TorcFit connection and NT/RT/WT platforms as TLX, so the TLX parts apply.",
       "platforms": [
         {
           "id": "nt",
@@ -894,6 +921,31 @@
           },
           "additionalEvidence": [],
           "note": "Listed in the 2026 international catalog (basis for productStatus = current).",
+          "reviewedDate": "2026-11-29",
+          "needsInput": false,
+          "humanConfirmed": false,
+          "confirmedBy": null,
+          "confirmedDate": null
+        },
+        {
+          "relationship": "manufacturer-claimed",
+          "confidence": "single-source-needs-review",
+          "meetsVerifiedBar": true,
+          "sources": [
+            "src-fda-k230108"
+          ],
+          "evidence": {
+            "quote": "The subject TLC implants are presented with the NT (Narrow TorcFit) RT (Regular TorcFit) WT (Wide TorcFit) prosthetic platform.",
+            "location": "p. 6"
+          },
+          "additionalEvidence": [
+            {
+              "source": "src-fda-k230108",
+              "quote": "The BLC and TLC implants features the TorcFit connection",
+              "location": "p. 5"
+            }
+          ],
+          "note": "Straumann's own 510(k) summary (FDA copy).",
           "reviewedDate": "2026-11-29",
           "needsInput": false,
           "humanConfirmed": false,
@@ -29781,6 +29833,16 @@
       "accessed": "2026-11-29",
       "origin": "fetched",
       "staleFlag": null
+    },
+    {
+      "id": "src-fda-k230108",
+      "title": "FDA 510(k) K230108 Straumann BLC and TLC Implants (510(k) summary)",
+      "publisher": "Straumann USA (FDA regulator copy)",
+      "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf23/K230108.pdf",
+      "documentVersionOrDate": "2023-09-14",
+      "contentHash": "sha256:d1847e00a7d29763df42da5944351274487320810e63b080b81f8b8a37b389f6",
+      "accessed": "2026-11-29",
+      "origin": "fetched"
     },
     {
       "id": "src-fda-k240187",

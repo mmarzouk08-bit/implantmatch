@@ -30,7 +30,7 @@
   {
    "id": "sys-stmn-blx",
    "manufacturer": "Straumann",
-   "line": "BLX",
+   "line": "BLX / BLC",
    "productStatus": "current",
    "level": "bone-level",
    "connectionId": "conn-stmn-torcfit",
@@ -41,6 +41,20 @@
      "section": "1.1.2 BLX Implants SLActive®",
      "quote": "1.1.2 BLX Implants SLActive®",
      "note": "Listed in the 2026 international catalog (basis for productStatus = current)."
+    },
+    {
+     "src": "src-fda-k230108",
+     "page": 5,
+     "section": null,
+     "quote": "The subject BLC implants are presented with RB (Regular Base) and WB (Wide Base) prosthetic platform.",
+     "extraSrc": [
+      {
+       "src": "src-fda-k230108",
+       "page": 5,
+       "quote": "The BLC and TLC implants features the TorcFit connection"
+      }
+     ],
+     "note": "Straumann's own 510(k) summary (FDA copy)."
     }
    ],
    "platforms": [
@@ -110,12 +124,13 @@
       }
      ]
     }
-   ]
+   ],
+   "notes": " BLC (Bone Level Conical body) uses the same TorcFit connection and RB/WB platforms as BLX, so the BLX parts apply."
   },
   {
    "id": "sys-stmn-tlx",
    "manufacturer": "Straumann",
-   "line": "TLX",
+   "line": "TLX / TLC",
    "productStatus": "current",
    "level": "tissue-level",
    "connectionId": "conn-stmn-torcfit",
@@ -126,6 +141,20 @@
      "section": "1.2.3 TLX Implants SLActive®",
      "quote": "1.2.3 TLX Implants SLActive®",
      "note": "Listed in the 2026 international catalog (basis for productStatus = current)."
+    },
+    {
+     "src": "src-fda-k230108",
+     "page": 6,
+     "section": null,
+     "quote": "The subject TLC implants are presented with the NT (Narrow TorcFit) RT (Regular TorcFit) WT (Wide TorcFit) prosthetic platform.",
+     "extraSrc": [
+      {
+       "src": "src-fda-k230108",
+       "page": 5,
+       "quote": "The BLC and TLC implants features the TorcFit connection"
+      }
+     ],
+     "note": "Straumann's own 510(k) summary (FDA copy)."
     }
    ],
    "platforms": [
@@ -213,7 +242,8 @@
       }
      ]
     }
-   ]
+   ],
+   "notes": " TLC uses the same TorcFit connection and NT/RT/WT platforms as TLX, so the TLX parts apply."
   }
  ],
  "instruments": [

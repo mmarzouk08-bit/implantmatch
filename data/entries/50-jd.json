@@ -202,17 +202,11 @@
   {
    "id": "sys-jd-evos",
    "manufacturer": "JDentalCare (JD)",
-   "line": "JDEvolution S (Ø 3.2 / 3.25; also JDPterygo Ø3.3)",
+   "line": "JDEvolution S (Ø 3.2 / 3.25)",
    "productStatus": "current",
    "level": "bone-level",
    "connectionId": "conn-jd-evos",
    "claims": [
-    {
-     "src": "src-jd-pterygo",
-     "page": 4,
-     "quote": "3mm connection is compatible with JDEvolution S, so please refer to JDEvolution S catalogue",
-     "note": "The sentence starts \"JDPterygo Ø 3,3mm\": JD says JDPterygo Ø3.3 uses the JDEvolution S parts."
-    },
     {
      "src": "src-jd-evos325-us",
      "page": 2,

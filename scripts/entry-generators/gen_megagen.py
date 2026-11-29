@@ -70,11 +70,9 @@ OCTA1='The AnyOne catalogs call this line "AnyRidge Octa 1"; the BlueDiamond cat
 BDN,BDR=('sys-mg-bd','mg-bd-nc'),('sys-mg-bd','mg-bd-rc')
 def F(sp,src,page,quote,**kw): return dict(sys=sp[0],plat=sp[1],src=src,page=page,quote=quote,**kw)
 I2('inst-mg-bd-scanabutment-nc','scan-body','Scan Abutment NC (BlueDiamond)',['AROSAN'],
-   [F(BDN,BDE,98,'AROSAN Ø4.0 13 10 included AROSAR',ready=False,note='The BlueDiamond table lists AROSAN and AROSAR without an NC/RC column; NC is read from the "N" in the code and the "BD NC" marking on the product photo. The 2019 AnyOne catalog prints the NC part as AROSANT (with a T).',
-      extraSrc=[dict(src=AOI,page=90,quote='AnyRidge NC AROSANT')])],note='Supports 3Shape, Exocad and Dental Wings. '+OCTA1)
+   [F(BDN,BDE,98,'AROSAN Ø4.0 13 10 included AROSAR',ready=False,note='The BlueDiamond table lists AROSAN and AROSAR without an NC/RC column; NC is read from the "N" in the code and the "BD NC" marking on the product photo. The 2019 AnyOne catalog prints the NC part as AROSANT (with a T).')],note='Supports 3Shape, Exocad and Dental Wings. '+OCTA1)
 I2('inst-mg-bd-scanabutment-rc','scan-body','Scan Abutment RC (BlueDiamond)',['AROSAR'],
-   [F(BDR,BDE,98,'AROSAN Ø4.0 13 10 included AROSAR',ready=False,note='The BlueDiamond table lists AROSAN and AROSAR without an NC/RC column; RC is read from the "R" in the code and the "BD RC" marking on the product photo. The 2019 AnyOne catalog prints the RC part as AROSART (with a T).',
-      extraSrc=[dict(src=AOI,page=90,quote='Octa 1 RC AROSART')])],note='Supports 3Shape, Exocad and Dental Wings. '+OCTA1)
+   [F(BDR,BDE,98,'AROSAN Ø4.0 13 10 included AROSAR',ready=False,note='The BlueDiamond table lists AROSAN and AROSAR without an NC/RC column; RC is read from the "R" in the code and the "BD RC" marking on the product photo. The 2019 AnyOne catalog prints the RC part as AROSART (with a T).')],note='Supports 3Shape, Exocad and Dental Wings. '+OCTA1)
 I2('inst-mg-bd-cscan-nc','scan-body','Scan Abutment C-type NC (BlueDiamond, for CEREC)',['AROCSS3405NT','AROCSS3410NT','AROCSS3420NT','AROCSS3805NT','AROCSS3810NT','AROCSS3820NT'],
    [F(BDN,BDE,98,'0.5 AROCSS3405NT',note='Under the NC header of the C-type table (rendered page).',extraSrc=[dict(src=BDE,page=98,quote='Scan Post for Sirona Cerec Users')])],note=OCTA1)
 I2('inst-mg-bd-cscan-rc','scan-body','Scan Abutment C-type RC (BlueDiamond, for CEREC)',['AROCSS3405RT','AROCSS3410RT','AROCSS3420RT','AROCSS3805RT','AROCSS3810RT','AROCSS3820RT','AROCSL4505RT','AROCSL4510RT','AROCSL4520RT'],

@@ -569,14 +569,7 @@
      "page": 98,
      "quote": "AROSAN Ø4.0 13 10 included AROSAR",
      "ready": false,
-     "note": "The BlueDiamond table lists AROSAN and AROSAR without an NC/RC column; NC is read from the \"N\" in the code and the \"BD NC\" marking on the product photo. The 2019 AnyOne catalog prints the NC part as AROSANT (with a T).",
-     "extraSrc": [
-      {
-       "src": "src-mg-anyone-int-en",
-       "page": 90,
-       "quote": "AnyRidge NC AROSANT"
-      }
-     ]
+     "note": "The BlueDiamond table lists AROSAN and AROSAR without an NC/RC column; NC is read from the \"N\" in the code and the \"BD NC\" marking on the product photo. The 2019 AnyOne catalog prints the NC part as AROSANT (with a T)."
     }
    ],
    "note": "Supports 3Shape, Exocad and Dental Wings. The AnyOne catalogs call this line \"AnyRidge Octa 1\"; the BlueDiamond catalog lists the same codes for BlueDiamond NC / RC."
@@ -601,14 +594,7 @@
      "page": 98,
      "quote": "AROSAN Ø4.0 13 10 included AROSAR",
      "ready": false,
-     "note": "The BlueDiamond table lists AROSAN and AROSAR without an NC/RC column; RC is read from the \"R\" in the code and the \"BD RC\" marking on the product photo. The 2019 AnyOne catalog prints the RC part as AROSART (with a T).",
-     "extraSrc": [
-      {
-       "src": "src-mg-anyone-int-en",
-       "page": 90,
-       "quote": "Octa 1 RC AROSART"
-      }
-     ]
+     "note": "The BlueDiamond table lists AROSAN and AROSAR without an NC/RC column; RC is read from the \"R\" in the code and the \"BD RC\" marking on the product photo. The 2019 AnyOne catalog prints the RC part as AROSART (with a T)."
     }
    ],
    "note": "Supports 3Shape, Exocad and Dental Wings. The AnyOne catalogs call this line \"AnyRidge Octa 1\"; the BlueDiamond catalog lists the same codes for BlueDiamond NC / RC."

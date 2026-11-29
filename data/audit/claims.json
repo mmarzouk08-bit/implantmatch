@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T08:36:51.349Z",
+ "generated": "2026-11-29T08:40:10.764Z",
  "sources": {
   "src-bh-conical-l02092": {
    "title": "BioHorizons Tapered Pro Conical prosthetic catalog (L02092 REV I)",
@@ -2847,25 +2847,7 @@
   },
   {
    "key": "sys:sys-jd-evos:0",
-   "asserts": "JDentalCare (JD) JDEvolution S (Ø 3.2 / 3.25; also JDPterygo Ø3.3) has product status \"current\" and uses connection conn-jd-evos",
-   "claim": {
-    "relationship": "manufacturer-claimed",
-    "confidence": "single-source-needs-review",
-    "meetsVerifiedBar": true,
-    "needsInput": false,
-    "sources": [
-     "src-jd-pterygo"
-    ],
-    "evidence": {
-     "quote": "3mm connection is compatible with JDEvolution S, so please refer to JDEvolution S catalogue",
-     "location": "p. 4"
-    },
-    "additionalEvidence": []
-   }
-  },
-  {
-   "key": "sys:sys-jd-evos:1",
-   "asserts": "JDentalCare (JD) JDEvolution S (Ø 3.2 / 3.25; also JDPterygo Ø3.3) has product status \"current\" and uses connection conn-jd-evos",
+   "asserts": "JDentalCare (JD) JDEvolution S (Ø 3.2 / 3.25) has product status \"current\" and uses connection conn-jd-evos",
    "claim": {
     "relationship": "manufacturer-claimed",
     "confidence": "single-source-needs-review",
@@ -2883,7 +2865,7 @@
   },
   {
    "key": "plat:sys-jd-evos/jd-evos",
-   "asserts": "JDentalCare (JD) JDEvolution S (Ø 3.2 / 3.25; also JDPterygo Ø3.3) has platform \"Narrow platform (JDEvolution S, 3.0 mm interface)\" with implant diameter(s) 3.25 mm",
+   "asserts": "JDentalCare (JD) JDEvolution S (Ø 3.2 / 3.25) has platform \"Narrow platform (JDEvolution S, 3.0 mm interface)\" with implant diameter(s) 3.25 mm",
    "claim": {
     "relationship": "manufacturer-claimed",
     "confidence": "single-source-needs-review",
@@ -24603,7 +24585,7 @@
   },
   {
    "key": "fit:inst-jd-evsdpf@jd-evos",
-   "asserts": "driver \"Prosthetic Driver for JDTorque (EVSDPF, L 15-60)\" (JDentalCare (JD); art. EVSDPF15, EVSDPF20, EVSDPF25, EVSDPF35, EVSDPF60) fits JDentalCare (JD) JDEvolution S (Ø 3.2 / 3.25; also JDPterygo Ø3.3), platform Narrow platform (JDEvolution S, 3.0 mm interface)",
+   "asserts": "driver \"Prosthetic Driver for JDTorque (EVSDPF, L 15-60)\" (JDentalCare (JD); art. EVSDPF15, EVSDPF20, EVSDPF25, EVSDPF35, EVSDPF60) fits JDentalCare (JD) JDEvolution S (Ø 3.2 / 3.25), platform Narrow platform (JDEvolution S, 3.0 mm interface)",
    "instrument": {
     "id": "inst-jd-evsdpf",
     "kind": "driver",
@@ -24768,7 +24750,7 @@
   },
   {
    "key": "fit:inst-jd-evos-scanbody@jd-evos",
-   "asserts": "scan-body \"ScanBody Engaging (JDEvolution S)\" (JDentalCare (JD); art. ESSBCEC) fits JDentalCare (JD) JDEvolution S (Ø 3.2 / 3.25; also JDPterygo Ø3.3), platform Narrow platform (JDEvolution S, 3.0 mm interface)",
+   "asserts": "scan-body \"ScanBody Engaging (JDEvolution S)\" (JDentalCare (JD); art. ESSBCEC) fits JDentalCare (JD) JDEvolution S (Ø 3.2 / 3.25), platform Narrow platform (JDEvolution S, 3.0 mm interface)",
    "instrument": {
     "id": "inst-jd-evos-scanbody",
     "kind": "scan-body",
@@ -24804,7 +24786,7 @@
   },
   {
    "key": "fit:inst-jd-evos-tibase@jd-evos",
-   "asserts": "ti-base \"TiBase Engaging / Non Engaging Ø4.25 (JDEvolution S)\" (JDentalCare (JD); art. ESTIBC, ESTIBNEC, ESTIB15C, ESTIB15NEC, ESTIB30C, ESTIB30NEC) fits JDentalCare (JD) JDEvolution S (Ø 3.2 / 3.25; also JDPterygo Ø3.3), platform Narrow platform (JDEvolution S, 3.0 mm interface)",
+   "asserts": "ti-base \"TiBase Engaging / Non Engaging Ø4.25 (JDEvolution S)\" (JDentalCare (JD); art. ESTIBC, ESTIBNEC, ESTIB15C, ESTIB15NEC, ESTIB30C, ESTIB30NEC) fits JDentalCare (JD) JDEvolution S (Ø 3.2 / 3.25), platform Narrow platform (JDEvolution S, 3.0 mm interface)",
    "instrument": {
     "id": "inst-jd-evos-tibase",
     "kind": "ti-base",
@@ -24844,7 +24826,7 @@
   },
   {
    "key": "fit:inst-jd-evos-tibase-long@jd-evos",
-   "asserts": "ti-base \"TiBase Long Engaging / Non Engaging Ø3.5 (JDEvolution S)\" (JDentalCare (JD); art. ESTIBNC, ESTIBNENC, ESTIB15NC, ESTIB15NENC, ESTIB30NC, ESTIB30NENC) fits JDentalCare (JD) JDEvolution S (Ø 3.2 / 3.25; also JDPterygo Ø3.3), platform Narrow platform (JDEvolution S, 3.0 mm interface)",
+   "asserts": "ti-base \"TiBase Long Engaging / Non Engaging Ø3.5 (JDEvolution S)\" (JDentalCare (JD); art. ESTIBNC, ESTIBNENC, ESTIB15NC, ESTIB15NENC, ESTIB30NC, ESTIB30NENC) fits JDentalCare (JD) JDEvolution S (Ø 3.2 / 3.25), platform Narrow platform (JDEvolution S, 3.0 mm interface)",
    "instrument": {
     "id": "inst-jd-evos-tibase-long",
     "kind": "ti-base",
@@ -24884,7 +24866,7 @@
   },
   {
    "key": "fit:inst-jd-evos-replica-cadcam@jd-evos",
-   "asserts": "analog \"Implant Replica CAD CAM New (JDEvolution S, printed model)\" (JDentalCare (JD); art. ESANCN) fits JDentalCare (JD) JDEvolution S (Ø 3.2 / 3.25; also JDPterygo Ø3.3), platform Narrow platform (JDEvolution S, 3.0 mm interface)",
+   "asserts": "analog \"Implant Replica CAD CAM New (JDEvolution S, printed model)\" (JDentalCare (JD); art. ESANCN) fits JDentalCare (JD) JDEvolution S (Ø 3.2 / 3.25), platform Narrow platform (JDEvolution S, 3.0 mm interface)",
    "instrument": {
     "id": "inst-jd-evos-replica-cadcam",
     "kind": "analog",
@@ -24913,7 +24895,7 @@
   },
   {
    "key": "fit:inst-jd-evos-replica@jd-evos",
-   "asserts": "analog \"Implant Replica (JDEvolution S)\" (JDentalCare (JD); art. ESAN) fits JDentalCare (JD) JDEvolution S (Ø 3.2 / 3.25; also JDPterygo Ø3.3), platform Narrow platform (JDEvolution S, 3.0 mm interface)",
+   "asserts": "analog \"Implant Replica (JDEvolution S)\" (JDentalCare (JD); art. ESAN) fits JDentalCare (JD) JDEvolution S (Ø 3.2 / 3.25), platform Narrow platform (JDEvolution S, 3.0 mm interface)",
    "instrument": {
     "id": "inst-jd-evos-replica",
     "kind": "analog",
@@ -26197,20 +26179,13 @@
     "meetsVerifiedBar": false,
     "needsInput": false,
     "sources": [
-     "src-mg-bd-en",
-     "src-mg-anyone-int-en"
+     "src-mg-bd-en"
     ],
     "evidence": {
      "quote": "AROSAN Ø4.0 13 10 included AROSAR",
      "location": "p. 98"
     },
-    "additionalEvidence": [
-     {
-      "source": "src-mg-anyone-int-en",
-      "quote": "AnyRidge NC AROSANT",
-      "location": "p. 90"
-     }
-    ]
+    "additionalEvidence": []
    }
   },
   {
@@ -26233,20 +26208,13 @@
     "meetsVerifiedBar": false,
     "needsInput": false,
     "sources": [
-     "src-mg-bd-en",
-     "src-mg-anyone-int-en"
+     "src-mg-bd-en"
     ],
     "evidence": {
      "quote": "AROSAN Ø4.0 13 10 included AROSAR",
      "location": "p. 98"
     },
-    "additionalEvidence": [
-     {
-      "source": "src-mg-anyone-int-en",
-      "quote": "Octa 1 RC AROSART",
-      "location": "p. 90"
-     }
-    ]
+    "additionalEvidence": []
    }
   },
   {

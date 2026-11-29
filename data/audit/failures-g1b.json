@@ -1,0 +1,54 @@
+{
+  "failures": [
+    {
+      "key": "sys:sys-jd-evos:0",
+      "reason": "JDPterygo p.3/p.4 says Ø3.3 'is compatible with JDEvolution S', but the same page's spec table (checked on the rendered page) gives the Pterygo Ø3.3 abutment interface as 3.4 mm. That matches JDEvolution Plus (3.4), not JDEvolution S (3.0, JDEvolution S 3.25 US p.2). The source contradicts itself, so the alias could produce a wrong 'compatible'. Also, the quote is cut to '3mm connection is…', which drops 'JDPterygo Ø 3.3'."
+    }
+  ],
+  "concerns": [
+    {
+      "key": "sys:sys-jd-evos:1",
+      "reason": "Own evidence is fine for JDEvolution S itself, but the line name carries the disputed 'also JDPterygo Ø3.3' alias (see sys:sys-jd-evos:0): this would show the part as fitting Pterygo Ø3.3."
+    },
+    {
+      "key": "plat:sys-jd-evos/jd-evos",
+      "reason": "Own evidence is fine for JDEvolution S itself, but the line name carries the disputed 'also JDPterygo Ø3.3' alias (see sys:sys-jd-evos:0): this would show the part as fitting Pterygo Ø3.3."
+    },
+    {
+      "key": "fit:inst-jd-evsdpf@jd-evos",
+      "reason": "Own evidence is fine for JDEvolution S itself, but the line name carries the disputed 'also JDPterygo Ø3.3' alias (see sys:sys-jd-evos:0): this would show the part as fitting Pterygo Ø3.3."
+    },
+    {
+      "key": "fit:inst-jd-evos-scanbody@jd-evos",
+      "reason": "Own evidence is fine for JDEvolution S itself, but the line name carries the disputed 'also JDPterygo Ø3.3' alias (see sys:sys-jd-evos:0): this would show the part as fitting Pterygo Ø3.3."
+    },
+    {
+      "key": "fit:inst-jd-evos-tibase@jd-evos",
+      "reason": "Own evidence is fine for JDEvolution S itself, but the line name carries the disputed 'also JDPterygo Ø3.3' alias (see sys:sys-jd-evos:0): this would show the part as fitting Pterygo Ø3.3."
+    },
+    {
+      "key": "fit:inst-jd-evos-tibase-long@jd-evos",
+      "reason": "Own evidence is fine for JDEvolution S itself, but the line name carries the disputed 'also JDPterygo Ø3.3' alias (see sys:sys-jd-evos:0): this would show the part as fitting Pterygo Ø3.3."
+    },
+    {
+      "key": "fit:inst-jd-evos-replica-cadcam@jd-evos",
+      "reason": "Own evidence is fine for JDEvolution S itself, but the line name carries the disputed 'also JDPterygo Ø3.3' alias (see sys:sys-jd-evos:0): this would show the part as fitting Pterygo Ø3.3."
+    },
+    {
+      "key": "fit:inst-jd-evos-replica@jd-evos",
+      "reason": "Own evidence is fine for JDEvolution S itself, but the line name carries the disputed 'also JDPterygo Ø3.3' alias (see sys:sys-jd-evos:0): this would show the part as fitting Pterygo Ø3.3."
+    },
+    {
+      "key": "plat:sys-jd-iconplus/jd-iconplus",
+      "reason": "The platform lists implant diameters 3.7/4.3/5.0 (JDIcon Plus US), but the line now includes JDIcon Plus T (Ø3.5, 4.0, 4.5, 5.0, 6.0, 7.0, 8.0; interface 3.1, same as JDIcon Plus). The list is incomplete, though nothing in it is wrong."
+    },
+    {
+      "key": "fit:inst-mg-bd-scanabutment-nc@mg-bd-nc",
+      "reason": "The NC reading is correct: BD p.98 drawing labels 'BD NC', the N suffix matches, and AnyOne Int p.90 lists the Octa 1 NC scan abutment. But that additional evidence names AROSANT, not the claimed AROSAN, and the primary quote is stitched from separate table cells and does not say NC."
+    },
+    {
+      "key": "fit:inst-mg-bd-scanabutment-rc@mg-bd-rc",
+      "reason": "The RC reading is correct: BD p.98 drawing labels 'BD RC', and the R suffix matches. But the additional evidence quotes AROSART (AnyOne Int p.90), not the claimed AROSAR, and the primary quote does not itself say RC."
+    }
+  ]
+}

@@ -3316,7 +3316,7 @@
     {
       "id": "sys-jd-evos",
       "manufacturer": "JDentalCare (JD)",
-      "line": "JDEvolution S (Ø 3.2 / 3.25; also JDPterygo Ø3.3)",
+      "line": "JDEvolution S (Ø 3.2 / 3.25)",
       "productStatus": "current",
       "level": "bone-level",
       "connectionId": "conn-jd-evos",
@@ -3366,25 +3366,6 @@
         }
       ],
       "claims": [
-        {
-          "relationship": "manufacturer-claimed",
-          "confidence": "single-source-needs-review",
-          "meetsVerifiedBar": true,
-          "sources": [
-            "src-jd-pterygo"
-          ],
-          "evidence": {
-            "quote": "3mm connection is compatible with JDEvolution S, so please refer to JDEvolution S catalogue",
-            "location": "p. 4"
-          },
-          "additionalEvidence": [],
-          "note": "The sentence starts \"JDPterygo Ø 3,3mm\": JD says JDPterygo Ø3.3 uses the JDEvolution S parts.",
-          "reviewedDate": "2026-11-29",
-          "needsInput": false,
-          "humanConfirmed": false,
-          "confirmedBy": null,
-          "confirmedDate": null
-        },
         {
           "relationship": "manufacturer-claimed",
           "confidence": "single-source-needs-review",
@@ -27615,20 +27596,13 @@
             "confidence": "single-source-needs-review",
             "meetsVerifiedBar": false,
             "sources": [
-              "src-mg-bd-en",
-              "src-mg-anyone-int-en"
+              "src-mg-bd-en"
             ],
             "evidence": {
               "quote": "AROSAN Ø4.0 13 10 included AROSAR",
               "location": "p. 98"
             },
-            "additionalEvidence": [
-              {
-                "source": "src-mg-anyone-int-en",
-                "quote": "AnyRidge NC AROSANT",
-                "location": "p. 90"
-              }
-            ],
+            "additionalEvidence": [],
             "note": "The BlueDiamond table lists AROSAN and AROSAR without an NC/RC column; NC is read from the \"N\" in the code and the \"BD NC\" marking on the product photo. The 2019 AnyOne catalog prints the NC part as AROSANT (with a T).",
             "reviewedDate": "2026-11-29",
             "needsInput": false,
@@ -27661,20 +27635,13 @@
             "confidence": "single-source-needs-review",
             "meetsVerifiedBar": false,
             "sources": [
-              "src-mg-bd-en",
-              "src-mg-anyone-int-en"
+              "src-mg-bd-en"
             ],
             "evidence": {
               "quote": "AROSAN Ø4.0 13 10 included AROSAR",
               "location": "p. 98"
             },
-            "additionalEvidence": [
-              {
-                "source": "src-mg-anyone-int-en",
-                "quote": "Octa 1 RC AROSART",
-                "location": "p. 90"
-              }
-            ],
+            "additionalEvidence": [],
             "note": "The BlueDiamond table lists AROSAN and AROSAR without an NC/RC column; RC is read from the \"R\" in the code and the \"BD RC\" marking on the product photo. The 2019 AnyOne catalog prints the RC part as AROSART (with a T).",
             "reviewedDate": "2026-11-29",
             "needsInput": false,

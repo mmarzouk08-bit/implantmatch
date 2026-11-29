@@ -202,7 +202,7 @@
   {
    "id": "sys-jd-evos",
    "manufacturer": "JDentalCare (JD)",
-   "line": "JDEvolution S (Ø 3.2 / 3.25)",
+   "line": "JDEvolution S (Ø 3.2 / 3.25; also JDPterygo Ø3.3)",
    "productStatus": "current",
    "level": "bone-level",
    "connectionId": "conn-jd-evos",
@@ -212,6 +212,12 @@
      "page": 2,
      "quote": "Single prosthetic connection to make the stock management easier.",
      "note": "Current US catalog REV.01 (2026) names the diameter 3.25; the EN catalog names the same codes Ø 3.2."
+    },
+    {
+     "src": "src-jd-pterygo",
+     "page": 4,
+     "quote": "JDPterygo Ø 3.3mm connection is compatible with JDEvolution S, so please refer to JDEvolution S catalogue",
+     "note": "JD says JDPterygo Ø3.3 uses the JDEvolution S parts. The same catalogue's spec table lists a 3.4 mm interface for Ø3.3; Max (2026-11-29) says that is a copy error from the Ø4.0 row and Ø3.3 takes JDEvolution S parts (3.0 mm interface). See CONFLICTS C-12."
     }
    ],
    "notes": "Narrow implant with its own connection (abutment interface 3.0 mm); its parts are not the JDEvolution / Plus parts.",

@@ -351,24 +351,51 @@
     const state = (x) => dec[x.key]?.decision || already(x);
     const groups = [...new Set(claims.map((x) => x.group))];
     const kinds = [...new Set(claims.map((x) => x.kind))];
+    // Spot check (Max 2026-11-29): a fixed random sample of 40 audited catalog claims, spread across brands.
+    // If all 40 hold, one button confirms the whole pool; each bulk entry records that it came from the spot check.
+    const pool = claims.filter((x) => x.c.relationship !== 'third-party' && x.c.meetsVerifiedBar === true && !x.c.auditFailed && !x.c.humanRejected && x.c.evidence?.quote);
+    const SPOT_N = 40;
+    const sample = (() => {
+      let h = 2166136261; const rnd = () => { h ^= h << 13; h ^= h >>> 17; h ^= h << 5; return ((h >>> 0) % 1e9) / 1e9; };
+      const byMaker = new Map();
+      for (const x of pool) { const mk = x.group.split(' ')[0]; if (!byMaker.has(mk)) byMaker.set(mk, []); byMaker.get(mk).push(x); }
+      const lists = [...byMaker.values()].map((l) => { const a = l.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(rnd() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; });
+      const out = []; for (let r = 0; out.length < SPOT_N && lists.some((l) => l.length > r); r++) for (const l of lists) if (l[r] && out.length < SPOT_N) out.push(l[r]);
+      return out;
+    })();
+    const sampleKeys = new Set(sample.map((x) => x.key));
     m.innerHTML = `<h1>Confirm parts</h1>
       <p class="lead">For each item, open the source, check the quote says exactly this (right part, right platform), then tap <strong>Confirm</strong> or <strong>Reject</strong>. Your answers save on this device as you go.</p>
       <div class="panel adm-howto"><strong>When you're done (or want to stop):</strong> tap <em>Download my answers</em> at the bottom and attach that file in our thread. I'll apply it to the site. Nothing changes on the public site until then. To continue on another device, load that file here: <label class="adm-load">Load answers<input id="ld" type="file" accept=".json,application/json" hidden></label></div>
       <div class="adm-filters no-print">
         <div><label for="fg">Implant</label><select id="fg"><option value="">All (${claims.length})</option>${groups.map((g) => `<option>${esc(g)}</option>`).join('')}</select></div>
         <div><label for="fk">Type</label><select id="fk"><option value="">All types</option>${kinds.map((k) => `<option>${esc(k)}</option>`).join('')}</select></div>
-        <div><label for="fs">Show</label><select id="fs"><option value="todo">Still to check</option><option value="confirmed">Confirmed</option><option value="rejected">Rejected</option><option value="">Everything</option></select></div>
+        <div><label for="fs">Show</label><select id="fs"><option value="spot">Spot check (40)</option><option value="todo">Still to check</option><option value="confirmed">Confirmed</option><option value="rejected">Rejected</option><option value="">Everything</option></select></div>
       </div>
+      <div id="spot" class="panel"></div>
       <p id="prog" class="adm-prog" aria-live="polite"></p>
       <div id="rev"></div>
       <div class="adm-bar"><button id="dl" type="button">Download my answers</button><button id="cp" type="button" class="secondary">Copy</button><span id="msg" class="muted" aria-live="polite"></span></div>`;
     let limit = 30;
     const draw = () => {
       const g = $('#fg').value, k = $('#fk').value, sh = $('#fs').value;
-      const list = claims.filter((x) => (!g || x.group === g) && (!k || x.kind === k) && (sh === '' || (sh === 'todo' ? !state(x) : state(x) === sh)));
+      const list = sh === 'spot' ? sample : claims.filter((x) => (!g || x.group === g) && (!k || x.kind === k) && (sh === '' || (sh === 'todo' ? !state(x) : state(x) === sh)));
       const done = claims.filter(state).length, conf = claims.filter((x) => state(x) === 'confirmed').length, rej = claims.filter((x) => state(x) === 'rejected').length;
       $('#prog').innerHTML = `<strong>${done} of ${claims.length} checked</strong> · ${conf} confirmed · ${rej} rejected<span class="adm-meter"><span style="width:${(100 * done / claims.length).toFixed(1)}%"></span></span>`;
-      $('#rev').innerHTML = list.slice(0, limit).map((x) => {
+      const sDone = sample.filter(state).length, sRej = sample.filter((x) => state(x) === 'rejected').length;
+      const bulkLeft = pool.filter((x) => !state(x)).length;
+      $('#spot').innerHTML = sh !== 'spot' ? `<a href="#" id="tospot">Back to the spot check</a>` : `<h2 style="margin-top:0">Spot check: ${sDone} of ${sample.length} done</h2>
+        <p>These ${sample.length} were picked at random from the ${pool.length} catalog claims that passed the independent audit, a few from each brand. Check each one like any other item. If all of them hold up, the button below confirms the rest of those ${pool.length} in one go. Third-party parts and items marked below your verified bar are not included; you can review those under <em>Still to check</em> whenever you like.</p>
+        ${sRej ? `<p class="notice"><strong>You rejected ${sRej} of the sample.</strong> Download your answers and send them to me first: I'll find out what went wrong before anything is bulk-confirmed.</p>` : ''}
+        <button type="button" id="bulk" ${sDone < sample.length || sRej || !bulkLeft ? 'disabled' : ''}>Confirm the other ${bulkLeft} audited catalog claims</button>
+        ${!bulkLeft ? '<p class="muted">Done. Now tap <em>Download my answers</em> and attach the file in our thread.</p>' : sDone < sample.length ? `<p class="muted">Finish the ${sample.length - sDone} left in the sample to unlock this.</p>` : ''}`;
+      const tospot = $('#tospot'); if (tospot) tospot.addEventListener('click', (e) => { e.preventDefault(); $('#fs').value = 'spot'; limit = 30; draw(); });
+      const bulk = $('#bulk'); if (bulk) bulk.addEventListener('click', () => {
+        const day = new Date().toISOString().slice(0, 10);
+        for (const x of pool) if (!state(x)) dec[x.key] = { decision: 'confirmed', date: day, quote: x.c.evidence?.quote || null, via: `bulk after spot check of ${sample.length}` };
+        save(); say(`Confirmed ${bulkLeft}. Now tap Download my answers and attach the file in our thread.`);
+      });
+      $('#rev').innerHTML = list.slice(0, sh === 'spot' ? sample.length : limit).map((x) => {
         const st = state(x), d = dec[x.key] || {};
         const flags = [x.c.relationship === 'third-party' ? '<span class="tag">Third-party part</span>' : '', x.c.meetsVerifiedBar === false ? '<span class="tag warnTag">Below your verified bar</span>' : '', x.c.auditFailed ? '<span class="tag warnTag">Failed audit</span>' : ''].join(' ');
         return `<article class="adm-card ${st || ''}" data-key="${esc(x.key)}">
@@ -380,7 +407,7 @@
           <div class="adm-actions"><button type="button" data-d="confirmed" class="${st === 'confirmed' ? '' : 'secondary'}">✓ Confirm</button><button type="button" data-d="rejected" class="${st === 'rejected' ? 'bad' : 'secondary'}">✗ Reject</button>${dec[x.key] ? '<button type="button" data-d="undo" class="secondary">Undo</button>' : ''}</div>
           ${st === 'rejected' || d.note ? `<label class="adm-notelabel">Why? (optional)<input type="text" data-note value="${esc(d.note || '')}" placeholder="e.g. wrong platform"></label>` : ''}
         </article>`;
-      }).join('') + (list.length > limit ? `<button type="button" id="more" class="secondary adm-more">Show more (${list.length - limit} left)</button>` : '') || '<p class="muted">Nothing here. Change the filters above.</p>';
+      }).join('') + (sh !== 'spot' && list.length > limit ? `<button type="button" id="more" class="secondary adm-more">Show more (${list.length - limit} left)</button>` : '') || '<p class="muted">Nothing here. Change the filters above.</p>';
       $('#rev').querySelectorAll('.adm-card').forEach((card) => {
         const key = card.dataset.key;
         card.querySelectorAll('[data-d]').forEach((b) => b.addEventListener('click', () => {

@@ -122,7 +122,7 @@ if (fs.existsSync(confFile)) {
     if (!c) { errors.push(`confirmation key matches no claim: ${x.key}`); continue; }
     if ((x.quote || null) !== (c.evidence?.quote || null)) { stale++; console.warn(`confirmation not applied (quote changed since Max checked it): ${x.key}`); continue; }
     if (x.decision === 'confirmed') {
-      Object.assign(c, { humanConfirmed: true, confirmedBy: x.by || 'Max', confirmedDate: x.date });
+      Object.assign(c, { humanConfirmed: true, confirmedBy: (x.by || 'Max') + (x.via ? ` (${x.via})` : ''), confirmedDate: x.date });
       if (c.meetsVerifiedBar && !c.auditFailed) c.confidence = 'verified';
       ok++;
     } else if (x.decision === 'rejected') {

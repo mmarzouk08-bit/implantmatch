@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T03:03:00.299Z",
+ "generated": "2026-11-29T07:43:03.511Z",
  "sources": {
   "src-bh-conical-l02092": {
    "title": "BioHorizons Tapered Pro Conical prosthetic catalog (L02092 REV I)",
@@ -63,6 +63,15 @@
    "localFile": "sources/fetched/81681bc72333-K240187.pdf",
    "textFile": "sources/text/81681bc72333-K240187.pdf.txt",
    "rawTextFile": "sources/text/81681bc72333-K240187.pdf.raw.txt"
+  },
+  "src-gudid-zfx-ex34": {
+   "title": "AccessGUDID device record DI 04251881769081: GenTek Scanbody, External Hex, 3.4mmD (Zfx GmbH)",
+   "url": "https://accessgudid.nlm.nih.gov/devices/04251881769081",
+   "filename": null,
+   "contentHash": "sha256:751a780b1e50e97c0a9290cf0b2b08db88561a253299482d0ac9660240251a2b",
+   "localFile": "sources/fetched/751a780b1e50-04251881769081.html",
+   "textFile": "sources/text/751a780b1e50-04251881769081.html.txt",
+   "rawTextFile": "sources/text/751a780b1e50-04251881769081.html.raw.txt"
   },
   "src-jd-evo": {
    "title": "JDEvolution Product Catalogue (EN)",
@@ -20931,14 +20940,14 @@
   },
   {
    "key": "fit:inst-zv-exhex-34-gentek-scanbody@exhex-34",
-   "asserts": "scan-body \"GenTek IOS Scan Body, External Hex 3.4 mm\" (ZimVie (Biomet 3i); art. ZFX-05Z-ZB-EX-31) fits ZimVie (Biomet 3i) External Hex (T3, Osseotite), platform 3.4 mm (External Hex)",
+   "asserts": "scan-body \"GenTek IOS Scan Body, External Hex 3.4 mm\" (ZimVie (Biomet 3i); art. ZFX05Z-ZB-EX-34) fits ZimVie (Biomet 3i) External Hex (T3, Osseotite), platform 3.4 mm (External Hex)",
    "instrument": {
     "id": "inst-zv-exhex-34-gentek-scanbody",
     "kind": "scan-body",
     "name": "GenTek IOS Scan Body, External Hex 3.4 mm",
     "manufacturer": "ZimVie (Biomet 3i)",
     "articleNumbers": [
-     "ZFX-05Z-ZB-EX-31"
+     "ZFX05Z-ZB-EX-34"
     ]
    },
    "systemId": "sys-zv-exhex",
@@ -20949,13 +20958,20 @@
     "meetsVerifiedBar": true,
     "needsInput": false,
     "sources": [
+     "src-gudid-zfx-ex34",
      "src-zv-exhex-ordering"
     ],
     "evidence": {
-     "quote": "3.4 mm IOS Scan Body ZFX-05Z-ZB-EX-31",
-     "location": "p. 6, § GenTek Scan Bodies"
+     "quote": "GenTek® Scanbody, External Hex, 3.4mmD Version or Model: ZFX05Z-ZB-EX-34",
+     "location": "§ Device Identifier (DI) Information"
     },
-    "additionalEvidence": []
+    "additionalEvidence": [
+     {
+      "source": "src-zv-exhex-ordering",
+      "quote": "3.4 mm IOS Scan Body ZFX-05Z-ZB-EX-31",
+      "location": "p. 6"
+     }
+    ]
    }
   },
   {

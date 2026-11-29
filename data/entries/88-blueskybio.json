@@ -454,7 +454,8 @@
      "page": "section",
      "section": "BIO|Max & ForteDigital Base Abutments",
      "quote": "DESS Digital Scan Body, Max NP",
-     "note": "Listed on the \"BIO|Max & Forte\" digital parts page for NP. Made by DESS, listed for Max NP by Blue Sky Bio on its own store."
+     "ready": false,
+     "note": "Listed on the \"BIO|Max & Forte\" digital parts page for NP. Made by DESS, listed for Max NP by Blue Sky Bio on its own store. Only one source (Blue Sky Bio) for a part made by another company, so not marked verified."
     },
     {
      "sys": "sys-bsb-forte",
@@ -463,7 +464,8 @@
      "page": "section",
      "section": "BIO|Max & ForteDigital Base Abutments",
      "quote": "DESS Digital Scan Body, Max NP",
-     "note": "Listed on the \"BIO|Max & Forte\" digital parts page for NP. Made by DESS, listed for Max NP by Blue Sky Bio on its own store."
+     "ready": false,
+     "note": "Listed on the \"BIO|Max & Forte\" digital parts page for NP. Made by DESS, listed for Max NP by Blue Sky Bio on its own store. Only one source (Blue Sky Bio) for a part made by another company, so not marked verified."
     },
     {
      "sys": "sys-nobel-active",
@@ -676,7 +678,8 @@
      "page": "section",
      "section": "SKY-Base Titanium Base Abutments",
      "quote": "DESS Scan Body, Conus 3.0 Platform",
-     "note": "Made by DESS, listed for the Conus platform by Blue Sky Bio on its own store. CAUTION: the same page says \"only abutment level plastic scan bodies should be used. Implant level scan posts should not be used.\" for SKY-Base work, so Blue Sky Bio recommends OPTICSTB on the SKY-Base instead."
+     "ready": false,
+     "note": "Made by DESS, listed for the Conus platform by Blue Sky Bio on its own store. Only one source (Blue Sky Bio) for a part made by another company, so not marked verified. CAUTION: the same page says \"only abutment level plastic scan bodies should be used. Implant level scan posts should not be used.\" for SKY-Base work, so Blue Sky Bio recommends OPTICSTB on the SKY-Base instead."
     }
    ],
    "note": null
@@ -723,7 +726,8 @@
      "page": "section",
      "section": "SKY-Base Titanium Base Abutments",
      "quote": "DESS Scan Body, Conus 3.5/4.0 Platform (Aqua)",
-     "note": "Made by DESS, listed for the Conus platform by Blue Sky Bio on its own store. CAUTION: the same page says \"only abutment level plastic scan bodies should be used. Implant level scan posts should not be used.\" for SKY-Base work, so Blue Sky Bio recommends OPTICSTB on the SKY-Base instead."
+     "ready": false,
+     "note": "Made by DESS, listed for the Conus platform by Blue Sky Bio on its own store. Only one source (Blue Sky Bio) for a part made by another company, so not marked verified. CAUTION: the same page says \"only abutment level plastic scan bodies should be used. Implant level scan posts should not be used.\" for SKY-Base work, so Blue Sky Bio recommends OPTICSTB on the SKY-Base instead."
     }
    ],
    "note": null
@@ -770,7 +774,8 @@
      "page": "section",
      "section": "SKY-Base Titanium Base Abutments",
      "quote": "DESS Scan Body, Conus 4.5/5.0 (Lilac)",
-     "note": "Made by DESS, listed for the Conus platform by Blue Sky Bio on its own store. CAUTION: the same page says \"only abutment level plastic scan bodies should be used. Implant level scan posts should not be used.\" for SKY-Base work, so Blue Sky Bio recommends OPTICSTB on the SKY-Base instead."
+     "ready": false,
+     "note": "Made by DESS, listed for the Conus platform by Blue Sky Bio on its own store. Only one source (Blue Sky Bio) for a part made by another company, so not marked verified. CAUTION: the same page says \"only abutment level plastic scan bodies should be used. Implant level scan posts should not be used.\" for SKY-Base work, so Blue Sky Bio recommends OPTICSTB on the SKY-Base instead."
     }
    ],
    "note": null

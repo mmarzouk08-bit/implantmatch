@@ -71,7 +71,7 @@ I('inst-bsb-max-dsb','scan-body','Digital Scan Body NP, short (MIJHD, gingival h
   [dict(sys=s,plat=p,**C(MX,'Digital Scan Body, Short, NP',SEC_MX),extraSrc=[C(MX,'Digital Scan Body, Long, NP',SEC_MX)],note=FN) for s,p in MAXP],'conn-bsb-max',
   note='MIJH doubles as a conventional impression transfer (store text).')
 I('inst-bsb-max-dess-sb','scan-body','DESS Digital Scan Body, Max NP (sold by Blue Sky Bio)',['52.041'],
-  [dict(sys=s,plat=p,**C(MX,'DESS Digital Scan Body, Max NP',SEC_MX),note=FN+' Made by DESS, listed for Max NP by Blue Sky Bio on its own store.') for s,p in MAXP],'conn-bsb-max',manu='DESS (sold by Blue Sky Bio)')
+  [dict(sys=s,plat=p,**C(MX,'DESS Digital Scan Body, Max NP',SEC_MX),ready=False,note=FN+' Made by DESS, listed for Max NP by Blue Sky Bio on its own store. Only one source (Blue Sky Bio) for a part made by another company, so not marked verified.') for s,p in MAXP],'conn-bsb-max',manu='DESS (sold by Blue Sky Bio)')
 I('inst-bsb-max-analog','analog','Implant Level Analog NP, scannable',['BDSJH'],
   [dict(sys=s,plat=p,**C(MX,'Implant Level Analog, NP, Scannable',SEC_MX),note=FN+' The store calls it "scannable"; it does not say whether it is meant for printed models.') for s,p in MAXP],'conn-bsb-max')
 for k,d,code in [('35','3.5','BIH35'),('45','4.5','BIH45')]:
@@ -84,7 +84,7 @@ for k,d,tb,ds,dq in CON:
       [dict(sys='sys-bsb-conus',plat=f'bsb-conus-{k}',**C(TB,f'SKY-Base Titanium Base Abutment, 1mm collar, Conus {d} Platform',SEC_TB))],'conn-bsb-conus',
       note='Includes abutment screw.')
     I(f'inst-bsb-conus-{k}-dess-sb','scan-body',f'DESS Scan Body, Conus {d} (sold by Blue Sky Bio)',[ds],
-      [dict(sys='sys-bsb-conus',plat=f'bsb-conus-{k}',**C(TB,dq,SEC_TB),note='Made by DESS, listed for the Conus platform by Blue Sky Bio on its own store. CAUTION: the same page says "only abutment level plastic scan bodies should be used. Implant level scan posts should not be used." for SKY-Base work, so Blue Sky Bio recommends OPTICSTB on the SKY-Base instead.')],'conn-bsb-conus',manu='DESS (sold by Blue Sky Bio)')
+      [dict(sys='sys-bsb-conus',plat=f'bsb-conus-{k}',**C(TB,dq,SEC_TB),ready=False,note='Made by DESS, listed for the Conus platform by Blue Sky Bio on its own store. Only one source (Blue Sky Bio) for a part made by another company, so not marked verified. CAUTION: the same page says "only abutment level plastic scan bodies should be used. Implant level scan posts should not be used." for SKY-Base work, so Blue Sky Bio recommends OPTICSTB on the SKY-Base instead.')],'conn-bsb-conus',manu='DESS (sold by Blue Sky Bio)')
 I('inst-bsb-conus-opticstb','scan-body','Scan Body for SKY-Base Titanium Base Abutments (abutment level)',['OPTICSTB'],
   [dict(sys='sys-bsb-conus',plat=f'bsb-conus-{k}',**C(TB,'Scan Body for SKY-Base Titanium Base Abutments (requires SKY-Base Titanium Base Abutment above)',SEC_TB),
         extraSrc=[C(TB,'For increased accuracy only abutment level plastic scan bodies should be used.',SEC_TB)],

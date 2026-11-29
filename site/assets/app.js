@@ -353,7 +353,8 @@
     const kinds = [...new Set(claims.map((x) => x.kind))];
     // Spot check (Max 2026-11-29): a fixed random sample of 40 audited catalog claims, spread across brands.
     // If all 40 hold, one button confirms the whole pool; each bulk entry records that it came from the spot check.
-    const pool = claims.filter((x) => x.c.relationship !== 'third-party' && (x.c.meetsVerifiedBar === true || x.c.humanRejected) && !x.c.auditFailed && x.c.evidence?.quote);
+    const sysMaker = new Map(data.systems.map((s) => [s.id, s.manufacturer]));
+    const pool = claims.filter((x) => x.c.relationship !== 'third-party' && !(x.maker && x.maker !== sysMaker.get(x.sysId)) && (x.c.meetsVerifiedBar === true || x.c.humanRejected) && !x.c.auditFailed && x.c.evidence?.quote);
     const SPOT_N = 40;
     // Stable sample: items already answered stay in it (they were drawn at random earlier); the rest is filled by a
     // per-key hash order, round-robin across brands, so adding or removing other claims never reshuffles it.

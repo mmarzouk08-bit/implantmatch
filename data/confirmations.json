@@ -1,6 +1,6 @@
 {
  "format": "implantmatch-confirmations-v1",
- "exported": "2026-11-29T23:54:54.029Z",
+ "exported": "2026-11-29T23:59:05.046Z",
  "by": "Max",
  "confirmations": [
   {
@@ -47,7 +47,7 @@
   },
   {
    "key": "fit:inst-mg-aoe-r-scanabutment@mg-anyone-ext-r",
-   "decision": "rejected",
+   "decision": "confirmed",
    "date": "2026-11-29",
    "quote": "9 AEXESR4009T"
   },
@@ -239,9 +239,6428 @@
   },
   {
    "key": "fit:inst-mg-aoe-s-scanabutment@mg-anyone-ext-s",
-   "decision": "rejected",
+   "decision": "confirmed",
    "date": "2026-11-29",
    "quote": "9 AEXESS4009T"
+  },
+  {
+   "key": "conn:conn-stmn-synocta",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "with an 8° cone and an octagon for the repositioning of prosthetic parts",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "conn:conn-nobel-trioval",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "Trioval conical connection",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "conn:conn-nobel-cc",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "Conical connection",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "conn:conn-nobel-exhex",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "External hex",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "conn:conn-nobel-tri",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "Tri-channel",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "conn:conn-zv-certain",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "The 6/12 hex inside the internal connection incorporates both a 6-point single and a 12-point double hex.",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "conn:conn-zv-exhex",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "External Hex Implants have a color-coded restorative platform with four different seating surfaces",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "conn:conn-jd-evo",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "hexagonal connection",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "conn:conn-jd-evos",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "hexagonal connection",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "conn:conn-jd-icon",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "The hexagonal interlocking provides a choice of six different abutment positions",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "conn:conn-jd-iconplus",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "MORSE TAPER CONNECTION",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "conn:conn-jd-iconultras",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "is a two-piece implant with 2.75mm diameter and internal conical connection.",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "conn:conn-jd-nex",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "16° Conical Connection",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "conn:conn-jd-octa",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "octagon for anti-rotation",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "conn:conn-mg-anyridge",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "Connection : 5° Morse taper",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "conn:conn-mg-bd",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "First, with 30˚ internal conical arch-type keystone",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "conn:conn-mg-anyone-ext",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "External Hex type implant",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "conn:conn-bh-conical",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "Internally, the implant features a deep conical prosthetic connection between implants and abutments with six anti-rotation cams",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "conn:conn-hi-ek",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "implant with an internal hex 15° tapered",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "conn:conn-hi-et",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "an internal hex 11° tapered",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "conn:conn-ne-gm",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "a deep 16° Morse Taper including an internal indexation",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "conn:conn-ne-gmn",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "16° Morse Taper connection",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "conn:conn-ne-zi",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "ZiLock™ is a ceramic straight internal connection with",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "conn:conn-id-interactive",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "12° conical",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "conn:conn-mis-conical",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "MIS LYNX Conical Connection Ø3.30 NP",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "conn:conn-at-ev",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "Implant-abutment connection—EV connection",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "conn:conn-ak-cx",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "The tapered Ankylos TissueCare connection provides both options with optimal stability and rotation locking.",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "conn:conn-ak-plus",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "Restorations using Ankylos plus implants are only possible using components with the C/ marking.",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "conn:conn-si-ex",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "EXTERNAL HEX CONNECTION Most established and trusted connection with proven clinical success.",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "conn:conn-si-dc",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "Double Hex Indexing Providing 12 different prosthetic seating.",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "conn:conn-si-ih",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "compatible with the Deep Conical and Internal Hex (M-Series and PROVATA) implant ranges.",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "conn:conn-bsb-ih",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "Blue Sky Bio Internal Hex implants, prosthetics and instrumentation",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "conn:conn-ace-imark",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "The self tapping internal hex implant features tapered external thread geometry",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "sys:sys-stmn-blx:0",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "1.1.2 BLX Implants SLActive®",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "sys:sys-stmn-blx:1",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "The subject BLC implants are presented with RB (Regular Base) and WB (Wide Base) prosthetic platform.",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "plat:sys-stmn-blx/rb",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "RB (Regular Base, TorcFit™) Parts labeled RB/WB",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "plat:sys-stmn-blx/wb",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "WB (Wide Base, TorcFit™) Parts labeled WB or RB/WB",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "sys:sys-stmn-tlx:0",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "1.2.3 TLX Implants SLActive®",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "sys:sys-stmn-tlx:1",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "The subject TLC implants are presented with the NT (Narrow TorcFit) RT (Regular TorcFit) WT (Wide TorcFit) prosthetic platform.",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "plat:sys-stmn-tlx/nt",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "NT (Narrow TorcFit™) Parts labeled NT",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "plat:sys-stmn-tlx/rt",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "RT (Regular TorcFit™) Parts labeled RT",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "plat:sys-stmn-tlx/wt",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "WT (Wide TorcFit™) Parts labeled WT",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "sys:sys-stmn-bl:0",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "Implant uses a conical-cylindrical connection, the CrossFit® connection",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "sys:sys-stmn-bl:1",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "For information on the Straumann® Bone Level Tapered Implant, please refer to the brochure",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "plat:sys-stmn-bl/nc",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "NC (Narrow CrossFit®) Parts labeled NC",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "plat:sys-stmn-bl/rc",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "RC (Regular CrossFit®) Parts labeled RC",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "sys:sys-stmn-tl-nnc:0",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "Narrow Neck CrossFit® Implants use the Narrow Neck CrossFit® (NNC) prosthetic components.",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "plat:sys-stmn-tl-nnc/nnc",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "NNC (Narrow Neck CrossFit®) Parts labeled NNC",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "sys:sys-stmn-tl:0",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "available for all Straumann® Standard and Standard Plus, Implants with the Regular Neck (RN) and Wide Neck (WN) platform",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "plat:sys-stmn-tl/rn",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "RN (Regular Neck, synOcta®) Parts labeled RN",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "plat:sys-stmn-tl/wn",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "WN (Wide Neck, synOcta®) Parts labeled WN",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "sys:sys-nobel-n1:0",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "Nobel Biocare N1™ system",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "plat:sys-nobel-n1/n1-np",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "NP RP RP 3.5 4.0 4.8",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "plat:sys-nobel-n1/n1-rp",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "NP RP RP 3.5 4.0 4.8",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "sys:sys-nobel-active:0",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "NobelActive®",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "plat:sys-nobel-active/active-30",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "3.0 3.0 mm 300240",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "plat:sys-nobel-active/active-np",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "NP 3.5 3.5 mm 300244",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "plat:sys-nobel-active/active-rp",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "RP 4.3 4.3 mm 300250",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "plat:sys-nobel-active/active-wp",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "WP 5.5 5.5 mm 300262",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "sys:sys-nobel-parallel-cc:0",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "NobelParallel™ Conical Connection",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "plat:sys-nobel-parallel-cc/parallel-cc-np",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "NP 3.5 3.75 mm 300295",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "plat:sys-nobel-parallel-cc/parallel-cc-rp",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "RP 4.3 4.3 mm 300302",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "plat:sys-nobel-parallel-cc/parallel-cc-wp",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "WP 5.5 5.5 mm 300316",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "sys:sys-nobel-replace-cc:0",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "NobelReplace® Conical Connection",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "plat:sys-nobel-replace-cc/replace-cc-np",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "NP 3.5 3.5 mm 300337",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "plat:sys-nobel-replace-cc/replace-cc-rp",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "RP 4.3 4.3 mm 300342",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "sys:sys-nobel-branemark:0",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "Brånemark System® Mk III TiUnite®",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "plat:sys-nobel-branemark/branemark-np",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "NP RP RP WP 3.3 3.75 4.0 5.0",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "plat:sys-nobel-branemark/branemark-rp",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "NP RP RP WP 3.3 3.75 4.0 5.0",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "plat:sys-nobel-branemark/branemark-wp",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "NP RP RP WP 3.3 3.75 4.0 5.0",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "sys:sys-nobel-speedy-groovy:0",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "NobelSpeedy® Groovy",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "plat:sys-nobel-speedy-groovy/speedy-groovy-np",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "NP RP RP WP WP 3.3 4.0 5.0 5.0 6.0",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "plat:sys-nobel-speedy-groovy/speedy-groovy-rp",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "NP RP RP WP WP 3.3 4.0 5.0 5.0 6.0",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "plat:sys-nobel-speedy-groovy/speedy-groovy-wp",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "NP RP RP WP WP 3.3 4.0 5.0 5.0 6.0",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "sys:sys-nobel-replace-select-tapered:0",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "Replace Select™ Tapered (PMC)",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "plat:sys-nobel-replace-select-tapered/replace-select-tapered-np",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "NP RP WP 6.0 3.5 4.3 5.0",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "plat:sys-nobel-replace-select-tapered/replace-select-tapered-rp",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "NP RP WP 6.0 3.5 4.3 5.0",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "plat:sys-nobel-replace-select-tapered/replace-select-tapered-wp",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "NP RP WP 6.0 3.5 4.3 5.0",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "plat:sys-nobel-replace-select-tapered/replace-select-tapered-60",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "NP RP WP 6.0 3.5 4.3 5.0",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "sys:sys-nobel-replace-select-tc:0",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "Replace Select™ TC",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "plat:sys-nobel-replace-select-tc/replace-select-tc-np",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "NP RP 3.5 4.0",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "plat:sys-nobel-replace-select-tc/replace-select-tc-rp",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "NP RP 3.5 4.0",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "sys:sys-nobel-replace-select-straight:0",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "Internal Tri-Channel NP Replace Select™ TC Replace Select™ Straight NobelSpeedy® Replace NobelReplace® Straight Replace Select™ Tapered",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "plat:sys-nobel-replace-select-straight/replace-select-straight-np",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "Internal Tri-Channel NP Replace Select™ TC Replace Select™ Straight NobelSpeedy® Replace NobelReplace® Straight Replace Select™ Tapered",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "plat:sys-nobel-replace-select-straight/replace-select-straight-rp",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "RP Replace Select™ TC Replace Select™ Straight NobelSpeedy® Replace NobelReplace® Straight Replace Select™ Tapered",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "plat:sys-nobel-replace-select-straight/replace-select-straight-wp",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "Internal Tri-Channel WP Replace Select™ Straight",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "plat:sys-nobel-speedy-replace/speedy-replace-np",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "Internal Tri-Channel NP Replace Select™ TC Replace Select™ Straight NobelSpeedy® Replace NobelReplace® Straight Replace Select™ Tapered",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "plat:sys-nobel-speedy-replace/speedy-replace-rp",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "RP Replace Select™ TC Replace Select™ Straight NobelSpeedy® Replace NobelReplace® Straight Replace Select™ Tapered",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "sys:sys-nobel-replace-straight:0",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "Internal Tri-Channel NP Replace Select™ TC Replace Select™ Straight NobelSpeedy® Replace NobelReplace® Straight Replace Select™ Tapered",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "plat:sys-nobel-replace-straight/replace-straight-np",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "Internal Tri-Channel NP Replace Select™ TC Replace Select™ Straight NobelSpeedy® Replace NobelReplace® Straight Replace Select™ Tapered",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "plat:sys-nobel-replace-straight/replace-straight-rp",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "RP Replace Select™ TC Replace Select™ Straight NobelSpeedy® Replace NobelReplace® Straight Replace Select™ Tapered",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "sys:sys-nobel-replace-tapered:0",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "NobelReplace® Tapered Groovy NobelReplace® Tapered PS RP Replace Select™ TC",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "plat:sys-nobel-replace-tapered/replace-tapered-np",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "NobelReplace® Tapered Groovy NobelReplace® Tapered PS RP Replace Select™ TC",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "sys:sys-zv-certain:0",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "Tapered Certain Internal Connection Implants",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "plat:sys-zv-certain/certain-34",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "3.4 mm 4.1 mm 5 mm 6 mm",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "plat:sys-zv-certain/certain-41",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "3.4 mm 4.1 mm 5 mm 6 mm",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "plat:sys-zv-certain/certain-50",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "3.4 mm 4.1 mm 5 mm 6 mm",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "plat:sys-zv-certain/certain-60",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "3.4 mm 4.1 mm 5 mm 6 mm",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "sys:sys-zv-exhex:0",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "Tapered and Parallel Walled External Hex Implants",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "plat:sys-zv-exhex/exhex-34",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "four different seating surfaces: 3.4 mm, 4.1 mm, 5.0 mm, and 6.0 mm",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "plat:sys-zv-exhex/exhex-41",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "four different seating surfaces: 3.4 mm, 4.1 mm, 5.0 mm, and 6.0 mm",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "plat:sys-zv-exhex/exhex-50",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "four different seating surfaces: 3.4 mm, 4.1 mm, 5.0 mm, and 6.0 mm",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "plat:sys-zv-exhex/exhex-60",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "four different seating surfaces: 3.4 mm, 4.1 mm, 5.0 mm, and 6.0 mm",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "sys:sys-jd-evoplus:0",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "JDNasal connection is compatible with JDEvolution Plus implant line, so please refer to JDEvolution Plus catalogue",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "sys:sys-jd-evoplus:1",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "JDPterygo Ø 4mm connection is compatible with JDEvolution Plus, so please refer to JDEvolution Plus catalogue",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "sys:sys-jd-evoplus:2",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "The JDEvolution Plus dental implants are available in the diameters and lengths shown in the following table",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "plat:sys-jd-evoplus/jd-evoplus",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "Single prosthetic connection for all diameters",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "sys:sys-jd-evo:0",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "The JDEvolution dental implants are available in the diameters and lengths shown in the following table",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "plat:sys-jd-evo/jd-evo",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "Single prosthetic connection for",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "sys:sys-jd-evos:0",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "Single prosthetic connection to make the stock management easier.",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "sys:sys-jd-evos:1",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "JDPterygo Ø 3.3mm connection is compatible with JDEvolution S, so please refer to JDEvolution S catalogue",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "plat:sys-jd-evos/jd-evos",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "Ø 3.25 3.2 3.0",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "sys:sys-jd-icon:0",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "The JDIcon dental implants are available in the diameters and lengths shown in the following table",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "plat:sys-jd-icon/jd-icon",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "Single prosthetic connection",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "sys:sys-jd-iconplus:0",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "Note: All the prosthetic components are the same as JDIcon Plus implant line",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "sys:sys-jd-iconplus:1",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "The JDIcon Plus dental implants are available in the diameters and lengths shown in the following table",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "plat:sys-jd-iconplus/jd-iconplus",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "Single prosthetic connection to make the stock management easier",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "sys:sys-jd-iconultras:0",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "The JDIcon Ultra S dental implants are availa",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "plat:sys-jd-iconultras/jd-iconultras",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "Ø 2,75 8, 10, 11.5, 13, 15 2.0 2.75 2.3",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "sys:sys-jd-nex:0",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "eXtend your possibilities",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "plat:sys-jd-nex/jd-nex",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "Single prosthetic platform Ø3.0 mm across",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "sys:sys-jd-octa:0",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "JDOcta dental implant is designed for the one-stage surgery",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "plat:sys-jd-octa/jd-octa-rn",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "OC37080 JDOcta RN Ø 3.7 L 8",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "plat:sys-jd-octa/jd-octa-wn",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "OC50080 JDOcta WN Ø 5.0 L 8",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "sys:sys-mg-anyridge:0",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "(Same in all fixtures)",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "plat:sys-mg-anyridge/mg-anyridge",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "Internal Hex : 2.3mm Platform Diameter (Same in all fixtures)",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "sys:sys-mg-bd:0",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "A cut above the rest: Masterpiece of Implant Technology BLUEDIAMOND IMPLANT",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "plat:sys-mg-bd/mg-bd-nc",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "BLUE NC Ø3.3 AROLAN",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "plat:sys-mg-bd/mg-bd-rc",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "DIAMOND RC Ø4.1 AROLAR",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "sys:sys-mg-anyone-int:0",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "single prosthetic connection for all fixture sizes",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "plat:sys-mg-anyone-int/mg-anyone-int-35",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "Ø3.5 Ø3.9 Ø3.5 Ø2.6 Ø3.4(0.25) 7.0 / 8.0 / 9.5 / 11.0 / 12.5 / 14.5 Ø3.1",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "plat:sys-mg-anyone-int/mg-anyone-int",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "Ø4.0 Ø4.3 Ø3.9 Ø3.0 Ø3.6(0.35) 7.0 / 8.0 / 9.5 / 11.0 / 12.5 / 14.5 Ø3.3",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "sys:sys-mg-anyone-ext:0",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "S Ø3.5 CEXEAS3509 AnyOne R Ø4.1 9 CEXEAR4109 External W Ø5.0 CEXEAW5009",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "plat:sys-mg-anyone-ext/mg-anyone-ext-s",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "S Ø3.5 CEXEAS3509",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "plat:sys-mg-anyone-ext/mg-anyone-ext-r",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "R Ø4.1 9 CEXEAR4109",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "plat:sys-mg-anyone-ext/mg-anyone-ext-w",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "W Ø5.0 CEXEAW5009",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "sys:sys-bh-internal:0",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "Tapered Internal Plus Implant System",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "plat:sys-bh-internal/bh-30",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "Tapered Internal Implant System Prosthetic connection 3.0mm 3.0mm 3.5mm 4.5mm 5.7mm Body diameter 3.0mm 3.4mm 3.8mm 4.6mm 5.8mm",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "plat:sys-bh-internal/bh-35",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "Tapered Internal Implant System Prosthetic connection 3.0mm 3.0mm 3.5mm 4.5mm 5.7mm Body diameter 3.0mm 3.4mm 3.8mm 4.6mm 5.8mm",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "plat:sys-bh-internal/bh-45",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "Tapered Internal Implant System Prosthetic connection 3.0mm 3.0mm 3.5mm 4.5mm 5.7mm Body diameter 3.0mm 3.4mm 3.8mm 4.6mm 5.8mm",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "plat:sys-bh-internal/bh-57",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "Tapered Internal Implant System Prosthetic connection 3.0mm 3.0mm 3.5mm 4.5mm 5.7mm Body diameter 3.0mm 3.4mm 3.8mm 4.6mm 5.8mm",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "sys:sys-bh-proconical:0",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "The Tapered Pro Conical system uses only two prosthetic",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "plat:sys-bh-proconical/bh-pc-n",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "CNILA Narrow Single unit",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "plat:sys-bh-proconical/bh-pc-r",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "CRILA Regular Single unit",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "sys:sys-hi-ek:0",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "Connection - Regular only (2.1 hex single platform)",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "plat:sys-hi-ek/hi-ek",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "Platform Single Hex Hex 2.1 F F3.3 F3.5 F4.0 F4.5 F5.0 F5.5 F6.0 F7.0",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "sys:sys-hi-et:0",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "Mini platform prosthetic parts for Ø3.2 & Ø3.5 implants are yellow",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "plat:sys-hi-et/hi-et-m",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "Mini platform prosthetic parts for Ø3.2 & Ø3.5 implants are yellow",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "sys:sys-ne-gm:0",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "All Neodent Grand Morse implants feature the Grand Morse connection regardless",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "plat:sys-ne-gm/ne-gm",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "All Neodent Grand Morse implants feature the Grand Morse connection regardless",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "sys:sys-ne-gmn:0",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "The Ø2.9 mm Helix features the strong and stable GM Narrow connection",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "plat:sys-ne-gmn/ne-gmn",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "The Ø2.9 mm Helix features the strong and stable GM Narrow connection",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "sys:sys-ne-zi:0",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "ZiLock™ connection",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "sys:sys-id-legacy:0",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "Legacy implants feature an industry-standard internal hex connection",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "plat:sys-id-legacy/id-legacy-30",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "3.0mmD Platform Fixture-Mount",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "plat:sys-id-legacy/id-legacy-35",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "3.5mmD Platform Fixture-Mount",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "plat:sys-id-legacy/id-legacy-45",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "4.5mmD Platform Fixture-Mount",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "plat:sys-id-legacy/id-legacy-57",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "5.7mmD Platform Fixture-Mount",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "sys:sys-id-interactive:0",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "implant connection and a balanced family of four implant diameters and two",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "plat:sys-id-interactive/id-ia-30",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "3.2mmD 3.0mmD SBM 653208",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "plat:sys-id-interactive/id-ia-34",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "4.3mmD 3.4mmD SBM 654308",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "plat:sys-id-simplyiconic/id-si-30",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "3.2mmD 3.0mmD - 673208NP",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "plat:sys-id-simplyiconic/id-si-34",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "4.7mmD 3.4mmD 674706RP",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "sys:sys-mis-c1:0",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "MIS provides sharp and sterile XD drills with each C1 implant",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "plat:sys-mis-c1/mis-c1-np",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "C1 Conical Connection Ø3.30 NP",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "plat:sys-mis-c1/mis-c1-sp",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "C1 Conical Connection Ø3.75 SP",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "plat:sys-mis-c1/mis-c1-wp",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "C1 Conical Connection Ø5 WP",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "sys:sys-mis-lynx:0",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "MIS LYNX implant system is not available in Canada",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "plat:sys-mis-lynx/mis-lynx-np",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "MIS LYNX Conical Connection Ø3.30 NP",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "plat:sys-mis-lynx/mis-lynx-sp",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "MIS LYNX Conical Connection Ø3.75 SP",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "plat:sys-mis-lynx/mis-lynx-wp",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "MIS LYNX Conical Connection Ø5 WP",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "sys:sys-mis-v3:0",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "V3 Conical Connection Ø3.30 NP",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "plat:sys-mis-v3/mis-v3-np",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "V3 Conical Connection Ø3.30 NP",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "plat:sys-mis-v3/mis-v3-sp",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "V3 Conical Connection Ø3.90 SP",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "sys:sys-mis-seven:0",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "SEVEN XD Implant 4-23",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "plat:sys-mis-seven/mis-seven-np",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "SEVEN Implant Internal Hex. Ø3.30 NP",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "plat:sys-mis-seven/mis-seven-sp",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "SEVEN Implant Internal Hex. Ø3.75 SP",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "plat:sys-mis-seven/mis-seven-wp",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "SEVEN Implant Internal Hex. Ø5 WP",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "sys:sys-mis-m4:0",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "M4 Implant 24-33",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "plat:sys-mis-m4/mis-m4-np",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "M4 Implant Internal Hex. Ø3.30 NP",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "plat:sys-mis-m4/mis-m4-sp",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "M4 Implant Internal Hex. Ø3.75 SP",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "plat:sys-mis-m4/mis-m4-wp",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "M4 Implant Internal Hex. Ø5 WP",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "sys:sys-at-ev:0",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "Astra Tech Implant System® EV",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "sys:sys-at-ev:1",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "The color coding makes it easy to identify the correct connection and to select the right prosthetic components.",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "plat:sys-at-ev/at-ev-xs",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "Astra Tech Implant EV Ø3.0 mm Ø3.6 mm Ø4.2 mm Ø4.8 mm Ø5.4 mm",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "plat:sys-at-ev/at-ev-s",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "Astra Tech Implant EV Ø3.0 mm Ø3.6 mm Ø4.2 mm Ø4.8 mm Ø5.4 mm",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "plat:sys-at-ev/at-ev-m",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "Astra Tech Implant EV Ø3.0 mm Ø3.6 mm Ø4.2 mm Ø4.8 mm Ø5.4 mm",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "plat:sys-at-ev/at-ev-l",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "Astra Tech Implant EV Ø3.0 mm Ø3.6 mm Ø4.2 mm Ø4.8 mm Ø5.4 mm",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "plat:sys-at-ev/at-ev-xl",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "Astra Tech Implant EV Ø3.0 mm Ø3.6 mm Ø4.2 mm Ø4.8 mm Ø5.4 mm",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "sys:sys-at-pt:0",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "DS PrimeTaper® Implant System",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "plat:sys-at-pt/at-pt-xs",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "PrimeTaper EV Implant Ø3.0 mm Ø3.6 mm Ø4.2 mm Ø4.8 mm Ø5.4 mm",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "plat:sys-at-pt/at-pt-s",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "PrimeTaper EV Implant Ø3.0 mm Ø3.6 mm Ø4.2 mm Ø4.8 mm Ø5.4 mm",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "plat:sys-at-pt/at-pt-m",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "PrimeTaper EV Implant Ø3.0 mm Ø3.6 mm Ø4.2 mm Ø4.8 mm Ø5.4 mm",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "plat:sys-at-pt/at-pt-l",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "PrimeTaper EV Implant Ø3.0 mm Ø3.6 mm Ø4.2 mm Ø4.8 mm Ø5.4 mm",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "sys:sys-at-ot:0",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "DS OmniTaper™ Implant System",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "plat:sys-at-ot/at-ot-xs",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "OmniTaper EV Implant Ø3.0 mm Ø3.4 mm Ø3.8 mm Ø4.5 mm Ø5.5 mm",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "plat:sys-at-ot/at-ot-s",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "OmniTaper EV Implant Ø3.0 mm Ø3.4 mm Ø3.8 mm Ø4.5 mm Ø5.5 mm",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "plat:sys-at-ot/at-ot-m",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "OmniTaper EV Implant Ø3.0 mm Ø3.4 mm Ø3.8 mm Ø4.5 mm Ø5.5 mm",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "plat:sys-at-ot/at-ot-l",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "OmniTaper EV Implant Ø3.0 mm Ø3.4 mm Ø3.8 mm Ø4.5 mm Ø5.5 mm",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "plat:sys-at-ot/at-ot-xl",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "OmniTaper EV Implant Ø3.0 mm Ø3.4 mm Ø3.8 mm Ø4.5 mm Ø5.5 mm",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "sys:sys-ak-cx:0",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "Ankylos C/X Implant2 (sterile)",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "plat:sys-ak-cx/ak-cx",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "tapered connection, identical for all implant diameters, every Ankylos prosthetic abutment fits into every implant of any diameter",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "plat:sys-ak-plus/ak-plus",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "Restorations using Ankylos plus implants are only possible using components with the C/ marking.",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "sys:sys-gl-ht:0",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "The Glidewell HT™ Implant System, formerly known as the Hahn™ Tapered Implant System",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "plat:sys-gl-ht/gl-30",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "Ø3.0 Implant 70-1190-PRA0054",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "plat:sys-gl-ht/gl-50",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "Ø5.0 Implant 70-1190-PRA0056",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "plat:sys-gl-ht/gl-60",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "Ø6.0 Implant 70-1190-PRA0064",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "plat:sys-gl-ht/gl-70",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "Ø7.0 Implant 70-1190-PRA0057",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "sys:sys-si-ex:0",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "Prosthetic Flowchart Ø3.0 mm IP Interface",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "plat:sys-si-ex/si-ex-ip",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "Prosthetic Flowchart Ø3.0 mm IP Interface",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "plat:sys-si-ex/si-ex-ibn",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "Prosthetic Flowchart Ø3.25 mm IBN Interface",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "plat:sys-si-ex/si-ex-ib",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "Prosthetic Flowchart Ø4.0 mm IB Interface",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "plat:sys-si-ex/si-ex-ba",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "Prosthetic Flowchart Ø5.0 mm BA Interface",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "plat:sys-si-ex/si-ex-bbb",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "Prosthetic Flowchart Ø6.0 mm BBB Interface",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "sys:sys-si-dc:0",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "Prosthetic Flowchart Ø3.0 mm DC3 Interface",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "plat:sys-si-dc/si-dc3",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "Prosthetic Flowchart Ø3.0 mm DC3 Interface",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "plat:sys-si-dc/si-dc4",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "Prosthetic Flowchart Ø4.0 mm DC4 Interface",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "plat:sys-si-dc/si-dc5",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "Ø5.0 mm DC5 Interface",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "plat:sys-si-dc/si-dcr5",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "Prosthetic Flowchart Platform Matched Interface - For Single Unit Posterior Restorations",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "sys:sys-si-m:0",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "Ø3.75 mm / Ø4.2 mm / Ø5.0 mm Implants (Tapered)",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "plat:sys-si-m/si-m-std",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "Prosthetic Flowchart Standard Interface",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "plat:sys-si-m/si-m-p45",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "Platform Matched Interface",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "sys:sys-si-pro:0",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "Provata (Internal Hex) Narrow Platform interface",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "plat:sys-si-pro/si-pro-n",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "Provata (Internal Hex) Narrow Platform interface",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "plat:sys-si-pro/si-pro-std",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "Provata (Internal Hex) Standard Platform interface",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "plat:sys-si-pro/si-pro-pm",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "Platform matched interface",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "plat:sys-si-pro/si-pro-w",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "Provata (Internal Hex) Wide Platform interface",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "sys:sys-si-sp:0",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "a unified prosthetic platform across all diameters",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "plat:sys-si-sp/si-sp-std",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "Prosthetic Flowchart Standard (SP) Interface",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "plat:sys-si-sp/si-sp-pm",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "Platform Matched (SP-PM) Interface",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "sys:sys-bsb-max:1",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "BIO | Max NP offers the advantage of a single platform for all implant diameters.",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "plat:sys-bsb-max/bsb-max-np",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "BIO | Max NP offers the advantage of a single platform for all implant diameters.",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "plat:sys-bsb-forte/bsb-forte-np",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "BIO | Max & Forte implants are prosthetically compatible with NobelActive",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "plat:sys-bsb-conus/bsb-conus-30",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "SKY-Base Titanium Base Abutment, 1mm collar, Conus 3.0 Platform",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "plat:sys-bsb-conus/bsb-conus-3540",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "SKY-Base Titanium Base Abutment, 1mm collar, Conus 3.5/4.0 Platform",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "plat:sys-bsb-conus/bsb-conus-4550",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "SKY-Base Titanium Base Abutment, 1mm collar, Conus 4.5/5.0 Platform",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-stmn-rb-analog@rb",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "065.0021 RB Implant Analog Length 12 mm",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-stmn-wb-analog@wb",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "065.0022 WB Implant Analog",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-stmn-rb-repo-analog@rb",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "065.0023 RB Repositionable Implant Analog For fully digital workflow, length 17 mm",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-stmn-wb-repo-analog@wb",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "065.0024 WB Repositionable Implant Analog For fully digital workflow, length 17 mm",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-stmn-scanbody-rbwb@rb",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "065.0103 Scanbody RB/WB ∅ 4.0 mm, height 13 mm",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-stmn-scanbody-rbwb@wb",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "065.0103 Scanbody RB/WB ∅ 4.0 mm, height 13 mm",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-stmn-scanpost-s-rbwb-l@rb",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "065.0038 ScanPost S RB/WB L For Dentsply® Sirona®, size L",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-stmn-scanpost-s-rbwb-l@wb",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "065.0038 ScanPost S RB/WB L For Dentsply® Sirona®, size L",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-stmn-vb-crown-rbwb@rb",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "RB/WB Variobase® for Crown",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-stmn-vb-crown-rbwb@wb",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "RB/WB Variobase® for Crown",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-stmn-vb-crown-wb@wb",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "WB Variobase® for Crown TAN",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-stmn-vb-crownas-rbwb@rb",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "062.4972 RB/WB Variobase® for Crown AS",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-stmn-vb-crownas-rbwb@wb",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "062.4972 RB/WB Variobase® for Crown AS",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-stmn-vb-crownas-wb@wb",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "062.4971 WB Variobase® for Crown AS",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-stmn-vb-bridge-rbwb@wb",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "RB/WB Variobase® for Bridge/Bar",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-stmn-vbxc-crown-rbwb@rb",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "RB/WB Variobase® XC for Crown",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-stmn-vbxc-crown-rbwb@wb",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "RB/WB Variobase® XC for Crown",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-stmn-vbxc-crown-wb@wb",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "062.5059 WB Variobase® XC for Crown",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-stmn-vbxc-crownas-rbwb@rb",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "RB/WB Variobase® XC for Crown AS",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-stmn-vbxc-crownas-rbwb@wb",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "RB/WB Variobase® XC for Crown AS",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-stmn-vbxc-crownas-wb@wb",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "062.5060 WB Variobase® XC for Crown AS",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-stmn-vbxc-bridge-rbwb@rb",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "RB/WB Variobase® XC for Bridge/Bar",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-stmn-vbxc-bridge-rbwb@wb",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "RB/WB Variobase® XC for Bridge/Bar",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-stmn-vbxc-bridge-wb@wb",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "WB Variobase® XC for Bridge/Bar",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-stmn-vbxc-bridgeas-rbwb@rb",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "RB/WB Variobase® XC for Bridge/",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-stmn-vbxc-bridgeas-rbwb@wb",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "RB/WB Variobase® XC for Bridge/",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-stmn-vbc-rbwb@rb",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "RB/WB Variobase® C",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-stmn-vbc-rbwb@wb",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "RB/WB Variobase® C",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-stmn-vbc-wb@wb",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "WB Variobase® C",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-stmn-nt-analog@nt",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "036.0100 NT Implant Analog",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-stmn-rt-analog@rt",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "036.0102 RT Implant Analog",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-stmn-wt-analog@wt",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "036.1100 WT Implant Analog",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-stmn-nt-repo-analog@nt",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "036.1102 NT Repositionable Implant Analog",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-stmn-rt-repo-analog@rt",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "036.2100 RT Repositionable Implant Analog",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-stmn-wt-repo-analog@wt",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "036.2102 WT Repositionable Implant Analog",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-stmn-scanbody-tl@rt",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "036.3230 Scanbody NR/RT/WT ∅ 4.0 mm, H 10 mm",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-stmn-scanbody-tl@wt",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "036.3230 Scanbody NR/RT/WT ∅ 4.0 mm, H 10 mm",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-stmn-scanbody-tl@nt",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "with TLC and TLX Implant NT/RT/WT 036.3230",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-stmn-vb-crown-rt@rt",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "RT Variobase® for Crown",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-stmn-vb-crown-wt@wt",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "WT Variobase® for Crown",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-stmn-vb-crownas-nt@nt",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "037.0203 NT Variobase® for Crown AS including Screw",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-stmn-vb-crownas-rt@rt",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "037.1203 RT Variobase® for Crown AS including Screw",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-stmn-vb-crownas-wt@wt",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "037.2203 WT Variobase® for Crown AS including Screw",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-stmn-vb-bridge-nt@nt",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "037.0204 NT Variobase® for Bridge/Bar Cylindrical including Screw",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-stmn-vb-bridge-rt@rt",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "037.1204 RT Variobase® for Bridge/Bar Cylindrical including Screw",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-stmn-vb-bridge-wt@wt",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "037.2204 WT Variobase® for Bridge/Bar Cylindrical including Screw",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-stmn-vbxc-crown-nt@nt",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "062.5025 NT Variobase® XC for Crown",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-stmn-vbxc-crown-rt@rt",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "062.5026 RT Variobase® XC for Crown",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-stmn-vbxc-crown-wt@wt",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "062.5027 WT Variobase® XC for Crown",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-stmn-vbxc-crownas-nt@nt",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "062.5014 NT Variobase® XC for Crown AS",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-stmn-vbxc-crownas-rt@rt",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "062.5015 RT Variobase® XC for Crown AS",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-stmn-vbxc-crownas-wt@wt",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "062.5016 WT Variobase® XC for Crown AS",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-stmn-vbxc-bridge-nt@nt",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "062.5003 NT Variobase® XC for Bridge/Bar",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-stmn-vbxc-bridge-rt@rt",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "062.5004 RT Variobase® XC for Bridge/Bar",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-stmn-vbxc-bridge-wt@wt",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "062.5005 WT Variobase® XC for Bridge/Bar",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-stmn-vbxc-bridgeas-nt@nt",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "062.4992 NT Variobase® XC for Bridge/Bar AS",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-stmn-vbxc-bridgeas-rt@rt",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "062.4993 RT Variobase® XC for Bridge/Bar AS",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-stmn-vbxc-bridgeas-wt@wt",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "062.4994 WT Variobase® XC for Bridge/Bar AS",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-stmn-vbc-nt@nt",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "037.0205 NT Variobase® C",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-stmn-vbc-rt@rt",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "037.1205 RT Variobase® C",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-stmn-vbc-wt@wt",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "037.2205 WT Variobase® C",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-stmn-as-driver@nt",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "046.787 AS Screwdriver for Ratchet, short L 25 mm",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-stmn-as-driver@rt",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "046.787 AS Screwdriver for Ratchet, short L 25 mm",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-stmn-as-driver@wt",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "046.787 AS Screwdriver for Ratchet, short L 25 mm",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-stmn-sc-analog@sc",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "Analogs 025.0023 025.2101 025.4101 048.127 048.124 048.171",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-stmn-nc-analog@nc",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "Analogs 025.0023 025.2101 025.4101 048.127 048.124 048.171",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-stmn-rc-analog@rc",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "Analogs 025.0023 025.2101 025.4101 048.127 048.124 048.171",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-stmn-nnc-analog@nnc",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "Analogs 025.0023 025.2101 025.4101 048.127 048.124 048.171",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-stmn-rn-analog@rn",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "Analogs 025.0023 025.2101 025.4101 048.127 048.124 048.171",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-stmn-wn-analog@wn",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "Analogs 025.0023 025.2101 025.4101 048.127 048.124 048.171",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-stmn-sc-repo-analog@sc",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "Repositionable Implant Analogs – 025.0024 025.2102 025.4102 048.129 048.172",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-stmn-nc-repo-analog@nc",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "Repositionable Implant Analogs – 025.0024 025.2102 025.4102 048.129 048.172",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-stmn-rc-repo-analog@rc",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "Repositionable Implant Analogs – 025.0024 025.2102 025.4102 048.129 048.172",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-stmn-rn-repo-analog@rn",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "Repositionable Implant Analogs – 025.0024 025.2102 025.4102 048.129 048.172",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-stmn-wn-repo-analog@wn",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "Repositionable Implant Analogs – 025.0024 025.2102 025.4102 048.129 048.172",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-stmn-sc-scanbody@sc",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "Scanbodies 025.0077 025.0078 025.0079 048.383 048.384 048.385",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-stmn-nc-scanbody@nc",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "Scanbodies 025.0077 025.0078 025.0079 048.383 048.384 048.385",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-stmn-rc-scanbody@rc",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "Scanbodies 025.0077 025.0078 025.0079 048.383 048.384 048.385",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-stmn-nnc-scanbody@nnc",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "Scanbodies 025.0077 025.0078 025.0079 048.383 048.384 048.385",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-stmn-rn-scanbody@rn",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "Scanbodies 025.0077 025.0078 025.0079 048.383 048.384 048.385",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-stmn-wn-scanbody@wn",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "Scanbodies 025.0077 025.0078 025.0079 048.383 048.384 048.385",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-stmn-sc-vb-crown@sc",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "022.0038 025.2921 025.4921 048.709 048.710 048.711",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-stmn-nc-vb-crown@nc",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "022.0038 025.2921 025.4921 048.709 048.710 048.711",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-stmn-rc-vb-crown@rc",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "022.0038 025.2921 025.4921 048.709 048.710 048.711",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-stmn-nnc-vb-crown@nnc",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "022.0038 025.2921 025.4921 048.709 048.710 048.711",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-stmn-rn-vb-crown@rn",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "022.0038 025.2921 025.4921 048.709 048.710 048.711",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-stmn-wn-vb-crown@wn",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "022.0038 025.2921 025.4921 048.709 048.710 048.711",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-stmn-nc-vb-crownas@nc",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "022.0084 022.0087 048.876 048.877 048.878",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-stmn-rc-vb-crownas@rc",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "022.0084 022.0087 048.876 048.877 048.878",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-stmn-nnc-vb-crownas@nnc",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "022.0084 022.0087 048.876 048.877 048.878",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-stmn-rn-vb-crownas@rn",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "022.0084 022.0087 048.876 048.877 048.878",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-stmn-wn-vb-crownas@wn",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "022.0084 022.0087 048.876 048.877 048.878",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-stmn-nc-vb-bridge-cyl@nc",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "022.0110 022.0111 048.377 048.378 048.379",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-stmn-rc-vb-bridge-cyl@rc",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "022.0110 022.0111 048.377 048.378 048.379",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-stmn-nnc-vb-bridge-cyl@nnc",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "022.0110 022.0111 048.377 048.378 048.379",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-stmn-rn-vb-bridge-cyl@rn",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "022.0110 022.0111 048.377 048.378 048.379",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-stmn-wn-vb-bridge-cyl@wn",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "022.0110 022.0111 048.377 048.378 048.379",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-stmn-nc-vb-bridge@nc",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "022.0000 022.0001 022.0002 022.0003 022.0004",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-stmn-rc-vb-bridge@rc",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "022.0000 022.0001 022.0002 022.0003 022.0004",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-stmn-nnc-vb-bridge@nnc",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "022.0000 022.0001 022.0002 022.0003 022.0004",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-stmn-rn-vb-bridge@rn",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "022.0000 022.0001 022.0002 022.0003 022.0004",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-stmn-wn-vb-bridge@wn",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "022.0000 022.0001 022.0002 022.0003 022.0004",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-stmn-nc-vbc@nc",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "022.0043 022.0044 022.0018 022.0019 022.0020",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-stmn-rc-vbc@rc",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "022.0043 022.0044 022.0018 022.0019 022.0020",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-stmn-nnc-vbc@nnc",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "022.0043 022.0044 022.0018 022.0019 022.0020",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-stmn-rn-vbc@rn",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "022.0043 022.0044 022.0018 022.0019 022.0020",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-stmn-wn-vbc@wn",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "022.0043 022.0044 022.0018 022.0019 022.0020",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-nobel-cc-3.0-replica@active-30",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "3.0 36791 38188",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-nobel-cc-3.0-replica-3dp@active-30",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "3.0 36791 38188",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-nobel-cc-3.0-desktop-locator@active-30",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "3.0 300456",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-nobel-cc-np-replica@active-np",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "NP 36697 38189",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-nobel-cc-np-replica@parallel-cc-np",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "NP 36697 38189",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-nobel-cc-np-replica@replace-cc-np",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "NP 36697 38189",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-nobel-cc-np-replica-3dp@active-np",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "NP 36697 38189",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-nobel-cc-np-replica-3dp@parallel-cc-np",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "NP 36697 38189",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-nobel-cc-np-replica-3dp@replace-cc-np",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "NP 36697 38189",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-nobel-cc-np-desktop-locator@active-np",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "NP 300457 300470",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-nobel-cc-np-desktop-locator@replace-cc-np",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "NP 300457 300470",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-nobel-cc-rp-replica@active-rp",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "RP 36698 38190",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-nobel-cc-rp-replica@parallel-cc-rp",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "RP 36698 38190",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-nobel-cc-rp-replica@replace-cc-rp",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "RP 36698 38190",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-nobel-cc-rp-replica-3dp@active-rp",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "RP 36698 38190",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-nobel-cc-rp-replica-3dp@parallel-cc-rp",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "RP 36698 38190",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-nobel-cc-rp-replica-3dp@replace-cc-rp",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "RP 36698 38190",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-nobel-cc-rp-desktop-locator@active-rp",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "RP 300458 300471",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-nobel-cc-rp-desktop-locator@parallel-cc-rp",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "RP 300458 300471",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-nobel-cc-rp-desktop-locator@replace-cc-rp",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "RP 300458 300471",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-nobel-cc-wp-replica@active-wp",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "WP 37879 38191",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-nobel-cc-wp-replica@parallel-cc-wp",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "WP 37879 38191",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-nobel-cc-wp-replica-3dp@active-wp",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "WP 37879 38191",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-nobel-cc-wp-replica-3dp@parallel-cc-wp",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "WP 37879 38191",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-nobel-cc-wp-desktop-locator@active-wp",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "WP 300459 300472",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-nobel-cc-wp-desktop-locator@parallel-cc-wp",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "WP 300459 300472",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-nobel-cc-np-ub-eng@active-np",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "NP 38213 38216 38221 301101 301104",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-nobel-cc-np-ub-eng@parallel-cc-np",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "NP 38213 38216 38221 301101 301104",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-nobel-cc-np-ub-eng@replace-cc-np",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "NP 38213 38216 38221 301101 301104",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-nobel-cc-np-ub-noneng@active-np",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "NP 301235 301362",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-nobel-cc-np-ub-noneng@parallel-cc-np",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "NP 301235 301362",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-nobel-cc-np-ub-noneng@replace-cc-np",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "NP 301235 301362",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-nobel-cc-rp-ub-eng@active-rp",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "RP 38214 38217 38221 301102 301105",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-nobel-cc-rp-ub-eng@parallel-cc-rp",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "RP 38214 38217 38221 301102 301105",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-nobel-cc-rp-ub-eng@replace-cc-rp",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "RP 38214 38217 38221 301102 301105",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-nobel-cc-rp-ub-noneng@active-rp",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "RP 301236 301363",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-nobel-cc-rp-ub-noneng@parallel-cc-rp",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "RP 301236 301363",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-nobel-cc-rp-ub-noneng@replace-cc-rp",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "RP 301236 301363",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-nobel-cc-wp-ub-eng@active-wp",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "WP 38215 38218 38222 301103 301106",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-nobel-cc-wp-ub-eng@parallel-cc-wp",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "WP 38215 38218 38222 301103 301106",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-nobel-cc-wp-ub-noneng@active-wp",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "WP 301237 301364",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-nobel-cc-wp-ub-noneng@parallel-cc-wp",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "WP 301237 301364",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-nobel-n1-np-replica@n1-np",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "NP 300962 300964",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-nobel-n1-np-replica-3dp@n1-np",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "NP 300962 300964",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-nobel-n1-np-locator@n1-np",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "NP 300976",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-nobel-n1-rp-replica@n1-rp",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "RP 300963 300965",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-nobel-n1-rp-locator@n1-rp",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "RP 300977",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-nobel-eh-np-replica@branemark-np",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "NP 31158",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-nobel-eh-np-replica@speedy-groovy-np",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "NP 31158",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-nobel-eh-np-desktop-locator@branemark-np",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "NP 300460 300463",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-nobel-eh-np-desktop-locator@speedy-groovy-np",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "NP 300460 300463",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-nobel-eh-rp-replica@branemark-rp",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "RP 31159",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-nobel-eh-rp-replica@speedy-groovy-rp",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "RP 31159",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-nobel-eh-rp-desktop-locator@branemark-rp",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "RP 300461 300464",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-nobel-eh-rp-desktop-locator@speedy-groovy-rp",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "RP 300461 300464",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-nobel-eh-wp-replica@speedy-groovy-wp",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "WP 31160",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-nobel-eh-wp-desktop-locator@branemark-wp",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "WP 300462 300465",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-nobel-eh-wp-desktop-locator@speedy-groovy-wp",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "WP 300462 300465",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-nobel-eh-np-ub-eng@branemark-np",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "NP 38227 38230 38221 301107 301110",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-nobel-eh-np-ub-eng@speedy-groovy-np",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "NP 38227 38230 38221 301107 301110",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-nobel-eh-np-ub-noneng@branemark-np",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "NP 301240 301367",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-nobel-eh-np-ub-noneng@speedy-groovy-np",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "NP 301240 301367",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-nobel-eh-rp-ub-eng@branemark-rp",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "RP 38228 38231 38221 301108 301111",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-nobel-eh-rp-ub-eng@speedy-groovy-rp",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "RP 38228 38231 38221 301108 301111",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-nobel-eh-rp-ub-noneng@branemark-rp",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "RP 301241 301368",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-nobel-eh-rp-ub-noneng@speedy-groovy-rp",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "RP 301241 301368",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-nobel-eh-wp-ub-eng@branemark-wp",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "WP 38229 38232 - 301109 301112",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-nobel-eh-wp-ub-eng@speedy-groovy-wp",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "WP 38229 38232 - 301109 301112",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-nobel-eh-wp-ub-noneng@branemark-wp",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "WP 301242 301369",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-nobel-eh-wp-ub-noneng@speedy-groovy-wp",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "WP 301242 301369",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-nobel-tc-np-replica@replace-select-tapered-np",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "NP 29498",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-nobel-tc-np-replica@replace-select-tc-np",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "NP 29498",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-nobel-tc-np-desktop-locator@replace-select-tapered-np",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "NP 300452 300466",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-nobel-tc-np-desktop-locator@replace-select-tc-np",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "NP 300452 300466",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-nobel-tc-rp-replica@replace-select-tapered-rp",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "RP 29500",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-nobel-tc-rp-replica@replace-select-tc-rp",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "RP 29500",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-nobel-tc-rp-desktop-locator@replace-select-tapered-rp",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "RP 300453 300467",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-nobel-tc-rp-desktop-locator@replace-select-tc-rp",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "RP 300453 300467",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-nobel-tc-wp-replica@replace-select-tapered-wp",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "WP 29502",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-nobel-tc-wp-desktop-locator@replace-select-tapered-wp",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "WP 300454 300468",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-nobel-tc-6.0-replica@replace-select-tapered-60",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "6.0 29995",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-nobel-tc-6.0-desktop-locator@replace-select-tapered-60",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "6.0 300455 300469",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-nobel-tc-np-ub-eng@replace-select-tapered-np",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "NP 38171 38174 38221 301452 301453",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-nobel-tc-np-ub-eng@replace-select-tc-np",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "NP 38171 38174 38221 301452 301453",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-nobel-tc-np-ub-noneng@replace-select-tapered-np",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "NP 301243 301370",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-nobel-tc-np-ub-noneng@replace-select-tc-np",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "NP 301243 301370",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-nobel-tc-rp-ub-eng@replace-select-tapered-rp",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "RP 38172 38225 38221 301454 301455",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-nobel-tc-rp-ub-eng@replace-select-tc-rp",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "RP 38172 38225 38221 301454 301455",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-nobel-tc-rp-ub-noneng@replace-select-tapered-rp",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "RP 301244 301371",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-nobel-tc-rp-ub-noneng@replace-select-tc-rp",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "RP 301244 301371",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-nobel-tc-wp-ub-eng@replace-select-tapered-wp",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "WP 38173 38226 38222 301456 301457",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-nobel-tc-wp-ub-noneng@replace-select-tapered-wp",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "WP 301245 301372",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-nobel-tc-6.0-ub-eng@replace-select-tapered-60",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "6.0 - - - 301458 301459",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-nobel-cc-3.0-scanbody@active-30",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "3.0 301931 - IO 2B-D SA",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-nobel-cc-np-scanbody@active-np",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "NP 301932 302254 IO 2B-A SA",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-nobel-cc-np-scanbody@parallel-cc-np",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "NP 301932 302254 IO 2B-A SA",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-nobel-cc-np-scanbody@replace-cc-np",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "NP 301932 302254 IO 2B-A SA",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-nobel-cc-rp-scanbody@active-rp",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "RP 301933 302255 IO 2B-B SA",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-nobel-cc-rp-scanbody@parallel-cc-rp",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "RP 301933 302255 IO 2B-B SA",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-nobel-cc-rp-scanbody@replace-cc-rp",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "RP 301933 302255 IO 2B-B SA",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-nobel-cc-wp-scanbody@active-wp",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "WP 301933 302256 IO 2B-C SA",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-nobel-cc-wp-scanbody@parallel-cc-wp",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "WP 301933 302256 IO 2B-C SA",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-zv-certain-34-digital-analog@certain-34",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "3.4 MM(D) IMMILA",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-zv-exhex-34-digital-analog@exhex-34",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "3.4 MM(D) MMILA",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-zv-certain-41-digital-analog@certain-41",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "4.1 MM(D) IILA20",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-zv-certain-50-digital-analog@certain-50",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "5.0 MM(D) IILAW5",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-zv-exhex-50-digital-analog@exhex-50",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "5.0 MM(D) ILAW5",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-zv-certain-60-digital-analog@certain-60",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "6.0 MM(D) IILAW6",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-zv-exhex-60-digital-analog@exhex-60",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "6.0 MM(D) ILAW6",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-zv-certain-34-encode@certain-34",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "3.4 mmD 5 mmP IEHA353",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-zv-certain-50-encode@certain-50",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "6 mmP IEHA563 IEHA564 IEHA566 IEHA568",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-zv-certain-60-encode@certain-60",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "6 mmD 6.8 mmP IEHA663",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-zv-exhex-34-encode@exhex-34",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "3.8 mmEP x 3.0 mmH EHA343",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-zv-exhex-41-encode@exhex-41",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "4.1 mmEP x 3.0 mmH EHA443",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-zv-exhex-50-encode@exhex-50",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "5.6 mmEP x 3.0 mmH EHA553",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-zv-certain-34-gentek-scanbody@certain-34",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "3.4 ZFX05Z-ZB-CE-34",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-zv-certain-41-gentek-scanbody@certain-41",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "4.1 ZFX05Z-ZB-CE-41",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-zv-certain-50-gentek-scanbody@certain-50",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "5.0 ZFX05Z-ZB-CE-50",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-zv-certain-60-gentek-scanbody@certain-60",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "6.0 ZFX05Z-ZB-CE-60",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-zv-exhex-34-gentek-scanbody@exhex-34",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "GenTek® Scanbody, External Hex, 3.4mmD Version or Model: ZFX05Z-ZB-EX-34",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-zv-exhex-41-gentek-scanbody@exhex-41",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "4.1 mm IOS Scan Body ZFX-05Z-ZB-EX-41",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-zv-exhex-50-gentek-scanbody@exhex-50",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "5.0 mm IOS Scan Body ZFX-05Z-ZB-EX-50",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-zv-exhex-60-gentek-scanbody@exhex-60",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "6.0 mm IOS Scan Body ZFX-05Z-ZB-EX-60",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-zv-certain-34-gentek-tibase@certain-34",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "3.4 ZFX11-ZB-CE-3447-ES",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-zv-certain-34-gentek-tibase-ne@certain-34",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "3.4 ZFX11-ZB-CE-3447-NES",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-zv-certain-41-gentek-tibase@certain-41",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "4.1 ZFX11-ZB-CE-4147-EL",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-zv-certain-41-gentek-tibase-ne@certain-41",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "4.1 ZFX11-ZB-CE-4147-NEL",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-zv-certain-50-gentek-tibase@certain-50",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "5.0 ZFX11-ZB-CE-5047-EL",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-zv-certain-50-gentek-tibase-ne@certain-50",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "5.0 ZFX11-ZB-CE-5047-NEL",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-zv-certain-34-asc-tibase@certain-34",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "3.4 1.3 ZFX11ZB-CE34AS13E",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-zv-certain-34-asc-tibase-ne@certain-34",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "0.3 ZFX11ZB-CE34ASZ03N",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-zv-certain-41-asc-tibase@certain-41",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "4.1 1.3 ZFX11ZB-CE41AS13E",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-zv-certain-41-asc-tibase-ne@certain-41",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "0.3 ZFX11ZB-CE41ASZ03N",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-zv-certain-50-asc-tibase@certain-50",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "5.0 1.3 ZFX11ZB-CE50AS13E",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-zv-certain-50-asc-tibase-ne@certain-50",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "0.3 ZFX11ZB-CE50ASZ03N",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-zv-exhex-34-gentek-tibase@exhex-34",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "3.4 mm ZFX11-ZB-EX-3447-EL ZFX11-ZB-EX-3447-NEL",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-zv-exhex-41-gentek-tibase@exhex-41",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "4.1 mm ZFX11-ZB-EX-4147-EL ZFX11-ZB-EX-4147-NEL",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-jd-evo-scanbody@jd-evo",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "EVSBCEC ScanBody Engaging JDEvolution",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-jd-evo-scanpost@jd-evo",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "EVSCPC ScanPost JDEvolution",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-jd-evo-replica-cadcam@jd-evo",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "EVANCN Implant Replica CAD CAM New JDEvolution",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-jd-evo-replica@jd-evo",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "EVAN Implant Replica JDEvolution",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-jd-evoplus-scanbody@jd-evoplus",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "EVSBCEC: ScanBody Engaging JDEvolution Plus",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-jd-evoplus-scanpost@jd-evoplus",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "EVSCPC: ScanPost JDEvolution Plus",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-jd-evoplus-replica-cadcam@jd-evoplus",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "EVANCN: Implant Replica CAD CAM New JDEvolution Plus",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-jd-evoplus-replica@jd-evoplus",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "EVAN: Implant Replica JDEvolution Plus",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-jd-evoplus-interface@jd-evoplus",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "EVINTEC: Interface Engaging JDEvolution Plus",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-jd-evo-interface@jd-evo",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "70286C Interface Engaging JDEvolution",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-jd-evo-tibase@jd-evo",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "EVTIBC TiBase Engaging Ø4.25 H 0.5 C 4.7 JDEvolution",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-jd-evsdpf@jd-evo",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "EVSDPF20 Prosthetic Driver for JDTorque L 20",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-jd-evsdpf@jd-evos",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "EVSDPF20 Prosthetic Driver for JDTorque L 20",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-jd-evsdpf@jd-icon",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "EVSDPF20 Prosthetic Driver for JDTorque L 20",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-jd-evsdpf@jd-iconplus",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "EVSDPF20 Prosthetic Driver for JDTorque L 20",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-jd-evsdpf@jd-iconultras",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "EVSDPF20 Prosthetic Driver for JDTorque L 20",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-jd-evoplus-evsdpf@jd-evoplus",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "EVSDPF20: Prosthetic Driver for JDTorque L 20 JDEvolution Plus",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-jd-evos-scanbody@jd-evos",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "ESSBCEC ScanBody Engaging JDEvolution S",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-jd-evos-tibase@jd-evos",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "ESTIBC TiBase Engaging Ø4.25 H 0.5 C 4.7 JDEvolution S",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-jd-evos-tibase-long@jd-evos",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "ESTIBNC TiBase Long Engaging Ø 3.5 H 0.5 C 7.7 JDEvolution S",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-jd-evos-replica-cadcam@jd-evos",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "ESANCN Implant Replica CAD CAM New JDEvolution S",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-jd-evos-replica@jd-evos",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "ESAN Implant Replica JDEvolution S",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-jd-icon-scanbody@jd-icon",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "ICSBCEC ScanBody Engaging JDIcon",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-jd-icon-tibase@jd-icon",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "ICTIBC TiBase Engaging Ø4.5 H 0.5 C 4.7 JDIcon",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-jd-iconplus-tibase@jd-iconplus",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "ICTIBC. TiBase Engaging Ø4.25 H 0.5 C 4.7 JDIcon Plus",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-jd-iconplus-tibase-long@jd-iconplus",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "ICTIBNC. TiBase Long engaging Ø4.4 H 0.5 C 7.7 JDIcon Plus",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-jd-icon-interface@jd-icon",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "ICINTEC Interface Engaging JDIcon",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-jd-icon-replica-cadcam@jd-icon",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "ICANCN Implant Replica CAD CAM New JDIcon",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-jd-iconplus-replica-cadcam@jd-iconplus",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "ICANC. Implant Replica CAD CAM JDIcon Plus",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-jd-icon-replica@jd-icon",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "ICAN Implant Replica JDIcon",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-jd-ius-scanbody@jd-iconultras",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "ISSBCEC ScanBody Engaging JDIcon Ultra S",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-jd-ius-tibase@jd-iconultras",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "ISTIBC TiBase Engaging Ø4.25 H 0.5 C 4.7 JDIcon Ultra S",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-jd-ius-replica-cadcam@jd-iconultras",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "ISANCN Implant Replica CAD CAM New JDIcon Ultra S",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-jd-ius-replica@jd-iconultras",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "ISAN Implant Replica JDIcon Ultra S",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-jd-nex-scanbody@jd-nex",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "NESBCEC ScanBody Engaging JDNeX",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-jd-nex-tibase@jd-nex",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "NETIBC TiBase Engaging Ø4.25 H 0.5 C 4.7 JDNeX",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-jd-nex-tibase-new@jd-nex",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "NETIBNC TiBase New Engaging Ø4.4 H 0.5 C 7.7 JDNeX",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-jd-nex-replica-cadcam@jd-nex",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "NEANC Implant Replica CAD CAM JDNeX",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-jd-nex-replica@jd-nex",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "NEAN Implant Replica JDNeX",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-jd-nex-driver@jd-nex",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "NESDPF20 Prosthetic Driver for JDTorque L 20 JDNeX",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-jd-octa-rn-tibase@jd-octa-rn",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "OCTIBC TiBase Engaging RN JDOcta",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-jd-octa-wn-tibase@jd-octa-wn",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "OCTIBWC TiBase Engaging WN JDOcta",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-jd-octa-rn-replica@jd-octa-rn",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "OCAN Implant Replica RN JDOcta",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-jd-octa-wn-replica@jd-octa-wn",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "OCANW Implant Replica WN JDOcta",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-jd-octa-driver@jd-octa-rn",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "OCSDPF20 Prosthetic Driver for JDTorque L 20 JDOcta",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-jd-octa-driver@jd-octa-wn",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "OCSDPF20 Prosthetic Driver for JDTorque L 20 JDOcta",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-mg-ar-scanabutment@mg-anyridge",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "9 - AANISR4009T",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-mg-ar-scanabutment-c@mg-anyridge",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "Scan Abutmet Diameter Height Size 0.5 ARICSS3405T",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-mg-ar-rpanalog@mg-anyridge",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "AnyRidge Ø4.0 9 CANIAR4009",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-mg-ar-zrgen@mg-anyridge",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "0.6 6 AANIPR4016.MTN AANIPR4016T",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-mg-bd-rpanalog-nc@mg-bd-nc",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "BLUE NC Ø3.3 AROLAN",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-mg-bd-rpanalog-rc@mg-bd-rc",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "DIAMOND RC Ø4.1 AROLAR",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-mg-aoi-rpanalog-35@mg-anyone-int-35",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "AnyOne Only Ø3.5 CAOIAS3509",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-mg-aoi-rpanalog@mg-anyone-int",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "Ø4.0 9 Internal - CAOIAR4009",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-mg-aoe-s-rpanalog@mg-anyone-ext-s",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "S Ø3.5 CEXEAS3509",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-mg-aoe-r-rpanalog@mg-anyone-ext-r",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "R Ø4.1 9 CEXEAR4109",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-mg-aoe-w-rpanalog@mg-anyone-ext-w",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "W Ø5.0 CEXEAW5009",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-mg-bd-cscan-nc@mg-bd-nc",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "0.5 AROCSS3405NT",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-mg-bd-cscan-rc@mg-bd-rc",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "0.5 AROCSS3405RT",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-mg-bd-scanhealing-nc@mg-bd-nc",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "Ø4.0 SP4007.MTN 5 AROISHN4005T",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-mg-bd-scanhealing-rc@mg-bd-rc",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "Ø4.0 SP4007.MTN 5 AROISHR4005T",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-bh-30-tsb@bh-30",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "TP3TSB 3.0mm platform",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-bh-30-ia@bh-30",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "TP3IA TP3IA25 3.0mm platform",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-bh-30-tbl@bh-30",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "TP3TBL 3.0mm platform",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-bh-30-ctb@bh-30",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "TP3CTB1 TP3CTB2 TP3CTB3 3.0mm platform",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-bh-30-csp@bh-30",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "TP3CSP1 TP3CSP2 TP3CSP3 3.0mm platform",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-bh-35-tsb@bh-35",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "PYTSB 3.5mm platform",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-bh-35-psa@bh-35",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "PYPSA 3.5mm platform",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-bh-35-ia@bh-35",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "PYIA PYIA25 3.5mm platform",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-bh-35-tbl@bh-35",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "PYTBL 3.5mm platform",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-bh-35-ctb@bh-35",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "PYCTB1 PYCTB2 PYCTB3 3.5mm platform",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-bh-35-csp@bh-35",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "PYCSP1 PYCSP2 PYCSP3 3.5mm platform",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-bh-45-tsb@bh-45",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "PGTSB 4.5mm platform",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-bh-45-psa@bh-45",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "PGPSA 4.5mm platform",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-bh-45-ia@bh-45",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "PGIA PGIA25 4.5mm platform",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-bh-45-tbl@bh-45",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "PGTBL 4.5mm platform",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-bh-45-ctb@bh-45",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "PGCTB1 PGCTB2 PGCTB3 4.5mm platform",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-bh-45-csp@bh-45",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "PGCSP1 PGCSP2 PGCSP3 4.5mm platform",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-bh-57-tsb@bh-57",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "PBTSB 5.7mm platform",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-bh-57-psa@bh-57",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "PBPSA 5.7mm platform",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-bh-57-ia@bh-57",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "PBIA PBIA25 5.7mm platform",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-bh-57-tbl@bh-57",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "PBTBL 5.7mm platform",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-bh-57-ctb@bh-57",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "PBCTB1 PBCTB2 PBCTB3 5.7mm platform",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-bh-57-csp@bh-57",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "PBCSP1 PBCSP2 PBCSP3 5.7mm platform",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-bh-hexdriver@bh-30",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "Fits all implant prosthetic platforms. Low-profile screw head.",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-bh-hexdriver@bh-45",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "Fits all implant prosthetic platforms. Low-profile screw head.",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-bh-hexdriver@bh-57",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "Fits all implant prosthetic platforms. Low-profile screw head.",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-bh-pc-cn-ila@bh-pc-n",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "CNILA Narrow Single unit",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-bh-pc-cn-tsb@bh-pc-n",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "CNTSB Narrow",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-bh-pc-cn-csp@bh-pc-n",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "CNCSP Narrow",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-bh-pc-cn-tibase@bh-pc-n",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "CNTE0S 0.8mm 4.7mm",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-bh-pc-cn-tibase-cerec@bh-pc-n",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "CNTE0 0.8mm Ti Base: Camlog - CONELOG 3.3/0.8",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-bh-pc-cr-ila@bh-pc-r",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "CRILA Regular Single unit",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-bh-pc-cr-tsb@bh-pc-r",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "CRTSB Regular",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-bh-pc-cr-csp@bh-pc-r",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "CRCSP Regular",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-bh-pc-cr-tibase@bh-pc-r",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "CRTE0S 0.8mm 4.7mm",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-bh-pc-cr-tibase-cerec@bh-pc-r",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "CRTE0 0.8mm Ti Base: Camlog - CONELOG 3.8/0.8",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-hi-ek-scanbody@hi-ek",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "EKNSBSTH EKNSBLTH",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-hi-et-r-scanbody@hi-et-r",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "ETNSBRSTH ETNSBRLTH",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-hi-ek-scanhealing@hi-ek",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "Ø4.0 EKSHA404TH",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-hi-et-m-scanhealing@hi-et-m",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "Ø4.0 TSSHA404MTH",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-hi-et-r-scanhealing@hi-et-r",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "Ø4.5 TSSHA454RTH",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-hi-ek-dla350@hi-ek",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "EKDLA350 EKDLA400",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-hi-ek-dla400@hi-ek",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "EKDLA350 EKDLA400",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-hi-et-m-dla300@hi-et-m",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "Ø3.2 TSDLA300",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-hi-et-m-dla350@hi-et-m",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "Ø3.5 TSDLA350",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-hi-et-r-dla400@hi-et-r",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "Regular - TSDLA400",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-hi-hexdriver12@hi-ek",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "Short (13) HAHD09SH HAHD12SH",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-hi-hexdriver12@hi-et-m",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "Short (13) HAHD09SH HAHD12SH",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-hi-hexdriver12@hi-et-r",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "Short (13) HAHD09SH HAHD12SH",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-ne-gm-scanbody@ne-gm",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "108.207 GM Exact Implant Intraoral Scanbody (intraoral and model)",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-ne-gm-hybridanalog-103@ne-gm",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "101.103 GM Hybrid Repositionable Analog 3.5/3.75",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-ne-gm-hybridanalog-089@ne-gm",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "101.089 GM Hybrid Repositionable Analog 4.0/4.3",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-ne-gm-hybridanalog-090@ne-gm",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "101.090 GM Hybrid Repositionable Analog 5.0/6.0",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-ne-gm-tibase-c@ne-gm",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "Titanium Base C for GM Exact",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-ne-gm-scanbase-c@ne-gm",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "GM Scanbase for C",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-ne-gmn-scanbody@ne-gmn",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "108.221 NGM Implant Scanbody (intraoral and model)",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-ne-gmn-hybridanalog@ne-gmn",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "101.107 NGM Hybrid Analog",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-ne-gmn-tibase@ne-gmn",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "NGM Exact Titanium Base for Crown Ø3.5",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-ne-zi-scanbody@ne-zi",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "108.222 Zi Implant Scanbody (intraoral and model)",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-ne-zi-hybridanalog@ne-zi",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "101.080 Hybrid Repositionable Analog Zi Implant",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-ne-zi-base@ne-zi",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "Zi Base Neo screwdriver connection;",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-ne-neoscrewdriver@ne-gm",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "Neo Screwdriver Torque Connection - Torque Wrench",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-ne-neoscrewdriver@ne-gmn",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "Neo Screwdriver Torque Connection - Torque Wrench",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-ne-neoscrewdriver@ne-zi",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "Neo Screwdriver Torque Connection - Torque Wrench",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-id-legacy-30-scanadapter@id-legacy-30",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "8730-09PT 3.0mmD - 1000-20B",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-id-legacy-30-smartbase@id-legacy-30",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "8730-81 3.0mmD 1.0mm 3.8mmD 1000-20B",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-id-legacy-30-analog@id-legacy-30",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "8530-06D 3.0mmD",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-id-legacy-35-scanadapter@id-legacy-35",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "8735-09PT 3.5mmD - 1000-01B",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-id-legacy-35-smartbase@id-legacy-35",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "8735-80N 3.5mmD 0.25mm 3.8mmD 1000-24B",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-id-legacy-35-analog@id-legacy-35",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "8035-06D 3.5mmD",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-id-legacy-45-scanadapter@id-legacy-45",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "8745-09PT 4.5mmD - 1000-01B",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-id-legacy-45-smartbase@id-legacy-45",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "8745-80N 4.5mmD 0.25mm 4.7mmD 1000-24B",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-id-legacy-45-analog@id-legacy-45",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "8045-06D 4.5mmD",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-id-legacy-57-scanadapter@id-legacy-57",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "8757-09PT 5.7mmD - 1000-01B",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-id-legacy-57-smartbase@id-legacy-57",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "8757-80N 5.7mmD 0.25mm 5.7mmD 1000-24B",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-id-legacy-57-analog@id-legacy-57",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "8057-06D 5.7mmD",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-id-ia-30-scanadapter@id-ia-30",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "6530-09PT 3.0mmD 1000-34B",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-id-ia-30-scanadapter@id-si-30",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "6530-09PT 3.0mmD 1000-34B",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-id-ia-30-analog@id-ia-30",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "6530-06D 3.0mmD",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-id-ia-30-analog@id-si-30",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "6530-06D 3.0mmD",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-id-ia-30-smartbase@id-ia-30",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "6530-81N 3.0mmD 1.0mm 3.8mmD 1000-34B",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-id-ia-34-scanadapter@id-ia-34",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "6534-09PT 3.4mmD 1000-32B",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-id-ia-34-scanadapter@id-si-34",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "6534-09PT 3.4mmD 1000-32B",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-id-ia-34-analog@id-ia-34",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "6534-06D 3.4mmD",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-id-ia-34-analog@id-si-34",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "6534-06D 3.4mmD",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-id-ia-34-smartbase@id-ia-34",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "6534-81XN 3.4mmD 1.0mm 4.4mmD 1000-32B",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-id-hextool125@id-legacy-30",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "HT1.25 1.25mmD Straight Hex Tool Long (For use with Torque Wrench)",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-id-hextool125@id-legacy-35",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "HT1.25 1.25mmD Straight Hex Tool Long (For use with Torque Wrench)",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-id-hextool125@id-legacy-45",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "HT1.25 1.25mmD Straight Hex Tool Long (For use with Torque Wrench)",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-id-hextool125@id-legacy-57",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "HT1.25 1.25mmD Straight Hex Tool Long (For use with Torque Wrench)",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-id-hextool125@id-ia-30",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "HT1.25 1.25mmD Straight Hex Tool Long (For use with Torque Wrench)",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-id-hextool125@id-ia-34",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "HT1.25 1.25mmD Straight Hex Tool Long (For use with Torque Wrench)",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-id-hextool125@id-si-30",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "HT1.25 1.25mmD Straight Hex Tool Long (For use with Torque Wrench)",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-id-hextool125@id-si-34",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "HT1.25 1.25mmD Straight Hex Tool Long (For use with Torque Wrench)",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-mis-cn-tb-ar@mis-c1-np",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "CN-TB001 NP MIS LYNX*/C1 Ø4.2, H=0.5, C=4",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-mis-cn-tb-ar@mis-lynx-np",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "CN-TB001 NP MIS LYNX*/C1 Ø4.2, H=0.5, C=4",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-mis-vn-tb-ar@mis-v3-np",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "VN-TB001* NP V3* Ø4.2, H=0.5, C=4",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-mis-cs-tb-ar@mis-c1-sp",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "CS-TB001 SP MIS LYNX*/C1/V3* Ø4.3, H=0.5, C=4",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-mis-cs-tb-ar@mis-lynx-sp",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "CS-TB001 SP MIS LYNX*/C1/V3* Ø4.3, H=0.5, C=4",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-mis-cw-tb-ar@mis-c1-wp",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "CW-TB001 WP MIS LYNX*/C1 Ø5.7, H=0.5, C=4",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-mis-cw-tb-ar@mis-lynx-wp",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "CW-TB001 WP MIS LYNX*/C1 Ø5.7, H=0.5, C=4",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-mis-cn-in@mis-c1-np",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "CN-IN160 NP MIS LYNX*/C1 Ø4.2, H=1.5, C=6",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-mis-cn-in@mis-lynx-np",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "CN-IN160 NP MIS LYNX*/C1 Ø4.2, H=1.5, C=6",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-mis-vn-in@mis-v3-np",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "VN-IN160* NP V3* Ø4.2, H=1.5, C=6",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-mis-cs-in@mis-c1-sp",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "CS-IN160 SP MIS LYNX*/C1/V3* Ø4.3, H=1.5, C=6",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-mis-cs-in@mis-lynx-sp",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "CS-IN160 SP MIS LYNX*/C1/V3* Ø4.3, H=1.5, C=6",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-mis-cs-in@mis-v3-sp",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "CS-IN160 SP MIS LYNX*/C1/V3* Ø4.3, H=1.5, C=6",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-mis-cn-tb002@mis-c1-np",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "CN-TB002 NP MIS LYNX*/C1 Ø4.25, H=0.5, C=4",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-mis-cn-tb002@mis-lynx-np",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "CN-TB002 NP MIS LYNX*/C1 Ø4.25, H=0.5, C=4",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-mis-cn-tbf15@mis-c1-np",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "CN-TBF15 NP C1/V3* Ø4.2, H=1.5, C=4",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-mis-cs-tb-fr@mis-c1-sp",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "CS-TB002 SP MIS LYNX*/C1/V3* Ø4.3, H=0.5, C=4",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-mis-cs-tb-fr@mis-lynx-sp",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "CS-TB002 SP MIS LYNX*/C1/V3* Ø4.3, H=0.5, C=4",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-mis-cs-tb-fr@mis-v3-sp",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "CS-TB002 SP MIS LYNX*/C1/V3* Ø4.3, H=0.5, C=4",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-mis-cw-tb-fr@mis-c1-wp",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "CW-TB002 WP MIS LYNX*/C1 Ø5.7, H=0.5, C=4",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-mis-cw-tb-fr@mis-lynx-wp",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "CW-TB002 WP MIS LYNX*/C1 Ø5.7, H=0.5, C=4",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-mis-cn-sp@mis-c1-np",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "CN-SP102 NP MIS LYNX*/C1",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-mis-vn-sp@mis-v3-np",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "VN-SP102* NP V3* Scan post, conical",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-mis-cs-sp@mis-c1-sp",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "CS-SP102 SP MIS LYNX*/C1/V3* connection",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-mis-cs-sp@mis-lynx-sp",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "CS-SP102 SP MIS LYNX*/C1/V3* connection",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-mis-cs-sp@mis-v3-sp",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "CS-SP102 SP MIS LYNX*/C1/V3* connection",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-mis-cw-sp@mis-c1-wp",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "CW-SP102 WP MIS LYNX*/C1",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-mis-cw-sp@mis-lynx-wp",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "CW-SP102 WP MIS LYNX*/C1",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-mis-cn-man@mis-c1-np",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "CN-MAN10 NP MIS LYNX*/C1 Ø3.3, L=10",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-mis-cn-man@mis-lynx-np",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "CN-MAN10 NP MIS LYNX*/C1 Ø3.3, L=10",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-mis-vn-man@mis-v3-np",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "VN-MAN10* NP V3* Ø3.3, L=10",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-mis-cs-man@mis-c1-sp",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "CS-MAN10 SP MIS LYNX*/C1/V3* Ø3.8, L=10",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-mis-cs-man@mis-lynx-sp",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "CS-MAN10 SP MIS LYNX*/C1/V3* Ø3.8, L=10",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-mis-cs-man@mis-v3-sp",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "CS-MAN10 SP MIS LYNX*/C1/V3* Ø3.8, L=10",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-mis-cw-man@mis-c1-wp",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "CW-MAN10 WP MIS LYNX*/C1 Ø4.6, L=10",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-mis-cw-man@mis-lynx-wp",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "CW-MAN10 WP MIS LYNX*/C1 Ø4.6, L=10",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-mis-mn-tb-ar@mis-seven-np",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "MN-TB001 NP Ø4.2, H=0.5, C=4",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-mis-mn-tb-ar@mis-m4-np",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "MN-TB001 NP Ø4.2, H=0.5, C=4",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-mis-md-tb-ar@mis-seven-sp",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "MD-TB001 SP Ø4.3, H=0.5, C=4",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-mis-md-tb-ar@mis-m4-sp",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "MD-TB001 SP Ø4.3, H=0.5, C=4",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-mis-mw-tb-ar@mis-seven-wp",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "MW-TB001 WP Ø5.7, H=0.5, C=4",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-mis-mw-tb-ar@mis-m4-wp",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "MW-TB001 WP Ø5.7, H=0.5, C=4",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-mis-mn-tb-fr@mis-seven-np",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "MN-TB002 NP Ø4, H=0.5, C=4",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-mis-mn-tb-fr@mis-m4-np",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "MN-TB002 NP Ø4, H=0.5, C=4",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-mis-md-tb-fr@mis-seven-sp",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "MD-TB002 SP Ø4.3, H=0.5, C=4",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-mis-md-tb-fr@mis-m4-sp",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "MD-TB002 SP Ø4.3, H=0.5, C=4",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-mis-mw-tb-fr@mis-seven-wp",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "MW-TB002 WP Ø5.7, H=0.5, C=4",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-mis-mw-tb-fr@mis-m4-wp",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "MW-TB002 WP Ø5.7, H=0.5, C=4",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-mis-mn-in@mis-seven-np",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "MN-IN060 NP Ø4.2, H=0.5, C=6",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-mis-mn-in@mis-m4-np",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "MN-IN060 NP Ø4.2, H=0.5, C=6",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-mis-md-in@mis-seven-sp",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "MD-IN060 SP Ø4.3, H=0.5, C=6",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-mis-md-in@mis-m4-sp",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "MD-IN060 SP Ø4.3, H=0.5, C=6",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-mis-mn-sp@mis-seven-np",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "MN-SP102 NP MD-SP102 SP L=10 Scan post, internal hex.",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-mis-mn-sp@mis-m4-np",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "MN-SP102 NP MD-SP102 SP L=10 Scan post, internal hex.",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-mis-md-sp@mis-seven-sp",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "MD-SP102 SP L=10 Scan post, internal hex.",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-mis-md-sp@mis-m4-sp",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "MD-SP102 SP L=10 Scan post, internal hex.",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-mis-mw-sp@mis-seven-wp",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "Scan post, internal hex. Titanium MW-SP102 WP",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-mis-mw-sp@mis-m4-wp",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "Scan post, internal hex. Titanium MW-SP102 WP",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-mis-mn-man@mis-seven-np",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "MN-MAN10 NP Ø3.30, L=10",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-mis-mn-man@mis-m4-np",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "MN-MAN10 NP Ø3.30, L=10",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-mis-md-man@mis-seven-sp",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "MD-MAN10 SP Ø3.80, L=10",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-mis-md-man@mis-m4-sp",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "MD-MAN10 SP Ø3.80, L=10",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-mis-mw-man@mis-seven-wp",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "MW-MAN10 WP Ø4.60, L=10",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-mis-mw-man@mis-m4-wp",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "MW-MAN10 WP Ø4.60, L=10",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-mis-driver-005@mis-c1-np",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "MT-RDM30 MT-RDS30 MT-RDL30 MT-RDE30 MT-SM005 MT-LM005",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-mis-driver-005@mis-lynx-np",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "MT-RDM30 MT-RDS30 MT-RDL30 MT-RDE30 MT-SM005 MT-LM005",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-mis-driver-005@mis-c1-sp",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "MT-RDM30 MT-RDS30 MT-RDL30 MT-RDE30 MT-SM005 MT-LM005",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-mis-driver-005@mis-lynx-sp",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "MT-RDM30 MT-RDS30 MT-RDL30 MT-RDE30 MT-SM005 MT-LM005",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-mis-driver-005@mis-v3-sp",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "MT-RDM30 MT-RDS30 MT-RDL30 MT-RDE30 MT-SM005 MT-LM005",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-mis-driver-005@mis-c1-wp",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "MT-RDM30 MT-RDS30 MT-RDL30 MT-RDE30 MT-SM005 MT-LM005",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-mis-driver-005@mis-lynx-wp",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "MT-RDM30 MT-RDS30 MT-RDL30 MT-RDE30 MT-SM005 MT-LM005",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-mis-driver-005@mis-v3-np",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "MT-RDM30 MT-RDS30 MT-RDL30 MT-RDE30 MT-SM005 MT-LM005",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-mis-driver-005@mis-seven-np",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "MT-RDM30 MT-RDS30 MT-RDL30 MT-RDE30 MT-SM005 MT-LM005",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-mis-driver-005@mis-m4-np",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "MT-RDM30 MT-RDS30 MT-RDL30 MT-RDE30 MT-SM005 MT-LM005",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-mis-driver-005@mis-seven-sp",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "MT-RDM30 MT-RDS30 MT-RDL30 MT-RDE30 MT-SM005 MT-LM005",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-mis-driver-005@mis-m4-sp",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "MT-RDM30 MT-RDS30 MT-RDL30 MT-RDE30 MT-SM005 MT-LM005",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-mis-driver-005@mis-seven-wp",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "MT-RDM30 MT-RDS30 MT-RDL30 MT-RDE30 MT-SM005 MT-LM005",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-mis-driver-005@mis-m4-wp",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "MT-RDM30 MT-RDS30 MT-RDL30 MT-RDE30 MT-SM005 MT-LM005",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-at-ioflo-xs@at-ev-xs",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "35243 Atlantis IO FLO IO P-01 (XS)",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-at-ioflo-xs@at-pt-xs",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "35243 Atlantis IO FLO IO P-01 (XS)",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-at-ioflo-xs@at-ot-xs",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "35243 Atlantis IO FLO IO P-01 (XS)",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-at-flo-xs@at-ev-xs",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "34593 Atlantis FLO P-01 (XS)",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-at-flo-xs@at-pt-xs",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "34593 Atlantis FLO P-01 (XS)",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-at-flo-xs@at-ot-xs",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "34593 Atlantis FLO P-01 (XS)",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-at-tibase-xs@at-ev-xs",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "68012081 TitaniumBase EV (XS) 1mm",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-at-tibase-xs@at-pt-xs",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "68012081 TitaniumBase EV (XS) 1mm",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-at-tibase-xs@at-ot-xs",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "68012081 TitaniumBase EV (XS) 1mm",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-at-pma-xs@at-ev-xs",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "68020083 PMA – Implant level (XS)",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-at-pma-xs@at-pt-xs",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "68020083 PMA – Implant level (XS)",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-at-pma-xs@at-ot-xs",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "68020083 PMA – Implant level (XS)",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-at-ioflo-s@at-ev-s",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "35244 Atlantis IO FLO IO P-02 (S)",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-at-ioflo-s@at-pt-s",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "35244 Atlantis IO FLO IO P-02 (S)",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-at-ioflo-s@at-ot-s",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "35244 Atlantis IO FLO IO P-02 (S)",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-at-flo-s@at-ev-s",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "34594 Atlantis FLO P-02 (S)",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-at-flo-s@at-pt-s",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "34594 Atlantis FLO P-02 (S)",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-at-flo-s@at-ot-s",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "34594 Atlantis FLO P-02 (S)",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-at-tibase-s@at-ev-s",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "68012083 TitaniumBase EV (S) 1mm",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-at-tibase-s@at-pt-s",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "68012083 TitaniumBase EV (S) 1mm",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-at-tibase-s@at-ot-s",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "68012083 TitaniumBase EV (S) 1mm",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-at-pma-s@at-ev-s",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "68020084 PMA – Implant level (S)",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-at-pma-s@at-pt-s",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "68020084 PMA – Implant level (S)",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-at-pma-s@at-ot-s",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "68020084 PMA – Implant level (S)",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-at-ioflo-m@at-ev-m",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "35245 Atlantis IO FLO IO P-03 (M)",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-at-ioflo-m@at-ot-m",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "35245 Atlantis IO FLO IO P-03 (M)",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-at-flo-m@at-ev-m",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "34595 Atlantis FLO P-03 (M)",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-at-flo-m@at-pt-m",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "34595 Atlantis FLO P-03 (M)",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-at-flo-m@at-ot-m",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "34595 Atlantis FLO P-03 (M)",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-at-tibase-m@at-ev-m",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "68012088 TitaniumBase EV (M) 1mm",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-at-tibase-m@at-pt-m",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "68012088 TitaniumBase EV (M) 1mm",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-at-tibase-m@at-ot-m",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "68012088 TitaniumBase EV (M) 1mm",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-at-pma-m@at-ev-m",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "68020085 PMA – Implant level (M)",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-at-pma-m@at-pt-m",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "68020085 PMA – Implant level (M)",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-at-pma-m@at-ot-m",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "68020085 PMA – Implant level (M)",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-at-ioflo-l@at-ev-l",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "35246 Atlantis IO FLO IO P-04 (L)",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-at-ioflo-l@at-pt-l",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "35246 Atlantis IO FLO IO P-04 (L)",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-at-ioflo-l@at-ot-l",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "35246 Atlantis IO FLO IO P-04 (L)",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-at-flo-l@at-ev-l",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "34596 Atlantis FLO P-04 (L)",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-at-flo-l@at-pt-l",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "34596 Atlantis FLO P-04 (L)",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-at-flo-l@at-ot-l",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "34596 Atlantis FLO P-04 (L)",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-at-tibase-l@at-ev-l",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "68012090 TitaniumBase EV (L) 1mm",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-at-tibase-l@at-pt-l",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "68012090 TitaniumBase EV (L) 1mm",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-at-tibase-l@at-ot-l",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "68012090 TitaniumBase EV (L) 1mm",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-at-pma-l@at-ev-l",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "68020086 PMA – Implant level (L)",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-at-pma-l@at-pt-l",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "68020086 PMA – Implant level (L)",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-at-pma-l@at-ot-l",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "68020086 PMA – Implant level (L)",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-at-ioflo-xl@at-ev-xl",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "35247 Atlantis IO FLO IO P-05 (XL)",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-at-ioflo-xl@at-ot-xl",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "35247 Atlantis IO FLO IO P-05 (XL)",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-at-flo-xl@at-ev-xl",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "34597 Atlantis FLO P-05 (XL)",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-at-flo-xl@at-ot-xl",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "34597 Atlantis FLO P-05 (XL)",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-at-tibase-xl@at-ev-xl",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "68012092 TitaniumBase EV (XL) 1mm",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-at-tibase-xl@at-ot-xl",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "68012092 TitaniumBase EV (XL) 1mm",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-at-pma-xl@at-ev-xl",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "68020087 PMA – Implant level (XL)",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-at-pma-xl@at-ot-xl",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "68020087 PMA – Implant level (XL)",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-at-hexdriver@at-ev-xs",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "The hex driver is used for tightening screws, surgical and restorative components.",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-at-hexdriver@at-ev-s",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "The hex driver is used for tightening screws, surgical and restorative components.",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-at-hexdriver@at-ev-m",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "The hex driver is used for tightening screws, surgical and restorative components.",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-at-hexdriver@at-ev-l",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "The hex driver is used for tightening screws, surgical and restorative components.",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-at-hexdriver@at-ev-xl",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "The hex driver is used for tightening screws, surgical and restorative components.",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-at-hexdriver@at-pt-xs",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "The hex driver is used for tightening screws, surgical and restorative components.",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-at-hexdriver@at-pt-s",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "The hex driver is used for tightening screws, surgical and restorative components.",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-at-hexdriver@at-pt-m",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "The hex driver is used for tightening screws, surgical and restorative components.",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-at-hexdriver@at-pt-l",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "The hex driver is used for tightening screws, surgical and restorative components.",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-at-hexdriver@at-ot-xs",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "The hex driver is used for tightening screws, surgical and restorative components.",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-at-hexdriver@at-ot-s",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "The hex driver is used for tightening screws, surgical and restorative components.",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-at-hexdriver@at-ot-m",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "The hex driver is used for tightening screws, surgical and restorative components.",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-at-hexdriver@at-ot-l",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "The hex driver is used for tightening screws, surgical and restorative components.",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-at-hexdriver@at-ot-xl",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "The hex driver is used for tightening screws, surgical and restorative components.",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-ak-tibase-c@ak-cx",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "3102 2642 TitaniumBase C/",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-ak-tibase-c@ak-plus",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "3102 2642 TitaniumBase C/",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-ak-tibase-x@ak-cx",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "3102 2646 TitaniumBase /X",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-ak-scanbase-c@ak-cx",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "3102 2644 ScanBase C/",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-ak-scanbase-c@ak-plus",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "3102 2644 ScanBase C/",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-ak-scanbase-x@ak-cx",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "3102 2648 ScanBase /X",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-ak-scanbody@ak-cx",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "6802 0500 Ankylos ScanBody",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-ak-ioflo@ak-cx",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "35235 Atlantis IO FLO indexed",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-ak-flo-ni@ak-cx",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "34583 Atlantis FLO non-indexed",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-ak-pma@ak-cx",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "6802 0098 Printed Model Analog - Ankylos C/X",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-ak-analog-c@ak-plus",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "3104 5270 Balance C/ Implant",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-ak-hex10@ak-plus",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "Order no. 3103 3455 3103 3456",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-gl-30-tsb@gl-30",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "Ø3.0 Implant 70-1190-PRA0054",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-gl-30-ia@gl-30",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "Ø3.0 Implant 70-1190-PRC0035",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-gl-3543-tsb@gl-3543",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "Ø3.5/4.3 Implant 70-1190-PRA0055",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-gl-3543-35-ia@gl-3543",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "Ø3.5 Implant 70-1190-PRC0036",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-gl-3543-43-ia@gl-3543",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "Ø4.3 Implant 70-1190-PRC0037",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-gl-50-tsb@gl-50",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "Ø5.0 Implant 70-1190-PRA0056",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-gl-50-ia@gl-50",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "Ø5.0 Implant 70-1190-PRC0038",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-gl-60-ia@gl-60",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "Ø6.0 Implant 70-1190-PRC0062",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-gl-70-tsb@gl-70",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "Ø7.0 Implant 70-1190-PRA0057",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-gl-70-ia@gl-70",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "Ø7.0 Implant 70-1190-PRC0039",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-gl-60-dia@gl-60",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "Glidewell HT™ Digital Implant Analog - Ø6.0 Implant 70-1190-PRC0063",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-gl-prosdriver@gl-30",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "Glidewell HT Drivers",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-gl-prosdriver@gl-3543",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "Glidewell HT Drivers",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-gl-prosdriver@gl-50",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "Glidewell HT Drivers",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-gl-prosdriver@gl-60",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "Glidewell HT Drivers",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-gl-prosdriver@gl-70",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "Glidewell HT Drivers",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-sft-ex-30@si-ex-ip",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "SFT-EX-30 LAD-IP",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-lad-ip@si-ex-ip",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "SFT-EX-30 LAD-IP",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-si-tibs-ip@si-ex-ip",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "SI IP Narrow Ti-Base (TIBS) “SFT-EX-30”",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-si-sib-ip@si-ex-ip",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "SI IP Si-Base (SIB) “SFT-EX-30”",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-sft-ex-34@si-ex-ibn",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "SFT-EX-34 LAD-IBN",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-lad-ibn@si-ex-ibn",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "SFT-EX-34 LAD-IBN",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-si-tib-ibn@si-ex-ibn",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "SI IBN Ti-Base (TIB) “SFT-EX-34”",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-si-sib-ibn@si-ex-ibn",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "SI IBN Si-Base (SIB) “SFT-EX-34”",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-sft-ex-40@si-ex-ib",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "SFT-EX-40 LAD-IB",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-lad-ib@si-ex-ib",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "SFT-EX-40 LAD-IB",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-si-tib-ib@si-ex-ib",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "SI IB Ti-Base (TIB) “SFT-EX-40”",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-si-sib-ib@si-ex-ib",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "SI IB Si-Base (SIB) “SFT-EX-40”",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-sft-ex-50@si-ex-ba",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "SFT-EX-50 LAD-BA",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-si-tib-ba@si-ex-ba",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "SI BA Ti-Base (TIB) “SFT-EX-50”",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-si-sib-ba@si-ex-ba",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "SI BA Si-Base (SIB) “SFT-EX-50”",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-sft-ex-60@si-ex-bbb",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "SFT-EX-60 LAD-BBB",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-lad-bbb@si-ex-bbb",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "SFT-EX-60 LAD-BBB",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-si-tib-bbb@si-ex-bbb",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "SI BBB Ti-Base (TIB) “SFT-EX-60”",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-si-sib-bbb@si-ex-bbb",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "SI BBB Si-Base (SIB) “SFT-EX-60”",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-sft-dc3@si-dc3",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "SFT-DC3 LAD-DC3",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-lad-dc3@si-dc3",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "SFT-DC3 LAD-DC3",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-si-tibs-dc3@si-dc3",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "SI DC3 Narrow Ti-Base (TIBS) “SFT-DC3”",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-si-sib-dc3@si-dc3",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "SI DC3 Si-Base (SIB) “SFT-DC3”",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-sft-dc4@si-dc4",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "SFT-DC4 LAD-DC4",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-sft-dc4@si-dcr5",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "SFT-DC4 LAD-DCR5",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-lad-dc4@si-dc4",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "SFT-DC4 LAD-DC4",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-si-tib-dc4@si-dc4",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "SI DC4 Ti-Base (TIB) “SFT-DC4”",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-si-tibs-dc4@si-dc4",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "SI DC4 Narrow Ti-Base (TIBS) “SFT-DC4”",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-si-sib-dc4@si-dc4",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "SI DC4 Si-Base (SIB) “SFT-DC4”",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-sft-dc5@si-dc5",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "SFT-DC5 LAD-DC5",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-lad-dc5@si-dc5",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "SFT-DC5 LAD-DC5",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-si-tib-dc5@si-dc5",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "SI DC5 Ti-Base (TIB) “SFT-DC5”",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-si-sib-dc5@si-dc5",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "SI DC5 Si-Base (SIB) “SFT-DC5”",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-lad-dcr5@si-dcr5",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "SFT-DC4 LAD-DCR5",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-si-tib-dcr5@si-dcr5",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "SI DCR5 Ti-Base (TIB) “SFT-DC4”",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-si-sib-dcr5@si-dcr5",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "SI DCR5 Si-Base (SIB) “SFT-DC4”",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-sft-m@si-m-std",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "SFT-M LAD-M",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-sft-m@si-m-p45",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "SFT-M LAD-M-P45",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-sft-m@si-pro-std",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "SFT-M LAD-M",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-sft-m@si-pro-pm",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "SFT-M LAD-M-P45",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-lad-m@si-m-std",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "SFT-M LAD-M",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-lad-m@si-pro-std",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "SFT-M LAD-M",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-si-tib-m@si-m-std",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "SI M Ti-Base (TIB) \"SFT-M\"",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-si-tib-m@si-pro-std",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "SI M Ti-Base (TIB) “SFT-M”",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-si-sib-m@si-m-std",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "SI M Si-Base (SIB) “SFT-M”",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-si-sib-m@si-pro-std",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "SI M Si-Base (SIB) “SFT-M”",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-lad-m-p45@si-m-p45",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "SFT-M LAD-M-P45",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-lad-m-p45@si-pro-pm",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "SFT-M LAD-M-P45",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-si-tib-m-p45@si-m-p45",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "SI M-P45 Ti-Base (TIB) “SFT-M”",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-si-tib-m-p45@si-pro-pm",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "SI M-P45 Ti-Base (TIB) “SFT-M”",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-si-sib-m-p45@si-m-p45",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "SI M-P45 Si-Base (SIB) “SFT-M”",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-si-sib-m-p45@si-pro-pm",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "SI M-P45 Si-Base (SIB) “SFT-M”",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-sft-pro3@si-pro-n",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "SFT-PRO3 LAD-3M",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-lad-3m@si-pro-n",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "SFT-PRO3 LAD-3M",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-si-tibs-3m@si-pro-n",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "SI 3M Narrow Ti-Base (TIBS) “SFT-PRO3”",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-si-sib-3m@si-pro-n",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "SI 3M Si-Base (SIB) “SFT-PRO3”",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-sft-z@si-pro-w",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "SFT-Z LAD-Z",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-lad-z@si-pro-w",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "SFT-Z LAD-Z",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-sft-sp@si-sp-std",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "SFT-SP LAD-SP",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-sft-sp@si-sp-pm",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "SFT-SP LAD-SP-PM",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-lad-sp@si-sp-std",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "SFT-SP LAD-SP",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-si-tib-sp@si-sp-std",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "SI SP Ti-Base (TIB) “SFT-SP”",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-si-sib-sp@si-sp-std",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "SI SP-PM Si-Base (SIB) “SFT-SP”",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-lad-sp-pm@si-sp-pm",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "SFT-SP LAD-SP-PM",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-si-tib-sp-pm@si-sp-pm",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "SI SP Ti-Base (TIB) “SFT-SP”",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-si-sib-sp-pm@si-sp-pm",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "SI SP-PM Si-Base (SIB) “SFT-SP”",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-si-tibs-sp@si-sp-std",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "TIBS-SP TIBS-SP-C1.5 TIBS-SP-C3",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-si-drv-122@si-ex-ip",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "I-HD-S/M/L I-HHD-22S/M/L I-WI-22S/M/L",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-si-drv-122@si-ex-ibn",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "I-HD-S/M/L I-HHD-22S/M/L I-WI-22S/M/L",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-si-drv-122@si-ex-ib",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "I-HD-S/M/L I-HHD-22S/M/L I-WI-22S/M/L",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-si-drv-122@si-ex-ba",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "I-HD-S/M/L I-HHD-22S/M/L I-WI-22S/M/L",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-si-drv-122@si-ex-bbb",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "I-HD-S/M/L I-HHD-22S/M/L I-WI-22S/M/L",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-si-drv-122@si-dc3",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "I-HD-S/M/L I-HHD-22S/M/L I-WI-22S/M/L",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-si-drv-122@si-dc4",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "I-HD-S/M/L I-HHD-22S/M/L I-WI-22S/M/L",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-si-drv-122@si-dc5",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "I-HD-S/M/L I-HHD-22S/M/L I-WI-22S/M/L",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-si-drv-122@si-dcr5",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "I-HD-S/M/L I-HHD-22S/M/L I-WI-22S/M/L",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-si-drv-122@si-sp-std",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "I-HD-S/M/L I-HHD-22S/M/L I-WI-22S/M/L",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-si-drv-122@si-sp-pm",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "I-HD-S/M/L I-HHD-22S/M/L I-WI-22S/M/L",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-si-drv-univ@si-ex-ip",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "I-HD-22U-S/M/L",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-si-drv-univ@si-ex-ibn",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "I-HD-22U-S/M/L",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-si-drv-univ@si-ex-ib",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "I-HD-22U-S/M/L",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-si-drv-univ@si-ex-ba",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "I-HD-22U-S/M/L",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-si-drv-univ@si-ex-bbb",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "I-HD-22U-S/M/L",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-si-drv-univ@si-dc3",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "universal drivers are compatible with both 1.22 and 1.27 hex screws:",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-si-drv-univ@si-dc4",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "universal drivers are compatible with both 1.22 and 1.27 hex screws:",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-si-drv-univ@si-dc5",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "universal drivers are compatible with both 1.22 and 1.27 hex screws:",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-si-drv-univ@si-dcr5",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "universal drivers are compatible with both 1.22 and 1.27 hex screws:",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-si-drv-univ@si-m-std",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "Universal 1.22/1.27",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-si-drv-univ@si-m-p45",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "Universal 1.22/1.27",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-bsb-max-skybase@bsb-max-np",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "SKY-Base Titanium Base Abutment, 1mm collar, NP (includes abutment screw)",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-bsb-max-skybase@bsb-forte-np",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "SKY-Base Titanium Base Abutment, 1mm collar, NP (includes abutment screw)",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-bsb-max-miniskybase@bsb-max-np",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "Mini SKY-Base Titanium Base Abutment, .6 collar, NP",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-bsb-max-miniskybase@bsb-forte-np",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "Mini SKY-Base Titanium Base Abutment, .6 collar, NP",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-bsb-max-dsb@bsb-max-np",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "Digital Scan Body, Short, NP",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-bsb-max-dsb@bsb-forte-np",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "Digital Scan Body, Short, NP",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-bsb-max-dess-sb@bsb-max-np",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "DESS Digital Scan Body, Max NP",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-bsb-max-dess-sb@bsb-forte-np",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "DESS Digital Scan Body, Max NP",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-bsb-max-analog@bsb-max-np",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "Implant Level Analog, NP, Scannable",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-bsb-max-analog@bsb-forte-np",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "Implant Level Analog, NP, Scannable",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-bsb-conus-30-skybase@bsb-conus-30",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "SKY-Base Titanium Base Abutment, 1mm collar, Conus 3.0 Platform",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-bsb-conus-30-dess-sb@bsb-conus-30",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "DESS Scan Body, Conus 3.0 Platform",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-bsb-conus-3540-skybase@bsb-conus-3540",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "SKY-Base Titanium Base Abutment, 1mm collar, Conus 3.5/4.0 Platform",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-bsb-conus-3540-dess-sb@bsb-conus-3540",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "DESS Scan Body, Conus 3.5/4.0 Platform (Aqua)",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-bsb-conus-4550-skybase@bsb-conus-4550",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "SKY-Base Titanium Base Abutment, 1mm collar, Conus 4.5/5.0 Platform",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-bsb-conus-4550-dess-sb@bsb-conus-4550",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "DESS Scan Body, Conus 4.5/5.0 (Lilac)",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-bsb-conus-opticstb@bsb-conus-30",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "Scan Body for SKY-Base Titanium Base Abutments (requires SKY-Base Titanium Base Abutment above)",
+   "via": "bulk after spot check of 40"
+  },
+  {
+   "key": "fit:inst-bsb-conus-opticstb@bsb-conus-3540",
+   "decision": "confirmed",
+   "date": "2026-11-29",
+   "quote": "Scan Body for SKY-Base Titanium Base Abutments (requires SKY-Base Titanium Base Abutment above)",
+   "via": "bulk after spot check of 40"
   }
  ]
 }

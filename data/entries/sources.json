@@ -275,5 +275,86 @@
   "documentVersionOrDate": "2022/2023",
   "textFile": "sources/text/012adb63911f-452.200-en_interactive.pdf.txt",
   "staleFlag": "Older catalog (2022/2023). Used only to cross-check the 2026 Straumann documents (Max, 2026-11-29)."
+ },
+ {
+  "id": "src-jd-evoplus-us",
+  "title": "JDEvolution Plus US Product Catalogue",
+  "publisher": "JDentalCare S.r.l.",
+  "url": "https://jdentalcare.com/public/Cataloghi/US/JDEvolution-Plus_US_Product-Catalogue.pdf",
+  "documentVersionOrDate": "REV.04, 2026-10-06",
+  "textFile": "sources/text/8d31788568fb-JDEvolution-Plus_US_Product-Catalogue.pdf.txt",
+  "staleFlag": null
+ },
+ {
+  "id": "src-jd-icon-us",
+  "title": "JDIcon US Product Catalogue",
+  "publisher": "JDentalCare S.r.l.",
+  "url": "https://jdentalcare.com/public/Cataloghi/US/JDIcon_US_Product-Catalogue.pdf",
+  "documentVersionOrDate": "REV.01, 2026-01-01",
+  "textFile": "sources/text/e87c8a3162b5-JDIcon_US_Product-Catalogue.pdf.txt",
+  "staleFlag": null
+ },
+ {
+  "id": "src-jd-iconplus-us",
+  "title": "JDIcon Plus US Product Catalogue",
+  "publisher": "JDentalCare S.r.l.",
+  "url": "https://jdentalcare.com/public/Cataloghi/US/JDIcon-Plus_US_Product-Catalogue.pdf",
+  "documentVersionOrDate": "REV.00, 2025-03-20",
+  "textFile": "sources/text/e737af828cff-JDIcon-Plus_US_Product-Catalogue.pdf.txt",
+  "staleFlag": null
+ },
+ {
+  "id": "src-jd-iconultras",
+  "title": "JDIcon Ultra S Product Catalogue (EN)",
+  "publisher": "JDentalCare S.r.l.",
+  "url": "https://jdentalcare.com/public/Cataloghi/EN/JDIcon-Ultra-S_Product-Catalogue.pdf",
+  "documentVersionOrDate": "REV.31, 2026-09-11",
+  "textFile": "sources/text/4493261f5d19-JDIcon-Ultra-S_Product-Catalogue.pdf.txt",
+  "staleFlag": null
+ },
+ {
+  "id": "src-jd-evos325-us",
+  "title": "JDEvolution S D 3.25 US Product Catalogue",
+  "publisher": "JDentalCare S.r.l.",
+  "url": "https://jdentalcare.com/public/Cataloghi/US/JDEvolution-S-D-3.25_US_Product-Catalogue.pdf",
+  "documentVersionOrDate": "REV.01, 2026-01-01",
+  "textFile": "sources/text/4f4a965f8c4f-JDEvolution-S-D-3.25_US_Product-Catalogue.pdf.txt",
+  "staleFlag": null
+ },
+ {
+  "id": "src-jd-evos",
+  "title": "JDEvolution S Product Catalogue (EN)",
+  "publisher": "JDentalCare S.r.l.",
+  "url": "https://jdentalcare.com/public/Cataloghi/EN/JDEvolution-S_Product-Catalogue.pdf",
+  "documentVersionOrDate": "REV.46, 2026-10-16",
+  "textFile": "sources/text/95ca99f34b53-JDEvolution-S_Product-Catalogue.pdf.txt",
+  "staleFlag": null
+ },
+ {
+  "id": "src-jd-evo",
+  "title": "JDEvolution Product Catalogue (EN)",
+  "publisher": "JDentalCare S.r.l.",
+  "url": "https://jdentalcare.com/public/Cataloghi/EN/JDEvolution_Product-Catalogue.pdf",
+  "documentVersionOrDate": "REV.41, 2026-09-02",
+  "textFile": "sources/text/971789f95c8f-JDEvolution_Product-Catalogue.pdf.txt",
+  "staleFlag": null
+ },
+ {
+  "id": "src-jd-nex",
+  "title": "JDNeX Product Catalogue (EN)",
+  "publisher": "JDentalCare S.r.l.",
+  "url": "https://jdentalcare.com/public/Cataloghi/EN/JDNeX_Product-Catalogue.pdf",
+  "documentVersionOrDate": "REV.05, 2026-10-16",
+  "textFile": "sources/text/6114242325e4-JDNeX_Product-Catalogue.pdf.txt",
+  "staleFlag": null
+ },
+ {
+  "id": "src-jd-octa",
+  "title": "JDOcta Product Catalogue (EN)",
+  "publisher": "JDentalCare S.r.l.",
+  "url": "https://jdentalcare.com/public/Cataloghi/EN/JDOcta_Product-Catalogue.pdf",
+  "documentVersionOrDate": "REV.06, 2026-04-20",
+  "textFile": "sources/text/5edfb9f54019-JDOcta_Product-Catalogue.pdf.txt",
+  "staleFlag": null
  }
 ]

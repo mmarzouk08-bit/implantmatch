@@ -1,0 +1,1597 @@
+{
+ "connections": [
+  {
+   "id": "conn-jd-evo",
+   "name": "JD internal hexagon (JDEvolution, JDEvolution Plus)",
+   "type": "internal-hex",
+   "claim": {
+    "src": "src-jd-evoplus-us",
+    "page": 1,
+    "quote": "hexagonal connection",
+    "extraSrc": [
+     {
+      "src": "src-jd-evo",
+      "page": 2,
+      "quote": "Dual system conical connection"
+     }
+    ],
+    "note": "Catalog cover: \"hexagonal connection\". The JDEvolution catalog also says \"Dual system conical connection internal hexagonal\". Abutment interface 3.4 mm for all diameters (spec table)."
+   }
+  },
+  {
+   "id": "conn-jd-evos",
+   "name": "JD internal hexagon, narrow (JDEvolution S)",
+   "type": "internal-hex",
+   "claim": {
+    "src": "src-jd-evos325-us",
+    "page": 1,
+    "quote": "hexagonal connection",
+    "note": "Abutment interface 3.0 mm (spec table), different from JDEvolution / JDEvolution Plus (3.4 mm)."
+   }
+  },
+  {
+   "id": "conn-jd-icon",
+   "name": "JD conical with hexagon (JDIcon)",
+   "type": "conical-hex",
+   "claim": {
+    "src": "src-jd-icon-us",
+    "page": 2,
+    "quote": "The hexagonal interlocking provides a choice of six different abutment positions",
+    "extraSrc": [
+     {
+      "src": "src-jd-icon-us",
+      "page": 2,
+      "quote": "The internal conical connection also allows for platform shifting."
+     }
+    ]
+   }
+  },
+  {
+   "id": "conn-jd-iconplus",
+   "name": "JD Morse taper (JDIcon Plus)",
+   "type": "conical",
+   "claim": {
+    "src": "src-jd-iconplus-us",
+    "page": 2,
+    "quote": "MORSE TAPER CONNECTION",
+    "note": "JD calls it a frictional Morse taper connection. The catalog does not describe the anti-rotation feature; engaging parts exist."
+   }
+  },
+  {
+   "id": "conn-jd-iconultras",
+   "name": "JD conical, 2.75 mm (JDIcon Ultra S)",
+   "type": "conical",
+   "claim": {
+    "src": "src-jd-iconultras",
+    "page": 2,
+    "quote": "is a two-piece implant with 2.75mm diameter and internal conical connection."
+   }
+  },
+  {
+   "id": "conn-jd-nex",
+   "name": "JD 16° conical (JDNeX)",
+   "type": "conical",
+   "claim": {
+    "src": "src-jd-nex",
+    "page": 2,
+    "quote": "16° Conical Connection"
+   }
+  },
+  {
+   "id": "conn-jd-octa",
+   "name": "JD internal octagon (JDOcta)",
+   "type": "octagon",
+   "claim": {
+    "src": "src-jd-octa",
+    "page": 2,
+    "quote": "octagon for anti-rotation",
+    "extraSrc": [
+     {
+      "src": "src-jd-octa",
+      "page": 2,
+      "quote": "and 8° internal taper"
+     }
+    ],
+    "note": "Tissue-level, RN and WN platforms, similar in concept to Straumann synOcta. No document found that says JDOcta and Straumann parts are interchangeable."
+   }
+  }
+ ],
+ "systems": [
+  {
+   "id": "sys-jd-evoplus",
+   "manufacturer": "JDentalCare (JD)",
+   "line": "JDEvolution Plus",
+   "productStatus": "current",
+   "level": "bone-level",
+   "connectionId": "conn-jd-evo",
+   "claims": [
+    {
+     "src": "src-jd-evoplus-us",
+     "page": 2,
+     "quote": "The JDEvolution Plus dental implants are available in the diameters and lengths shown in the following table",
+     "note": "Current US catalog REV.04 (2026)."
+    }
+   ],
+   "notes": "One prosthetic connection for every diameter (abutment interface 3.4 mm). Also the JDEvolution Plus T variant (Ø 4.0).",
+   "platforms": [
+    {
+     "id": "jd-evoplus",
+     "label": "Single platform for all diameters (JDEvolution hex, 3.4 mm interface)",
+     "claim": {
+      "src": "src-jd-evoplus-us",
+      "page": 2,
+      "quote": "Single prosthetic connection for all diameters"
+     },
+     "implantDiameters": [
+      {
+       "mm": "3.7",
+       "src": "src-jd-evoplus-us",
+       "page": 3,
+       "quote": "EV37080: JDEvolution Plus Ø 3.7 L 8"
+      },
+      {
+       "mm": "4.0",
+       "src": "src-jd-evoplus-us",
+       "page": 3,
+       "quote": "EV40080: JDEvolution Plus Ø 4.0 L 8"
+      },
+      {
+       "mm": "4.3",
+       "src": "src-jd-evoplus-us",
+       "page": 3,
+       "quote": "EV43080: JDEvolution Plus Ø 4.3 L 8"
+      },
+      {
+       "mm": "5.0",
+       "src": "src-jd-evoplus-us",
+       "page": 3,
+       "quote": "EV50080: JDEvolution Plus Ø 5.0 L 8"
+      },
+      {
+       "mm": "6.0",
+       "src": "src-jd-evoplus-us",
+       "page": 3,
+       "quote": "EV60080: JDEvolution Plus Ø 6.0 L 8"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sys-jd-evo",
+   "manufacturer": "JDentalCare (JD)",
+   "line": "JDEvolution",
+   "productStatus": "current",
+   "level": "bone-level",
+   "connectionId": "conn-jd-evo",
+   "claims": [
+    {
+     "src": "src-jd-evo",
+     "page": 2,
+     "quote": "The JDEvolution dental implants are available in the diameters and lengths shown in the following table",
+     "note": "Current EN catalog REV.41 (2026)."
+    }
+   ],
+   "notes": "Uses the same scan body, replicas and drivers (same article codes) as JDEvolution Plus.",
+   "platforms": [
+    {
+     "id": "jd-evo",
+     "label": "Single platform for all diameters (JDEvolution hex, 3.4 mm interface)",
+     "claim": {
+      "src": "src-jd-evo",
+      "page": 2,
+      "quote": "Single prosthetic connection for",
+      "note": "The sentence continues \"all diameters\" in the next text column."
+     },
+     "implantDiameters": []
+    }
+   ]
+  },
+  {
+   "id": "sys-jd-evos",
+   "manufacturer": "JDentalCare (JD)",
+   "line": "JDEvolution S (Ø 3.2 / 3.25)",
+   "productStatus": "current",
+   "level": "bone-level",
+   "connectionId": "conn-jd-evos",
+   "claims": [
+    {
+     "src": "src-jd-evos325-us",
+     "page": 2,
+     "quote": "Single prosthetic connection to make the stock management easier.",
+     "note": "Current US catalog REV.01 (2026) names the diameter 3.25; the EN catalog names the same codes Ø 3.2."
+    }
+   ],
+   "notes": "Narrow implant with its own connection (abutment interface 3.0 mm); its parts are not the JDEvolution / Plus parts.",
+   "platforms": [
+    {
+     "id": "jd-evos",
+     "label": "Narrow platform (JDEvolution S, 3.0 mm interface)",
+     "claim": {
+      "src": "src-jd-evos325-us",
+      "page": 2,
+      "quote": "Ø 3.25 3.2 3.0",
+      "note": "Spec row: implant Ø 3.25, platform Ø 3.2, abutment interface 3.0.",
+      "extraSrc": [
+       {
+        "src": "src-jd-evos",
+        "page": 2,
+        "quote": "Ø 3,2 8, 10, 11.5, 13, 15 2.8 3.2 3.0"
+       }
+      ]
+     },
+     "implantDiameters": [
+      {
+       "mm": "3.25",
+       "src": "src-jd-evos325-us",
+       "page": 3,
+       "quote": "EV32080 JDEvolution S Ø 3.25 L 8"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sys-jd-icon",
+   "manufacturer": "JDentalCare (JD)",
+   "line": "JDIcon",
+   "productStatus": "current",
+   "level": "bone-level",
+   "connectionId": "conn-jd-icon",
+   "claims": [
+    {
+     "src": "src-jd-icon-us",
+     "page": 3,
+     "quote": "The JDIcon dental implants are available in the diameters and lengths shown in the following table",
+     "note": "Current US catalog REV.01 (2026)."
+    }
+   ],
+   "platforms": [
+    {
+     "id": "jd-icon",
+     "label": "Single platform for all diameters (JDIcon)",
+     "claim": {
+      "src": "src-jd-icon-us",
+      "page": 2,
+      "quote": "Single prosthetic connection"
+     },
+     "implantDiameters": [
+      {
+       "mm": "3.9",
+       "src": "src-jd-icon-us",
+       "page": 4,
+       "quote": "IC39100 JDIcon Ø 3.9 L 10"
+      },
+      {
+       "mm": "4.3",
+       "src": "src-jd-icon-us",
+       "page": 4,
+       "quote": "IC43100 JDIcon Ø 4.3 L 10"
+      },
+      {
+       "mm": "5.0",
+       "src": "src-jd-icon-us",
+       "page": 4,
+       "quote": "IC50100 JDIcon Ø 5.0 L 10"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sys-jd-iconplus",
+   "manufacturer": "JDentalCare (JD)",
+   "line": "JDIcon Plus",
+   "productStatus": "current",
+   "level": "bone-level",
+   "connectionId": "conn-jd-iconplus",
+   "claims": [
+    {
+     "src": "src-jd-iconplus-us",
+     "page": 3,
+     "quote": "The JDIcon Plus dental implants are available in the diameters and lengths shown in the following table",
+     "note": "US catalog REV.00 (2025)."
+    }
+   ],
+   "notes": "The JDIcon Plus catalog lists the same scan body and implant replica codes as JDIcon (ICSBCEC), and some TiBase codes with a different printed diameter; see the part notes.",
+   "platforms": [
+    {
+     "id": "jd-iconplus",
+     "label": "Single platform for all diameters (JDIcon Plus)",
+     "claim": {
+      "src": "src-jd-iconplus-us",
+      "page": 2,
+      "quote": "Single prosthetic connection to make the stock management easier"
+     },
+     "implantDiameters": [
+      {
+       "mm": "3.7",
+       "src": "src-jd-iconplus-us",
+       "page": 3,
+       "quote": "IC37080. JDIcon Plus Ø 3,7 L 8"
+      },
+      {
+       "mm": "4.3",
+       "src": "src-jd-iconplus-us",
+       "page": 3,
+       "quote": "IC43080. JDIcon Plus Ø 4,3 L 8"
+      },
+      {
+       "mm": "5.0",
+       "src": "src-jd-iconplus-us",
+       "page": 3,
+       "quote": "IC50080. JDIcon Plus Ø 5,0 L 8"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sys-jd-iconultras",
+   "manufacturer": "JDentalCare (JD)",
+   "line": "JDIcon Ultra S (Ø 2.75)",
+   "productStatus": "current",
+   "level": "bone-level",
+   "connectionId": "conn-jd-iconultras",
+   "claims": [
+    {
+     "src": "src-jd-iconultras",
+     "page": 2,
+     "quote": "The JDIcon Ultra S dental implants are availa",
+     "note": "EN catalog REV.31 (2026)."
+    }
+   ],
+   "platforms": [
+    {
+     "id": "jd-iconultras",
+     "label": "2.75 mm (JDIcon Ultra S)",
+     "claim": {
+      "src": "src-jd-iconultras",
+      "page": 2,
+      "quote": "Ø 2,75 8, 10, 11.5, 13, 15 2.0 2.75 2.3",
+      "note": "Spec row: implant Ø 2.75, platform Ø 2.75, abutment interface 2.3."
+     },
+     "implantDiameters": [
+      {
+       "mm": "2.75",
+       "src": "src-jd-iconultras",
+       "page": 3,
+       "quote": "IC27080 JDIcon Ultra S Ø 2.75 L 8"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sys-jd-nex",
+   "manufacturer": "JDentalCare (JD)",
+   "line": "JDNeX",
+   "productStatus": "current",
+   "level": "bone-level",
+   "connectionId": "conn-jd-nex",
+   "claims": [
+    {
+     "src": "src-jd-nex",
+     "page": 1,
+     "quote": "eXtend your possibilities",
+     "note": "EN catalog REV.05 (2026)."
+    }
+   ],
+   "platforms": [
+    {
+     "id": "jd-nex",
+     "label": "Single platform Ø 3.0 (JDNeX)",
+     "claim": {
+      "src": "src-jd-nex",
+      "page": 2,
+      "quote": "Single prosthetic platform Ø3.0 mm across"
+     },
+     "implantDiameters": [
+      {
+       "mm": "3.5",
+       "src": "src-jd-nex",
+       "page": 3,
+       "quote": "NE35080 JDNeX Ø 3.5 L 8"
+      },
+      {
+       "mm": "3.75",
+       "src": "src-jd-nex",
+       "page": 3,
+       "quote": "NE37080 JDNeX Ø 3.75 L 8"
+      },
+      {
+       "mm": "4.0",
+       "src": "src-jd-nex",
+       "page": 3,
+       "quote": "NE40080 JDNeX Ø 4.0 L 8"
+      },
+      {
+       "mm": "4.3",
+       "src": "src-jd-nex",
+       "page": 3,
+       "quote": "NE43080 JDNeX Ø 4.3 L 8"
+      },
+      {
+       "mm": "5.0",
+       "src": "src-jd-nex",
+       "page": 3,
+       "quote": "NE50080 JDNeX Ø 5.0 L 8"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sys-jd-octa",
+   "manufacturer": "JDentalCare (JD)",
+   "line": "JDOcta",
+   "productStatus": "current",
+   "level": "tissue-level",
+   "connectionId": "conn-jd-octa",
+   "claims": [
+    {
+     "src": "src-jd-octa",
+     "page": 2,
+     "quote": "JDOcta dental implant is designed for the one-stage surgery",
+     "note": "EN catalog REV.06 (2026)."
+    }
+   ],
+   "platforms": [
+    {
+     "id": "jd-octa-rn",
+     "label": "RN (JDOcta)",
+     "claim": {
+      "src": "src-jd-octa",
+      "page": 4,
+      "quote": "OC37080 JDOcta RN Ø 3.7 L 8"
+     },
+     "implantDiameters": [
+      {
+       "mm": "3.7",
+       "src": "src-jd-octa",
+       "page": 4,
+       "quote": "OC37080 JDOcta RN Ø 3.7 L 8"
+      },
+      {
+       "mm": "4.3",
+       "src": "src-jd-octa",
+       "page": 4,
+       "quote": "OC43080 JDOcta RN Ø 4.3 L 8"
+      }
+     ]
+    },
+    {
+     "id": "jd-octa-wn",
+     "label": "WN (JDOcta)",
+     "claim": {
+      "src": "src-jd-octa",
+      "page": 4,
+      "quote": "OC50080 JDOcta WN Ø 5.0 L 8"
+     },
+     "implantDiameters": [
+      {
+       "mm": "5.0",
+       "src": "src-jd-octa",
+       "page": 4,
+       "quote": "OC50080 JDOcta WN Ø 5.0 L 8"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "instruments": [
+  {
+   "id": "inst-jd-evo-scanbody",
+   "kind": "scan-body",
+   "name": "ScanBody Engaging (JDEvolution / JDEvolution Plus)",
+   "manufacturer": "JDentalCare (JD)",
+   "articleNumbers": [
+    "EVSBCEC"
+   ],
+   "fitsConnectionIds": [
+    "conn-jd-evo"
+   ],
+   "fits": [
+    {
+     "sys": "sys-jd-evoplus",
+     "plat": "jd-evoplus",
+     "src": "src-jd-evoplus-us",
+     "page": 7,
+     "section": null,
+     "quote": "EVSBCEC: ScanBody Engaging JDEvolution Plus"
+    },
+    {
+     "sys": "sys-jd-evo",
+     "plat": "jd-evo",
+     "src": "src-jd-evo",
+     "page": 7,
+     "section": null,
+     "quote": "EVSBCEC ScanBody Engaging JDEvolution"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "inst-jd-evo-scanpost",
+   "kind": "scan-body",
+   "name": "ScanPost (JDEvolution / JDEvolution Plus)",
+   "manufacturer": "JDentalCare (JD)",
+   "articleNumbers": [
+    "EVSCPC"
+   ],
+   "fitsConnectionIds": [
+    "conn-jd-evo"
+   ],
+   "fits": [
+    {
+     "sys": "sys-jd-evoplus",
+     "plat": "jd-evoplus",
+     "src": "src-jd-evoplus-us",
+     "page": 7,
+     "section": null,
+     "quote": "EVSCPC: ScanPost JDEvolution Plus"
+    },
+    {
+     "sys": "sys-jd-evo",
+     "plat": "jd-evo",
+     "src": "src-jd-evo",
+     "page": 7,
+     "section": null,
+     "quote": "EVSCPC ScanPost JDEvolution"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "inst-jd-evo-replica-cadcam",
+   "kind": "analog",
+   "name": "Implant Replica CAD CAM New (JDEvolution / JDEvolution Plus, printed model)",
+   "manufacturer": "JDentalCare (JD)",
+   "articleNumbers": [
+    "EVANCN"
+   ],
+   "fitsConnectionIds": [
+    "conn-jd-evo"
+   ],
+   "fits": [
+    {
+     "sys": "sys-jd-evoplus",
+     "plat": "jd-evoplus",
+     "src": "src-jd-evoplus-us",
+     "page": 8,
+     "section": null,
+     "quote": "EVANCN: Implant Replica CAD CAM New JDEvolution Plus"
+    },
+    {
+     "sys": "sys-jd-evo",
+     "plat": "jd-evo",
+     "src": "src-jd-evo",
+     "page": 7,
+     "section": null,
+     "quote": "EVANCN Implant Replica CAD CAM New JDEvolution"
+    }
+   ],
+   "note": "JD calls it the CAD CAM replica; the plain Implant Replica EVAN is for stone models."
+  },
+  {
+   "id": "inst-jd-evo-replica",
+   "kind": "analog",
+   "name": "Implant Replica (JDEvolution / JDEvolution Plus)",
+   "manufacturer": "JDentalCare (JD)",
+   "articleNumbers": [
+    "EVAN"
+   ],
+   "fitsConnectionIds": [
+    "conn-jd-evo"
+   ],
+   "fits": [
+    {
+     "sys": "sys-jd-evoplus",
+     "plat": "jd-evoplus",
+     "src": "src-jd-evoplus-us",
+     "page": 9,
+     "section": null,
+     "quote": "EVAN: Implant Replica JDEvolution Plus"
+    },
+    {
+     "sys": "sys-jd-evo",
+     "plat": "jd-evo",
+     "src": "src-jd-evo",
+     "page": 8,
+     "section": null,
+     "quote": "EVAN Implant Replica JDEvolution"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "inst-jd-evoplus-interface",
+   "kind": "ti-base",
+   "name": "Interface Engaging / Non Engaging (JDEvolution Plus)",
+   "manufacturer": "JDentalCare (JD)",
+   "articleNumbers": [
+    "EVINTEC",
+    "EVINTNEC"
+   ],
+   "fitsConnectionIds": [
+    "conn-jd-evo"
+   ],
+   "fits": [
+    {
+     "sys": "sys-jd-evoplus",
+     "plat": "jd-evoplus",
+     "src": "src-jd-evoplus-us",
+     "page": 7,
+     "section": null,
+     "quote": "EVINTEC: Interface Engaging JDEvolution Plus",
+     "extraSrc": [
+      {
+       "src": "src-jd-evoplus-us",
+       "page": 7,
+       "quote": "EVINTNEC: Interface Non Engaging JDEvolution Plus"
+      }
+     ]
+    }
+   ],
+   "note": "JD calls its ti-base an \"Interface\" in this catalog."
+  },
+  {
+   "id": "inst-jd-evo-interface",
+   "kind": "ti-base",
+   "name": "Interface Engaging / Non Engaging (JDEvolution)",
+   "manufacturer": "JDentalCare (JD)",
+   "articleNumbers": [
+    "70286C",
+    "70550C"
+   ],
+   "fitsConnectionIds": [
+    "conn-jd-evo"
+   ],
+   "fits": [
+    {
+     "sys": "sys-jd-evo",
+     "plat": "jd-evo",
+     "src": "src-jd-evo",
+     "page": 7,
+     "section": null,
+     "quote": "70286C Interface Engaging JDEvolution",
+     "extraSrc": [
+      {
+       "src": "src-jd-evo",
+       "page": 7,
+       "quote": "70550C Interface Non Engaging JDEvolution"
+      }
+     ]
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "inst-jd-evo-tibase",
+   "kind": "ti-base",
+   "name": "TiBase Engaging / Non Engaging Ø4.25 (JDEvolution)",
+   "manufacturer": "JDentalCare (JD)",
+   "articleNumbers": [
+    "EVTIBC",
+    "EVTIBNEC",
+    "EVTIB15C",
+    "EVTIB15NEC",
+    "EVTIB30C",
+    "EVTIB30NEC"
+   ],
+   "fitsConnectionIds": [
+    "conn-jd-evo"
+   ],
+   "fits": [
+    {
+     "sys": "sys-jd-evo",
+     "plat": "jd-evo",
+     "src": "src-jd-evo",
+     "page": 7,
+     "section": null,
+     "quote": "EVTIBC TiBase Engaging Ø4.25 H 0.5 C 4.7 JDEvolution",
+     "extraSrc": [
+      {
+       "src": "src-jd-evo",
+       "page": 7,
+       "quote": "EVTIBNEC TiBase Non Engaging Ø4.25 H 0.5 C 4.7 JDEvolution"
+      }
+     ]
+    }
+   ],
+   "note": "Gingiva heights 0.5 / 1.5 / 3.0 mm."
+  },
+  {
+   "id": "inst-jd-evsdpf",
+   "kind": "driver",
+   "name": "Prosthetic Driver for JDTorque (EVSDPF, L 15-60)",
+   "manufacturer": "JDentalCare (JD)",
+   "articleNumbers": [
+    "EVSDPF15",
+    "EVSDPF20",
+    "EVSDPF25",
+    "EVSDPF35",
+    "EVSDPF60"
+   ],
+   "fitsConnectionIds": [
+    "conn-jd-evo",
+    "conn-jd-evos",
+    "conn-jd-icon",
+    "conn-jd-iconplus",
+    "conn-jd-iconultras"
+   ],
+   "fits": [
+    {
+     "sys": "sys-jd-evoplus",
+     "plat": "jd-evoplus",
+     "src": "src-jd-evoplus-us",
+     "page": 9,
+     "section": null,
+     "quote": "EVSDPF20: Prosthetic Driver for JDTorque L 20 JDEvolution Plus"
+    },
+    {
+     "sys": "sys-jd-evo",
+     "plat": "jd-evo",
+     "src": "src-jd-evo",
+     "page": 8,
+     "section": null,
+     "quote": "EVSDPF20 Prosthetic Driver for JDTorque L 20"
+    },
+    {
+     "sys": "sys-jd-evos",
+     "plat": "jd-evos",
+     "src": "src-jd-evos325-us",
+     "page": 5,
+     "section": null,
+     "quote": "EVSDPF20 Prosthetic Driver for JDTorque L 20"
+    },
+    {
+     "sys": "sys-jd-icon",
+     "plat": "jd-icon",
+     "src": "src-jd-icon-us",
+     "page": 7,
+     "section": null,
+     "quote": "EVSDPF20 Prosthetic Driver for JDTorque L 20"
+    },
+    {
+     "sys": "sys-jd-iconplus",
+     "plat": "jd-iconplus",
+     "src": "src-jd-iconplus-us",
+     "page": 7,
+     "section": null,
+     "quote": "EVSDPF20 Prosthetic Driver for JDTorque L 20"
+    },
+    {
+     "sys": "sys-jd-iconultras",
+     "plat": "jd-iconultras",
+     "src": "src-jd-iconultras",
+     "page": 5,
+     "section": null,
+     "quote": "EVSDPF20 Prosthetic Driver for JDTorque L 20"
+    }
+   ],
+   "note": "The same EVSDPF driver codes are listed in each JD line catalog. JDNeX also lists its own NESDPF drivers."
+  },
+  {
+   "id": "inst-jd-evos-scanbody",
+   "kind": "scan-body",
+   "name": "ScanBody Engaging (JDEvolution S)",
+   "manufacturer": "JDentalCare (JD)",
+   "articleNumbers": [
+    "ESSBCEC"
+   ],
+   "fitsConnectionIds": [
+    "conn-jd-evos"
+   ],
+   "fits": [
+    {
+     "sys": "sys-jd-evos",
+     "plat": "jd-evos",
+     "src": "src-jd-evos325-us",
+     "page": 4,
+     "section": null,
+     "quote": "ESSBCEC ScanBody Engaging JDEvolution S",
+     "extraSrc": [
+      {
+       "src": "src-jd-evos",
+       "page": 5,
+       "quote": "ESSBCEC ScanBody Engaging JDEvolution S"
+      }
+     ]
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "inst-jd-evos-tibase",
+   "kind": "ti-base",
+   "name": "TiBase Engaging / Non Engaging Ø4.25 (JDEvolution S)",
+   "manufacturer": "JDentalCare (JD)",
+   "articleNumbers": [
+    "ESTIBC",
+    "ESTIBNEC",
+    "ESTIB15C",
+    "ESTIB15NEC",
+    "ESTIB30C",
+    "ESTIB30NEC"
+   ],
+   "fitsConnectionIds": [
+    "conn-jd-evos"
+   ],
+   "fits": [
+    {
+     "sys": "sys-jd-evos",
+     "plat": "jd-evos",
+     "src": "src-jd-evos325-us",
+     "page": 4,
+     "section": null,
+     "quote": "ESTIBC TiBase Engaging Ø4.25 H 0.5 C 4.7 JDEvolution S",
+     "extraSrc": [
+      {
+       "src": "src-jd-evos325-us",
+       "page": 4,
+       "quote": "ESTIBNEC TiBase Non Engaging Ø4.25 H 0.5 C 4.7 JDEvolution S"
+      }
+     ]
+    }
+   ],
+   "note": "Gingiva heights 0.5 / 1.5 / 3.0 mm."
+  },
+  {
+   "id": "inst-jd-evos-tibase-long",
+   "kind": "ti-base",
+   "name": "TiBase Long Engaging / Non Engaging Ø3.5 (JDEvolution S)",
+   "manufacturer": "JDentalCare (JD)",
+   "articleNumbers": [
+    "ESTIBNC",
+    "ESTIBNENC",
+    "ESTIB15NC",
+    "ESTIB15NENC",
+    "ESTIB30NC",
+    "ESTIB30NENC"
+   ],
+   "fitsConnectionIds": [
+    "conn-jd-evos"
+   ],
+   "fits": [
+    {
+     "sys": "sys-jd-evos",
+     "plat": "jd-evos",
+     "src": "src-jd-evos325-us",
+     "page": 4,
+     "section": null,
+     "quote": "ESTIBNC TiBase Long Engaging Ø 3.5 H 0.5 C 7.7 JDEvolution S",
+     "extraSrc": [
+      {
+       "src": "src-jd-evos325-us",
+       "page": 4,
+       "quote": "ESTIBNENC TiBase Long Non Engaging Ø 3.5 H 0.5 C 7.7 JDEvolution S"
+      }
+     ]
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "inst-jd-evos-replica-cadcam",
+   "kind": "analog",
+   "name": "Implant Replica CAD CAM New (JDEvolution S, printed model)",
+   "manufacturer": "JDentalCare (JD)",
+   "articleNumbers": [
+    "ESANCN"
+   ],
+   "fitsConnectionIds": [
+    "conn-jd-evos"
+   ],
+   "fits": [
+    {
+     "sys": "sys-jd-evos",
+     "plat": "jd-evos",
+     "src": "src-jd-evos325-us",
+     "page": 4,
+     "section": null,
+     "quote": "ESANCN Implant Replica CAD CAM New JDEvolution S"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "inst-jd-evos-replica",
+   "kind": "analog",
+   "name": "Implant Replica (JDEvolution S)",
+   "manufacturer": "JDentalCare (JD)",
+   "articleNumbers": [
+    "ESAN"
+   ],
+   "fitsConnectionIds": [
+    "conn-jd-evos"
+   ],
+   "fits": [
+    {
+     "sys": "sys-jd-evos",
+     "plat": "jd-evos",
+     "src": "src-jd-evos325-us",
+     "page": 5,
+     "section": null,
+     "quote": "ESAN Implant Replica JDEvolution S"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "inst-jd-icon-scanbody",
+   "kind": "scan-body",
+   "name": "ScanBody Engaging (JDIcon / JDIcon Plus)",
+   "manufacturer": "JDentalCare (JD)",
+   "articleNumbers": [
+    "ICSBCEC"
+   ],
+   "fitsConnectionIds": [
+    "conn-jd-icon",
+    "conn-jd-iconplus"
+   ],
+   "fits": [
+    {
+     "sys": "sys-jd-icon",
+     "plat": "jd-icon",
+     "src": "src-jd-icon-us",
+     "page": 6,
+     "section": null,
+     "quote": "ICSBCEC ScanBody Engaging JDIcon"
+    },
+    {
+     "sys": "sys-jd-iconplus",
+     "plat": "jd-iconplus",
+     "src": "src-jd-iconplus-us",
+     "page": 6,
+     "section": null,
+     "quote": "ICSBCEC. ScanBody Engaging JDIcon Plus"
+    }
+   ],
+   "note": "Both the JDIcon and the JDIcon Plus catalogs list ICSBCEC for their line."
+  },
+  {
+   "id": "inst-jd-icon-tibase",
+   "kind": "ti-base",
+   "name": "TiBase Engaging / Non Engaging (JDIcon / JDIcon Plus)",
+   "manufacturer": "JDentalCare (JD)",
+   "articleNumbers": [
+    "ICTIBC",
+    "ICTIBNEC",
+    "ICTIB15C",
+    "ICTIB15NEC",
+    "ICTIB30C",
+    "ICTIB30NEC"
+   ],
+   "fitsConnectionIds": [
+    "conn-jd-icon",
+    "conn-jd-iconplus"
+   ],
+   "fits": [
+    {
+     "sys": "sys-jd-icon",
+     "plat": "jd-icon",
+     "src": "src-jd-icon-us",
+     "page": 6,
+     "section": null,
+     "quote": "ICTIBC TiBase Engaging Ø4.5 H 0.5 C 4.7 JDIcon",
+     "extraSrc": [
+      {
+       "src": "src-jd-icon-us",
+       "page": 6,
+       "quote": "ICTIBNEC TiBase Non Engaging Ø4.5 H 0.5 C 4.7 JDIcon"
+      }
+     ]
+    },
+    {
+     "sys": "sys-jd-iconplus",
+     "plat": "jd-iconplus",
+     "src": "src-jd-iconplus-us",
+     "page": 6,
+     "section": null,
+     "quote": "ICTIBC. TiBase Engaging Ø4.25 H 0.5 C 4.7 JDIcon Plus",
+     "extraSrc": [
+      {
+       "src": "src-jd-iconplus-us",
+       "page": 6,
+       "quote": "ICTIBNEC. TiBase Non Engaging Ø4.25 H 0.5 C 4.7 JDIcon Plus"
+      }
+     ]
+    }
+   ],
+   "note": "Same codes in both catalogs, but the JDIcon catalog prints Ø4.5 and the JDIcon Plus catalog prints Ø4.25. Check the size before ordering; listed for Max to review."
+  },
+  {
+   "id": "inst-jd-iconplus-tibase-long",
+   "kind": "ti-base",
+   "name": "TiBase Long Engaging / Non Engaging Ø4.4 (JDIcon Plus)",
+   "manufacturer": "JDentalCare (JD)",
+   "articleNumbers": [
+    "ICTIBNC",
+    "ICTIBNENC",
+    "ICTIB15NC",
+    "ICTIB15NENC",
+    "ICTIB30NC",
+    "ICTIB30NENC",
+    "ICTIB40NC",
+    "ICTIB40NENC"
+   ],
+   "fitsConnectionIds": [
+    "conn-jd-iconplus"
+   ],
+   "fits": [
+    {
+     "sys": "sys-jd-iconplus",
+     "plat": "jd-iconplus",
+     "src": "src-jd-iconplus-us",
+     "page": 6,
+     "section": null,
+     "quote": "ICTIBNC. TiBase Long engaging Ø4.4 H 0.5 C 7.7 JDIcon Plus",
+     "extraSrc": [
+      {
+       "src": "src-jd-iconplus-us",
+       "page": 6,
+       "quote": "ICTIBNENC. TiBase Long Non Engaging Ø4.4 H 0.5 C 7.7 JDIcon Plus"
+      }
+     ]
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "inst-jd-iconplus-tibase-extra",
+   "kind": "ti-base",
+   "name": "TiBase Extra Engaging / Non Engaging (JDIcon Plus)",
+   "manufacturer": "JDentalCare (JD)",
+   "articleNumbers": [
+    "ICEXTIBC",
+    "ICEXTIBNEC",
+    "ICEXTIB15C",
+    "ICEXTIB15NEC",
+    "ICEXTIB30C",
+    "ICEXTIB30NEC"
+   ],
+   "fitsConnectionIds": [
+    "conn-jd-iconplus"
+   ],
+   "fits": [
+    {
+     "sys": "sys-jd-iconplus",
+     "plat": "jd-iconplus",
+     "src": "src-jd-iconplus-us",
+     "page": 5,
+     "section": null,
+     "quote": "ICEXTIBC. TiBase Extra Engaging Ø4.25 H 0.5 C 4.7 JDIcon Plus",
+     "extraSrc": [
+      {
+       "src": "src-jd-iconplus-us",
+       "page": 5,
+       "quote": "ICEXTIBNEC. TiBase TiBase Extra Non Engaging Ø4.25 H 0.5 C 4.7 JDIcon Plus"
+      }
+     ]
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "inst-jd-icon-interface",
+   "kind": "ti-base",
+   "name": "Interface Engaging / Non Engaging (JDIcon)",
+   "manufacturer": "JDentalCare (JD)",
+   "articleNumbers": [
+    "ICINTEC",
+    "ICINTNEC"
+   ],
+   "fitsConnectionIds": [
+    "conn-jd-icon"
+   ],
+   "fits": [
+    {
+     "sys": "sys-jd-icon",
+     "plat": "jd-icon",
+     "src": "src-jd-icon-us",
+     "page": 6,
+     "section": null,
+     "quote": "ICINTEC Interface Engaging JDIcon",
+     "extraSrc": [
+      {
+       "src": "src-jd-icon-us",
+       "page": 6,
+       "quote": "ICINTNEC Interface Non Engaging JDIcon"
+      }
+     ]
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "inst-jd-icon-replica-cadcam",
+   "kind": "analog",
+   "name": "Implant Replica CAD CAM New (JDIcon, printed model)",
+   "manufacturer": "JDentalCare (JD)",
+   "articleNumbers": [
+    "ICANCN"
+   ],
+   "fitsConnectionIds": [
+    "conn-jd-icon"
+   ],
+   "fits": [
+    {
+     "sys": "sys-jd-icon",
+     "plat": "jd-icon",
+     "src": "src-jd-icon-us",
+     "page": 6,
+     "section": null,
+     "quote": "ICANCN Implant Replica CAD CAM New JDIcon"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "inst-jd-iconplus-replica-cadcam",
+   "kind": "analog",
+   "name": "Implant Replica CAD CAM (JDIcon Plus, printed model)",
+   "manufacturer": "JDentalCare (JD)",
+   "articleNumbers": [
+    "ICANC"
+   ],
+   "fitsConnectionIds": [
+    "conn-jd-iconplus"
+   ],
+   "fits": [
+    {
+     "sys": "sys-jd-iconplus",
+     "plat": "jd-iconplus",
+     "src": "src-jd-iconplus-us",
+     "page": 6,
+     "section": null,
+     "quote": "ICANC. Implant Replica CAD CAM JDIcon Plus"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "inst-jd-icon-replica",
+   "kind": "analog",
+   "name": "Implant Replica (JDIcon)",
+   "manufacturer": "JDentalCare (JD)",
+   "articleNumbers": [
+    "ICAN"
+   ],
+   "fitsConnectionIds": [
+    "conn-jd-icon"
+   ],
+   "fits": [
+    {
+     "sys": "sys-jd-icon",
+     "plat": "jd-icon",
+     "src": "src-jd-icon-us",
+     "page": 7,
+     "section": null,
+     "quote": "ICAN Implant Replica JDIcon"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "inst-jd-ius-scanbody",
+   "kind": "scan-body",
+   "name": "ScanBody Engaging (JDIcon Ultra S)",
+   "manufacturer": "JDentalCare (JD)",
+   "articleNumbers": [
+    "ISSBCEC"
+   ],
+   "fitsConnectionIds": [
+    "conn-jd-iconultras"
+   ],
+   "fits": [
+    {
+     "sys": "sys-jd-iconultras",
+     "plat": "jd-iconultras",
+     "src": "src-jd-iconultras",
+     "page": 4,
+     "section": null,
+     "quote": "ISSBCEC ScanBody Engaging JDIcon Ultra S"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "inst-jd-ius-tibase",
+   "kind": "ti-base",
+   "name": "TiBase Engaging (JDIcon Ultra S)",
+   "manufacturer": "JDentalCare (JD)",
+   "articleNumbers": [
+    "ISTIBC",
+    "ISTIBNC",
+    "ISTIB15NC",
+    "ISTIB30NC"
+   ],
+   "fitsConnectionIds": [
+    "conn-jd-iconultras"
+   ],
+   "fits": [
+    {
+     "sys": "sys-jd-iconultras",
+     "plat": "jd-iconultras",
+     "src": "src-jd-iconultras",
+     "page": 4,
+     "section": null,
+     "quote": "ISTIBC TiBase Engaging Ø4.25 H 0.5 C 4.7 JDIcon Ultra S",
+     "extraSrc": [
+      {
+       "src": "src-jd-iconultras",
+       "page": 4,
+       "quote": "ISTIBNC TiBase Long Engaging Ø3.5 H 0.5 C 7.7 JDIcon Ultra S"
+      }
+     ]
+    }
+   ],
+   "note": "Includes the TiBase Long versions (Ø3.5, C 7.7). Only engaging versions are listed."
+  },
+  {
+   "id": "inst-jd-ius-replica-cadcam",
+   "kind": "analog",
+   "name": "Implant Replica CAD CAM New (JDIcon Ultra S, printed model)",
+   "manufacturer": "JDentalCare (JD)",
+   "articleNumbers": [
+    "ISANCN"
+   ],
+   "fitsConnectionIds": [
+    "conn-jd-iconultras"
+   ],
+   "fits": [
+    {
+     "sys": "sys-jd-iconultras",
+     "plat": "jd-iconultras",
+     "src": "src-jd-iconultras",
+     "page": 4,
+     "section": null,
+     "quote": "ISANCN Implant Replica CAD CAM New JDIcon Ultra S"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "inst-jd-ius-replica",
+   "kind": "analog",
+   "name": "Implant Replica (JDIcon Ultra S)",
+   "manufacturer": "JDentalCare (JD)",
+   "articleNumbers": [
+    "ISAN"
+   ],
+   "fitsConnectionIds": [
+    "conn-jd-iconultras"
+   ],
+   "fits": [
+    {
+     "sys": "sys-jd-iconultras",
+     "plat": "jd-iconultras",
+     "src": "src-jd-iconultras",
+     "page": 4,
+     "section": null,
+     "quote": "ISAN Implant Replica JDIcon Ultra S"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "inst-jd-nex-scanbody",
+   "kind": "scan-body",
+   "name": "ScanBody Engaging (JDNeX)",
+   "manufacturer": "JDentalCare (JD)",
+   "articleNumbers": [
+    "NESBCEC"
+   ],
+   "fitsConnectionIds": [
+    "conn-jd-nex"
+   ],
+   "fits": [
+    {
+     "sys": "sys-jd-nex",
+     "plat": "jd-nex",
+     "src": "src-jd-nex",
+     "page": 5,
+     "section": null,
+     "quote": "NESBCEC ScanBody Engaging JDNeX"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "inst-jd-nex-tibase",
+   "kind": "ti-base",
+   "name": "TiBase Engaging / Non Engaging Ø4.25 (JDNeX)",
+   "manufacturer": "JDentalCare (JD)",
+   "articleNumbers": [
+    "NETIBC",
+    "NETIBNEC",
+    "NETIB15C",
+    "NETIB15NEC",
+    "NETIB30C",
+    "NETIB30NEC"
+   ],
+   "fitsConnectionIds": [
+    "conn-jd-nex"
+   ],
+   "fits": [
+    {
+     "sys": "sys-jd-nex",
+     "plat": "jd-nex",
+     "src": "src-jd-nex",
+     "page": 5,
+     "section": null,
+     "quote": "NETIBC TiBase Engaging Ø4.25 H 0.5 C 4.7 JDNeX",
+     "extraSrc": [
+      {
+       "src": "src-jd-nex",
+       "page": 5,
+       "quote": "NETIBNEC TiBase Non Engaging Ø4.25 H 0.5 C 4.7 JDNeX"
+      }
+     ]
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "inst-jd-nex-tibase-new",
+   "kind": "ti-base",
+   "name": "TiBase New Engaging / Non Engaging Ø4.4 (JDNeX)",
+   "manufacturer": "JDentalCare (JD)",
+   "articleNumbers": [
+    "NETIBNC",
+    "NETIBNENC",
+    "NETIB15NC",
+    "NETIB15NENC",
+    "NETIB20NC",
+    "NETIB20NENC",
+    "NETIB30NC",
+    "NETIB30NENC",
+    "NETIB40NC",
+    "NETIB40NENC"
+   ],
+   "fitsConnectionIds": [
+    "conn-jd-nex"
+   ],
+   "fits": [
+    {
+     "sys": "sys-jd-nex",
+     "plat": "jd-nex",
+     "src": "src-jd-nex",
+     "page": 6,
+     "section": null,
+     "quote": "NETIBNC TiBase New Engaging Ø4.4 H 0.5 C 7.7 JDNeX",
+     "extraSrc": [
+      {
+       "src": "src-jd-nex",
+       "page": 6,
+       "quote": "NETIBNENC TiBase New Non Engaging Ø4.4 H 0.5 C 7.7 JDNeX"
+      }
+     ]
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "inst-jd-nex-replica-cadcam",
+   "kind": "analog",
+   "name": "Implant Replica CAD CAM (JDNeX, printed model)",
+   "manufacturer": "JDentalCare (JD)",
+   "articleNumbers": [
+    "NEANC"
+   ],
+   "fitsConnectionIds": [
+    "conn-jd-nex"
+   ],
+   "fits": [
+    {
+     "sys": "sys-jd-nex",
+     "plat": "jd-nex",
+     "src": "src-jd-nex",
+     "page": 6,
+     "section": null,
+     "quote": "NEANC Implant Replica CAD CAM JDNeX"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "inst-jd-nex-replica",
+   "kind": "analog",
+   "name": "Implant Replica (JDNeX)",
+   "manufacturer": "JDentalCare (JD)",
+   "articleNumbers": [
+    "NEAN"
+   ],
+   "fitsConnectionIds": [
+    "conn-jd-nex"
+   ],
+   "fits": [
+    {
+     "sys": "sys-jd-nex",
+     "plat": "jd-nex",
+     "src": "src-jd-nex",
+     "page": 7,
+     "section": null,
+     "quote": "NEAN Implant Replica JDNeX"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "inst-jd-nex-driver",
+   "kind": "driver",
+   "name": "Prosthetic Driver for JDTorque (NESDPF, JDNeX)",
+   "manufacturer": "JDentalCare (JD)",
+   "articleNumbers": [
+    "NESDPF20",
+    "NESDPF25",
+    "NESDPF35"
+   ],
+   "fitsConnectionIds": [
+    "conn-jd-nex"
+   ],
+   "fits": [
+    {
+     "sys": "sys-jd-nex",
+     "plat": "jd-nex",
+     "src": "src-jd-nex",
+     "page": 7,
+     "section": null,
+     "quote": "NESDPF20 Prosthetic Driver for JDTorque L 20 JDNeX"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "inst-jd-nex-evsdpf",
+   "kind": "driver",
+   "name": "Prosthetic Driver for JDTorque (EVSDPF L 20-35, listed for JDNeX)",
+   "manufacturer": "JDentalCare (JD)",
+   "articleNumbers": [
+    "EVSDPF20",
+    "EVSDPF25",
+    "EVSDPF35"
+   ],
+   "fitsConnectionIds": [
+    "conn-jd-nex"
+   ],
+   "fits": [
+    {
+     "sys": "sys-jd-nex",
+     "plat": "jd-nex",
+     "src": "src-jd-nex",
+     "page": 7,
+     "section": null,
+     "quote": "EVSDPF20 Prosthetic Driver for JDTorque L 20"
+    }
+   ],
+   "note": "The JDNeX catalog lists both its own NESDPF drivers and these EVSDPF drivers."
+  },
+  {
+   "id": "inst-jd-octa-rn-tibase",
+   "kind": "ti-base",
+   "name": "TiBase Engaging RN (JDOcta)",
+   "manufacturer": "JDentalCare (JD)",
+   "articleNumbers": [
+    "OCTIBC"
+   ],
+   "fitsConnectionIds": [
+    "conn-jd-octa"
+   ],
+   "fits": [
+    {
+     "sys": "sys-jd-octa",
+     "plat": "jd-octa-rn",
+     "src": "src-jd-octa",
+     "page": 4,
+     "section": null,
+     "quote": "OCTIBC TiBase Engaging RN JDOcta"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "inst-jd-octa-wn-tibase",
+   "kind": "ti-base",
+   "name": "TiBase Engaging WN (JDOcta)",
+   "manufacturer": "JDentalCare (JD)",
+   "articleNumbers": [
+    "OCTIBWC"
+   ],
+   "fitsConnectionIds": [
+    "conn-jd-octa"
+   ],
+   "fits": [
+    {
+     "sys": "sys-jd-octa",
+     "plat": "jd-octa-wn",
+     "src": "src-jd-octa",
+     "page": 4,
+     "section": null,
+     "quote": "OCTIBWC TiBase Engaging WN JDOcta"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "inst-jd-octa-rn-replica",
+   "kind": "analog",
+   "name": "Implant Replica RN (JDOcta)",
+   "manufacturer": "JDentalCare (JD)",
+   "articleNumbers": [
+    "OCAN"
+   ],
+   "fitsConnectionIds": [
+    "conn-jd-octa"
+   ],
+   "fits": [
+    {
+     "sys": "sys-jd-octa",
+     "plat": "jd-octa-rn",
+     "src": "src-jd-octa",
+     "page": 4,
+     "section": null,
+     "quote": "OCAN Implant Replica RN JDOcta"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "inst-jd-octa-wn-replica",
+   "kind": "analog",
+   "name": "Implant Replica WN (JDOcta)",
+   "manufacturer": "JDentalCare (JD)",
+   "articleNumbers": [
+    "OCANW"
+   ],
+   "fitsConnectionIds": [
+    "conn-jd-octa"
+   ],
+   "fits": [
+    {
+     "sys": "sys-jd-octa",
+     "plat": "jd-octa-wn",
+     "src": "src-jd-octa",
+     "page": 4,
+     "section": null,
+     "quote": "OCANW Implant Replica WN JDOcta"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "inst-jd-octa-driver",
+   "kind": "driver",
+   "name": "Prosthetic Driver for JDTorque (OCSDPF, JDOcta)",
+   "manufacturer": "JDentalCare (JD)",
+   "articleNumbers": [
+    "OCSDPF20",
+    "OCSDPF25"
+   ],
+   "fitsConnectionIds": [
+    "conn-jd-octa"
+   ],
+   "fits": [
+    {
+     "sys": "sys-jd-octa",
+     "plat": "jd-octa-rn",
+     "src": "src-jd-octa",
+     "page": 4,
+     "section": null,
+     "quote": "OCSDPF20 Prosthetic Driver for JDTorque L 20 JDOcta"
+    },
+    {
+     "sys": "sys-jd-octa",
+     "plat": "jd-octa-wn",
+     "src": "src-jd-octa",
+     "page": 4,
+     "section": null,
+     "quote": "OCSDPF20 Prosthetic Driver for JDTorque L 20 JDOcta"
+    }
+   ],
+   "note": "The catalog lists the driver for JDOcta without saying RN or WN; shown for both."
+  }
+ ]
+}

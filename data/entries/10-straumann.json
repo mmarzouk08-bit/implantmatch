@@ -2039,6 +2039,120 @@
        "quote": "046.401 SCS Screwdriver for Ratchet, short"
       }
      ]
+    },
+    {
+     "sys": "sys-stmn-bl",
+     "plat": "sc",
+     "src": "src-stmn-variobase-ifu-us",
+     "page": 6,
+     "section": null,
+     "quote": "Variobase® for Crown and Variobase® for Bridge/Bar abutments are inserted using a Straumann® SCS screwdriver",
+     "ready": false,
+     "checkArticles": false,
+     "note": "IFU states this for Variobase for Crown and Bridge/Bar generally, not per platform. Needs Max to confirm it applies to this platform.",
+     "extraSrc": [
+      {
+       "src": "src-stmn-702087",
+       "page": 50,
+       "section": "4.2 AUXILIARIES AND INSTRUMENTS",
+       "quote": "046.401 SCS Screwdriver for Ratchet, short"
+      }
+     ]
+    },
+    {
+     "sys": "sys-stmn-bl",
+     "plat": "nc",
+     "src": "src-stmn-variobase-ifu-us",
+     "page": 6,
+     "section": null,
+     "quote": "Variobase® for Crown and Variobase® for Bridge/Bar abutments are inserted using a Straumann® SCS screwdriver",
+     "ready": false,
+     "checkArticles": false,
+     "note": "IFU states this for Variobase for Crown and Bridge/Bar generally, not per platform. Needs Max to confirm it applies to this platform.",
+     "extraSrc": [
+      {
+       "src": "src-stmn-702087",
+       "page": 50,
+       "section": "4.2 AUXILIARIES AND INSTRUMENTS",
+       "quote": "046.401 SCS Screwdriver for Ratchet, short"
+      }
+     ]
+    },
+    {
+     "sys": "sys-stmn-bl",
+     "plat": "rc",
+     "src": "src-stmn-variobase-ifu-us",
+     "page": 6,
+     "section": null,
+     "quote": "Variobase® for Crown and Variobase® for Bridge/Bar abutments are inserted using a Straumann® SCS screwdriver",
+     "ready": false,
+     "checkArticles": false,
+     "note": "IFU states this for Variobase for Crown and Bridge/Bar generally, not per platform. Needs Max to confirm it applies to this platform.",
+     "extraSrc": [
+      {
+       "src": "src-stmn-702087",
+       "page": 50,
+       "section": "4.2 AUXILIARIES AND INSTRUMENTS",
+       "quote": "046.401 SCS Screwdriver for Ratchet, short"
+      }
+     ]
+    },
+    {
+     "sys": "sys-stmn-tl-nnc",
+     "plat": "nnc",
+     "src": "src-stmn-variobase-ifu-us",
+     "page": 6,
+     "section": null,
+     "quote": "Variobase® for Crown and Variobase® for Bridge/Bar abutments are inserted using a Straumann® SCS screwdriver",
+     "ready": false,
+     "checkArticles": false,
+     "note": "IFU states this for Variobase for Crown and Bridge/Bar generally, not per platform. Needs Max to confirm it applies to this platform.",
+     "extraSrc": [
+      {
+       "src": "src-stmn-702087",
+       "page": 50,
+       "section": "4.2 AUXILIARIES AND INSTRUMENTS",
+       "quote": "046.401 SCS Screwdriver for Ratchet, short"
+      }
+     ]
+    },
+    {
+     "sys": "sys-stmn-tl",
+     "plat": "rn",
+     "src": "src-stmn-variobase-ifu-us",
+     "page": 6,
+     "section": null,
+     "quote": "Variobase® for Crown and Variobase® for Bridge/Bar abutments are inserted using a Straumann® SCS screwdriver",
+     "ready": false,
+     "checkArticles": false,
+     "note": "IFU states this for Variobase for Crown and Bridge/Bar generally, not per platform. Needs Max to confirm it applies to this platform.",
+     "extraSrc": [
+      {
+       "src": "src-stmn-702087",
+       "page": 50,
+       "section": "4.2 AUXILIARIES AND INSTRUMENTS",
+       "quote": "046.401 SCS Screwdriver for Ratchet, short"
+      }
+     ]
+    },
+    {
+     "sys": "sys-stmn-tl",
+     "plat": "wn",
+     "src": "src-stmn-variobase-ifu-us",
+     "page": 6,
+     "section": null,
+     "quote": "Variobase® for Crown and Variobase® for Bridge/Bar abutments are inserted using a Straumann® SCS screwdriver",
+     "ready": false,
+     "checkArticles": false,
+     "note": "IFU states this for Variobase for Crown and Bridge/Bar generally, not per platform. Needs Max to confirm it applies to this platform.",
+     "extraSrc": [
+      {
+       "src": "src-stmn-702087",
+       "page": 50,
+       "section": "4.2 AUXILIARIES AND INSTRUMENTS",
+       "quote": "046.401 SCS Screwdriver for Ratchet, short"
+      }
+     ]
     }
    ]
   },

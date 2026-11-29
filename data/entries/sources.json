@@ -248,5 +248,32 @@
   "documentVersionOrDate": "K173418",
   "textFile": "sources/text/6f382fa1fd9f-K173418.pdf.txt",
   "staleFlag": null
+ },
+ {
+  "id": "src-stmn-702087",
+  "title": "Straumann Variobase and Variobase XC, Basic information (702087/en/M/12)",
+  "publisher": "Institut Straumann AG",
+  "url": "https://www.straumann.com/content/dam/media-center/straumann/en/documents/brochure/technical-information/702087-en_low.pdf",
+  "documentVersionOrDate": "M/12, 2026 (06/26)",
+  "textFile": "sources/text/db24853ffe6e-702087-en_low.pdf.txt",
+  "staleFlag": null
+ },
+ {
+  "id": "src-stmn-702084",
+  "title": "Straumann Dental Implant System, Basic information on the surgical procedures (702084/en/M/12)",
+  "publisher": "Institut Straumann AG",
+  "url": "https://www.straumann.com/content/dam/media-center/straumann/en/documents/brochure/technical-information/702084-en_low.pdf",
+  "documentVersionOrDate": "M/12, 2026 (06/26)",
+  "textFile": "sources/text/8233bb74534a-702084-en_low.pdf.txt",
+  "staleFlag": null
+ },
+ {
+  "id": "src-stmn-catalog-2223",
+  "title": "Straumann Product Catalog 2022/2023, International edition (452.200)",
+  "publisher": "Institut Straumann AG",
+  "url": "https://www.straumann.com/content/dam/media-center/straumann/en/documents/catalog/product-catalog/452.200-en_interactive.pdf",
+  "documentVersionOrDate": "2022/2023",
+  "textFile": "sources/text/012adb63911f-452.200-en_interactive.pdf.txt",
+  "staleFlag": "Older catalog (2022/2023). Used only to cross-check the 2026 Straumann documents (Max, 2026-11-29)."
  }
 ]

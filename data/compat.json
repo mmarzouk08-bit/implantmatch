@@ -58,6 +58,60 @@
       }
     },
     {
+      "id": "conn-stmn-crossfit",
+      "name": "Straumann CrossFit®",
+      "type": "conical",
+      "claim": {
+        "relationship": "manufacturer-claimed",
+        "confidence": "single-source-needs-review",
+        "meetsVerifiedBar": true,
+        "sources": [
+          "src-stmn-702084"
+        ],
+        "evidence": {
+          "quote": "the mechanically locking friction fit of the 15° conical-cylindrical CrossFit® connection with four internal grooves",
+          "location": "p. 9, § 1.3.3 Straumann® Bone Level CrossFit® connection"
+        },
+        "additionalEvidence": [
+          {
+            "source": "src-stmn-702084",
+            "quote": "it was possible to incorporate an internal CrossFit® connection",
+            "location": "p. 6"
+          }
+        ],
+        "note": "Bone Level (SC/NC/RC) and the Tissue Level Narrow Neck CrossFit (NNC) implant use CrossFit connections, but each platform has its own parts (labels SC, NC, RC, NNC). Four internal grooves, not a hex. Icon is an original schematic.",
+        "reviewedDate": "2026-11-29",
+        "needsInput": false,
+        "humanConfirmed": false,
+        "confirmedBy": null,
+        "confirmedDate": null
+      }
+    },
+    {
+      "id": "conn-stmn-synocta",
+      "name": "Straumann synOcta®",
+      "type": "octagon",
+      "claim": {
+        "relationship": "manufacturer-claimed",
+        "confidence": "single-source-needs-review",
+        "meetsVerifiedBar": true,
+        "sources": [
+          "src-stmn-702084"
+        ],
+        "evidence": {
+          "quote": "with an 8° cone and an octagon for the repositioning of prosthetic parts",
+          "location": "p. 8, § 1.3.1 Straumann® synOcta® Morse taper connection"
+        },
+        "additionalEvidence": [],
+        "note": "Straumann calls synOcta a Morse taper connection with an 8° cone and an internal octagon. Used by Tissue Level Standard and Standard Plus implants with RN or WN shoulders.",
+        "reviewedDate": "2026-11-29",
+        "needsInput": false,
+        "humanConfirmed": false,
+        "confirmedBy": null,
+        "confirmedDate": null
+      }
+    },
+    {
       "id": "conn-nobel-trioval",
       "name": "Nobel trioval (N1)",
       "type": "trioval-conical",
@@ -499,6 +553,347 @@
           },
           "additionalEvidence": [],
           "note": "Listed in the 2026 international catalog (basis for productStatus = current).",
+          "reviewedDate": "2026-11-29",
+          "needsInput": false,
+          "humanConfirmed": false,
+          "confirmedBy": null,
+          "confirmedDate": null
+        }
+      ]
+    },
+    {
+      "id": "sys-stmn-bl",
+      "manufacturer": "Straumann",
+      "line": "Bone Level (BL) and Bone Level Tapered (BLT)",
+      "productStatus": "current",
+      "level": "bone-level",
+      "connectionId": "conn-stmn-crossfit",
+      "notes": "SC (Small CrossFit) exists only on the 2.9 mm BLT implant. BL and BLT share the NC and RC parts.",
+      "platforms": [
+        {
+          "id": "sc",
+          "label": "SC (Small CrossFit, BLT 2.9 mm only)",
+          "diameterMm": "FILL_ME",
+          "implantDiametersMm": [
+            "2.9"
+          ],
+          "implantDiameterEvidence": [
+            {
+              "mm": "2.9",
+              "source": "src-stmn-catalog-2223",
+              "quote": "SC Small CrossFit® = implant diameter 2.9 mm, BLT implants",
+              "location": "p. 2"
+            }
+          ],
+          "claim": {
+            "relationship": "manufacturer-claimed",
+            "confidence": "single-source-needs-review",
+            "meetsVerifiedBar": true,
+            "sources": [
+              "src-stmn-variobase-ifu-intl"
+            ],
+            "evidence": {
+              "quote": "SC (Small CrossFit®) Parts labeled SC",
+              "location": "§ 9. Compatibility information"
+            },
+            "additionalEvidence": [],
+            "reviewedDate": "2026-11-29",
+            "needsInput": false,
+            "humanConfirmed": false,
+            "confirmedBy": null,
+            "confirmedDate": null
+          }
+        },
+        {
+          "id": "nc",
+          "label": "NC (Narrow CrossFit)",
+          "diameterMm": "FILL_ME",
+          "implantDiametersMm": [
+            "3.3"
+          ],
+          "implantDiameterEvidence": [
+            {
+              "mm": "3.3",
+              "source": "src-stmn-702084",
+              "quote": "NC: Narrow CrossFit® ∅ 3.3 mm",
+              "location": "p. 9"
+            }
+          ],
+          "claim": {
+            "relationship": "manufacturer-claimed",
+            "confidence": "single-source-needs-review",
+            "meetsVerifiedBar": true,
+            "sources": [
+              "src-stmn-variobase-ifu-intl"
+            ],
+            "evidence": {
+              "quote": "NC (Narrow CrossFit®) Parts labeled NC",
+              "location": "§ 9. Compatibility information"
+            },
+            "additionalEvidence": [],
+            "reviewedDate": "2026-11-29",
+            "needsInput": false,
+            "humanConfirmed": false,
+            "confirmedBy": null,
+            "confirmedDate": null
+          }
+        },
+        {
+          "id": "rc",
+          "label": "RC (Regular CrossFit)",
+          "diameterMm": "FILL_ME",
+          "implantDiametersMm": [
+            "4.1",
+            "4.8"
+          ],
+          "implantDiameterEvidence": [
+            {
+              "mm": "4.1",
+              "source": "src-stmn-702084",
+              "quote": "Straumann® Bone Level ∅ 4.1 mm and ∅ 4.8 mm Implants have the same connection, the Regular CrossFit® connection (RC)",
+              "location": "p. 9"
+            },
+            {
+              "mm": "4.8",
+              "source": "src-stmn-702084",
+              "quote": "Straumann® Bone Level ∅ 4.1 mm and ∅ 4.8 mm Implants have the same connection, the Regular CrossFit® connection (RC)",
+              "location": "p. 9"
+            }
+          ],
+          "claim": {
+            "relationship": "manufacturer-claimed",
+            "confidence": "single-source-needs-review",
+            "meetsVerifiedBar": true,
+            "sources": [
+              "src-stmn-variobase-ifu-intl"
+            ],
+            "evidence": {
+              "quote": "RC (Regular CrossFit®) Parts labeled RC",
+              "location": "§ 9. Compatibility information"
+            },
+            "additionalEvidence": [],
+            "reviewedDate": "2026-11-29",
+            "needsInput": false,
+            "humanConfirmed": false,
+            "confirmedBy": null,
+            "confirmedDate": null
+          }
+        }
+      ],
+      "claims": [
+        {
+          "relationship": "manufacturer-claimed",
+          "confidence": "single-source-needs-review",
+          "meetsVerifiedBar": true,
+          "sources": [
+            "src-stmn-702084"
+          ],
+          "evidence": {
+            "quote": "Implant uses a conical-cylindrical connection, the CrossFit® connection",
+            "location": "p. 7, § Straumann® Bone Level Implant – Straumann expertise applied at"
+          },
+          "additionalEvidence": [],
+          "note": "2026 Straumann surgical basic information (basis for productStatus = current).",
+          "reviewedDate": "2026-11-29",
+          "needsInput": false,
+          "humanConfirmed": false,
+          "confirmedBy": null,
+          "confirmedDate": null
+        },
+        {
+          "relationship": "manufacturer-claimed",
+          "confidence": "single-source-needs-review",
+          "meetsVerifiedBar": true,
+          "sources": [
+            "src-stmn-702084",
+            "src-stmn-catalog-2223"
+          ],
+          "evidence": {
+            "quote": "For information on the Straumann® Bone Level Tapered Implant, please refer to the brochure",
+            "location": "p. 4"
+          },
+          "additionalEvidence": [
+            {
+              "source": "src-stmn-catalog-2223",
+              "quote": "Bone Level Tapered Implants SC NC RC RC",
+              "location": "p. 7"
+            }
+          ],
+          "note": "BLT is referred to in the 2026 document; its SC/NC/RC platforms are listed in the older 2022/23 catalog.",
+          "reviewedDate": "2026-11-29",
+          "needsInput": false,
+          "humanConfirmed": false,
+          "confirmedBy": null,
+          "confirmedDate": null
+        }
+      ]
+    },
+    {
+      "id": "sys-stmn-tl-nnc",
+      "manufacturer": "Straumann",
+      "line": "Tissue Level Standard Plus NNC (Narrow Neck CrossFit)",
+      "productStatus": "current",
+      "level": "tissue-level",
+      "connectionId": "conn-stmn-crossfit",
+      "notes": "A tissue-level implant with a CrossFit connection. NNC parts are labeled NNC and are not the same as Bone Level NC parts.",
+      "platforms": [
+        {
+          "id": "nnc",
+          "label": "NNC (Narrow Neck CrossFit, shoulder Ø 3.5 mm)",
+          "diameterMm": "FILL_ME",
+          "implantDiametersMm": [
+            "3.3"
+          ],
+          "implantDiameterEvidence": [
+            {
+              "mm": "3.3",
+              "source": "src-stmn-702084",
+              "quote": "The Narrow Neck CrossFit® (NNC) Implant is a 3.3 mm diameter implant with a narrow prosthetic platform.",
+              "location": "p. 8"
+            }
+          ],
+          "claim": {
+            "relationship": "manufacturer-claimed",
+            "confidence": "single-source-needs-review",
+            "meetsVerifiedBar": true,
+            "sources": [
+              "src-stmn-variobase-ifu-intl"
+            ],
+            "evidence": {
+              "quote": "NNC (Narrow Neck CrossFit®) Parts labeled NNC",
+              "location": "§ 9. Compatibility information"
+            },
+            "additionalEvidence": [],
+            "reviewedDate": "2026-11-29",
+            "needsInput": false,
+            "humanConfirmed": false,
+            "confirmedBy": null,
+            "confirmedDate": null
+          }
+        }
+      ],
+      "claims": [
+        {
+          "relationship": "manufacturer-claimed",
+          "confidence": "single-source-needs-review",
+          "meetsVerifiedBar": true,
+          "sources": [
+            "src-stmn-702084"
+          ],
+          "evidence": {
+            "quote": "Narrow Neck CrossFit® Implants use the Narrow Neck CrossFit® (NNC) prosthetic components.",
+            "location": "p. 6, § Standard Plus Narrow Neck CrossFit® Implant"
+          },
+          "additionalEvidence": [],
+          "note": "2026 Straumann surgical basic information (basis for productStatus = current).",
+          "reviewedDate": "2026-11-29",
+          "needsInput": false,
+          "humanConfirmed": false,
+          "confirmedBy": null,
+          "confirmedDate": null
+        }
+      ]
+    },
+    {
+      "id": "sys-stmn-tl",
+      "manufacturer": "Straumann",
+      "line": "Tissue Level Standard and Standard Plus (RN, WN)",
+      "productStatus": "current",
+      "level": "tissue-level",
+      "connectionId": "conn-stmn-synocta",
+      "notes": "The platform is the implant shoulder (RN 4.8 mm, WN 6.5 mm), not the implant body diameter. The older catalog also lists Tapered Effect (TE) implants on RN/WN.",
+      "platforms": [
+        {
+          "id": "rn",
+          "label": "RN (Regular Neck, shoulder Ø 4.8 mm)",
+          "diameterMm": "FILL_ME",
+          "implantDiametersMm": [],
+          "implantDiameterEvidence": [],
+          "claim": {
+            "relationship": "manufacturer-claimed",
+            "confidence": "single-source-needs-review",
+            "meetsVerifiedBar": true,
+            "sources": [
+              "src-stmn-variobase-ifu-intl",
+              "src-stmn-702084",
+              "src-stmn-catalog-2223"
+            ],
+            "evidence": {
+              "quote": "RN (Regular Neck, synOcta®) Parts labeled RN",
+              "location": "§ 9. Compatibility information"
+            },
+            "additionalEvidence": [
+              {
+                "source": "src-stmn-702084",
+                "quote": "RN: Regular Neck ∅ 4.8 mm",
+                "location": "p. 9"
+              },
+              {
+                "source": "src-stmn-catalog-2223",
+                "quote": "RN Regular Neck = implant shoulder diameter 4.8 mm, S/SP/TE implants",
+                "location": "p. 2"
+              }
+            ],
+            "reviewedDate": "2026-11-29",
+            "needsInput": false,
+            "humanConfirmed": false,
+            "confirmedBy": null,
+            "confirmedDate": null
+          }
+        },
+        {
+          "id": "wn",
+          "label": "WN (Wide Neck, shoulder Ø 6.5 mm)",
+          "diameterMm": "FILL_ME",
+          "implantDiametersMm": [],
+          "implantDiameterEvidence": [],
+          "claim": {
+            "relationship": "manufacturer-claimed",
+            "confidence": "single-source-needs-review",
+            "meetsVerifiedBar": true,
+            "sources": [
+              "src-stmn-variobase-ifu-intl",
+              "src-stmn-702084",
+              "src-stmn-catalog-2223"
+            ],
+            "evidence": {
+              "quote": "WN (Wide Neck, synOcta®) Parts labeled WN",
+              "location": "§ 9. Compatibility information"
+            },
+            "additionalEvidence": [
+              {
+                "source": "src-stmn-702084",
+                "quote": "WN: Wide Neck ∅ 6.5 mm",
+                "location": "p. 9"
+              },
+              {
+                "source": "src-stmn-catalog-2223",
+                "quote": "WN Wide Neck = implant shoulder diameter 6.5 mm, S/SP/TE implants",
+                "location": "p. 2"
+              }
+            ],
+            "reviewedDate": "2026-11-29",
+            "needsInput": false,
+            "humanConfirmed": false,
+            "confirmedBy": null,
+            "confirmedDate": null
+          }
+        }
+      ],
+      "claims": [
+        {
+          "relationship": "manufacturer-claimed",
+          "confidence": "single-source-needs-review",
+          "meetsVerifiedBar": true,
+          "sources": [
+            "src-stmn-702084"
+          ],
+          "evidence": {
+            "quote": "available for all Straumann® Standard and Standard Plus, Implants with the Regular Neck (RN) and Wide Neck (WN) platform",
+            "location": "p. 8, § 1.3.1 Straumann® synOcta® Morse taper connection"
+          },
+          "additionalEvidence": [],
+          "note": "2026 Straumann surgical basic information (basis for productStatus = current).",
           "reviewedDate": "2026-11-29",
           "needsInput": false,
           "humanConfirmed": false,
@@ -5162,6 +5557,186 @@
             "confirmedBy": null,
             "confirmedDate": null
           }
+        },
+        {
+          "systemId": "sys-stmn-bl",
+          "platformId": "sc",
+          "claim": {
+            "relationship": "manufacturer-claimed",
+            "confidence": "single-source-needs-review",
+            "meetsVerifiedBar": false,
+            "sources": [
+              "src-stmn-variobase-ifu-us",
+              "src-stmn-702087"
+            ],
+            "evidence": {
+              "quote": "Variobase® for Crown and Variobase® for Bridge/Bar abutments are inserted using a Straumann® SCS screwdriver",
+              "location": "p. 6"
+            },
+            "additionalEvidence": [
+              {
+                "source": "src-stmn-702087",
+                "quote": "046.401 SCS Screwdriver for Ratchet, short",
+                "location": "p. 50, § 4.2 AUXILIARIES AND INSTRUMENTS"
+              }
+            ],
+            "note": "IFU states this for Variobase for Crown and Bridge/Bar generally, not per platform. Needs Max to confirm it applies to this platform.",
+            "reviewedDate": "2026-11-29",
+            "needsInput": false,
+            "humanConfirmed": false,
+            "confirmedBy": null,
+            "confirmedDate": null
+          }
+        },
+        {
+          "systemId": "sys-stmn-bl",
+          "platformId": "nc",
+          "claim": {
+            "relationship": "manufacturer-claimed",
+            "confidence": "single-source-needs-review",
+            "meetsVerifiedBar": false,
+            "sources": [
+              "src-stmn-variobase-ifu-us",
+              "src-stmn-702087"
+            ],
+            "evidence": {
+              "quote": "Variobase® for Crown and Variobase® for Bridge/Bar abutments are inserted using a Straumann® SCS screwdriver",
+              "location": "p. 6"
+            },
+            "additionalEvidence": [
+              {
+                "source": "src-stmn-702087",
+                "quote": "046.401 SCS Screwdriver for Ratchet, short",
+                "location": "p. 50, § 4.2 AUXILIARIES AND INSTRUMENTS"
+              }
+            ],
+            "note": "IFU states this for Variobase for Crown and Bridge/Bar generally, not per platform. Needs Max to confirm it applies to this platform.",
+            "reviewedDate": "2026-11-29",
+            "needsInput": false,
+            "humanConfirmed": false,
+            "confirmedBy": null,
+            "confirmedDate": null
+          }
+        },
+        {
+          "systemId": "sys-stmn-bl",
+          "platformId": "rc",
+          "claim": {
+            "relationship": "manufacturer-claimed",
+            "confidence": "single-source-needs-review",
+            "meetsVerifiedBar": false,
+            "sources": [
+              "src-stmn-variobase-ifu-us",
+              "src-stmn-702087"
+            ],
+            "evidence": {
+              "quote": "Variobase® for Crown and Variobase® for Bridge/Bar abutments are inserted using a Straumann® SCS screwdriver",
+              "location": "p. 6"
+            },
+            "additionalEvidence": [
+              {
+                "source": "src-stmn-702087",
+                "quote": "046.401 SCS Screwdriver for Ratchet, short",
+                "location": "p. 50, § 4.2 AUXILIARIES AND INSTRUMENTS"
+              }
+            ],
+            "note": "IFU states this for Variobase for Crown and Bridge/Bar generally, not per platform. Needs Max to confirm it applies to this platform.",
+            "reviewedDate": "2026-11-29",
+            "needsInput": false,
+            "humanConfirmed": false,
+            "confirmedBy": null,
+            "confirmedDate": null
+          }
+        },
+        {
+          "systemId": "sys-stmn-tl-nnc",
+          "platformId": "nnc",
+          "claim": {
+            "relationship": "manufacturer-claimed",
+            "confidence": "single-source-needs-review",
+            "meetsVerifiedBar": false,
+            "sources": [
+              "src-stmn-variobase-ifu-us",
+              "src-stmn-702087"
+            ],
+            "evidence": {
+              "quote": "Variobase® for Crown and Variobase® for Bridge/Bar abutments are inserted using a Straumann® SCS screwdriver",
+              "location": "p. 6"
+            },
+            "additionalEvidence": [
+              {
+                "source": "src-stmn-702087",
+                "quote": "046.401 SCS Screwdriver for Ratchet, short",
+                "location": "p. 50, § 4.2 AUXILIARIES AND INSTRUMENTS"
+              }
+            ],
+            "note": "IFU states this for Variobase for Crown and Bridge/Bar generally, not per platform. Needs Max to confirm it applies to this platform.",
+            "reviewedDate": "2026-11-29",
+            "needsInput": false,
+            "humanConfirmed": false,
+            "confirmedBy": null,
+            "confirmedDate": null
+          }
+        },
+        {
+          "systemId": "sys-stmn-tl",
+          "platformId": "rn",
+          "claim": {
+            "relationship": "manufacturer-claimed",
+            "confidence": "single-source-needs-review",
+            "meetsVerifiedBar": false,
+            "sources": [
+              "src-stmn-variobase-ifu-us",
+              "src-stmn-702087"
+            ],
+            "evidence": {
+              "quote": "Variobase® for Crown and Variobase® for Bridge/Bar abutments are inserted using a Straumann® SCS screwdriver",
+              "location": "p. 6"
+            },
+            "additionalEvidence": [
+              {
+                "source": "src-stmn-702087",
+                "quote": "046.401 SCS Screwdriver for Ratchet, short",
+                "location": "p. 50, § 4.2 AUXILIARIES AND INSTRUMENTS"
+              }
+            ],
+            "note": "IFU states this for Variobase for Crown and Bridge/Bar generally, not per platform. Needs Max to confirm it applies to this platform.",
+            "reviewedDate": "2026-11-29",
+            "needsInput": false,
+            "humanConfirmed": false,
+            "confirmedBy": null,
+            "confirmedDate": null
+          }
+        },
+        {
+          "systemId": "sys-stmn-tl",
+          "platformId": "wn",
+          "claim": {
+            "relationship": "manufacturer-claimed",
+            "confidence": "single-source-needs-review",
+            "meetsVerifiedBar": false,
+            "sources": [
+              "src-stmn-variobase-ifu-us",
+              "src-stmn-702087"
+            ],
+            "evidence": {
+              "quote": "Variobase® for Crown and Variobase® for Bridge/Bar abutments are inserted using a Straumann® SCS screwdriver",
+              "location": "p. 6"
+            },
+            "additionalEvidence": [
+              {
+                "source": "src-stmn-702087",
+                "quote": "046.401 SCS Screwdriver for Ratchet, short",
+                "location": "p. 50, § 4.2 AUXILIARIES AND INSTRUMENTS"
+              }
+            ],
+            "note": "IFU states this for Variobase for Crown and Bridge/Bar generally, not per platform. Needs Max to confirm it applies to this platform.",
+            "reviewedDate": "2026-11-29",
+            "needsInput": false,
+            "humanConfirmed": false,
+            "confirmedBy": null,
+            "confirmedDate": null
+          }
         }
       ]
     },
@@ -5290,6 +5865,2055 @@
             },
             "additionalEvidence": [],
             "note": "IFU statement is general to Variobase ASC components, not BLX-platform specific.",
+            "reviewedDate": "2026-11-29",
+            "needsInput": false,
+            "humanConfirmed": false,
+            "confirmedBy": null,
+            "confirmedDate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "inst-stmn-sc-analog",
+      "kind": "analog",
+      "name": "SC Implant Analog",
+      "manufacturer": "Straumann",
+      "articleNumbers": [
+        "025.0023"
+      ],
+      "articleNumber": "025.0023",
+      "note": null,
+      "fitsConnectionIds": [
+        "conn-stmn-crossfit"
+      ],
+      "fitsPlatforms": [
+        {
+          "systemId": "sys-stmn-bl",
+          "platformId": "sc",
+          "claim": {
+            "relationship": "manufacturer-claimed",
+            "confidence": "single-source-needs-review",
+            "meetsVerifiedBar": true,
+            "sources": [
+              "src-stmn-702087",
+              "src-stmn-catalog-2223"
+            ],
+            "evidence": {
+              "quote": "Analogs 025.0023 025.2101 025.4101 048.127 048.124 048.171",
+              "location": "p. 42, § 4.1.1 Implant Level"
+            },
+            "additionalEvidence": [
+              {
+                "source": "src-stmn-catalog-2223",
+                "quote": "025.0023 SC Implant Analog, L 11mm, TAN",
+                "location": "p. 247"
+              }
+            ],
+            "note": "Column read from the table header (SC NC RC NNC RN WN) on the rendered PDF page.",
+            "reviewedDate": "2026-11-29",
+            "needsInput": false,
+            "humanConfirmed": false,
+            "confirmedBy": null,
+            "confirmedDate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "inst-stmn-nc-analog",
+      "kind": "analog",
+      "name": "NC Implant Analog",
+      "manufacturer": "Straumann",
+      "articleNumbers": [
+        "025.2101"
+      ],
+      "articleNumber": "025.2101",
+      "note": null,
+      "fitsConnectionIds": [
+        "conn-stmn-crossfit"
+      ],
+      "fitsPlatforms": [
+        {
+          "systemId": "sys-stmn-bl",
+          "platformId": "nc",
+          "claim": {
+            "relationship": "manufacturer-claimed",
+            "confidence": "single-source-needs-review",
+            "meetsVerifiedBar": true,
+            "sources": [
+              "src-stmn-702087",
+              "src-stmn-catalog-2223"
+            ],
+            "evidence": {
+              "quote": "Analogs 025.0023 025.2101 025.4101 048.127 048.124 048.171",
+              "location": "p. 42, § 4.1.1 Implant Level"
+            },
+            "additionalEvidence": [
+              {
+                "source": "src-stmn-catalog-2223",
+                "quote": "025.2101 NC Bone Level Implant Analog, L 11mm, TAN",
+                "location": "p. 248"
+              }
+            ],
+            "note": "Column read from the table header (SC NC RC NNC RN WN) on the rendered PDF page.",
+            "reviewedDate": "2026-11-29",
+            "needsInput": false,
+            "humanConfirmed": false,
+            "confirmedBy": null,
+            "confirmedDate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "inst-stmn-rc-analog",
+      "kind": "analog",
+      "name": "RC Implant Analog",
+      "manufacturer": "Straumann",
+      "articleNumbers": [
+        "025.4101"
+      ],
+      "articleNumber": "025.4101",
+      "note": null,
+      "fitsConnectionIds": [
+        "conn-stmn-crossfit"
+      ],
+      "fitsPlatforms": [
+        {
+          "systemId": "sys-stmn-bl",
+          "platformId": "rc",
+          "claim": {
+            "relationship": "manufacturer-claimed",
+            "confidence": "single-source-needs-review",
+            "meetsVerifiedBar": true,
+            "sources": [
+              "src-stmn-702087",
+              "src-stmn-catalog-2223"
+            ],
+            "evidence": {
+              "quote": "Analogs 025.0023 025.2101 025.4101 048.127 048.124 048.171",
+              "location": "p. 42, § 4.1.1 Implant Level"
+            },
+            "additionalEvidence": [
+              {
+                "source": "src-stmn-catalog-2223",
+                "quote": "025.4101 RC Bone Level Implant Analog, L 11mm, TAN",
+                "location": "p. 249"
+              }
+            ],
+            "note": "Column read from the table header (SC NC RC NNC RN WN) on the rendered PDF page.",
+            "reviewedDate": "2026-11-29",
+            "needsInput": false,
+            "humanConfirmed": false,
+            "confirmedBy": null,
+            "confirmedDate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "inst-stmn-nnc-analog",
+      "kind": "analog",
+      "name": "NNC Implant Analog",
+      "manufacturer": "Straumann",
+      "articleNumbers": [
+        "048.127"
+      ],
+      "articleNumber": "048.127",
+      "note": null,
+      "fitsConnectionIds": [
+        "conn-stmn-crossfit"
+      ],
+      "fitsPlatforms": [
+        {
+          "systemId": "sys-stmn-tl-nnc",
+          "platformId": "nnc",
+          "claim": {
+            "relationship": "manufacturer-claimed",
+            "confidence": "single-source-needs-review",
+            "meetsVerifiedBar": true,
+            "sources": [
+              "src-stmn-702087",
+              "src-stmn-catalog-2223"
+            ],
+            "evidence": {
+              "quote": "Analogs 025.0023 025.2101 025.4101 048.127 048.124 048.171",
+              "location": "p. 42, § 4.1.1 Implant Level"
+            },
+            "additionalEvidence": [
+              {
+                "source": "src-stmn-catalog-2223",
+                "quote": "048.127 NNC Implant analog, L 12.5mm, Ti",
+                "location": "p. 258"
+              }
+            ],
+            "note": "Column read from the table header (SC NC RC NNC RN WN) on the rendered PDF page.",
+            "reviewedDate": "2026-11-29",
+            "needsInput": false,
+            "humanConfirmed": false,
+            "confirmedBy": null,
+            "confirmedDate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "inst-stmn-rn-analog",
+      "kind": "analog",
+      "name": "RN Implant Analog",
+      "manufacturer": "Straumann",
+      "articleNumbers": [
+        "048.124"
+      ],
+      "articleNumber": "048.124",
+      "note": null,
+      "fitsConnectionIds": [
+        "conn-stmn-synocta"
+      ],
+      "fitsPlatforms": [
+        {
+          "systemId": "sys-stmn-tl",
+          "platformId": "rn",
+          "claim": {
+            "relationship": "manufacturer-claimed",
+            "confidence": "single-source-needs-review",
+            "meetsVerifiedBar": true,
+            "sources": [
+              "src-stmn-702087",
+              "src-stmn-catalog-2223"
+            ],
+            "evidence": {
+              "quote": "Analogs 025.0023 025.2101 025.4101 048.127 048.124 048.171",
+              "location": "p. 42, § 4.1.1 Implant Level"
+            },
+            "additionalEvidence": [
+              {
+                "source": "src-stmn-catalog-2223",
+                "quote": "048.124 Analog for RN synOcta®, L 12mm, grey w. red stripe, stainless steel",
+                "location": "p. 258"
+              }
+            ],
+            "note": "Column read from the table header (SC NC RC NNC RN WN) on the rendered PDF page.",
+            "reviewedDate": "2026-11-29",
+            "needsInput": false,
+            "humanConfirmed": false,
+            "confirmedBy": null,
+            "confirmedDate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "inst-stmn-wn-analog",
+      "kind": "analog",
+      "name": "WN Implant Analog",
+      "manufacturer": "Straumann",
+      "articleNumbers": [
+        "048.171"
+      ],
+      "articleNumber": "048.171",
+      "note": null,
+      "fitsConnectionIds": [
+        "conn-stmn-synocta"
+      ],
+      "fitsPlatforms": [
+        {
+          "systemId": "sys-stmn-tl",
+          "platformId": "wn",
+          "claim": {
+            "relationship": "manufacturer-claimed",
+            "confidence": "single-source-needs-review",
+            "meetsVerifiedBar": true,
+            "sources": [
+              "src-stmn-702087",
+              "src-stmn-catalog-2223"
+            ],
+            "evidence": {
+              "quote": "Analogs 025.0023 025.2101 025.4101 048.127 048.124 048.171",
+              "location": "p. 42, § 4.1.1 Implant Level"
+            },
+            "additionalEvidence": [
+              {
+                "source": "src-stmn-catalog-2223",
+                "quote": "048.171 WN synOcta® Analog, L 12mm, stainless steel",
+                "location": "p. 258"
+              }
+            ],
+            "note": "Column read from the table header (SC NC RC NNC RN WN) on the rendered PDF page.",
+            "reviewedDate": "2026-11-29",
+            "needsInput": false,
+            "humanConfirmed": false,
+            "confirmedBy": null,
+            "confirmedDate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "inst-stmn-sc-repo-analog",
+      "kind": "analog",
+      "name": "SC Repositionable Implant Analog (printed or stone model)",
+      "manufacturer": "Straumann",
+      "articleNumbers": [
+        "025.0024"
+      ],
+      "articleNumber": "025.0024",
+      "note": "Straumann: \"for fully digital and conventional workflow\". No NNC version is listed.",
+      "fitsConnectionIds": [
+        "conn-stmn-crossfit"
+      ],
+      "fitsPlatforms": [
+        {
+          "systemId": "sys-stmn-bl",
+          "platformId": "sc",
+          "claim": {
+            "relationship": "manufacturer-claimed",
+            "confidence": "single-source-needs-review",
+            "meetsVerifiedBar": true,
+            "sources": [
+              "src-stmn-702087",
+              "src-stmn-catalog-2223"
+            ],
+            "evidence": {
+              "quote": "Repositionable Implant Analogs – 025.0024 025.2102 025.4102 048.129 048.172",
+              "location": "p. 42, § 4.1.1 Implant Level"
+            },
+            "additionalEvidence": [
+              {
+                "source": "src-stmn-catalog-2223",
+                "quote": "025.0024 SC Repositionable Implant Analog, L 17mm, stainless steel",
+                "location": "p. 247"
+              },
+              {
+                "source": "src-stmn-catalog-2223",
+                "quote": "SC Repositionable Implant",
+                "location": "p. 108"
+              }
+            ],
+            "note": "Column read from the table header (SC NC RC NNC RN WN) on the rendered PDF page.",
+            "reviewedDate": "2026-11-29",
+            "needsInput": false,
+            "humanConfirmed": false,
+            "confirmedBy": null,
+            "confirmedDate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "inst-stmn-nc-repo-analog",
+      "kind": "analog",
+      "name": "NC Repositionable Implant Analog (printed or stone model)",
+      "manufacturer": "Straumann",
+      "articleNumbers": [
+        "025.2102"
+      ],
+      "articleNumber": "025.2102",
+      "note": "Straumann: \"for fully digital and conventional workflow\". No NNC version is listed.",
+      "fitsConnectionIds": [
+        "conn-stmn-crossfit"
+      ],
+      "fitsPlatforms": [
+        {
+          "systemId": "sys-stmn-bl",
+          "platformId": "nc",
+          "claim": {
+            "relationship": "manufacturer-claimed",
+            "confidence": "single-source-needs-review",
+            "meetsVerifiedBar": true,
+            "sources": [
+              "src-stmn-702087",
+              "src-stmn-catalog-2223"
+            ],
+            "evidence": {
+              "quote": "Repositionable Implant Analogs – 025.0024 025.2102 025.4102 048.129 048.172",
+              "location": "p. 42, § 4.1.1 Implant Level"
+            },
+            "additionalEvidence": [
+              {
+                "source": "src-stmn-catalog-2223",
+                "quote": "025.2102 Repositionable Implant Analog NC",
+                "location": "p. 248"
+              },
+              {
+                "source": "src-stmn-catalog-2223",
+                "quote": "for fully digital and conventional workflow",
+                "location": "p. 112"
+              }
+            ],
+            "note": "Column read from the table header (SC NC RC NNC RN WN) on the rendered PDF page.",
+            "reviewedDate": "2026-11-29",
+            "needsInput": false,
+            "humanConfirmed": false,
+            "confirmedBy": null,
+            "confirmedDate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "inst-stmn-rc-repo-analog",
+      "kind": "analog",
+      "name": "RC Repositionable Implant Analog (printed or stone model)",
+      "manufacturer": "Straumann",
+      "articleNumbers": [
+        "025.4102"
+      ],
+      "articleNumber": "025.4102",
+      "note": "Straumann: \"for fully digital and conventional workflow\". No NNC version is listed.",
+      "fitsConnectionIds": [
+        "conn-stmn-crossfit"
+      ],
+      "fitsPlatforms": [
+        {
+          "systemId": "sys-stmn-bl",
+          "platformId": "rc",
+          "claim": {
+            "relationship": "manufacturer-claimed",
+            "confidence": "single-source-needs-review",
+            "meetsVerifiedBar": true,
+            "sources": [
+              "src-stmn-702087",
+              "src-stmn-catalog-2223"
+            ],
+            "evidence": {
+              "quote": "Repositionable Implant Analogs – 025.0024 025.2102 025.4102 048.129 048.172",
+              "location": "p. 42, § 4.1.1 Implant Level"
+            },
+            "additionalEvidence": [
+              {
+                "source": "src-stmn-catalog-2223",
+                "quote": "025.4102 Repositionable Implant Analog RC",
+                "location": "p. 249"
+              },
+              {
+                "source": "src-stmn-catalog-2223",
+                "quote": "for fully digital and conventional workflow",
+                "location": "p. 138"
+              }
+            ],
+            "note": "Column read from the table header (SC NC RC NNC RN WN) on the rendered PDF page.",
+            "reviewedDate": "2026-11-29",
+            "needsInput": false,
+            "humanConfirmed": false,
+            "confirmedBy": null,
+            "confirmedDate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "inst-stmn-rn-repo-analog",
+      "kind": "analog",
+      "name": "RN Repositionable Implant Analog (printed or stone model)",
+      "manufacturer": "Straumann",
+      "articleNumbers": [
+        "048.129"
+      ],
+      "articleNumber": "048.129",
+      "note": "Straumann: \"for fully digital and conventional workflow\". No NNC version is listed.",
+      "fitsConnectionIds": [
+        "conn-stmn-synocta"
+      ],
+      "fitsPlatforms": [
+        {
+          "systemId": "sys-stmn-tl",
+          "platformId": "rn",
+          "claim": {
+            "relationship": "manufacturer-claimed",
+            "confidence": "single-source-needs-review",
+            "meetsVerifiedBar": true,
+            "sources": [
+              "src-stmn-702087",
+              "src-stmn-catalog-2223"
+            ],
+            "evidence": {
+              "quote": "Repositionable Implant Analogs – 025.0024 025.2102 025.4102 048.129 048.172",
+              "location": "p. 42, § 4.1.1 Implant Level"
+            },
+            "additionalEvidence": [
+              {
+                "source": "src-stmn-catalog-2223",
+                "quote": "048.129 Repositionable Implant Analog RN",
+                "location": "p. 258"
+              },
+              {
+                "source": "src-stmn-catalog-2223",
+                "quote": "for fully digital and conventional workflow",
+                "location": "p. 70"
+              }
+            ],
+            "note": "Column read from the table header (SC NC RC NNC RN WN) on the rendered PDF page.",
+            "reviewedDate": "2026-11-29",
+            "needsInput": false,
+            "humanConfirmed": false,
+            "confirmedBy": null,
+            "confirmedDate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "inst-stmn-wn-repo-analog",
+      "kind": "analog",
+      "name": "WN Repositionable Implant Analog (printed or stone model)",
+      "manufacturer": "Straumann",
+      "articleNumbers": [
+        "048.172"
+      ],
+      "articleNumber": "048.172",
+      "note": "Straumann: \"for fully digital and conventional workflow\". No NNC version is listed.",
+      "fitsConnectionIds": [
+        "conn-stmn-synocta"
+      ],
+      "fitsPlatforms": [
+        {
+          "systemId": "sys-stmn-tl",
+          "platformId": "wn",
+          "claim": {
+            "relationship": "manufacturer-claimed",
+            "confidence": "single-source-needs-review",
+            "meetsVerifiedBar": true,
+            "sources": [
+              "src-stmn-702087",
+              "src-stmn-catalog-2223"
+            ],
+            "evidence": {
+              "quote": "Repositionable Implant Analogs – 025.0024 025.2102 025.4102 048.129 048.172",
+              "location": "p. 42, § 4.1.1 Implant Level"
+            },
+            "additionalEvidence": [
+              {
+                "source": "src-stmn-catalog-2223",
+                "quote": "048.172 Repositionable Implant Analog WN",
+                "location": "p. 258"
+              },
+              {
+                "source": "src-stmn-catalog-2223",
+                "quote": "for fully digital and conventional workflow",
+                "location": "p. 88"
+              }
+            ],
+            "note": "Column read from the table header (SC NC RC NNC RN WN) on the rendered PDF page.",
+            "reviewedDate": "2026-11-29",
+            "needsInput": false,
+            "humanConfirmed": false,
+            "confirmedBy": null,
+            "confirmedDate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "inst-stmn-sc-scanbody",
+      "kind": "scan-body",
+      "name": "SC Metal Scanbody",
+      "manufacturer": "Straumann",
+      "articleNumbers": [
+        "025.0077"
+      ],
+      "articleNumber": "025.0077",
+      "note": "Straumann Metal Scanbody (implant level).",
+      "fitsConnectionIds": [
+        "conn-stmn-crossfit"
+      ],
+      "fitsPlatforms": [
+        {
+          "systemId": "sys-stmn-bl",
+          "platformId": "sc",
+          "claim": {
+            "relationship": "manufacturer-claimed",
+            "confidence": "single-source-needs-review",
+            "meetsVerifiedBar": true,
+            "sources": [
+              "src-stmn-702087",
+              "src-stmn-metal-scanbody-us",
+              "src-stmn-metal-scanbody-int"
+            ],
+            "evidence": {
+              "quote": "Scanbodies 025.0077 025.0078 025.0079 048.383 048.384 048.385",
+              "location": "p. 42, § 4.1.1 Implant Level"
+            },
+            "additionalEvidence": [
+              {
+                "source": "src-stmn-metal-scanbody-us",
+                "quote": "SC 025.0077 ∅3.7",
+                "location": "p. 8"
+              },
+              {
+                "source": "src-stmn-metal-scanbody-int",
+                "quote": "SC 025.0077 ∅ 3.7",
+                "location": "p. 8"
+              }
+            ],
+            "note": "Column read from the table header (SC NC RC NNC RN WN) on the rendered PDF page.",
+            "reviewedDate": "2026-11-29",
+            "needsInput": false,
+            "humanConfirmed": false,
+            "confirmedBy": null,
+            "confirmedDate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "inst-stmn-nc-scanbody",
+      "kind": "scan-body",
+      "name": "NC Metal Scanbody",
+      "manufacturer": "Straumann",
+      "articleNumbers": [
+        "025.0078"
+      ],
+      "articleNumber": "025.0078",
+      "note": "Straumann Metal Scanbody (implant level).",
+      "fitsConnectionIds": [
+        "conn-stmn-crossfit"
+      ],
+      "fitsPlatforms": [
+        {
+          "systemId": "sys-stmn-bl",
+          "platformId": "nc",
+          "claim": {
+            "relationship": "manufacturer-claimed",
+            "confidence": "single-source-needs-review",
+            "meetsVerifiedBar": true,
+            "sources": [
+              "src-stmn-702087",
+              "src-stmn-metal-scanbody-us",
+              "src-stmn-metal-scanbody-int"
+            ],
+            "evidence": {
+              "quote": "Scanbodies 025.0077 025.0078 025.0079 048.383 048.384 048.385",
+              "location": "p. 42, § 4.1.1 Implant Level"
+            },
+            "additionalEvidence": [
+              {
+                "source": "src-stmn-metal-scanbody-us",
+                "quote": "NC 025.0078 ∅4.0 13 mm",
+                "location": "p. 8"
+              },
+              {
+                "source": "src-stmn-metal-scanbody-int",
+                "quote": "NC 025.0078 ∅ 4.0 13 mm",
+                "location": "p. 8"
+              }
+            ],
+            "note": "Column read from the table header (SC NC RC NNC RN WN) on the rendered PDF page.",
+            "reviewedDate": "2026-11-29",
+            "needsInput": false,
+            "humanConfirmed": false,
+            "confirmedBy": null,
+            "confirmedDate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "inst-stmn-rc-scanbody",
+      "kind": "scan-body",
+      "name": "RC Metal Scanbody",
+      "manufacturer": "Straumann",
+      "articleNumbers": [
+        "025.0079"
+      ],
+      "articleNumber": "025.0079",
+      "note": "Straumann Metal Scanbody (implant level).",
+      "fitsConnectionIds": [
+        "conn-stmn-crossfit"
+      ],
+      "fitsPlatforms": [
+        {
+          "systemId": "sys-stmn-bl",
+          "platformId": "rc",
+          "claim": {
+            "relationship": "manufacturer-claimed",
+            "confidence": "single-source-needs-review",
+            "meetsVerifiedBar": true,
+            "sources": [
+              "src-stmn-702087",
+              "src-stmn-metal-scanbody-us",
+              "src-stmn-metal-scanbody-int"
+            ],
+            "evidence": {
+              "quote": "Scanbodies 025.0077 025.0078 025.0079 048.383 048.384 048.385",
+              "location": "p. 42, § 4.1.1 Implant Level"
+            },
+            "additionalEvidence": [
+              {
+                "source": "src-stmn-metal-scanbody-us",
+                "quote": "RC 025.0079 ∅4.5",
+                "location": "p. 8"
+              },
+              {
+                "source": "src-stmn-metal-scanbody-int",
+                "quote": "RC 025.0079 ∅ 4.5",
+                "location": "p. 8"
+              }
+            ],
+            "note": "Column read from the table header (SC NC RC NNC RN WN) on the rendered PDF page.",
+            "reviewedDate": "2026-11-29",
+            "needsInput": false,
+            "humanConfirmed": false,
+            "confirmedBy": null,
+            "confirmedDate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "inst-stmn-nnc-scanbody",
+      "kind": "scan-body",
+      "name": "NNC Metal Scanbody",
+      "manufacturer": "Straumann",
+      "articleNumbers": [
+        "048.383"
+      ],
+      "articleNumber": "048.383",
+      "note": "Straumann Metal Scanbody (implant level).",
+      "fitsConnectionIds": [
+        "conn-stmn-crossfit"
+      ],
+      "fitsPlatforms": [
+        {
+          "systemId": "sys-stmn-tl-nnc",
+          "platformId": "nnc",
+          "claim": {
+            "relationship": "manufacturer-claimed",
+            "confidence": "single-source-needs-review",
+            "meetsVerifiedBar": true,
+            "sources": [
+              "src-stmn-702087",
+              "src-stmn-metal-scanbody-us",
+              "src-stmn-metal-scanbody-int"
+            ],
+            "evidence": {
+              "quote": "Scanbodies 025.0077 025.0078 025.0079 048.383 048.384 048.385",
+              "location": "p. 42, § 4.1.1 Implant Level"
+            },
+            "additionalEvidence": [
+              {
+                "source": "src-stmn-metal-scanbody-us",
+                "quote": "NNC 048.383 ∅3.7",
+                "location": "p. 8"
+              },
+              {
+                "source": "src-stmn-metal-scanbody-int",
+                "quote": "NNC 048.383 ∅ 3.7",
+                "location": "p. 8"
+              }
+            ],
+            "note": "Column read from the table header (SC NC RC NNC RN WN) on the rendered PDF page.",
+            "reviewedDate": "2026-11-29",
+            "needsInput": false,
+            "humanConfirmed": false,
+            "confirmedBy": null,
+            "confirmedDate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "inst-stmn-rn-scanbody",
+      "kind": "scan-body",
+      "name": "RN Metal Scanbody",
+      "manufacturer": "Straumann",
+      "articleNumbers": [
+        "048.384"
+      ],
+      "articleNumber": "048.384",
+      "note": "Straumann Metal Scanbody (implant level).",
+      "fitsConnectionIds": [
+        "conn-stmn-synocta"
+      ],
+      "fitsPlatforms": [
+        {
+          "systemId": "sys-stmn-tl",
+          "platformId": "rn",
+          "claim": {
+            "relationship": "manufacturer-claimed",
+            "confidence": "single-source-needs-review",
+            "meetsVerifiedBar": true,
+            "sources": [
+              "src-stmn-702087",
+              "src-stmn-metal-scanbody-us",
+              "src-stmn-metal-scanbody-int"
+            ],
+            "evidence": {
+              "quote": "Scanbodies 025.0077 025.0078 025.0079 048.383 048.384 048.385",
+              "location": "p. 42, § 4.1.1 Implant Level"
+            },
+            "additionalEvidence": [
+              {
+                "source": "src-stmn-metal-scanbody-us",
+                "quote": "RN 048.384 ∅5.0 11 mm",
+                "location": "p. 8"
+              },
+              {
+                "source": "src-stmn-metal-scanbody-int",
+                "quote": "Tissue Level RN 048.384 ∅ 5.0 11 mm",
+                "location": "p. 8"
+              }
+            ],
+            "note": "Column read from the table header (SC NC RC NNC RN WN) on the rendered PDF page.",
+            "reviewedDate": "2026-11-29",
+            "needsInput": false,
+            "humanConfirmed": false,
+            "confirmedBy": null,
+            "confirmedDate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "inst-stmn-wn-scanbody",
+      "kind": "scan-body",
+      "name": "WN Metal Scanbody",
+      "manufacturer": "Straumann",
+      "articleNumbers": [
+        "048.385"
+      ],
+      "articleNumber": "048.385",
+      "note": "Straumann Metal Scanbody (implant level).",
+      "fitsConnectionIds": [
+        "conn-stmn-synocta"
+      ],
+      "fitsPlatforms": [
+        {
+          "systemId": "sys-stmn-tl",
+          "platformId": "wn",
+          "claim": {
+            "relationship": "manufacturer-claimed",
+            "confidence": "single-source-needs-review",
+            "meetsVerifiedBar": true,
+            "sources": [
+              "src-stmn-702087",
+              "src-stmn-metal-scanbody-us",
+              "src-stmn-metal-scanbody-int"
+            ],
+            "evidence": {
+              "quote": "Scanbodies 025.0077 025.0078 025.0079 048.383 048.384 048.385",
+              "location": "p. 42, § 4.1.1 Implant Level"
+            },
+            "additionalEvidence": [
+              {
+                "source": "src-stmn-metal-scanbody-us",
+                "quote": "WN 048.385 ∅5.5",
+                "location": "p. 8"
+              },
+              {
+                "source": "src-stmn-metal-scanbody-int",
+                "quote": "WN 048.385 ∅ 5.5",
+                "location": "p. 8"
+              }
+            ],
+            "note": "Column read from the table header (SC NC RC NNC RN WN) on the rendered PDF page.",
+            "reviewedDate": "2026-11-29",
+            "needsInput": false,
+            "humanConfirmed": false,
+            "confirmedBy": null,
+            "confirmedDate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "inst-stmn-sc-vb-crown",
+      "kind": "ti-base",
+      "name": "SC Variobase® for Crown",
+      "manufacturer": "Straumann",
+      "articleNumbers": [
+        "022.0038",
+        "022.0039",
+        "022.0040"
+      ],
+      "articleNumber": "022.0038, 022.0039, 022.0040",
+      "note": "Several abutment and gingiva heights; all article numbers listed are in the 2026 table on p.42.",
+      "fitsConnectionIds": [
+        "conn-stmn-crossfit"
+      ],
+      "fitsPlatforms": [
+        {
+          "systemId": "sys-stmn-bl",
+          "platformId": "sc",
+          "claim": {
+            "relationship": "manufacturer-claimed",
+            "confidence": "single-source-needs-review",
+            "meetsVerifiedBar": true,
+            "sources": [
+              "src-stmn-702087",
+              "src-stmn-catalog-2223"
+            ],
+            "evidence": {
+              "quote": "022.0038 025.2921 025.4921 048.709 048.710 048.711",
+              "location": "p. 42, § 4.1.1 Implant Level"
+            },
+            "additionalEvidence": [
+              {
+                "source": "src-stmn-catalog-2223",
+                "quote": "022.0038 SC Variobase® Abutment, with screw, oval, GH 1mm, TAN",
+                "location": "p. 243"
+              }
+            ],
+            "note": "Column read from the table header (SC NC RC NNC RN WN) on the rendered PDF page.",
+            "reviewedDate": "2026-11-29",
+            "needsInput": false,
+            "humanConfirmed": false,
+            "confirmedBy": null,
+            "confirmedDate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "inst-stmn-nc-vb-crown",
+      "kind": "ti-base",
+      "name": "NC Variobase® for Crown",
+      "manufacturer": "Straumann",
+      "articleNumbers": [
+        "025.2921",
+        "022.0102",
+        "022.0104",
+        "022.0027",
+        "022.0106",
+        "022.0108"
+      ],
+      "articleNumber": "025.2921, 022.0102, 022.0104, 022.0027, 022.0106, 022.0108",
+      "note": "Several abutment and gingiva heights; all article numbers listed are in the 2026 table on p.42.",
+      "fitsConnectionIds": [
+        "conn-stmn-crossfit"
+      ],
+      "fitsPlatforms": [
+        {
+          "systemId": "sys-stmn-bl",
+          "platformId": "nc",
+          "claim": {
+            "relationship": "manufacturer-claimed",
+            "confidence": "single-source-needs-review",
+            "meetsVerifiedBar": true,
+            "sources": [
+              "src-stmn-702087",
+              "src-stmn-catalog-2223"
+            ],
+            "evidence": {
+              "quote": "022.0038 025.2921 025.4921 048.709 048.710 048.711",
+              "location": "p. 42, § 4.1.1 Implant Level"
+            },
+            "additionalEvidence": [
+              {
+                "source": "src-stmn-catalog-2223",
+                "quote": "025.2921 NC Variobase® Abutment, with screw, D 3.8mm, H 3.5mm, TAN",
+                "location": "p. 249"
+              },
+              {
+                "source": "src-stmn-catalog-2223",
+                "quote": "022.0027 NC Variobase®, for crown, with screw, Ø 3.8mm, H 5.5mm, TAN",
+                "location": "p. 243"
+              }
+            ],
+            "note": "Column read from the table header (SC NC RC NNC RN WN) on the rendered PDF page.",
+            "reviewedDate": "2026-11-29",
+            "needsInput": false,
+            "humanConfirmed": false,
+            "confirmedBy": null,
+            "confirmedDate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "inst-stmn-rc-vb-crown",
+      "kind": "ti-base",
+      "name": "RC Variobase® for Crown",
+      "manufacturer": "Straumann",
+      "articleNumbers": [
+        "025.4921",
+        "022.0103",
+        "022.0105",
+        "022.0026",
+        "022.0107",
+        "022.0109"
+      ],
+      "articleNumber": "025.4921, 022.0103, 022.0105, 022.0026, 022.0107, 022.0109",
+      "note": "Several abutment and gingiva heights; all article numbers listed are in the 2026 table on p.42.",
+      "fitsConnectionIds": [
+        "conn-stmn-crossfit"
+      ],
+      "fitsPlatforms": [
+        {
+          "systemId": "sys-stmn-bl",
+          "platformId": "rc",
+          "claim": {
+            "relationship": "manufacturer-claimed",
+            "confidence": "single-source-needs-review",
+            "meetsVerifiedBar": true,
+            "sources": [
+              "src-stmn-702087",
+              "src-stmn-catalog-2223"
+            ],
+            "evidence": {
+              "quote": "022.0038 025.2921 025.4921 048.709 048.710 048.711",
+              "location": "p. 42, § 4.1.1 Implant Level"
+            },
+            "additionalEvidence": [
+              {
+                "source": "src-stmn-catalog-2223",
+                "quote": "025.4921 RC Variobase® Abutment, with screw, D 4.5mm, H 3.5mm, TAN",
+                "location": "p. 249"
+              },
+              {
+                "source": "src-stmn-catalog-2223",
+                "quote": "022.0026 RC Variobase®, for crown, with screw, Ø 4.5mm, H 5.5mm, TAN",
+                "location": "p. 243"
+              }
+            ],
+            "note": "Column read from the table header (SC NC RC NNC RN WN) on the rendered PDF page.",
+            "reviewedDate": "2026-11-29",
+            "needsInput": false,
+            "humanConfirmed": false,
+            "confirmedBy": null,
+            "confirmedDate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "inst-stmn-nnc-vb-crown",
+      "kind": "ti-base",
+      "name": "NNC Variobase® for Crown",
+      "manufacturer": "Straumann",
+      "articleNumbers": [
+        "048.709",
+        "022.0021"
+      ],
+      "articleNumber": "048.709, 022.0021",
+      "note": "Several abutment and gingiva heights; all article numbers listed are in the 2026 table on p.42.",
+      "fitsConnectionIds": [
+        "conn-stmn-crossfit"
+      ],
+      "fitsPlatforms": [
+        {
+          "systemId": "sys-stmn-tl-nnc",
+          "platformId": "nnc",
+          "claim": {
+            "relationship": "manufacturer-claimed",
+            "confidence": "single-source-needs-review",
+            "meetsVerifiedBar": true,
+            "sources": [
+              "src-stmn-702087",
+              "src-stmn-catalog-2223"
+            ],
+            "evidence": {
+              "quote": "022.0038 025.2921 025.4921 048.709 048.710 048.711",
+              "location": "p. 42, § 4.1.1 Implant Level"
+            },
+            "additionalEvidence": [
+              {
+                "source": "src-stmn-catalog-2223",
+                "quote": "048.709 NNC Variobase® Abutment, with screw, D 3.9mm, H 3.75mm, TAN",
+                "location": "p. 261"
+              },
+              {
+                "source": "src-stmn-catalog-2223",
+                "quote": "022.0021 NNC Variobase®, for crown, with screw, Ø 3.9mm, H 5.75mm, TAN",
+                "location": "p. 243"
+              }
+            ],
+            "note": "Column read from the table header (SC NC RC NNC RN WN) on the rendered PDF page.",
+            "reviewedDate": "2026-11-29",
+            "needsInput": false,
+            "humanConfirmed": false,
+            "confirmedBy": null,
+            "confirmedDate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "inst-stmn-rn-vb-crown",
+      "kind": "ti-base",
+      "name": "RN Variobase® for Crown",
+      "manufacturer": "Straumann",
+      "articleNumbers": [
+        "048.710",
+        "022.0022"
+      ],
+      "articleNumber": "048.710, 022.0022",
+      "note": "Several abutment and gingiva heights; all article numbers listed are in the 2026 table on p.42.",
+      "fitsConnectionIds": [
+        "conn-stmn-synocta"
+      ],
+      "fitsPlatforms": [
+        {
+          "systemId": "sys-stmn-tl",
+          "platformId": "rn",
+          "claim": {
+            "relationship": "manufacturer-claimed",
+            "confidence": "single-source-needs-review",
+            "meetsVerifiedBar": true,
+            "sources": [
+              "src-stmn-702087",
+              "src-stmn-catalog-2223"
+            ],
+            "evidence": {
+              "quote": "022.0038 025.2921 025.4921 048.709 048.710 048.711",
+              "location": "p. 42, § 4.1.1 Implant Level"
+            },
+            "additionalEvidence": [
+              {
+                "source": "src-stmn-catalog-2223",
+                "quote": "048.710 RN Variobase® Abutment, with screw, D 5.05mm, H 4mm, TAN",
+                "location": "p. 261"
+              },
+              {
+                "source": "src-stmn-catalog-2223",
+                "quote": "022.0022 RN Variobase®, for crown, with screw, Ø 5.05mm, H 6mm, TAN",
+                "location": "p. 243"
+              }
+            ],
+            "note": "Column read from the table header (SC NC RC NNC RN WN) on the rendered PDF page.",
+            "reviewedDate": "2026-11-29",
+            "needsInput": false,
+            "humanConfirmed": false,
+            "confirmedBy": null,
+            "confirmedDate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "inst-stmn-wn-vb-crown",
+      "kind": "ti-base",
+      "name": "WN Variobase® for Crown",
+      "manufacturer": "Straumann",
+      "articleNumbers": [
+        "048.711",
+        "022.0023"
+      ],
+      "articleNumber": "048.711, 022.0023",
+      "note": "Several abutment and gingiva heights; all article numbers listed are in the 2026 table on p.42.",
+      "fitsConnectionIds": [
+        "conn-stmn-synocta"
+      ],
+      "fitsPlatforms": [
+        {
+          "systemId": "sys-stmn-tl",
+          "platformId": "wn",
+          "claim": {
+            "relationship": "manufacturer-claimed",
+            "confidence": "single-source-needs-review",
+            "meetsVerifiedBar": true,
+            "sources": [
+              "src-stmn-702087",
+              "src-stmn-catalog-2223"
+            ],
+            "evidence": {
+              "quote": "022.0038 025.2921 025.4921 048.709 048.710 048.711",
+              "location": "p. 42, § 4.1.1 Implant Level"
+            },
+            "additionalEvidence": [
+              {
+                "source": "src-stmn-catalog-2223",
+                "quote": "048.711 WN Variobase® Abutment, with screw, D 7mm, H 4.5mm, TAN",
+                "location": "p. 261"
+              },
+              {
+                "source": "src-stmn-catalog-2223",
+                "quote": "022.0023 WN Variobase®, for crown, with screw, Ø 7mm, H 6.5mm, TAN",
+                "location": "p. 243"
+              }
+            ],
+            "note": "Column read from the table header (SC NC RC NNC RN WN) on the rendered PDF page.",
+            "reviewedDate": "2026-11-29",
+            "needsInput": false,
+            "humanConfirmed": false,
+            "confirmedBy": null,
+            "confirmedDate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "inst-stmn-nc-vb-crownas",
+      "kind": "ti-base",
+      "name": "NC Variobase® for Crown AS (angled screw channel)",
+      "manufacturer": "Straumann",
+      "articleNumbers": [
+        "022.0084",
+        "022.0093"
+      ],
+      "articleNumber": "022.0084, 022.0093",
+      "note": "Angled screw channel; uses the AS screwdriver, not the SCS screwdriver.",
+      "fitsConnectionIds": [
+        "conn-stmn-crossfit"
+      ],
+      "fitsPlatforms": [
+        {
+          "systemId": "sys-stmn-bl",
+          "platformId": "nc",
+          "claim": {
+            "relationship": "manufacturer-claimed",
+            "confidence": "single-source-needs-review",
+            "meetsVerifiedBar": true,
+            "sources": [
+              "src-stmn-702087",
+              "src-stmn-catalog-2223"
+            ],
+            "evidence": {
+              "quote": "022.0084 022.0087 048.876 048.877 048.878",
+              "location": "p. 44"
+            },
+            "additionalEvidence": [
+              {
+                "source": "src-stmn-catalog-2223",
+                "quote": "022.0084 NC Variobase® for Crown AS, incl. screw, Ø 4.1mm, AH 3.5mm, GH 1mm, TAN",
+                "location": "p. 243"
+              }
+            ],
+            "note": "Column read from the table header (SC NC RC NNC RN WN) on the rendered PDF page.",
+            "reviewedDate": "2026-11-29",
+            "needsInput": false,
+            "humanConfirmed": false,
+            "confirmedBy": null,
+            "confirmedDate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "inst-stmn-rc-vb-crownas",
+      "kind": "ti-base",
+      "name": "RC Variobase® for Crown AS (angled screw channel)",
+      "manufacturer": "Straumann",
+      "articleNumbers": [
+        "022.0087",
+        "022.0096"
+      ],
+      "articleNumber": "022.0087, 022.0096",
+      "note": "Angled screw channel; uses the AS screwdriver, not the SCS screwdriver.",
+      "fitsConnectionIds": [
+        "conn-stmn-crossfit"
+      ],
+      "fitsPlatforms": [
+        {
+          "systemId": "sys-stmn-bl",
+          "platformId": "rc",
+          "claim": {
+            "relationship": "manufacturer-claimed",
+            "confidence": "single-source-needs-review",
+            "meetsVerifiedBar": true,
+            "sources": [
+              "src-stmn-702087",
+              "src-stmn-catalog-2223"
+            ],
+            "evidence": {
+              "quote": "022.0084 022.0087 048.876 048.877 048.878",
+              "location": "p. 44"
+            },
+            "additionalEvidence": [
+              {
+                "source": "src-stmn-catalog-2223",
+                "quote": "022.0087 RC Variobase® for Crown AS, incl. screw, Ø 4.7mm, AH 3.5mm, GH 1mm, TAN",
+                "location": "p. 243"
+              }
+            ],
+            "note": "Column read from the table header (SC NC RC NNC RN WN) on the rendered PDF page.",
+            "reviewedDate": "2026-11-29",
+            "needsInput": false,
+            "humanConfirmed": false,
+            "confirmedBy": null,
+            "confirmedDate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "inst-stmn-nnc-vb-crownas",
+      "kind": "ti-base",
+      "name": "NNC Variobase® for Crown AS (angled screw channel)",
+      "manufacturer": "Straumann",
+      "articleNumbers": [
+        "048.876",
+        "048.879"
+      ],
+      "articleNumber": "048.876, 048.879",
+      "note": "Angled screw channel; uses the AS screwdriver, not the SCS screwdriver.",
+      "fitsConnectionIds": [
+        "conn-stmn-crossfit"
+      ],
+      "fitsPlatforms": [
+        {
+          "systemId": "sys-stmn-tl-nnc",
+          "platformId": "nnc",
+          "claim": {
+            "relationship": "manufacturer-claimed",
+            "confidence": "single-source-needs-review",
+            "meetsVerifiedBar": true,
+            "sources": [
+              "src-stmn-702087",
+              "src-stmn-catalog-2223"
+            ],
+            "evidence": {
+              "quote": "022.0084 022.0087 048.876 048.877 048.878",
+              "location": "p. 44"
+            },
+            "additionalEvidence": [
+              {
+                "source": "src-stmn-catalog-2223",
+                "quote": "048.876 NNC Variobase® for Crown AS, incl. screw, Ø 4.2mm, AH 3.8mm, TAN",
+                "location": "p. 262"
+              }
+            ],
+            "note": "Column read from the table header (SC NC RC NNC RN WN) on the rendered PDF page.",
+            "reviewedDate": "2026-11-29",
+            "needsInput": false,
+            "humanConfirmed": false,
+            "confirmedBy": null,
+            "confirmedDate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "inst-stmn-rn-vb-crownas",
+      "kind": "ti-base",
+      "name": "RN Variobase® for Crown AS (angled screw channel)",
+      "manufacturer": "Straumann",
+      "articleNumbers": [
+        "048.877",
+        "048.880"
+      ],
+      "articleNumber": "048.877, 048.880",
+      "note": "Angled screw channel; uses the AS screwdriver, not the SCS screwdriver.",
+      "fitsConnectionIds": [
+        "conn-stmn-synocta"
+      ],
+      "fitsPlatforms": [
+        {
+          "systemId": "sys-stmn-tl",
+          "platformId": "rn",
+          "claim": {
+            "relationship": "manufacturer-claimed",
+            "confidence": "single-source-needs-review",
+            "meetsVerifiedBar": true,
+            "sources": [
+              "src-stmn-702087",
+              "src-stmn-catalog-2223"
+            ],
+            "evidence": {
+              "quote": "022.0084 022.0087 048.876 048.877 048.878",
+              "location": "p. 44"
+            },
+            "additionalEvidence": [
+              {
+                "source": "src-stmn-catalog-2223",
+                "quote": "048.877 RN Variobase® for Crown AS, incl. screw, Ø 5.1mm, AH 4mm, TAN",
+                "location": "p. 262"
+              }
+            ],
+            "note": "Column read from the table header (SC NC RC NNC RN WN) on the rendered PDF page.",
+            "reviewedDate": "2026-11-29",
+            "needsInput": false,
+            "humanConfirmed": false,
+            "confirmedBy": null,
+            "confirmedDate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "inst-stmn-wn-vb-crownas",
+      "kind": "ti-base",
+      "name": "WN Variobase® for Crown AS (angled screw channel)",
+      "manufacturer": "Straumann",
+      "articleNumbers": [
+        "048.878",
+        "048.881"
+      ],
+      "articleNumber": "048.878, 048.881",
+      "note": "Angled screw channel; uses the AS screwdriver, not the SCS screwdriver.",
+      "fitsConnectionIds": [
+        "conn-stmn-synocta"
+      ],
+      "fitsPlatforms": [
+        {
+          "systemId": "sys-stmn-tl",
+          "platformId": "wn",
+          "claim": {
+            "relationship": "manufacturer-claimed",
+            "confidence": "single-source-needs-review",
+            "meetsVerifiedBar": true,
+            "sources": [
+              "src-stmn-702087",
+              "src-stmn-catalog-2223"
+            ],
+            "evidence": {
+              "quote": "022.0084 022.0087 048.876 048.877 048.878",
+              "location": "p. 44"
+            },
+            "additionalEvidence": [
+              {
+                "source": "src-stmn-catalog-2223",
+                "quote": "048.878 WN Variobase® for Crown AS, incl. screw, Ø 7mm, AH 4.5mm, TAN",
+                "location": "p. 262"
+              }
+            ],
+            "note": "Column read from the table header (SC NC RC NNC RN WN) on the rendered PDF page.",
+            "reviewedDate": "2026-11-29",
+            "needsInput": false,
+            "humanConfirmed": false,
+            "confirmedBy": null,
+            "confirmedDate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "inst-stmn-nc-vb-bridge-cyl",
+      "kind": "ti-base",
+      "name": "NC Variobase® for Bridge/Bar Cylindrical",
+      "manufacturer": "Straumann",
+      "articleNumbers": [
+        "022.0110"
+      ],
+      "articleNumber": "022.0110",
+      "note": null,
+      "fitsConnectionIds": [
+        "conn-stmn-crossfit"
+      ],
+      "fitsPlatforms": [
+        {
+          "systemId": "sys-stmn-bl",
+          "platformId": "nc",
+          "claim": {
+            "relationship": "manufacturer-claimed",
+            "confidence": "single-source-needs-review",
+            "meetsVerifiedBar": true,
+            "sources": [
+              "src-stmn-702087",
+              "src-stmn-catalog-2223"
+            ],
+            "evidence": {
+              "quote": "022.0110 022.0111 048.377 048.378 048.379",
+              "location": "p. 46"
+            },
+            "additionalEvidence": [
+              {
+                "source": "src-stmn-catalog-2223",
+                "quote": "022.0110 NC Variobase® for Bridge/Bar Cylindrical, incl. screw, Ø 4.5mm, AH 3.5mm, TAN",
+                "location": "p. 243"
+              }
+            ],
+            "note": "Column read from the table header (SC NC RC NNC RN WN) on the rendered PDF page.",
+            "reviewedDate": "2026-11-29",
+            "needsInput": false,
+            "humanConfirmed": false,
+            "confirmedBy": null,
+            "confirmedDate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "inst-stmn-rc-vb-bridge-cyl",
+      "kind": "ti-base",
+      "name": "RC Variobase® for Bridge/Bar Cylindrical",
+      "manufacturer": "Straumann",
+      "articleNumbers": [
+        "022.0111"
+      ],
+      "articleNumber": "022.0111",
+      "note": null,
+      "fitsConnectionIds": [
+        "conn-stmn-crossfit"
+      ],
+      "fitsPlatforms": [
+        {
+          "systemId": "sys-stmn-bl",
+          "platformId": "rc",
+          "claim": {
+            "relationship": "manufacturer-claimed",
+            "confidence": "single-source-needs-review",
+            "meetsVerifiedBar": true,
+            "sources": [
+              "src-stmn-702087",
+              "src-stmn-catalog-2223"
+            ],
+            "evidence": {
+              "quote": "022.0110 022.0111 048.377 048.378 048.379",
+              "location": "p. 46"
+            },
+            "additionalEvidence": [
+              {
+                "source": "src-stmn-catalog-2223",
+                "quote": "022.0111 RC Variobase® for Bridge/Bar Cylindrical, incl. screw, Ø 4.5mm, AH 3.5mm, TAN",
+                "location": "p. 243"
+              }
+            ],
+            "note": "Column read from the table header (SC NC RC NNC RN WN) on the rendered PDF page.",
+            "reviewedDate": "2026-11-29",
+            "needsInput": false,
+            "humanConfirmed": false,
+            "confirmedBy": null,
+            "confirmedDate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "inst-stmn-nnc-vb-bridge-cyl",
+      "kind": "ti-base",
+      "name": "NNC Variobase® for Bridge/Bar Cylindrical",
+      "manufacturer": "Straumann",
+      "articleNumbers": [
+        "048.377"
+      ],
+      "articleNumber": "048.377",
+      "note": null,
+      "fitsConnectionIds": [
+        "conn-stmn-crossfit"
+      ],
+      "fitsPlatforms": [
+        {
+          "systemId": "sys-stmn-tl-nnc",
+          "platformId": "nnc",
+          "claim": {
+            "relationship": "manufacturer-claimed",
+            "confidence": "single-source-needs-review",
+            "meetsVerifiedBar": true,
+            "sources": [
+              "src-stmn-702087",
+              "src-stmn-catalog-2223"
+            ],
+            "evidence": {
+              "quote": "022.0110 022.0111 048.377 048.378 048.379",
+              "location": "p. 46"
+            },
+            "additionalEvidence": [
+              {
+                "source": "src-stmn-catalog-2223",
+                "quote": "048.377 NNC Variobase® for Bridge/Bar Cylindrical, incl. screw, Ø 4.2mm, AH 3.5mm, TAN",
+                "location": "p. 259"
+              }
+            ],
+            "note": "Column read from the table header (SC NC RC NNC RN WN) on the rendered PDF page.",
+            "reviewedDate": "2026-11-29",
+            "needsInput": false,
+            "humanConfirmed": false,
+            "confirmedBy": null,
+            "confirmedDate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "inst-stmn-rn-vb-bridge-cyl",
+      "kind": "ti-base",
+      "name": "RN Variobase® for Bridge/Bar Cylindrical",
+      "manufacturer": "Straumann",
+      "articleNumbers": [
+        "048.378"
+      ],
+      "articleNumber": "048.378",
+      "note": null,
+      "fitsConnectionIds": [
+        "conn-stmn-synocta"
+      ],
+      "fitsPlatforms": [
+        {
+          "systemId": "sys-stmn-tl",
+          "platformId": "rn",
+          "claim": {
+            "relationship": "manufacturer-claimed",
+            "confidence": "single-source-needs-review",
+            "meetsVerifiedBar": true,
+            "sources": [
+              "src-stmn-702087",
+              "src-stmn-catalog-2223"
+            ],
+            "evidence": {
+              "quote": "022.0110 022.0111 048.377 048.378 048.379",
+              "location": "p. 46"
+            },
+            "additionalEvidence": [
+              {
+                "source": "src-stmn-catalog-2223",
+                "quote": "048.378 RN Variobase® for Bridge/Bar Cylindrical, incl. screw, Ø 5mm, AH 3.5mm, TAN",
+                "location": "p. 259"
+              }
+            ],
+            "note": "Column read from the table header (SC NC RC NNC RN WN) on the rendered PDF page.",
+            "reviewedDate": "2026-11-29",
+            "needsInput": false,
+            "humanConfirmed": false,
+            "confirmedBy": null,
+            "confirmedDate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "inst-stmn-wn-vb-bridge-cyl",
+      "kind": "ti-base",
+      "name": "WN Variobase® for Bridge/Bar Cylindrical",
+      "manufacturer": "Straumann",
+      "articleNumbers": [
+        "048.379"
+      ],
+      "articleNumber": "048.379",
+      "note": null,
+      "fitsConnectionIds": [
+        "conn-stmn-synocta"
+      ],
+      "fitsPlatforms": [
+        {
+          "systemId": "sys-stmn-tl",
+          "platformId": "wn",
+          "claim": {
+            "relationship": "manufacturer-claimed",
+            "confidence": "single-source-needs-review",
+            "meetsVerifiedBar": true,
+            "sources": [
+              "src-stmn-702087",
+              "src-stmn-catalog-2223"
+            ],
+            "evidence": {
+              "quote": "022.0110 022.0111 048.377 048.378 048.379",
+              "location": "p. 46"
+            },
+            "additionalEvidence": [
+              {
+                "source": "src-stmn-catalog-2223",
+                "quote": "048.379 WN Variobase® for Bridge/Bar Cylindrical, incl. screw, Ø 7mm, AH 3.5mm, TAN",
+                "location": "p. 259"
+              }
+            ],
+            "note": "Column read from the table header (SC NC RC NNC RN WN) on the rendered PDF page.",
+            "reviewedDate": "2026-11-29",
+            "needsInput": false,
+            "humanConfirmed": false,
+            "confirmedBy": null,
+            "confirmedDate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "inst-stmn-nc-vb-bridge",
+      "kind": "ti-base",
+      "name": "NC Variobase® for Bridge/Bar",
+      "manufacturer": "Straumann",
+      "articleNumbers": [
+        "022.0000"
+      ],
+      "articleNumber": "022.0000",
+      "note": "Only the 2026 table lists this item; the older catalog has no row for it to cross-check.",
+      "fitsConnectionIds": [
+        "conn-stmn-crossfit"
+      ],
+      "fitsPlatforms": [
+        {
+          "systemId": "sys-stmn-bl",
+          "platformId": "nc",
+          "claim": {
+            "relationship": "manufacturer-claimed",
+            "confidence": "single-source-needs-review",
+            "meetsVerifiedBar": true,
+            "sources": [
+              "src-stmn-702087"
+            ],
+            "evidence": {
+              "quote": "022.0000 022.0001 022.0002 022.0003 022.0004",
+              "location": "p. 46"
+            },
+            "additionalEvidence": [],
+            "note": "Column read from the table header (SC NC RC NNC RN WN) on the rendered PDF page.",
+            "reviewedDate": "2026-11-29",
+            "needsInput": false,
+            "humanConfirmed": false,
+            "confirmedBy": null,
+            "confirmedDate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "inst-stmn-rc-vb-bridge",
+      "kind": "ti-base",
+      "name": "RC Variobase® for Bridge/Bar",
+      "manufacturer": "Straumann",
+      "articleNumbers": [
+        "022.0001"
+      ],
+      "articleNumber": "022.0001",
+      "note": "Only the 2026 table lists this item; the older catalog has no row for it to cross-check.",
+      "fitsConnectionIds": [
+        "conn-stmn-crossfit"
+      ],
+      "fitsPlatforms": [
+        {
+          "systemId": "sys-stmn-bl",
+          "platformId": "rc",
+          "claim": {
+            "relationship": "manufacturer-claimed",
+            "confidence": "single-source-needs-review",
+            "meetsVerifiedBar": true,
+            "sources": [
+              "src-stmn-702087"
+            ],
+            "evidence": {
+              "quote": "022.0000 022.0001 022.0002 022.0003 022.0004",
+              "location": "p. 46"
+            },
+            "additionalEvidence": [],
+            "note": "Column read from the table header (SC NC RC NNC RN WN) on the rendered PDF page.",
+            "reviewedDate": "2026-11-29",
+            "needsInput": false,
+            "humanConfirmed": false,
+            "confirmedBy": null,
+            "confirmedDate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "inst-stmn-nnc-vb-bridge",
+      "kind": "ti-base",
+      "name": "NNC Variobase® for Bridge/Bar",
+      "manufacturer": "Straumann",
+      "articleNumbers": [
+        "022.0002"
+      ],
+      "articleNumber": "022.0002",
+      "note": "Only the 2026 table lists this item; the older catalog has no row for it to cross-check.",
+      "fitsConnectionIds": [
+        "conn-stmn-crossfit"
+      ],
+      "fitsPlatforms": [
+        {
+          "systemId": "sys-stmn-tl-nnc",
+          "platformId": "nnc",
+          "claim": {
+            "relationship": "manufacturer-claimed",
+            "confidence": "single-source-needs-review",
+            "meetsVerifiedBar": true,
+            "sources": [
+              "src-stmn-702087"
+            ],
+            "evidence": {
+              "quote": "022.0000 022.0001 022.0002 022.0003 022.0004",
+              "location": "p. 46"
+            },
+            "additionalEvidence": [],
+            "note": "Column read from the table header (SC NC RC NNC RN WN) on the rendered PDF page.",
+            "reviewedDate": "2026-11-29",
+            "needsInput": false,
+            "humanConfirmed": false,
+            "confirmedBy": null,
+            "confirmedDate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "inst-stmn-rn-vb-bridge",
+      "kind": "ti-base",
+      "name": "RN Variobase® for Bridge/Bar",
+      "manufacturer": "Straumann",
+      "articleNumbers": [
+        "022.0003"
+      ],
+      "articleNumber": "022.0003",
+      "note": "Only the 2026 table lists this item; the older catalog has no row for it to cross-check.",
+      "fitsConnectionIds": [
+        "conn-stmn-synocta"
+      ],
+      "fitsPlatforms": [
+        {
+          "systemId": "sys-stmn-tl",
+          "platformId": "rn",
+          "claim": {
+            "relationship": "manufacturer-claimed",
+            "confidence": "single-source-needs-review",
+            "meetsVerifiedBar": true,
+            "sources": [
+              "src-stmn-702087"
+            ],
+            "evidence": {
+              "quote": "022.0000 022.0001 022.0002 022.0003 022.0004",
+              "location": "p. 46"
+            },
+            "additionalEvidence": [],
+            "note": "Column read from the table header (SC NC RC NNC RN WN) on the rendered PDF page.",
+            "reviewedDate": "2026-11-29",
+            "needsInput": false,
+            "humanConfirmed": false,
+            "confirmedBy": null,
+            "confirmedDate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "inst-stmn-wn-vb-bridge",
+      "kind": "ti-base",
+      "name": "WN Variobase® for Bridge/Bar",
+      "manufacturer": "Straumann",
+      "articleNumbers": [
+        "022.0004"
+      ],
+      "articleNumber": "022.0004",
+      "note": "Only the 2026 table lists this item; the older catalog has no row for it to cross-check.",
+      "fitsConnectionIds": [
+        "conn-stmn-synocta"
+      ],
+      "fitsPlatforms": [
+        {
+          "systemId": "sys-stmn-tl",
+          "platformId": "wn",
+          "claim": {
+            "relationship": "manufacturer-claimed",
+            "confidence": "single-source-needs-review",
+            "meetsVerifiedBar": true,
+            "sources": [
+              "src-stmn-702087"
+            ],
+            "evidence": {
+              "quote": "022.0000 022.0001 022.0002 022.0003 022.0004",
+              "location": "p. 46"
+            },
+            "additionalEvidence": [],
+            "note": "Column read from the table header (SC NC RC NNC RN WN) on the rendered PDF page.",
+            "reviewedDate": "2026-11-29",
+            "needsInput": false,
+            "humanConfirmed": false,
+            "confirmedBy": null,
+            "confirmedDate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "inst-stmn-nc-vbc",
+      "kind": "ti-base",
+      "name": "NC Variobase® C (for Dentsply Sirona/CEREC)",
+      "manufacturer": "Straumann",
+      "articleNumbers": [
+        "022.0043"
+      ],
+      "articleNumber": "022.0043",
+      "note": "For Dentsply Sirona CEREC blocks; scanned with the Sirona ScanPost (order via Sirona).",
+      "fitsConnectionIds": [
+        "conn-stmn-crossfit"
+      ],
+      "fitsPlatforms": [
+        {
+          "systemId": "sys-stmn-bl",
+          "platformId": "nc",
+          "claim": {
+            "relationship": "manufacturer-claimed",
+            "confidence": "single-source-needs-review",
+            "meetsVerifiedBar": true,
+            "sources": [
+              "src-stmn-702087",
+              "src-stmn-catalog-2223"
+            ],
+            "evidence": {
+              "quote": "022.0043 022.0044 022.0018 022.0019 022.0020",
+              "location": "p. 47"
+            },
+            "additionalEvidence": [
+              {
+                "source": "src-stmn-catalog-2223",
+                "quote": "022.0043 NC Straumann® Variobase® C, GH 1 mm, TAN",
+                "location": "p. 243"
+              }
+            ],
+            "note": "Column read from the table header (SC NC RC NNC RN WN) on the rendered PDF page.",
+            "reviewedDate": "2026-11-29",
+            "needsInput": false,
+            "humanConfirmed": false,
+            "confirmedBy": null,
+            "confirmedDate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "inst-stmn-rc-vbc",
+      "kind": "ti-base",
+      "name": "RC Variobase® C (for Dentsply Sirona/CEREC)",
+      "manufacturer": "Straumann",
+      "articleNumbers": [
+        "022.0044"
+      ],
+      "articleNumber": "022.0044",
+      "note": "For Dentsply Sirona CEREC blocks; scanned with the Sirona ScanPost (order via Sirona).",
+      "fitsConnectionIds": [
+        "conn-stmn-crossfit"
+      ],
+      "fitsPlatforms": [
+        {
+          "systemId": "sys-stmn-bl",
+          "platformId": "rc",
+          "claim": {
+            "relationship": "manufacturer-claimed",
+            "confidence": "single-source-needs-review",
+            "meetsVerifiedBar": true,
+            "sources": [
+              "src-stmn-702087",
+              "src-stmn-catalog-2223"
+            ],
+            "evidence": {
+              "quote": "022.0043 022.0044 022.0018 022.0019 022.0020",
+              "location": "p. 47"
+            },
+            "additionalEvidence": [
+              {
+                "source": "src-stmn-catalog-2223",
+                "quote": "022.0044 RC Straumann® Variobase® C, GH 1 mm, TAN",
+                "location": "p. 243"
+              }
+            ],
+            "note": "Column read from the table header (SC NC RC NNC RN WN) on the rendered PDF page.",
+            "reviewedDate": "2026-11-29",
+            "needsInput": false,
+            "humanConfirmed": false,
+            "confirmedBy": null,
+            "confirmedDate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "inst-stmn-nnc-vbc",
+      "kind": "ti-base",
+      "name": "NNC Variobase® C (for Dentsply Sirona/CEREC)",
+      "manufacturer": "Straumann",
+      "articleNumbers": [
+        "022.0018"
+      ],
+      "articleNumber": "022.0018",
+      "note": "For Dentsply Sirona CEREC blocks; scanned with the Sirona ScanPost (order via Sirona).",
+      "fitsConnectionIds": [
+        "conn-stmn-crossfit"
+      ],
+      "fitsPlatforms": [
+        {
+          "systemId": "sys-stmn-tl-nnc",
+          "platformId": "nnc",
+          "claim": {
+            "relationship": "manufacturer-claimed",
+            "confidence": "single-source-needs-review",
+            "meetsVerifiedBar": true,
+            "sources": [
+              "src-stmn-702087",
+              "src-stmn-catalog-2223"
+            ],
+            "evidence": {
+              "quote": "022.0043 022.0044 022.0018 022.0019 022.0020",
+              "location": "p. 47"
+            },
+            "additionalEvidence": [
+              {
+                "source": "src-stmn-catalog-2223",
+                "quote": "022.0018 NNC Straumann® Variobase® C, TAN",
+                "location": "p. 243"
+              }
+            ],
+            "note": "Column read from the table header (SC NC RC NNC RN WN) on the rendered PDF page.",
+            "reviewedDate": "2026-11-29",
+            "needsInput": false,
+            "humanConfirmed": false,
+            "confirmedBy": null,
+            "confirmedDate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "inst-stmn-rn-vbc",
+      "kind": "ti-base",
+      "name": "RN Variobase® C (for Dentsply Sirona/CEREC)",
+      "manufacturer": "Straumann",
+      "articleNumbers": [
+        "022.0019"
+      ],
+      "articleNumber": "022.0019",
+      "note": "For Dentsply Sirona CEREC blocks; scanned with the Sirona ScanPost (order via Sirona).",
+      "fitsConnectionIds": [
+        "conn-stmn-synocta"
+      ],
+      "fitsPlatforms": [
+        {
+          "systemId": "sys-stmn-tl",
+          "platformId": "rn",
+          "claim": {
+            "relationship": "manufacturer-claimed",
+            "confidence": "single-source-needs-review",
+            "meetsVerifiedBar": true,
+            "sources": [
+              "src-stmn-702087",
+              "src-stmn-catalog-2223"
+            ],
+            "evidence": {
+              "quote": "022.0043 022.0044 022.0018 022.0019 022.0020",
+              "location": "p. 47"
+            },
+            "additionalEvidence": [
+              {
+                "source": "src-stmn-catalog-2223",
+                "quote": "022.0019 RN Straumann® Variobase® C, TAN, TAN",
+                "location": "p. 243"
+              }
+            ],
+            "note": "Column read from the table header (SC NC RC NNC RN WN) on the rendered PDF page.",
+            "reviewedDate": "2026-11-29",
+            "needsInput": false,
+            "humanConfirmed": false,
+            "confirmedBy": null,
+            "confirmedDate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "inst-stmn-wn-vbc",
+      "kind": "ti-base",
+      "name": "WN Variobase® C (for Dentsply Sirona/CEREC)",
+      "manufacturer": "Straumann",
+      "articleNumbers": [
+        "022.0020"
+      ],
+      "articleNumber": "022.0020",
+      "note": "For Dentsply Sirona CEREC blocks; scanned with the Sirona ScanPost (order via Sirona).",
+      "fitsConnectionIds": [
+        "conn-stmn-synocta"
+      ],
+      "fitsPlatforms": [
+        {
+          "systemId": "sys-stmn-tl",
+          "platformId": "wn",
+          "claim": {
+            "relationship": "manufacturer-claimed",
+            "confidence": "single-source-needs-review",
+            "meetsVerifiedBar": true,
+            "sources": [
+              "src-stmn-702087",
+              "src-stmn-catalog-2223"
+            ],
+            "evidence": {
+              "quote": "022.0043 022.0044 022.0018 022.0019 022.0020",
+              "location": "p. 47"
+            },
+            "additionalEvidence": [
+              {
+                "source": "src-stmn-catalog-2223",
+                "quote": "022.0020 WN Straumann® Variobase® C, TAN, TAN",
+                "location": "p. 243"
+              }
+            ],
+            "note": "Column read from the table header (SC NC RC NNC RN WN) on the rendered PDF page.",
             "reviewedDate": "2026-11-29",
             "needsInput": false,
             "humanConfirmed": false,
@@ -19945,7 +22569,7 @@
       "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf17/K173418.pdf",
       "documentVersionOrDate": "K173418",
       "contentHash": "sha256:6f382fa1fd9fb3a56b78834b96e776bf6a4cfd8e06a4899b661f417e2b998877",
-      "accessed": "2026-11-28",
+      "accessed": "2026-11-29",
       "origin": "fetched",
       "staleFlag": null
     },
@@ -19956,7 +22580,7 @@
       "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf18/K181703.pdf",
       "documentVersionOrDate": "K181703",
       "contentHash": "sha256:d819d9898ca97884b744ce0a57160d5c883f1e0a8cf9f33dc888eead02d6193e",
-      "accessed": "2026-11-28",
+      "accessed": "2026-11-29",
       "origin": "fetched",
       "staleFlag": null
     },
@@ -20016,6 +22640,28 @@
       "staleFlag": null
     },
     {
+      "id": "src-stmn-702084",
+      "title": "Straumann Dental Implant System, Basic information on the surgical procedures (702084/en/M/12)",
+      "publisher": "Institut Straumann AG",
+      "url": "https://www.straumann.com/content/dam/media-center/straumann/en/documents/brochure/technical-information/702084-en_low.pdf",
+      "documentVersionOrDate": "M/12, 2026 (06/26)",
+      "contentHash": "sha256:8233bb74534a7a808289481cafc81a3949e210100e3bdf144f3513fee2f1fa7b",
+      "accessed": "2026-11-28",
+      "origin": "fetched",
+      "staleFlag": null
+    },
+    {
+      "id": "src-stmn-702087",
+      "title": "Straumann Variobase and Variobase XC, Basic information (702087/en/M/12)",
+      "publisher": "Institut Straumann AG",
+      "url": "https://www.straumann.com/content/dam/media-center/straumann/en/documents/brochure/technical-information/702087-en_low.pdf",
+      "documentVersionOrDate": "M/12, 2026 (06/26)",
+      "contentHash": "sha256:db24853ffe6efff7b2dd3e86ac3dff4130da9b606e9943da7ef81d80e502b841",
+      "accessed": "2026-11-29",
+      "origin": "fetched",
+      "staleFlag": null
+    },
+    {
       "id": "src-stmn-blx-brochure",
       "title": "Straumann BLX brochure",
       "publisher": "Institut Straumann AG",
@@ -20025,6 +22671,17 @@
       "accessed": "2026-11-28",
       "origin": "fetched",
       "staleFlag": null
+    },
+    {
+      "id": "src-stmn-catalog-2223",
+      "title": "Straumann Product Catalog 2022/2023, International edition (452.200)",
+      "publisher": "Institut Straumann AG",
+      "url": "https://www.straumann.com/content/dam/media-center/straumann/en/documents/catalog/product-catalog/452.200-en_interactive.pdf",
+      "documentVersionOrDate": "2022/2023",
+      "contentHash": "sha256:012adb63911ff723107297dc4cf477b56495b415877a668a2f3325efd8b30992",
+      "accessed": "2026-11-28",
+      "origin": "fetched",
+      "staleFlag": "Older catalog (2022/2023). Used only to cross-check the 2026 Straumann documents (Max, 2026-11-29)."
     },
     {
       "id": "src-stmn-iexcel-2026",
@@ -20130,7 +22787,7 @@
       "url": "https://www.zimvie.com/content/dam/zimvie-corporate/en/dental/literature/zvinst0191/zvinst0191_gentek_restorations_catalogue_final.pdf",
       "documentVersionOrDate": "2025 (PDF Dec 2025)",
       "contentHash": "sha256:ffe3015e6445e8b7b65b544117e97ed2aa74ef30764edc891e64d741e5e62bd3",
-      "accessed": "2026-11-28",
+      "accessed": "2026-11-29",
       "origin": "fetched",
       "staleFlag": null
     },

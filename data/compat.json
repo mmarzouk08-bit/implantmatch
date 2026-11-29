@@ -27373,6 +27373,560 @@
       ]
     },
     {
+      "id": "inst-mg-bd-scanabutment-nc",
+      "kind": "scan-body",
+      "name": "Scan Abutment NC (BlueDiamond)",
+      "manufacturer": "MegaGen",
+      "articleNumbers": [
+        "AROSAN"
+      ],
+      "articleNumber": "AROSAN",
+      "note": "Supports 3Shape, Exocad and Dental Wings. The AnyOne catalogs call this line \"AnyRidge Octa 1\"; the BlueDiamond catalog lists the same codes for BlueDiamond NC / RC.",
+      "fitsConnectionIds": [
+        "conn-mg-bd"
+      ],
+      "fitsPlatforms": [
+        {
+          "systemId": "sys-mg-bd",
+          "platformId": "mg-bd-nc",
+          "claim": {
+            "relationship": "manufacturer-claimed",
+            "confidence": "single-source-needs-review",
+            "meetsVerifiedBar": false,
+            "sources": [
+              "src-mg-bd-en",
+              "src-mg-anyone-int-en"
+            ],
+            "evidence": {
+              "quote": "AROSAN Ø4.0 13 10 included AROSAR",
+              "location": "p. 98"
+            },
+            "additionalEvidence": [
+              {
+                "source": "src-mg-anyone-int-en",
+                "quote": "AnyRidge NC AROSANT",
+                "location": "p. 90"
+              }
+            ],
+            "note": "The BlueDiamond table lists AROSAN and AROSAR without an NC/RC column; NC is read from the \"N\" in the code and the \"BD NC\" marking on the product photo. The 2019 AnyOne catalog prints the NC part as AROSANT (with a T).",
+            "reviewedDate": "2026-11-29",
+            "needsInput": false,
+            "humanConfirmed": false,
+            "confirmedBy": null,
+            "confirmedDate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "inst-mg-bd-scanabutment-rc",
+      "kind": "scan-body",
+      "name": "Scan Abutment RC (BlueDiamond)",
+      "manufacturer": "MegaGen",
+      "articleNumbers": [
+        "AROSAR"
+      ],
+      "articleNumber": "AROSAR",
+      "note": "Supports 3Shape, Exocad and Dental Wings. The AnyOne catalogs call this line \"AnyRidge Octa 1\"; the BlueDiamond catalog lists the same codes for BlueDiamond NC / RC.",
+      "fitsConnectionIds": [
+        "conn-mg-bd"
+      ],
+      "fitsPlatforms": [
+        {
+          "systemId": "sys-mg-bd",
+          "platformId": "mg-bd-rc",
+          "claim": {
+            "relationship": "manufacturer-claimed",
+            "confidence": "single-source-needs-review",
+            "meetsVerifiedBar": false,
+            "sources": [
+              "src-mg-bd-en",
+              "src-mg-anyone-int-en"
+            ],
+            "evidence": {
+              "quote": "AROSAN Ø4.0 13 10 included AROSAR",
+              "location": "p. 98"
+            },
+            "additionalEvidence": [
+              {
+                "source": "src-mg-anyone-int-en",
+                "quote": "Octa 1 RC AROSART",
+                "location": "p. 90"
+              }
+            ],
+            "note": "The BlueDiamond table lists AROSAN and AROSAR without an NC/RC column; RC is read from the \"R\" in the code and the \"BD RC\" marking on the product photo. The 2019 AnyOne catalog prints the RC part as AROSART (with a T).",
+            "reviewedDate": "2026-11-29",
+            "needsInput": false,
+            "humanConfirmed": false,
+            "confirmedBy": null,
+            "confirmedDate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "inst-mg-bd-cscan-nc",
+      "kind": "scan-body",
+      "name": "Scan Abutment C-type NC (BlueDiamond, for CEREC)",
+      "manufacturer": "MegaGen",
+      "articleNumbers": [
+        "AROCSS3405NT",
+        "AROCSS3410NT",
+        "AROCSS3420NT",
+        "AROCSS3805NT",
+        "AROCSS3810NT",
+        "AROCSS3820NT"
+      ],
+      "articleNumber": "AROCSS3405NT, AROCSS3410NT, AROCSS3420NT, AROCSS3805NT, AROCSS3810NT, AROCSS3820NT",
+      "note": "The AnyOne catalogs call this line \"AnyRidge Octa 1\"; the BlueDiamond catalog lists the same codes for BlueDiamond NC / RC.",
+      "fitsConnectionIds": [
+        "conn-mg-bd"
+      ],
+      "fitsPlatforms": [
+        {
+          "systemId": "sys-mg-bd",
+          "platformId": "mg-bd-nc",
+          "claim": {
+            "relationship": "manufacturer-claimed",
+            "confidence": "single-source-needs-review",
+            "meetsVerifiedBar": true,
+            "sources": [
+              "src-mg-bd-en"
+            ],
+            "evidence": {
+              "quote": "0.5 AROCSS3405NT",
+              "location": "p. 98"
+            },
+            "additionalEvidence": [
+              {
+                "source": "src-mg-bd-en",
+                "quote": "Scan Post for Sirona Cerec Users",
+                "location": "p. 98"
+              }
+            ],
+            "note": "Under the NC header of the C-type table (rendered page).",
+            "reviewedDate": "2026-11-29",
+            "needsInput": false,
+            "humanConfirmed": false,
+            "confirmedBy": null,
+            "confirmedDate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "inst-mg-bd-cscan-rc",
+      "kind": "scan-body",
+      "name": "Scan Abutment C-type RC (BlueDiamond, for CEREC)",
+      "manufacturer": "MegaGen",
+      "articleNumbers": [
+        "AROCSS3405RT",
+        "AROCSS3410RT",
+        "AROCSS3420RT",
+        "AROCSS3805RT",
+        "AROCSS3810RT",
+        "AROCSS3820RT",
+        "AROCSL4505RT",
+        "AROCSL4510RT",
+        "AROCSL4520RT"
+      ],
+      "articleNumber": "AROCSS3405RT, AROCSS3410RT, AROCSS3420RT, AROCSS3805RT, AROCSS3810RT, AROCSS3820RT, AROCSL4505RT, AROCSL4510RT, AROCSL4520RT",
+      "note": "The AnyOne catalogs call this line \"AnyRidge Octa 1\"; the BlueDiamond catalog lists the same codes for BlueDiamond NC / RC.",
+      "fitsConnectionIds": [
+        "conn-mg-bd"
+      ],
+      "fitsPlatforms": [
+        {
+          "systemId": "sys-mg-bd",
+          "platformId": "mg-bd-rc",
+          "claim": {
+            "relationship": "manufacturer-claimed",
+            "confidence": "single-source-needs-review",
+            "meetsVerifiedBar": true,
+            "sources": [
+              "src-mg-bd-en"
+            ],
+            "evidence": {
+              "quote": "0.5 AROCSS3405RT",
+              "location": "p. 98"
+            },
+            "additionalEvidence": [
+              {
+                "source": "src-mg-bd-en",
+                "quote": "Scan Post for Sirona Cerec Users",
+                "location": "p. 98"
+              }
+            ],
+            "note": "Under the RC header of the C-type table (rendered page).",
+            "reviewedDate": "2026-11-29",
+            "needsInput": false,
+            "humanConfirmed": false,
+            "confirmedBy": null,
+            "confirmedDate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "inst-mg-bd-scanhealing-nc",
+      "kind": "scan-body",
+      "name": "Scan Healing Abutment NC + Scan Post (BlueDiamond)",
+      "manufacturer": "MegaGen",
+      "articleNumbers": [
+        "AROISHN4004T",
+        "AROISHN4005T",
+        "AROISHN4007T",
+        "AROISHN5004T",
+        "AROISHN5005T",
+        "AROISHN5007T",
+        "SP4007.MTN",
+        "SP5007.MTN"
+      ],
+      "articleNumber": "AROISHN4004T, AROISHN4005T, AROISHN4007T, AROISHN5004T, AROISHN5005T, AROISHN5007T, SP4007.MTN, SP5007.MTN",
+      "note": "A healing abutment that stays in and is scanned with a Scan Post on top; pick the Scan Post that matches its diameter. The AnyOne catalogs call this line \"AnyRidge Octa 1\"; the BlueDiamond catalog lists the same codes for BlueDiamond NC / RC.",
+      "fitsConnectionIds": [
+        "conn-mg-bd"
+      ],
+      "fitsPlatforms": [
+        {
+          "systemId": "sys-mg-bd",
+          "platformId": "mg-bd-nc",
+          "claim": {
+            "relationship": "manufacturer-claimed",
+            "confidence": "single-source-needs-review",
+            "meetsVerifiedBar": true,
+            "sources": [
+              "src-mg-bd-en"
+            ],
+            "evidence": {
+              "quote": "Ø4.0 SP4007.MTN 5 AROISHN4005T",
+              "location": "p. 99"
+            },
+            "additionalEvidence": [
+              {
+                "source": "src-mg-bd-en",
+                "quote": "Secure scan data without removing Scan Level",
+                "location": "p. 99"
+              }
+            ],
+            "note": "Under the NC header (rendered page).",
+            "reviewedDate": "2026-11-29",
+            "needsInput": false,
+            "humanConfirmed": false,
+            "confirmedBy": null,
+            "confirmedDate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "inst-mg-bd-scanhealing-rc",
+      "kind": "scan-body",
+      "name": "Scan Healing Abutment RC + Scan Post (BlueDiamond)",
+      "manufacturer": "MegaGen",
+      "articleNumbers": [
+        "AROISHR4004T",
+        "AROISHR4005T",
+        "AROISHR4007T",
+        "AROISHR5004T",
+        "AROISHR5005T",
+        "AROISHR5007T",
+        "AROISHR6004T",
+        "AROISHR6005T",
+        "AROISHR6007T",
+        "AROISHR7004T",
+        "AROISHR7005T",
+        "AROISHR7007T",
+        "SP4007.MTN",
+        "SP5007.MTN",
+        "SP6007.MTN",
+        "SP7007.MTN"
+      ],
+      "articleNumber": "AROISHR4004T, AROISHR4005T, AROISHR4007T, AROISHR5004T, AROISHR5005T, AROISHR5007T, AROISHR6004T, AROISHR6005T, AROISHR6007T, AROISHR7004T, AROISHR7005T, AROISHR7007T, SP4007.MTN, SP5007.MTN, SP6007.MTN, SP7007.MTN",
+      "note": "A healing abutment that stays in and is scanned with a Scan Post on top; pick the Scan Post that matches its diameter. The AnyOne catalogs call this line \"AnyRidge Octa 1\"; the BlueDiamond catalog lists the same codes for BlueDiamond NC / RC.",
+      "fitsConnectionIds": [
+        "conn-mg-bd"
+      ],
+      "fitsPlatforms": [
+        {
+          "systemId": "sys-mg-bd",
+          "platformId": "mg-bd-rc",
+          "claim": {
+            "relationship": "manufacturer-claimed",
+            "confidence": "single-source-needs-review",
+            "meetsVerifiedBar": true,
+            "sources": [
+              "src-mg-bd-en"
+            ],
+            "evidence": {
+              "quote": "Ø4.0 SP4007.MTN 5 AROISHR4005T",
+              "location": "p. 99"
+            },
+            "additionalEvidence": [
+              {
+                "source": "src-mg-bd-en",
+                "quote": "Secure scan data without removing Scan Level",
+                "location": "p. 99"
+              }
+            ],
+            "note": "Under the RC header (rendered page).",
+            "reviewedDate": "2026-11-29",
+            "needsInput": false,
+            "humanConfirmed": false,
+            "confirmedBy": null,
+            "confirmedDate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "inst-mg-aoi-scanabutment",
+      "kind": "scan-body",
+      "name": "Scan Abutment (AnyOne Internal, L 9 / 13)",
+      "manufacturer": "MegaGen",
+      "articleNumbers": [
+        "AAOISR4009T",
+        "AAOISR4013T"
+      ],
+      "articleNumber": "AAOISR4009T, AAOISR4013T",
+      "note": "Supports 3Shape, Exocad and Dental Wings.",
+      "fitsConnectionIds": [
+        "conn-mg-anyone-int"
+      ],
+      "fitsPlatforms": [
+        {
+          "systemId": "sys-mg-anyone-int",
+          "platformId": "mg-anyone-int",
+          "claim": {
+            "relationship": "manufacturer-claimed",
+            "confidence": "single-source-needs-review",
+            "meetsVerifiedBar": false,
+            "sources": [
+              "src-mg-anyone-int-en"
+            ],
+            "evidence": {
+              "quote": "AnyOne 9 - AAOISR4009T",
+              "location": "p. 90"
+            },
+            "additionalEvidence": [],
+            "note": "Row \"AnyOne Internal\" in the Scan Abutment table (rendered page). The catalog does not say whether this fits the Ø3.5 fixture, which has a narrower connection, so it is listed for Ø4.0 and up only.",
+            "reviewedDate": "2026-11-29",
+            "needsInput": false,
+            "humanConfirmed": false,
+            "confirmedBy": null,
+            "confirmedDate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "inst-mg-aoi-cscan",
+      "kind": "scan-body",
+      "name": "Scan Abutment C-type (AnyOne Internal, for CEREC)",
+      "manufacturer": "MegaGen",
+      "articleNumbers": [
+        "AOICSS3405T",
+        "AOICSS3410T",
+        "AOICSS3420T",
+        "AOICSS3805T",
+        "AOICSS3810T",
+        "AOICSS3820T",
+        "AOICSL4505T",
+        "AOICSL4510T",
+        "AOICSL4520T"
+      ],
+      "articleNumber": "AOICSS3405T, AOICSS3410T, AOICSS3420T, AOICSS3805T, AOICSS3810T, AOICSS3820T, AOICSL4505T, AOICSL4510T, AOICSL4520T",
+      "note": null,
+      "fitsConnectionIds": [
+        "conn-mg-anyone-int"
+      ],
+      "fitsPlatforms": [
+        {
+          "systemId": "sys-mg-anyone-int",
+          "platformId": "mg-anyone-int",
+          "claim": {
+            "relationship": "manufacturer-claimed",
+            "confidence": "single-source-needs-review",
+            "meetsVerifiedBar": false,
+            "sources": [
+              "src-mg-anyone-int-en"
+            ],
+            "evidence": {
+              "quote": "0.5 AOICSS3405T",
+              "location": "p. 90"
+            },
+            "additionalEvidence": [
+              {
+                "source": "src-mg-anyone-int-en",
+                "quote": ". AnyOne (AS20)",
+                "location": "p. 90"
+              }
+            ],
+            "note": "Row \"AnyOne\" in the C-type table; it is taken as AnyOne Internal because the screw listed for \"AnyOne\" is AS20, the AnyOne Internal abutment screw. The catalog does not say whether this fits the Ø3.5 fixture, which has a narrower connection, so it is listed for Ø4.0 and up only.",
+            "reviewedDate": "2026-11-29",
+            "needsInput": false,
+            "humanConfirmed": false,
+            "confirmedBy": null,
+            "confirmedDate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "inst-mg-aoi-scanhealing",
+      "kind": "scan-body",
+      "name": "Scan Healing Abutment + Scan Post (AnyOne Internal)",
+      "manufacturer": "MegaGen",
+      "articleNumbers": [
+        "AOISH4004T",
+        "AOISH4005T",
+        "AOISH4007T",
+        "AOISH4504T",
+        "AOISH4505T",
+        "AOISH4507T",
+        "AOISH5504T",
+        "AOISH5505T",
+        "AOISH5507T",
+        "AOISH6504T",
+        "AOISH6505T",
+        "AOISH6507T",
+        "SP4007.MTN",
+        "SP5007.MTN",
+        "SP6007.MTN",
+        "SP7007.MTN"
+      ],
+      "articleNumber": "AOISH4004T, AOISH4005T, AOISH4007T, AOISH4504T, AOISH4505T, AOISH4507T, AOISH5504T, AOISH5505T, AOISH5507T, AOISH6504T, AOISH6505T, AOISH6507T, SP4007.MTN, SP5007.MTN, SP6007.MTN, SP7007.MTN",
+      "note": "A healing abutment that stays in and is scanned with a Scan Post on top; pick the Scan Post that matches its diameter.",
+      "fitsConnectionIds": [
+        "conn-mg-anyone-int"
+      ],
+      "fitsPlatforms": [
+        {
+          "systemId": "sys-mg-anyone-int",
+          "platformId": "mg-anyone-int",
+          "claim": {
+            "relationship": "manufacturer-claimed",
+            "confidence": "single-source-needs-review",
+            "meetsVerifiedBar": false,
+            "sources": [
+              "src-mg-anyone-int-en"
+            ],
+            "evidence": {
+              "quote": "Ø4.0 SP4007.MTN 5 AOISH4005T",
+              "location": "p. 91"
+            },
+            "additionalEvidence": [
+              {
+                "source": "src-mg-anyone-int-en",
+                "quote": "AnyOne (AOIHS2004/AOIHS2005/",
+                "location": "p. 91"
+              }
+            ],
+            "note": "Row \"AnyOne\" in the Scan Healing table; taken as AnyOne Internal from its \"AOI\" screw codes. The catalog does not say whether this fits the Ø3.5 fixture, which has a narrower connection, so it is listed for Ø4.0 and up only.",
+            "reviewedDate": "2026-11-29",
+            "needsInput": false,
+            "humanConfirmed": false,
+            "confirmedBy": null,
+            "confirmedDate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "inst-mg-aoe-s-scanabutment",
+      "kind": "scan-body",
+      "name": "Scan Abutment Small (AnyOne External S)",
+      "manufacturer": "MegaGen",
+      "articleNumbers": [
+        "AEXESS4009T",
+        "AEXESS4013T"
+      ],
+      "articleNumber": "AEXESS4009T, AEXESS4013T",
+      "note": "No Wide (W) scan abutment is listed.",
+      "fitsConnectionIds": [
+        "conn-mg-anyone-ext"
+      ],
+      "fitsPlatforms": [
+        {
+          "systemId": "sys-mg-anyone-ext",
+          "platformId": "mg-anyone-ext-s",
+          "claim": {
+            "relationship": "manufacturer-claimed",
+            "confidence": "single-source-needs-review",
+            "meetsVerifiedBar": true,
+            "sources": [
+              "src-mg-anyone-ext-en",
+              "src-mg-anyone-int-en"
+            ],
+            "evidence": {
+              "quote": "9 AEXESS4009T",
+              "location": "p. 64"
+            },
+            "additionalEvidence": [
+              {
+                "source": "src-mg-anyone-int-en",
+                "quote": "Ø3.5 Small CEXEAS3509",
+                "location": "p. 92"
+              }
+            ],
+            "note": "Row \"AnyOne External\", type Small (rendered page). The RP analog table pairs Small with the Ø3.5 (S) platform.",
+            "reviewedDate": "2026-11-29",
+            "needsInput": false,
+            "humanConfirmed": false,
+            "confirmedBy": null,
+            "confirmedDate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "inst-mg-aoe-r-scanabutment",
+      "kind": "scan-body",
+      "name": "Scan Abutment Regular (AnyOne External R)",
+      "manufacturer": "MegaGen",
+      "articleNumbers": [
+        "AEXESR4009T",
+        "AEXESR4013T"
+      ],
+      "articleNumber": "AEXESR4009T, AEXESR4013T",
+      "note": "No Wide (W) scan abutment is listed.",
+      "fitsConnectionIds": [
+        "conn-mg-anyone-ext"
+      ],
+      "fitsPlatforms": [
+        {
+          "systemId": "sys-mg-anyone-ext",
+          "platformId": "mg-anyone-ext-r",
+          "claim": {
+            "relationship": "manufacturer-claimed",
+            "confidence": "single-source-needs-review",
+            "meetsVerifiedBar": true,
+            "sources": [
+              "src-mg-anyone-ext-en",
+              "src-mg-anyone-int-en"
+            ],
+            "evidence": {
+              "quote": "9 AEXESR4009T",
+              "location": "p. 64"
+            },
+            "additionalEvidence": [
+              {
+                "source": "src-mg-anyone-int-en",
+                "quote": "Ø4.1 9 Regular CEXEAR4109",
+                "location": "p. 92"
+              }
+            ],
+            "note": "Row \"AnyOne External\", type Regular (rendered page). The RP analog table pairs Regular with the Ø4.1 (R) platform.",
+            "reviewedDate": "2026-11-29",
+            "needsInput": false,
+            "humanConfirmed": false,
+            "confirmedBy": null,
+            "confirmedDate": null
+          }
+        }
+      ]
+    },
+    {
       "id": "inst-bh-30-tsb",
       "kind": "scan-body",
       "name": "Titanium Scan Body 3.0",
@@ -29173,6 +29727,17 @@
       "staleFlag": "Older international catalog (2019 upload), flagged as older (Max, 2026-11-29)."
     },
     {
+      "id": "src-mg-anyone-int-en",
+      "title": "MegaGen AnyOne Internal Catalog (EN, international)",
+      "publisher": "MegaGen Implant Co.",
+      "url": "https://imegagen.com/wp-content/uploads/2019/08/Anyone-Internal_engweb.pdf",
+      "documentVersionOrDate": "Rev.00 (2019 upload)",
+      "contentHash": "sha256:0938d9129dce3d3b9624945b984adf45cbfbca8875f1d987b6fe1b433be569d4",
+      "accessed": "2026-11-29",
+      "origin": "fetched",
+      "staleFlag": "Older international catalog (2019 upload), flagged as older (Max, 2026-11-29)."
+    },
+    {
       "id": "src-mg-anyone-us",
       "title": "MegaGen AnyOne Catalog (MegaGen America, US)",
       "publisher": "MegaGen America / MegaGen Implant Co.",
@@ -29193,6 +29758,17 @@
       "accessed": "2026-11-29",
       "origin": "fetched",
       "staleFlag": null
+    },
+    {
+      "id": "src-mg-bd-en",
+      "title": "MegaGen BlueDiamond Implant Catalog (EN, international)",
+      "publisher": "MegaGen Implant Co.",
+      "url": "https://imegagen.com/mx/wp-content/uploads/sites/28/2019/09/BD-Implant_EN_rev.01_0514_compressed.pdf",
+      "documentVersionOrDate": "rev.01 (2019 upload)",
+      "contentHash": "sha256:42cba0add9baafc3f56fee347867a5b78df9aebd3a388ca3c3897c1f84b59e5c",
+      "accessed": "2026-11-29",
+      "origin": "fetched",
+      "staleFlag": "Older international catalog (2019 upload), flagged as older (Max, 2026-11-29)."
     },
     {
       "id": "src-mg-bd-tabloid-us",

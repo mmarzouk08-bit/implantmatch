@@ -60,5 +60,45 @@ I('inst-mg-aoi-rpanalog-35','analog','RP Analog Ø3.5 (AnyOne Internal, 3D-print
 I('inst-mg-aoi-rpanalog','analog','RP Analog Ø4.0+ (AnyOne Internal, 3D-printed model)',['CAOIAR4009'],[('sys-mg-anyone-int','mg-anyone-int',68,'Ø4.0 9 Internal - CAOIAR4009',dict(note='Row "AnyOne Internal Ø4.0" in the RP analog table (rendered page); the Ø3.5 implant uses CAOIAS3509.'))])
 for p,a,q in [('s','CEXEAS3509','S Ø3.5 CEXEAS3509'),('r','CEXEAR4109','R Ø4.1 9 CEXEAR4109'),('w','CEXEAW5009','W Ø5.0 CEXEAW5009')]:
     I(f'inst-mg-aoe-{p}-rpanalog','analog',f'RP Analog {p.upper()} (AnyOne External, 3D-printed model)',[a],[('sys-mg-anyone-ext',f'mg-anyone-ext-{p}',68,q,{})])
+
+# --- Scan parts for BlueDiamond and AnyOne from the older international catalogs (Max OK'd them, flagged as older) ---
+BDE,AOI,AOE='src-mg-bd-en','src-mg-anyone-int-en','src-mg-anyone-ext-en'
+def I2(iid,kind,name,arts,fits,note=None):
+    fl=[dict(section=None,**f) for f in fits]
+    instruments.append(dict(id=iid,kind=kind,name=name,manufacturer=M,articleNumbers=arts,fitsConnectionIds=sorted({CN[f['sys']] for f in fl}),fits=fl,note=note))
+OCTA1='The AnyOne catalogs call this line "AnyRidge Octa 1"; the BlueDiamond catalog lists the same codes for BlueDiamond NC / RC.'
+BDN,BDR=('sys-mg-bd','mg-bd-nc'),('sys-mg-bd','mg-bd-rc')
+def F(sp,src,page,quote,**kw): return dict(sys=sp[0],plat=sp[1],src=src,page=page,quote=quote,**kw)
+I2('inst-mg-bd-scanabutment-nc','scan-body','Scan Abutment NC (BlueDiamond)',['AROSAN'],
+   [F(BDN,BDE,98,'AROSAN Ø4.0 13 10 included AROSAR',ready=False,note='The BlueDiamond table lists AROSAN and AROSAR without an NC/RC column; NC is read from the "N" in the code and the "BD NC" marking on the product photo. The 2019 AnyOne catalog prints the NC part as AROSANT (with a T).',
+      extraSrc=[dict(src=AOI,page=90,quote='AnyRidge NC AROSANT')])],note='Supports 3Shape, Exocad and Dental Wings. '+OCTA1)
+I2('inst-mg-bd-scanabutment-rc','scan-body','Scan Abutment RC (BlueDiamond)',['AROSAR'],
+   [F(BDR,BDE,98,'AROSAN Ø4.0 13 10 included AROSAR',ready=False,note='The BlueDiamond table lists AROSAN and AROSAR without an NC/RC column; RC is read from the "R" in the code and the "BD RC" marking on the product photo. The 2019 AnyOne catalog prints the RC part as AROSART (with a T).',
+      extraSrc=[dict(src=AOI,page=90,quote='Octa 1 RC AROSART')])],note='Supports 3Shape, Exocad and Dental Wings. '+OCTA1)
+I2('inst-mg-bd-cscan-nc','scan-body','Scan Abutment C-type NC (BlueDiamond, for CEREC)',['AROCSS3405NT','AROCSS3410NT','AROCSS3420NT','AROCSS3805NT','AROCSS3810NT','AROCSS3820NT'],
+   [F(BDN,BDE,98,'0.5 AROCSS3405NT',note='Under the NC header of the C-type table (rendered page).',extraSrc=[dict(src=BDE,page=98,quote='Scan Post for Sirona Cerec Users')])],note=OCTA1)
+I2('inst-mg-bd-cscan-rc','scan-body','Scan Abutment C-type RC (BlueDiamond, for CEREC)',['AROCSS3405RT','AROCSS3410RT','AROCSS3420RT','AROCSS3805RT','AROCSS3810RT','AROCSS3820RT','AROCSL4505RT','AROCSL4510RT','AROCSL4520RT'],
+   [F(BDR,BDE,98,'0.5 AROCSS3405RT',note='Under the RC header of the C-type table (rendered page).',extraSrc=[dict(src=BDE,page=98,quote='Scan Post for Sirona Cerec Users')])],note=OCTA1)
+I2('inst-mg-bd-scanhealing-nc','scan-body','Scan Healing Abutment NC + Scan Post (BlueDiamond)',['AROISHN4004T','AROISHN4005T','AROISHN4007T','AROISHN5004T','AROISHN5005T','AROISHN5007T','SP4007.MTN','SP5007.MTN'],
+   [F(BDN,BDE,99,'Ø4.0 SP4007.MTN 5 AROISHN4005T',note='Under the NC header (rendered page).',extraSrc=[dict(src=BDE,page=99,quote='Secure scan data without removing Scan Level')])],
+   note='A healing abutment that stays in and is scanned with a Scan Post on top; pick the Scan Post that matches its diameter. '+OCTA1)
+I2('inst-mg-bd-scanhealing-rc','scan-body','Scan Healing Abutment RC + Scan Post (BlueDiamond)',['AROISHR4004T','AROISHR4005T','AROISHR4007T','AROISHR5004T','AROISHR5005T','AROISHR5007T','AROISHR6004T','AROISHR6005T','AROISHR6007T','AROISHR7004T','AROISHR7005T','AROISHR7007T','SP4007.MTN','SP5007.MTN','SP6007.MTN','SP7007.MTN'],
+   [F(BDR,BDE,99,'Ø4.0 SP4007.MTN 5 AROISHR4005T',note='Under the RC header (rendered page).',extraSrc=[dict(src=BDE,page=99,quote='Secure scan data without removing Scan Level')])],
+   note='A healing abutment that stays in and is scanned with a Scan Post on top; pick the Scan Post that matches its diameter. '+OCTA1)
+AI=('sys-mg-anyone-int','mg-anyone-int')
+NO35='The catalog does not say whether this fits the Ø3.5 fixture, which has a narrower connection, so it is listed for Ø4.0 and up only.'
+I2('inst-mg-aoi-scanabutment','scan-body','Scan Abutment (AnyOne Internal, L 9 / 13)',['AAOISR4009T','AAOISR4013T'],
+   [F(AI,AOI,90,'AnyOne 9 - AAOISR4009T',ready=False,note='Row "AnyOne Internal" in the Scan Abutment table (rendered page). '+NO35)],note='Supports 3Shape, Exocad and Dental Wings.')
+I2('inst-mg-aoi-cscan','scan-body','Scan Abutment C-type (AnyOne Internal, for CEREC)',['AOICSS3405T','AOICSS3410T','AOICSS3420T','AOICSS3805T','AOICSS3810T','AOICSS3820T','AOICSL4505T','AOICSL4510T','AOICSL4520T'],
+   [F(AI,AOI,90,'0.5 AOICSS3405T',ready=False,note='Row "AnyOne" in the C-type table; it is taken as AnyOne Internal because the screw listed for "AnyOne" is AS20, the AnyOne Internal abutment screw. '+NO35,extraSrc=[dict(src=AOI,page=90,quote='. AnyOne (AS20)')])])
+I2('inst-mg-aoi-scanhealing','scan-body','Scan Healing Abutment + Scan Post (AnyOne Internal)',['AOISH4004T','AOISH4005T','AOISH4007T','AOISH4504T','AOISH4505T','AOISH4507T','AOISH5504T','AOISH5505T','AOISH5507T','AOISH6504T','AOISH6505T','AOISH6507T','SP4007.MTN','SP5007.MTN','SP6007.MTN','SP7007.MTN'],
+   [F(AI,AOI,91,'Ø4.0 SP4007.MTN 5 AOISH4005T',ready=False,note='Row "AnyOne" in the Scan Healing table; taken as AnyOne Internal from its "AOI" screw codes. '+NO35,extraSrc=[dict(src=AOI,page=91,quote='AnyOne (AOIHS2004/AOIHS2005/')])],
+   note='A healing abutment that stays in and is scanned with a Scan Post on top; pick the Scan Post that matches its diameter.')
+I2('inst-mg-aoe-s-scanabutment','scan-body','Scan Abutment Small (AnyOne External S)',['AEXESS4009T','AEXESS4013T'],
+   [F(('sys-mg-anyone-ext','mg-anyone-ext-s'),AOE,64,'9 AEXESS4009T',note='Row "AnyOne External", type Small (rendered page). The RP analog table pairs Small with the Ø3.5 (S) platform.',extraSrc=[dict(src=AOI,page=92,quote='Ø3.5 Small CEXEAS3509')])],
+   note='No Wide (W) scan abutment is listed.')
+I2('inst-mg-aoe-r-scanabutment','scan-body','Scan Abutment Regular (AnyOne External R)',['AEXESR4009T','AEXESR4013T'],
+   [F(('sys-mg-anyone-ext','mg-anyone-ext-r'),AOE,64,'9 AEXESR4009T',note='Row "AnyOne External", type Regular (rendered page). The RP analog table pairs Regular with the Ø4.1 (R) platform.',extraSrc=[dict(src=AOI,page=92,quote='Ø4.1 9 Regular CEXEAR4109')])],
+   note='No Wide (W) scan abutment is listed.')
 json.dump(dict(connections=conns,systems=systems,instruments=instruments),open('data/entries/60-megagen.json','w'),indent=1,ensure_ascii=False)
 print(len(instruments))

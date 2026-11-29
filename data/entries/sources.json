@@ -437,5 +437,23 @@
   "documentVersionOrDate": "record fetched 2026-11-29",
   "textFile": "sources/text/751a780b1e50-04251881769081.html.txt",
   "staleFlag": null
+ },
+ {
+  "id": "src-mg-bd-en",
+  "title": "MegaGen BlueDiamond Implant Catalog (EN, international)",
+  "publisher": "MegaGen Implant Co.",
+  "url": "https://imegagen.com/mx/wp-content/uploads/sites/28/2019/09/BD-Implant_EN_rev.01_0514_compressed.pdf",
+  "documentVersionOrDate": "rev.01 (2019 upload)",
+  "textFile": "sources/text/42cba0add9ba-BD-Implant_EN_rev.01_0514_compressed.pdf.txt",
+  "staleFlag": "Older international catalog (2019 upload), flagged as older (Max, 2026-11-29)."
+ },
+ {
+  "id": "src-mg-anyone-int-en",
+  "title": "MegaGen AnyOne Internal Catalog (EN, international)",
+  "publisher": "MegaGen Implant Co.",
+  "url": "https://imegagen.com/wp-content/uploads/2019/08/Anyone-Internal_engweb.pdf",
+  "documentVersionOrDate": "Rev.00 (2019 upload)",
+  "textFile": "sources/text/0938d9129dce-Anyone-Internal_engweb.pdf.txt",
+  "staleFlag": "Older international catalog (2019 upload), flagged as older (Max, 2026-11-29)."
  }
 ]

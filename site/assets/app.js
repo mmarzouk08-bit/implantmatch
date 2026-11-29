@@ -103,7 +103,7 @@
     for (const [k] of KINDS) out[k] = [];
     for (const i of data.instruments) {
       const f = (i.fitsPlatforms || []).find((x) => x.systemId === sysId && x.platformId === platId);
-      if (f && out[i.kind] && !f.claim?.humanRejected) out[i.kind].push({ i, f }); // parts Max rejected are not shown
+      if (f && out[i.kind] && !f.claim?.humanRejected && !f.claim?.auditFailed) out[i.kind].push({ i, f }); // parts Max rejected or that failed the independent audit are not shown
     }
     const sys = data.systems.find((x) => x.id === sysId);
     const own = new Set(inv.load());

@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T07:43:03.511Z",
+ "generated": "2026-11-29T07:50:26.808Z",
  "sources": {
   "src-bh-conical-l02092": {
    "title": "BioHorizons Tapered Pro Conical prosthetic catalog (L02092 REV I)",
@@ -3231,8 +3231,8 @@
    "asserts": "MegaGen AnyOne Internal has platform \"Single platform for all diameters (AnyOne Internal)\"",
    "claim": {
     "relationship": "manufacturer-claimed",
-    "confidence": "single-source-needs-review",
-    "meetsVerifiedBar": true,
+    "confidence": "unverified",
+    "meetsVerifiedBar": false,
     "needsInput": false,
     "sources": [
      "src-mg-anyone-us"
@@ -3375,8 +3375,8 @@
    "asserts": "BioHorizons Tapered Internal, Tapered Plus, Tapered Pro (Internal) has platform \"3.5 mm platform (BioHorizons Internal)\" with implant diameter(s) 3.8 mm",
    "claim": {
     "relationship": "manufacturer-claimed",
-    "confidence": "single-source-needs-review",
-    "meetsVerifiedBar": true,
+    "confidence": "unverified",
+    "meetsVerifiedBar": false,
     "needsInput": false,
     "sources": [
      "src-bh-prosthetic-l02008"
@@ -3401,8 +3401,8 @@
    "asserts": "BioHorizons Tapered Internal, Tapered Plus, Tapered Pro (Internal) has platform \"4.5 mm platform (BioHorizons Internal)\" with implant diameter(s) 4.6 mm",
    "claim": {
     "relationship": "manufacturer-claimed",
-    "confidence": "single-source-needs-review",
-    "meetsVerifiedBar": true,
+    "confidence": "unverified",
+    "meetsVerifiedBar": false,
     "needsInput": false,
     "sources": [
      "src-bh-prosthetic-l02008"
@@ -3427,8 +3427,8 @@
    "asserts": "BioHorizons Tapered Internal, Tapered Plus, Tapered Pro (Internal) has platform \"5.7 mm platform (BioHorizons Internal)\" with implant diameter(s) 5.8 mm",
    "claim": {
     "relationship": "manufacturer-claimed",
-    "confidence": "single-source-needs-review",
-    "meetsVerifiedBar": true,
+    "confidence": "unverified",
+    "meetsVerifiedBar": false,
     "needsInput": false,
     "sources": [
      "src-bh-prosthetic-l02008"
@@ -23893,8 +23893,8 @@
    "platformId": "jd-evoplus",
    "claim": {
     "relationship": "manufacturer-claimed",
-    "confidence": "single-source-needs-review",
-    "meetsVerifiedBar": true,
+    "confidence": "unverified",
+    "meetsVerifiedBar": false,
     "needsInput": false,
     "sources": [
      "src-jd-evoplus-us"
@@ -23951,8 +23951,8 @@
    "platformId": "jd-evoplus",
    "claim": {
     "relationship": "manufacturer-claimed",
-    "confidence": "single-source-needs-review",
-    "meetsVerifiedBar": true,
+    "confidence": "unverified",
+    "meetsVerifiedBar": false,
     "needsInput": false,
     "sources": [
      "src-jd-evoplus-us"
@@ -24009,8 +24009,8 @@
    "platformId": "jd-evoplus",
    "claim": {
     "relationship": "manufacturer-claimed",
-    "confidence": "single-source-needs-review",
-    "meetsVerifiedBar": true,
+    "confidence": "unverified",
+    "meetsVerifiedBar": false,
     "needsInput": false,
     "sources": [
      "src-jd-evoplus-us"
@@ -24067,8 +24067,8 @@
    "platformId": "jd-evoplus",
    "claim": {
     "relationship": "manufacturer-claimed",
-    "confidence": "single-source-needs-review",
-    "meetsVerifiedBar": true,
+    "confidence": "unverified",
+    "meetsVerifiedBar": false,
     "needsInput": false,
     "sources": [
      "src-jd-evoplus-us"
@@ -24241,8 +24241,8 @@
    "platformId": "jd-evoplus",
    "claim": {
     "relationship": "manufacturer-claimed",
-    "confidence": "single-source-needs-review",
-    "meetsVerifiedBar": true,
+    "confidence": "unverified",
+    "meetsVerifiedBar": false,
     "needsInput": false,
     "sources": [
      "src-jd-evoplus-us"
@@ -24638,8 +24638,8 @@
    "platformId": "jd-iconplus",
    "claim": {
     "relationship": "manufacturer-claimed",
-    "confidence": "single-source-needs-review",
-    "meetsVerifiedBar": true,
+    "confidence": "unverified",
+    "meetsVerifiedBar": false,
     "needsInput": false,
     "sources": [
      "src-jd-iconplus-us"
@@ -24712,8 +24712,8 @@
    "platformId": "jd-iconplus",
    "claim": {
     "relationship": "manufacturer-claimed",
-    "confidence": "single-source-needs-review",
-    "meetsVerifiedBar": true,
+    "confidence": "unverified",
+    "meetsVerifiedBar": false,
     "needsInput": false,
     "sources": [
      "src-jd-iconplus-us"
@@ -25281,8 +25281,8 @@
    "platformId": "jd-nex",
    "claim": {
     "relationship": "manufacturer-claimed",
-    "confidence": "single-source-needs-review",
-    "meetsVerifiedBar": true,
+    "confidence": "unverified",
+    "meetsVerifiedBar": false,
     "needsInput": false,
     "sources": [
      "src-jd-nex"
@@ -25733,8 +25733,8 @@
    "platformId": "mg-anyone-int",
    "claim": {
     "relationship": "manufacturer-claimed",
-    "confidence": "single-source-needs-review",
-    "meetsVerifiedBar": true,
+    "confidence": "unverified",
+    "meetsVerifiedBar": false,
     "needsInput": false,
     "sources": [
      "src-mg-anyridge-us"

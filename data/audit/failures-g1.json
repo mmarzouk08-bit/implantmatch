@@ -1,0 +1,238 @@
+{
+ "failures": [
+  {
+   "key": "plat:sys-mg-anyone-int/mg-anyone-int",
+   "reason": "AnyOne US catalog has the 'single prosthetic connection for all fixture sizes' line (p.4), but its own fixture table (p.7) gives connection diameter Ø3.1 for the Ø3.5 fixture vs Ø3.3 for Ø4.0-Ø6.0, and the lab-analog section (p.16) has a separate Small (magenta) analog LA350H 'for Ø3.5 fixture' vs LA400H for Ø4.0-Ø8.0. A single platform for all diameters is contradicted by the document."
+  },
+  {
+   "key": "plat:sys-bh-internal/bh-35",
+   "reason": "L02008 p.39 (printed 38): 3.5mm connection = Ø3.8 body only for Tapered Internal. For Tapered Pro and Tapered Internal Plus a Ø3.8 body has the 3.0mm connection. The system covers all three lines, so diameter 3.8 -> 3.5 platform is wrong for Pro/Plus. Tapered Pro 4.2/4.6 and Plus 4.6 (3.5 platform) are missing."
+  },
+  {
+   "key": "plat:sys-bh-internal/bh-45",
+   "reason": "L02008 p.39: 4.5mm connection = Ø4.6 only for Tapered Internal. In Tapered Pro and Tapered Internal Plus a Ø4.6 body has the 3.5mm connection (4.5mm = Pro Ø5.2, Plus Ø5.8). Diameter 4.6 -> 4.5 platform is wrong for two of the three lines in this system."
+  },
+  {
+   "key": "plat:sys-bh-internal/bh-57",
+   "reason": "L02008 p.39: 5.7mm connection = Ø5.8 only for Tapered Internal (and Tissue Level). In Tapered Internal Plus a Ø5.8 body has the 4.5mm connection. Diameter 5.8 -> 5.7 platform is wrong for Tapered Plus, which this system includes."
+  },
+  {
+   "key": "fit:inst-jd-evo-scanbody@jd-evoplus",
+   "reason": "JDEvolution and JDEvolution Plus are separate lines in the JD catalogs. The JDEvolution Plus US catalog prints its own codes with a ':' suffix and the line name (e.g. 'EVSBCEC: ScanBody Engaging JDEvolution Plus'), and the lines use different prosthetic screws (EVS vs 'EVS:' Prosthetic Screw JDEvolution Plus) and different named screwdrivers (JDEvolution catalog p.6-7: EVCAPSN: needs the 'JDEvolution Plus prosthetic screwdriver'). No document says the JDEvolution part EVSBCEC fits JDEvolution Plus; the claim merges two catalog entries under the JDEvolution code."
+  },
+  {
+   "key": "fit:inst-jd-evo-scanpost@jd-evoplus",
+   "reason": "JDEvolution and JDEvolution Plus are separate lines in the JD catalogs. The JDEvolution Plus US catalog prints its own codes with a ':' suffix and the line name (e.g. 'EVSBCEC: ScanBody Engaging JDEvolution Plus'), and the lines use different prosthetic screws (EVS vs 'EVS:' Prosthetic Screw JDEvolution Plus) and different named screwdrivers (JDEvolution catalog p.6-7: EVCAPSN: needs the 'JDEvolution Plus prosthetic screwdriver'). No document says the JDEvolution part EVSCPC fits JDEvolution Plus; the claim merges two catalog entries under the JDEvolution code."
+  },
+  {
+   "key": "fit:inst-jd-evo-replica-cadcam@jd-evoplus",
+   "reason": "JDEvolution and JDEvolution Plus are separate lines in the JD catalogs. The JDEvolution Plus US catalog prints its own codes with a ':' suffix and the line name (e.g. 'EVSBCEC: ScanBody Engaging JDEvolution Plus'), and the lines use different prosthetic screws (EVS vs 'EVS:' Prosthetic Screw JDEvolution Plus) and different named screwdrivers (JDEvolution catalog p.6-7: EVCAPSN: needs the 'JDEvolution Plus prosthetic screwdriver'). No document says the JDEvolution part EVANCN fits JDEvolution Plus; the claim merges two catalog entries under the JDEvolution code."
+  },
+  {
+   "key": "fit:inst-jd-evo-replica@jd-evoplus",
+   "reason": "JDEvolution and JDEvolution Plus are separate lines in the JD catalogs. The JDEvolution Plus US catalog prints its own codes with a ':' suffix and the line name (e.g. 'EVSBCEC: ScanBody Engaging JDEvolution Plus'), and the lines use different prosthetic screws (EVS vs 'EVS:' Prosthetic Screw JDEvolution Plus) and different named screwdrivers (JDEvolution catalog p.6-7: EVCAPSN: needs the 'JDEvolution Plus prosthetic screwdriver'). No document says the JDEvolution part EVAN fits JDEvolution Plus; the claim merges two catalog entries under the JDEvolution code."
+  },
+  {
+   "key": "fit:inst-jd-evsdpf@jd-evoplus",
+   "reason": "JDEvolution Plus US p.9 lists 'EVSDPF20: Prosthetic Driver for JDTorque L 20 JDEvolution Plus' (colon code). JD catalogs name two different drivers: the 'JDEvolution prosthetic screwdriver' and the 'JDEvolution Plus prosthetic screwdriver' (JDNeX p.5-6 footnotes; JDEvolution catalog p.6-7 EVCAPSN: note). The claim gives the JDEvolution code EVSDPF and says it fits JDEvolution Plus; the text says the Plus line uses its own driver."
+  },
+  {
+   "key": "fit:inst-jd-icon-scanbody@jd-iconplus",
+   "reason": "JDIcon and JDIcon Plus are different connections: JDIcon US p.3 abutment interface 3.4 (conical + hex), JDIcon Plus US p.3 interface 3.1 (frictional Morse taper). JDIcon Plus p.6 lists 'ICSBCEC.' (dot-suffixed Plus code, like all Plus-specific items); JDIcon p.6 lists ICSBCEC. No document says one scan body fits both; merging them under ICSBCEC is not supported."
+  },
+  {
+   "key": "fit:inst-jd-icon-tibase@jd-iconplus",
+   "reason": "Same code root, different products: JDIcon US p.6 'ICTIBC TiBase Engaging Ø4.5 ... JDIcon' vs JDIcon Plus US p.6 'ICTIBC. TiBase Engaging Ø4.25 ... JDIcon Plus'. Different diameters and different implant interface (3.4 vs 3.1). The instrument record (JDIcon / JDIcon Plus, art. ICTIBC...) claims one part fits both; the documents describe two different parts."
+  },
+  {
+   "key": "fit:inst-jd-nex-evsdpf@jd-nex",
+   "reason": "JDNeX p.7 has its own implant-level drivers NESDPF20/25/35 'JDNeX'. EVSDPF20/25/35 appear at the end of the driver list with no line name, and pp.5-6 footnotes tie the 'JDEvolution prosthetic screwdriver' to Conical Abutment and JDIcon Plus Octa Abutment screws (** items), not to JDNeX implant-level screws (NES/NESL). The text does not say EVSDPF fits the JDNeX platform."
+  },
+  {
+   "key": "fit:inst-mg-aoi-rpanalog@mg-anyone-int",
+   "reason": "AnyRidge catalog p.68 RP Analog table: CAOIAS3509 is in the row marked 'Only Ø3.5' (AnyOne Internal Ø3.5 fixture only); CAOIAR4009 is the other row. The claim puts both on one 'all diameters' platform, so CAOIAS3509 would be shown as fitting Ø4.0+ fixtures. AnyOne catalog p.7 and p.16 confirm Ø3.5 has its own connection size and analog."
+  }
+ ],
+ "concerns": [
+  {
+   "key": "conn:conn-jd-evo",
+   "reason": "JDEvolution p.2 says 'Dual system conical connection internal hexagonal'; recorded type 'internal-hex' drops the conical part (JDIcon, also 'dual system conical ... hexagonal', is recorded as conical-hex). Same connection id is also used for JDEvolution Plus, which uses different screws/drivers (see FAILs)."
+  },
+  {
+   "key": "conn:conn-mg-anyone-int",
+   "reason": "Quote is the marketing line 'single prosthetic connection for all fixture sizes'; the same catalog (p.7, p.16) shows the Ø3.5 fixture with a Ø3.1 connection and its own analog. Connection exists, but 'single' is overstated."
+  },
+  {
+   "key": "conn:conn-bh-internal",
+   "reason": "Primary quote (K182070 p.7) is from the sentence about Zimmer Screw-Vent/Tapered Screw-Vent 'internal hex-connection mating platform diameters'; BioHorizons' own catalog (L02008 p.3) calls it a 'conical connection'. Type internal-hex is plausible but the evidence is indirect."
+  },
+  {
+   "key": "sys:sys-stmn-tl-nnc:0",
+   "reason": "Quote says NNC implants use NNC prosthetic components; it does not say the connection is the BL CrossFit connection. 702084 p.9 says 'The CrossFit connection is available for Straumann Bone Level Implants only' and treats NNC as its own connection (§1.3.2). Mapping NNC to conn-stmn-crossfit could suggest NC/RC parts interchange with NNC."
+  },
+  {
+   "key": "sys:sys-jd-evoplus:0",
+   "reason": "Quote only shows the line exists (diameter table); it says nothing about the connection. Also JDEvolution Plus shares conn-jd-evo with JDEvolution although it uses different screws/drivers."
+  },
+  {
+   "key": "sys:sys-jd-evo:0",
+   "reason": "Quote only shows the line exists; connection not addressed in the quote (p.2 does say 'dual system conical connection internal hexagonal')."
+  },
+  {
+   "key": "sys:sys-jd-evos:0",
+   "reason": "Quote ('Single prosthetic connection ...') does not name the connection type; p.1 'hexagonal connection' would."
+  },
+  {
+   "key": "plat:sys-jd-evos/jd-evos",
+   "reason": "Diameters list only 3.25 mm (US). Its own added evidence (src-jd-evos p.2) shows the Ø3.2 version with the same 3.0 interface; system name says Ø3.2/3.25 but Ø3.2 is not listed."
+  },
+  {
+   "key": "sys:sys-jd-icon:0",
+   "reason": "Quote only shows the line exists; connection not addressed."
+  },
+  {
+   "key": "sys:sys-jd-iconplus:0",
+   "reason": "Quote only shows the line exists; connection not addressed."
+  },
+  {
+   "key": "sys:sys-jd-iconultras:0",
+   "reason": "Quote is truncated ('...are availa') and only shows the line exists; connection not addressed."
+  },
+  {
+   "key": "sys:sys-jd-nex:0",
+   "reason": "Quote is a slogan ('eXtend your possibilities'); status/connection not supported by the quote (p.2 '16° Conical Connection' would be)."
+  },
+  {
+   "key": "sys:sys-jd-octa:0",
+   "reason": "Quote ('designed for the one-stage surgery') does not address the connection."
+  },
+  {
+   "key": "sys:sys-mg-anyridge:0",
+   "reason": "Quote is a fragment '(Same in all fixtures)'; connection type not in the quote. Catalog is dated 2025-04 (oldest MegaGen source)."
+  },
+  {
+   "key": "sys:sys-mg-bd:0",
+   "reason": "Quote is the brochure title only; status/connection not supported by the quote."
+  },
+  {
+   "key": "sys:sys-mg-anyone-int:0",
+   "reason": "Same issue as the AnyOne Internal platform FAIL: catalog shows Ø3.5 fixture with a different connection size."
+  },
+  {
+   "key": "sys:sys-mg-anyone-ext:0",
+   "reason": "Status/connection evidence is an RP analog row from the AnyRidge catalog; it shows the platforms exist but says nothing about an external hex. (AnyOne External catalog p.3 'External Hex type implant' is the better quote.)"
+  },
+  {
+   "key": "sys:sys-bh-internal:0",
+   "reason": "Quote only names 'Tapered Internal Plus Implant System'. The system merges Tapered Internal, Tapered Internal Plus and Tapered Pro, which map body diameters to different platforms (see FAILs on bh-35/45/57)."
+  },
+  {
+   "key": "plat:sys-bh-internal/bh-30",
+   "reason": "Diameters 3.0/3.4 -> 3.0mm platform are right for Tapered Internal, but in Tapered Pro and Tapered Internal Plus the 3.0mm platform is the Ø3.8 body (L02008 p.39), which is not listed (and Ø3.8 is mapped to 3.5 elsewhere)."
+  },
+  {
+   "key": "sys:sys-bh-proconical:0",
+   "reason": "Quote ('uses only two prosthetic') is about platforms, not the connection; K240187 p.6 supports the connection in the conn claim."
+  },
+  {
+   "key": "fit:inst-stmn-scs-driver@sc",
+   "reason": "IFU (US p.6) says Variobase for Crown and Bridge/Bar are inserted with 'a Straumann SCS screwdriver' - generic, not platform-specific. Handpiece articles 046.410/046.411/046.412 are not in any cited source (702087 p.50 lists only 046.400-046.402; they appear in catalog 452.200, not cited)."
+  },
+  {
+   "key": "fit:inst-stmn-scs-driver@nc",
+   "reason": "IFU (US p.6) says Variobase for Crown and Bridge/Bar are inserted with 'a Straumann SCS screwdriver' - generic, not platform-specific. Handpiece articles 046.410/046.411/046.412 are not in any cited source (702087 p.50 lists only 046.400-046.402; they appear in catalog 452.200, not cited)."
+  },
+  {
+   "key": "fit:inst-stmn-scs-driver@rc",
+   "reason": "IFU (US p.6) says Variobase for Crown and Bridge/Bar are inserted with 'a Straumann SCS screwdriver' - generic, not platform-specific. Handpiece articles 046.410/046.411/046.412 are not in any cited source (702087 p.50 lists only 046.400-046.402; they appear in catalog 452.200, not cited)."
+  },
+  {
+   "key": "fit:inst-stmn-scs-driver@nnc",
+   "reason": "IFU (US p.6) says Variobase for Crown and Bridge/Bar are inserted with 'a Straumann SCS screwdriver' - generic, not platform-specific. Handpiece articles 046.410/046.411/046.412 are not in any cited source (702087 p.50 lists only 046.400-046.402; they appear in catalog 452.200, not cited)."
+  },
+  {
+   "key": "fit:inst-stmn-scs-driver@rn",
+   "reason": "IFU (US p.6) says Variobase for Crown and Bridge/Bar are inserted with 'a Straumann SCS screwdriver' - generic, not platform-specific. Handpiece articles 046.410/046.411/046.412 are not in any cited source (702087 p.50 lists only 046.400-046.402; they appear in catalog 452.200, not cited)."
+  },
+  {
+   "key": "fit:inst-stmn-scs-driver@wn",
+   "reason": "IFU (US p.6) says Variobase for Crown and Bridge/Bar are inserted with 'a Straumann SCS screwdriver' - generic, not platform-specific. Handpiece articles 046.410/046.411/046.412 are not in any cited source (702087 p.50 lists only 046.400-046.402; they appear in catalog 452.200, not cited)."
+  },
+  {
+   "key": "fit:inst-elos-mg-anyridge-scan-body@mg-anyridge",
+   "reason": "Elos p.1 lists AnyRidge (MAR) with Platform '3.5' only. MegaGen says one internal hex for all AnyRidge fixtures, but Elos does not say SB-MAR35-1 covers all diameters. Mapping to 'all diameters' is an inference. Also note the IO column is shaded 'phased out' on this sheet (not this part)."
+  },
+  {
+   "key": "fit:inst-elos-mg-anyridge-analog@mg-anyridge",
+   "reason": "Same as scan body: Elos lists AnyRidge platform '3.5' only; fit to all AnyRidge diameters is inferred, not stated."
+  },
+  {
+   "key": "fit:inst-jd-evo-scanbody@jd-evo",
+   "reason": "Supported by the JDEvolution catalog, but the instrument record is named and coded as one part for JDEvolution and JDEvolution Plus; the Plus catalog lists a separate colon-coded part (see FAIL on @jd-evoplus)."
+  },
+  {
+   "key": "fit:inst-jd-evo-scanpost@jd-evo",
+   "reason": "As above: supported for JDEvolution; shared JDEvolution/JDEvolution Plus record is not supported."
+  },
+  {
+   "key": "fit:inst-jd-evo-replica-cadcam@jd-evo",
+   "reason": "As above: supported for JDEvolution; shared JDEvolution/JDEvolution Plus record is not supported."
+  },
+  {
+   "key": "fit:inst-jd-evo-replica@jd-evo",
+   "reason": "As above: supported for JDEvolution; shared JDEvolution/JDEvolution Plus record is not supported."
+  },
+  {
+   "key": "fit:inst-jd-evoplus-interface@jd-evoplus",
+   "reason": "Supported, but the catalog prints the codes as 'EVINTEC:' / 'EVINTNEC:'; in JD catalogs the suffix marks a distinct code (e.g. JDEvolution p.4 'EV37080' vs 'EV37080.' SLA). Article numbers should keep the suffix."
+  },
+  {
+   "key": "fit:inst-jd-evsdpf@jd-evo",
+   "reason": "Supported for JDEvolution (p.8 driver list), but the record is shared with JDEvolution Plus, which uses its own 'JDEvolution Plus prosthetic screwdriver'. Catalog does not say which screws EVSDPF drives."
+  },
+  {
+   "key": "fit:inst-jd-evsdpf@jd-evos",
+   "reason": "EVSDPF is listed in the JDEvolution S driver section without a line name and the catalog does not say which screws it drives (no ESS-specific driver note). Plausible but not stated."
+  },
+  {
+   "key": "fit:inst-jd-evsdpf@jd-icon",
+   "reason": "EVSDPF is listed in the JDIcon driver section without a line name; the catalog does not tie it to the ICS prosthetic screw. Plausible but not stated."
+  },
+  {
+   "key": "fit:inst-jd-evsdpf@jd-iconplus",
+   "reason": "EVSDPF is listed in the JDIcon Plus driver section without a line name; the catalog does not tie it to the ICS. screw. Plausible but not stated."
+  },
+  {
+   "key": "fit:inst-jd-evsdpf@jd-iconultras",
+   "reason": "EVSDPF is listed in the JDIcon Ultra S driver section without a line name; the catalog does not tie it to the ISS screw. Plausible but not stated."
+  },
+  {
+   "key": "fit:inst-jd-icon-scanbody@jd-icon",
+   "reason": "Supported for JDIcon (p.6), but the record claims one part for JDIcon and JDIcon Plus; the Plus catalog lists a dot-coded part for a different interface (see FAIL)."
+  },
+  {
+   "key": "fit:inst-jd-icon-tibase@jd-icon",
+   "reason": "Supported for JDIcon (Ø4.5), but the record claims one part for JDIcon and JDIcon Plus; the Plus 'ICTIBC.' is Ø4.25 for a 3.1 interface (see FAIL)."
+  },
+  {
+   "key": "fit:inst-jd-iconplus-tibase-long@jd-iconplus",
+   "reason": "Supported, but codes are printed with a trailing '.' ('ICTIBNC.') which marks JDIcon Plus codes; article numbers drop it."
+  },
+  {
+   "key": "fit:inst-jd-iconplus-tibase-extra@jd-iconplus",
+   "reason": "Supported, but codes are printed with a trailing '.' ('ICEXTIBC.'); article numbers drop it."
+  },
+  {
+   "key": "fit:inst-jd-iconplus-replica-cadcam@jd-iconplus",
+   "reason": "Supported, but code is printed 'ICANC.'; article number drops the trailing '.'."
+  },
+  {
+   "key": "fit:inst-bh-hexdriver@bh-pc-n",
+   "reason": "Cited quote (p.4) is about hand-tightening SmartShape healers, not abutment screws, and has a typo (0.50\"). Article numbers are only on p.23 of the same catalog ('For installation and removal of cover screws, healing caps and abutment screws'), which is not cited."
+  },
+  {
+   "key": "fit:inst-bh-hexdriver@bh-pc-r",
+   "reason": "Same as narrow: cited quote is about healers; driver article numbers are on L02092 p.23, not cited."
+  }
+ ]
+}

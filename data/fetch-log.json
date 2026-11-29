@@ -18713,6 +18713,33 @@
       "contentHash": "sha256:96dbc982bc0abb0d075774a0b4a8b26becb7ae9808ddf6ca8501e31a1206e1af",
       "savedAs": "sources/fetched/96dbc982bc0a-implant-systems.html",
       "ok": true
+    },
+    {
+      "filename": "ImplantDirect_LIT-0070_InterActive_Catalog_2022Rev17.pdf",
+      "savedAs": "sources/ImplantDirect_LIT-0070_InterActive_Catalog_2022Rev17.pdf",
+      "timestamp": "2026-11-29T09:54:32.333Z",
+      "origin": "provided-by-user",
+      "bytes": 4506580,
+      "contentHash": "sha256:ae394a05520467e320ab6b4bf2e06718858434bb01c19cca91b18baebc0412c8",
+      "ok": true
+    },
+    {
+      "filename": "ImplantDirect_Legacy_Product_Catalog.pdf",
+      "savedAs": "sources/ImplantDirect_Legacy_Product_Catalog.pdf",
+      "timestamp": "2026-11-29T09:54:32.343Z",
+      "origin": "provided-by-user",
+      "bytes": 7884819,
+      "contentHash": "sha256:ed0ca34c4d6916ae93111bdcb627c323244d4c77d809d05e022736625bb9f7b8",
+      "ok": true
+    },
+    {
+      "filename": "ImplantDirect_Simply_Iconic_Catalog.pdf",
+      "savedAs": "sources/ImplantDirect_Simply_Iconic_Catalog.pdf",
+      "timestamp": "2026-11-29T09:54:32.350Z",
+      "origin": "provided-by-user",
+      "bytes": 6476024,
+      "contentHash": "sha256:63cccf3b35b8ea0ff6cc3429c1036f3e8b6aba79c14c945aca4c84c8ceddde3b",
+      "ok": true
     }
   ]
 }
